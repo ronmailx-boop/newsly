@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T13:30:54.250Z",
+  "updatedAt": "2026-11-28T13:45:54.502Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/21949477",
+      "title": "אחרי הרוחות הסוערות: לדני קושמרו יש עדכון",
+      "summary": "מגיש חדשות 12 פגש את הכוכבת הויראלית של השבוע ממסעדת קנטינה, ויש לו מסר לכל מי שעקב אחרי הסיפור",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/21949477",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-28T13:25:19.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/tech/tech-news/article/21949473",
+      "title": "בלי ניתוח ובלי קריאת מחשבות: כך תתקשרו מעכשיו עם AI - בלי להוציא קול",
+      "summary": "חוקרים במכון הטכנולוגי ETH ציריך פיתחו את InvisiSpeech - חיישן זעיר ונסתר המוצמד לשן הטוחנת, שקולט את התנודות הזעירות של הלשון ומאפשר לתת פקודות לבינה מלאכותית בלי להוציא קול או להזיז שפתיים • בניסויים הוא כבר זיהה 90% מהפקודות",
+      "link": "https://www.israelhayom.co.il/tech/tech-news/article/21949473",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-28T13:20:06.000Z"
+    },
+    {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/21949438",
       "title": "למרות שלא שילמה משכורות: הפועל חיפה החתימה שחקן חדש",
       "summary": "המועדון שבבעלותו של אדיר סבג, שנקלע לקשיים כלכליים והשחקנים עדיין לא קיבלו את שכר חודש אוקטובר, פועלת בשוק וסיכמה על הצטרפותו של גארד אמריקני",
@@ -39,6 +57,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-28T13:05:58.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383963391",
+      "title": "כבר הסירו מזוזות: כשני שליש מיהודי צרפת שוקלים לעזוב",
+      "summary": "סקר חדש שנערך בקהילהמציג תמונה מדאיגה של קהילה המונה מאות אלפים - שרבים מהם כבר אינם בטוחים בעתידם במדינה שבה נולדו וגדלו",
+      "link": "https://www.walla.co.il/news/world/383963391",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-11-28T13:00:00.000Z"
     },
     {
       "id": "walla:https://sports.walla.co.il/item/3877843",
@@ -52,7 +79,7 @@
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/21949454",
       "title": "חי מליגת העל: בני סכנין - מכבי חיפה 0:1",
-      "summary": "לאחר שלושה הפסדים רצופים ועם מינויו של רן בן שמעון, הירוקים נכנסו לצרות לאחר שאחמד סלמן דייק מהרחבה בדקה החמישית",
+      "summary": "לאחר שלושה הפסדים רצופים ועם מינויו של רן בן שמעון, הירוקים נכנסו לצרות לאחר שאחמד סלמן דייק מהרחבה בדקה החמישית • ברוניניו נפצע והוחלף בדקה ה-16",
       "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21949454",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
@@ -93,6 +120,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-11-28T12:51:35.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/israel/article-1393051",
+      "title": "\"גם לי מגיעה פנסיה, לא?\": אחרי 46 שנה, מישל סוגר הפלאפל האגדי",
+      "summary": "לקוח ותיק בא עם הבן והנכד, ואחר הגיע אחרי שנחת בלילה מהודו. ביום האחרון של \"פלאפל מישל\" בוואדי ניסנאס, מישל ג'מאל מספר ל\"מעריב\" על הפלאפל שמכר עוד בבית הספר ועל הבקרים שעוד יעביר עם בנו ויסאם",
+      "link": "https://www.maariv.co.il/news/israel/article-1393051",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-11-28T12:48:57.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/israel/article-1393051",
@@ -27363,87 +27399,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-23T13:48:21.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/political-news/netanyahu-calls-unity-government-haredim-must-be-p",
-      "title": "4 שרים וחברי כנסת מהליכוד נעדרו מישיבת הסיעה: דוד ביטן, דודי אמסלם, חיים כץ וניר ברקת",
-      "summary": "ראש הממשלה קרא להקמת ממשלת אחדות רחבה • הדגיש כי הסיעות החרדיות חייבות להוות חלק מרכזי בממשלה | מתח ביקורת חריפה על היחס למשפחות שכולות בכנסת (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/political-news/netanyahu-calls-unity-government-haredim-must-be-p",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-23T13:45:42.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/celebs/reality-check/383962748",
-      "title": "משתתפי הישרדות בהלם: ה\"כריש\" שהופיע באמצע האי",
-      "summary": "בפודקאסט \"ריאליטי צ'ק\", ישראל אוגלבו, לינור סביניק ושי לניאדו מנתחים את המהלך ב\"הישרדות\" שהוביל להדחתה של רוני זולר, ומסמנים את מי שהצליח להפתיע אותם יותר מכולם עד כה: שמעון וקנין",
-      "link": "https://www.walla.co.il/celebs/reality-check/383962748",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-23T13:41:23.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/21913664",
-      "title": "מאיה בצלאל על המשבר עם קותי סבג: \"הוא לא צלצל להגיד לי תודה\"",
-      "summary": "אחרי שנים של עבודה משותפת וחברות קרובה, המגישה מספרת כיצד המעבר לקשת 12 השפיע על היחסים, כולל חסימה באינסטגרם. היא גם משתפת: \"הצעתי לו להיות חלק מהתוכנית\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/21913664",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-23T13:38:58.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/21914415",
-      "title": "סערה: הורשע באונס - ועלה למגרש עם סרט נגד אלימות כלפי נשים",
-      "summary": "מנולו פורטנובה, קפטן רג'אנה האיטלקית, נידון לשש שנות מאסר בגין אונס קבוצתי, אך ממשיך לשחק כשההרשעה עדיין אינה חלוטה • סרט הקפטן האדום שלבש במסגרת קמפיין נגד אלימות כלפי נשים עורר סערה • המתלוננת: \"לעג אכזרי\"",
-      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/21914415",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-23T13:38:18.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/21914460",
-      "title": "החשוד המרכזי: ריטה מנסה לחשוף את רמי קלינשטיין",
-      "summary": "ריטה תצטרף בקרוב לפאנל \"הזמר במסכה\" כשופטת אורחת • מולה עשוי לעמוד בעלה לשעבר ושותפה המוזיקלי, שמסתמן כאחד החשודים המרכזיים מאחורי מסכת מלך הקסטות",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/21914460",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-23T13:38:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/21914385",
-      "title": "הווידוי של לירן כוהנר: \"תמיד אהבתי גם וגם\"",
-      "summary": "מלכת היופי במיל' ובת זוגו של גיא גיאור פתחה את הלב בסטורי והתפרקה. בטקסט שכתבה סיפרה על ההתעקשות שלה שלא להגדיר את עצמה. \"תמיד הרגשתי שיש צפייה שאבחר\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/21914385",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-23T13:36:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/21914403",
-      "title": "10 טועויות שמחמירות לכם את המיגרנה - לפי נוירולוג מומחה",
-      "summary": "משככי כאבים שוב ושוב, ארוחות שנדחות ולילות קצרים • ד\"ר פיוטר מליקוב, מומחה למיגרנה, מפרט את הטעויות שמחמירות את המחלה • והחדשות הטובות: לא חייבים להשלים עם הסבל",
-      "link": "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/21914403",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-23T13:34:36.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/21914487",
-      "title": "הורים, שימו לב: אופן הנשימה של הילד שלכם בלילה קשור למבנה הפנים שלו",
-      "summary": "פוסטים שמשווים בין אנשים שנושמים דרך האף לאלה שנושמים דרך הפה נראים כמו עוד שטות ברשת, אבל יש מאחוריהם מחקרים אמתיים שמוצאים קשר בין נשימה מהפה בילדות לשיניים עקומות ולמבנה הלסת",
-      "link": "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/21914487",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-23T13:33:05.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/historic-slobodka-yeshiva-80th-anniversary-us",
-      "title": "מעמד היסטורי בארה\"ב | מאות בוגרי סלבודקה התכנסו לרגל 80 שנה לישיבה",
-      "summary": "מאות בוגרים ותלמידים מכל רחבי ארה\"ב התכנסו במוצאי שבת האחרון במלון ברקלי ריזורט שבניו ג'רזי לכינוס 'גבורת שמונים', לציון 80 שנה להקמת ישיבת סלבודקה בבני ברק • במרכז המעמד נשא ראש הישיבה הגרמ\"ה הירש דברים מרגשים בצל האתגרים העומדים בפני עולם התורה בארץ ישראל • לצדו נאם ראש ישיבת וודלייק הגר\"א רייך, והוקרנה מצגת מיוחדת לזכרם של 'הזקן מסלבודקה' והגר\"א קוטלר זצ\"ל • סיקור ותיעוד ענק (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/historic-slobodka-yeshiva-80th-anniversary-us",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-23T13:32:32.000Z"
     }
   ]
 }
