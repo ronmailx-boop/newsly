@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T20:31:13.635Z",
+  "updatedAt": "2026-11-28T20:45:59.529Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,51 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/terrorist-attempts-weapon-seizure-officer-wounded",
+      "title": "מחבל ניסה לחטוף את הנשק: קצין נפצע בעימות בשומרון",
+      "summary": "במהלך פעילות מבצעית של כוח צה״ל בשומרון, ניסה מחבל לחטוף את נשקו של קצין לוחם | הקצין ירה לעברו, אך המחבל הסיט את הנשק במהלך הירי וכתוצאה מכך, נפצע קצין נוסף ששהה בסמוך באורח בינוני | המחבל נוטרל (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/terrorist-attempts-weapon-seizure-officer-wounded",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-11-28T20:44:12.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/r1bno2uyxl",
+      "title": "המשטרה חוקרת: כוכב רשת מוכר נדקר ברמת גן",
+      "summary": "",
+      "link": "https://www.ynet.co.il/news/article/r1bno2uyxl",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-11-28T20:39:53.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1393189",
+      "title": "בזמן שבן ה-10 שוהה בבית - רימון רסס הושלך לעבר אחת המשפחות המבוססות בישראל",
+      "summary": "רימון רסס הושלך לעבר חצר ביתה של אחת המשפחות העשירות בישראל ברמת השרון. בזמן שבעל הבית, איש עסקים אמיד, שהה בחו\"ל, אחד מילדיו היה בבית. לא היו נפגעים, והמשטרה מחפשת אחר רוכב אופנוע החשוד במעשה",
+      "link": "https://www.maariv.co.il/news/law/article-1393189",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-11-28T20:35:39.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/s1miqnu17g",
+      "title": "צה\"ל: קצין נפצע בינוני מירי בניסיון חטיפת נשק בשומרון; הפלסטינים: החשוד נהרג",
+      "summary": "",
+      "link": "https://www.ynet.co.il/news/article/s1miqnu17g",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-11-28T20:35:02.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1393186",
+      "title": "בן גביר התנגד - המפכ\"ל החליט אחרת: דני לוי ימריא להונג קונג",
+      "summary": "מפכ\"ל המשטרה דני לוי ימריא הערב להונג קונג להשתתף בכנס האינטרפול העולמי, חרף התנגדות השר לביטחון לאומי איתמר בן גביר. במהלך הביקור צפוי לוי להיפגש עם בכירי אכיפת חוק ממדינות שונות",
+      "link": "https://www.maariv.co.il/news/law/article-1393186",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-11-28T20:32:32.000Z"
+    },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/21952101",
       "title": "אלמוג כהן: \"במחצית יכול להיות שגם אני הייתי שורק בוז\"",
@@ -102,6 +147,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-28T20:16:07.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3877847",
+      "title": "בית\"ר ירושלים התפוצצה בדרבי, פציעה הזויה לשועה",
+      "summary": ": בית״ר ירושלים חגגה בדרבי וחזרה למאבקי הצמרת",
+      "link": "https://sports.walla.co.il/item/3877847",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-11-28T20:10:00.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/israel-news/senior-utj-official-netanyahu-pressured-may-drop-u",
@@ -27390,15 +27444,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-23T20:53:40.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/21917182",
-      "title": "אילה חסון ונעלי הזכוכית: ההימור הגדול של ערוץ 14",
-      "summary": "כניסתה החגיגית של אילה חסון ל\"הפטריוטים\" הייתה רק ההתחלה • מאחורי קבלת הפנים בערוץ 14 מסתתר מהלך דרמטי ברצועת שבע בערב, שבמסגרתו חסון ושרון גל אמורים לקבל את המשבצת שבה יהודה שלזינגר דווקא הצליח • נתוני הרייטינג מעוררים שאלה על ההימור הגדול של הערוץ",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/21917182",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-23T20:40:12.000Z"
     }
   ]
 }
