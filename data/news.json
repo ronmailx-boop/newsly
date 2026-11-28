@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T11:45:55.207Z",
+  "updatedAt": "2026-11-28T12:00:58.120Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/sy5z9dbkqe",
+      "title": "האישה שאף אחד לא חיפש: \"נדיה הייתה קשורה כמו חיה, ומתה כבר 3 שבועות\"",
+      "summary": "נדיה ולנקינה רק ביקשה לעזור לפיוטר רבינוביץ' שהשתחרר ממוסד גמילה חסר כל, אך הוא כפת אותה בכבלים, באופן שבו בכל ניסיון להשתחרר היא חנקה את עצמה יותר. במשך שבועות הוא אכל על חשבונה, בזמן שהיא גססה מתחת למיטה. התיק שהשאיר את השופט \"המום ופעור פה\". הפרקליטים מדברים, סדרת כתבות",
+      "link": "https://www.ynet.co.il/news/article/sy5z9dbkqe",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-11-28T11:44:19.000Z"
+    },
     {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1393042",
       "title": "תיקנו עמוד חשמל בבנימין והותקפו בידי רעולי פנים",
@@ -27795,105 +27804,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-23T12:03:24.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1391438",
-      "title": "הבאטמוביל המקורית מחפשת קונה - אבל יש תנאי מפתיע",
-      "summary": "המכונית ששימשה את מייקל קיטון בסרט \"באטמן חוזר\" מ-1992 עומדת למכירה פומבית, עם תג מחיר מוערך של 7-5 מיליון דולר. אלא שמי שירכוש אותה יגלה שיש כמה דברים שאסור לו לעשות",
-      "link": "https://www.maariv.co.il/news/viral/article-1391438",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-23T11:58:08.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1391438",
-      "title": "לבאטמן זה לא היה קורה: הבאטמוביל מוצעת למכירה עם תנאי יוצא דופן",
-      "summary": "המכונית ששימשה את מייקל קיטון בסרט \"באטמן חוזר\" מ-1992 עומדת למכירה פומבית, עם תג מחיר מוערך של 7-5 מיליון דולר. אלא שמי שירכוש אותה יגלה שיש כמה דברים שאסור לו לעשות",
-      "link": "https://www.maariv.co.il/news/viral/article-1391438",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-23T11:58:08.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1391438",
-      "title": "המכונית של באטמן מוצעת ב-23 מיליון שקל - אבל לא תוכלו לצאת איתה לסיבוב",
-      "summary": "המכונית ששימשה את מייקל קיטון בסרט \"באטמן חוזר\" מ-1992 עומדת למכירה פומבית, עם תג מחיר מוערך של 7-5 מיליון דולר. אלא שמי שירכוש אותה יגלה שיש כמה דברים שאסור לו לעשות",
-      "link": "https://www.maariv.co.il/news/viral/article-1391438",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-23T11:58:08.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1391438",
-      "title": "לשלם 23 מיליון שקל ולהשאיר בחניה: הבאטמוביל האיקונית מחפשת קונה",
-      "summary": "המכונית ששימשה את מייקל קיטון בסרט \"באטמן חוזר\" מ-1992 עומדת למכירה פומבית, עם תג מחיר מוערך של 7-5 מיליון דולר. אלא שמי שירכוש אותה יגלה שיש כמה דברים שאסור לו לעשות",
-      "link": "https://www.maariv.co.il/news/viral/article-1391438",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-23T11:58:08.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/hasidism/rebbe-pinsk-karlin-shabbat-monsey",
-      "title": "במתכונת מצומצמת | הרבי מפינסק קרלין ערך את השבת במונסי",
-      "summary": "האדמו\"ר מפינסק קארלין, השוהה בימים אלו בארה\"ב, עשה את השבת האחרונה בבית האכסניה של הנגיד ר' בן ציון וייס בעיירת מונסי | במוצאי שבת ערך סעודת מלווה מלכה בשילוב סעודת הילולא לרגל הילולת בעל ה'בת עין' זי\"ע, בהשתתפות גאב\"ד סאטמר מונסי, האדמו\"ר מיאמפלא וגאב\"ד ווילענדיק (חסידים)",
-      "link": "https://www.kikar.co.il/hasidism/rebbe-pinsk-karlin-shabbat-monsey",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-23T11:58:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/law-and-courts/high-court-rejects-petition-chief-rabbi-political-candidates-opinion",
-      "title": "בג\"ץ דחה עתירה קנטרנית: הרב הראשי לא חייב להשיב על שאלות פוליטיות",
-      "summary": "השופטת רות רונן דחתה עתירה נגד הרב הראשי • העותר ביקש הכרעה הלכתית על כשירות מתמודדים לכנסת | בית המשפט: אין חובה להשיב לכל שאלה (משפט)",
-      "link": "https://www.kikar.co.il/law-and-courts/high-court-rejects-petition-chief-rabbi-political-candidates-opinion",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-23T11:56:31.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1391434",
-      "title": "המכה הבאה למשטר האיראני לא תגיע מישראל: החשש בטהרן",
-      "summary": "משבר האנרגיה באיראן מחריף לקראת החורף, ובישראל מעריכים כי המחסור בחשמל ובדלק עלול להצית מחדש מחאות נגד המשטר. במקביל גוברת הדריכות מפני אפשרות להסלמה צבאית",
-      "link": "https://www.maariv.co.il/news/military/article-1391434",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-23T11:53:22.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1391434",
-      "title": "איראן בדרך לחורף קשה: בישראל מזהים איום חדש על המשטר",
-      "summary": "משבר האנרגיה באיראן מחריף לקראת החורף, ובישראל מעריכים כי המחסור בחשמל ובדלק עלול להצית מחדש מחאות נגד המשטר. במקביל גוברת הדריכות מפני אפשרות להסלמה צבאית",
-      "link": "https://www.maariv.co.il/news/military/article-1391434",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-23T11:53:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/law/article/21913407",
-      "title": "הופקד על כספי המשקיעים - וגנב מיליונים: עורך הדין הורשע בהונאת ענק",
-      "summary": "עו\"ד גיא אבני, ששימש נאמן על כספי משקיעים במיזמי נדל\"ן בישראל ובחו\"ל, הורשע לאחר שהודה בגניבת כ-7 מיליון שקלים ובסיוע להונאה בהיקף של יותר מ-30 מיליון שקל • הכספים הועברו מחשבונות נאמנות לחשבונות שבשליטת שותפיו, ובאחד המיזמים אף זויף מסמך לצורך גיוס משקיעים • במסגרת הסדר הטיעון תבקש הפרקליטות לגזור עליו עד ארבע שנות מאסר",
-      "link": "https://www.israelhayom.co.il/news/law/article/21913407",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-23T11:52:47.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/21913473",
-      "title": "50% הנחה, 1+1 ועד 99 שקל: בלאק פריידי 2026 יצא לדרך",
-      "summary": "מחפשים נעליים חדשות, תיק מעצבים, מוצרי איפור או פריטים לבית? חגיגת הקניות של נובמבר כבר בעיצומה, ואספנו את המבצעים השווים שלא תרצו לפספס",
-      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/21913473",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-23T11:52:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/films/article/21913248",
-      "title": "אחרי שהפך לטירוף עולמי: האם \"GTA\" בדרך לקולנוע?",
-      "summary": "משחק האקשן החדש גורף מיליארדים ומשאיר אבק לכל שובר קופות הוליוודי בדרכו להיות מוצר התוכן הבידורי הרווחי בכל הזמנים, אבל תמיד עולה השאלה האם יש כוונה לעבד אותו למסך הגדול, או לפחות לסדרת טלוויזיה • התשובה המעודכנת מעט מורכבת",
-      "link": "https://www.israelhayom.co.il/culture/films/article/21913248",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-23T11:52:07.000Z"
     }
   ]
 }
