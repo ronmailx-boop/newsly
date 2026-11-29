@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T22:01:11.581Z",
+  "updatedAt": "2026-11-29T22:15:52.021Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,78 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/world-news/anti-israel-pm-heading-out-50-percent-counted",
+      "title": "הודה בהפסדו: ראש הממשלה האנטי ישראלי יילך הביתה אחרי 8 שנים",
+      "summary": "תוצאות הבחירות בספרד מצביעות על הקמת ממשלת ימין חדשה, שתסיים את כהונתו של ראש הממשלה הסוציאליסטי והפרו פלסטיני פדרו סנצ'ס (בעולם)",
+      "link": "https://www.kikar.co.il/world-news/anti-israel-pm-heading-out-50-percent-counted",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-11-29T22:05:12.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383963656",
+      "title": "רה״מ האנטי-ישראלי הודה בהפסד, הימין של פייחו ניצח בבחירות",
+      "summary": "אחוז ההצבעה שנרשם הוא הגבוה ביותר בשעות הצהריים מאז שספרד הפכה לדמוקרטיה. כמעט כל הסקרים מנבאים רוב למפלגת העם ולווקס ואת סוף שלטונו של סאנצ'ס. הקלפיות ייסגרו ב-21:00 שעון ישראל",
+      "link": "https://www.walla.co.il/news/world/383963656",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-11-29T22:05:00.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/yokra14973832",
+      "title": "הציבור זכאי להכרעה מנומקת",
+      "summary": "ככל שמזג שיפוטי נמדד ביכולת להפגין ריסון, להימנע מוויכוח ציבורי ולדבר אך ורק באמצעות פסקי דין והחלטות שיפוטיות, קשה להתעלם מהמתח שבין סטנדרט זה לבין פועלו של ההרכב במשפט נתניהו, המתקשה לנהל את אולם המשפט ולחתור לסיום ההליך",
+      "link": "https://www.ynet.co.il/news/article/yokra14973832",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-11-29T22:03:00.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/yokra14973839",
+      "title": "שוב סכנה קיומית?",
+      "summary": "הצהרת ה״אחדות״ של ראש הממשלה בנימין נתניהו היא הודאה בכישלונות חמורים ובאי אמירת אמת לציבור",
+      "link": "https://www.ynet.co.il/news/article/yokra14973839",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-11-29T22:03:00.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/yokra14973846",
+      "title": "בפעם המאה שצועקים זאב זה פחות מרשים",
+      "summary": "האנשים שהפרו כל הבטחת בחירות למצביעים שלהם, שמוכנים לתת לחרדים כל מה שעד רגע התעקשו עליו - הם מזהירים מתרגיל",
+      "link": "https://www.ynet.co.il/news/article/yokra14973846",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-11-29T22:03:00.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/yokra14973804",
+      "title": "מדינה יהודית אין פירושה עליונות יהודית",
+      "summary": "ההסתה נגד ערביי ישראל מזכירה תקופות אפלות, שבהן גם העם היהודי היה \"אויב מבפנים\". כמעט מיליון אזרחים מהחברה הערבית יצאו לממש את זכותם הדמוקרטית והצביעו בבחירות. פסילת המנהיגות הפוליטית שלהם וכינויים כ\"תומכי טרור\", היא פסילה של זכותם הבסיסית ביותר. עלינו להיות מדינה שמתקיים בה: \"כאזרח מכם יהיה לכם הגר, ואהבת לו כמוך\"",
+      "link": "https://www.ynet.co.il/news/article/yokra14973804",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-11-29T22:03:00.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/yokra14973903",
+      "title": "חוזה חדש בין תושבי הצפון למדינה",
+      "summary": "התושבים בגבול הצפון, ממש כמו מטופל ששוכב על שולחן הניתוחים בלי הרדמה, היו מוכנים לספוג את הכאב האיום של המלחמה כדי להסיר את הגידול. אבל הם לא מוכנים שהמנתח ישקר להם. רוב תושבי הצפון חזרו לבתיהם עם דרישה לברית חדשה בין המדינה להתיישבות שעל הגדר - אל תסתירו מאיתנו את האמת",
+      "link": "https://www.ynet.co.il/news/article/yokra14973903",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-11-29T22:03:00.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/yokra14973811",
+      "title": "עכשיו הזמן ל\"חוק יסוד: החקיקה\"",
+      "summary": "ברור כיום יותר מתמיד כי ללא סמכות לביקורת שיפוטית על חקיקת הכנסת, אין אף גורם אחר שיעצור את הקואליציה מלעשות באמצעות רוב מזערי ככל העולה על רוחה. מכאן ועד לקריסת המשטר הדמוקרטי הדרך קצרה",
+      "link": "https://www.ynet.co.il/news/article/yokra14973811",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-11-29T22:03:00.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/byzkhx9yxg",
       "title": "רצח בניהו רזי: אלה הסיבות להחלטה לשחרר את צרפי וחוטה למעצר בית | המסמך המלא",
       "summary": "הפרקליטות עוד עשויה לערער לבית המשפט העליון אחרי החלטת המחוזי על חלופת מעצר לאגם צרפי ושילת חוטה, שנאשמות ברצח בכוונה של בניהו רזי, אך מפרטי ההחלטה המלאה שהגיעה לידי ynet עולה כי השופט קבע: הנערים שנאשמים בדקירת הצעיר הם שקיבלו את ההחלטה לרצוח, הבנות לא רצו במותו",
@@ -52,11 +124,119 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/skafl1cyxx",
       "title": "מהפך דרמטי בספרד: רה\"מ האנטי-ישראלי הודח, התחזקות היסטורית לימין הקיצוני",
-      "summary": "אחרי 8 שנות שלטון של פדרו סנצ'ס, גוש הימין בספרד זוכה לרוב מוחלט בפרלמנט אחרי שנספרו כ-85% מהקולות. מפלגת העם השמרנית בראשות אלברטו נונייס פייחו מובילה עם 133 מושבים לעומת 117 לסוציאליסטים, מפלגת הימין הקיצוני \"ווקס\" מזנקת מ-33 ל-51 מושבים - וצפויה להשתלב בממשלה לראשונה מאז חזרת ספרד לדמוקרטיה אחרי נפילת פרנקו. שיעור ההצבעה - הכי גבוה זה 40 שנה",
+      "summary": "אחרי 8 שנות שלטון של פדרו סנצ'ס, גוש הימין בספרד זוכה לרוב מוחלט בפרלמנט אחרי שנספרו כ-93% מהקולות. מפלגת העם השמרנית בראשות אלברטו נונייס פייחו מובילה עם 133 מושבים לעומת 116 לסוציאליסטים, מפלגת הימין הקיצוני \"ווקס\" מזנקת מ-33 ל-52 מושבים - וצפויה להשתלב בממשלה לראשונה מאז חזרת ספרד לדמוקרטיה אחרי נפילת פרנקו. שיעור ההצבעה - הכי גבוה זה 40 שנה",
       "link": "https://www.ynet.co.il/news/article/skafl1cyxx",
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-11-29T21:32:39.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aries/article/21950218",
+      "title": "מזל טלה, תחזית הורוסקופ יומית 30.11.2026",
+      "summary": "אתם חשים עייפות מסוימת שבאה כתגובת שרשרת לתקופה של פעילות יתר. לא רחוק הרגע בו תוענק לכם הזדמנות של ממש לנוח ולמלא את המצברים",
+      "link": "https://www.israelhayom.co.il/horoscopes/aries/article/21950218",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-29T21:30:30.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/taurus/article/21950219",
+      "title": "מזל שור, תחזית הורוסקופ יומית 30.11.2026",
+      "summary": "אתם מתעוררים עם תחושה טובה והעולם מחייך אליכם בחזרה. המערכת הזוגית יציבה ואתם מקבלים המון תשומת לב ואהבה מה שמכניס אלמנט של יציבות שכל כך חשוב לכם",
+      "link": "https://www.israelhayom.co.il/horoscopes/taurus/article/21950219",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-29T21:30:30.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/gemini/article/21950220",
+      "title": "מזל תאומים, תחזית הורוסקופ יומית 30.11.2026",
+      "summary": "יום המאופיין על ידי יוזמה ואסרטיביות. הקצב המהיר בו מתרחשים דברים מתאים מאוד לאופי שלכם ואתם לא מתעכבים לחשוב יותר מידי אלא מגיבים מהבטן",
+      "link": "https://www.israelhayom.co.il/horoscopes/gemini/article/21950220",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-29T21:30:30.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/cancer/article/21950221",
+      "title": "מזל סרטן, תחזית הורוסקופ יומית 30.11.2026",
+      "summary": "הפעילו את האינטואיציה החזקה שלכם בכיוונים הנדרשים על מנת לפתור את הפלונטר שנקלעתם אליו בתחום הרגשי. יום עם התפתחויות מפתיעות שמשאיר אתכם בתחושת לחץ וחוסר אונים",
+      "link": "https://www.israelhayom.co.il/horoscopes/cancer/article/21950221",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-29T21:30:30.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/leo/article/21950222",
+      "title": "מזל אריה, תחזית הורוסקופ יומית 30.11.2026",
+      "summary": "אל תיקחו שום סיכון ואל תקבלו החלטות, במיוחד אם הדבר קשור בהוצאה כספית גדולה. אתם מבלים יותר מידי זמן על הכבישים וכדאי מאוד לקחת פסק זמן למנוחה",
+      "link": "https://www.israelhayom.co.il/horoscopes/leo/article/21950222",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-29T21:30:30.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/virgo/article/21950223",
+      "title": "מזל בתולה, תחזית הורוסקופ יומית 30.11.2026",
+      "summary": "יום טוב. המועקה שהרגשתם חלפה ונעלמה לה",
+      "link": "https://www.israelhayom.co.il/horoscopes/virgo/article/21950223",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-29T21:30:30.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/libra/article/21950224",
+      "title": "מזל מאזניים, תחזית הורוסקופ יומית 30.11.2026",
+      "summary": "בשורות משמחות מגיעות אליכם היום. עסקה מוצלחת מתפתחת ללא מאמץ מיוחד",
+      "link": "https://www.israelhayom.co.il/horoscopes/libra/article/21950224",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-29T21:30:30.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/scorpio/article/21950225",
+      "title": "מזל עקרב, תחזית הורוסקופ יומית 30.11.2026",
+      "summary": "בשורות משמחות מגיעות אליכם היום. עסקה מוצלחת מתפתחת ללא מאמץ מיוחד",
+      "link": "https://www.israelhayom.co.il/horoscopes/scorpio/article/21950225",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-29T21:30:30.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/sagittarius/article/21950226",
+      "title": "מזל קשת, תחזית הורוסקופ יומית 30.11.2026",
+      "summary": "יום טוב עובר עליכם. אתם מקבלים מענה לכל השאלות שהציקו והיוו מקור למתח מיותר",
+      "link": "https://www.israelhayom.co.il/horoscopes/sagittarius/article/21950226",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-29T21:30:30.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/capricorn/article/21950227",
+      "title": "מזל גדי, תחזית הורוסקופ יומית 30.11.2026",
+      "summary": "יום של חוסר שקט. יתכנו בעיות במערכות יחסים קרובות",
+      "link": "https://www.israelhayom.co.il/horoscopes/capricorn/article/21950227",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-29T21:30:30.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aquarius/article/21950228",
+      "title": "מזל דלי, תחזית הורוסקופ יומית 30.11.2026",
+      "summary": "נראה לכם שאתם צודקים ואף אחד לא יכול להתמודד מול הביטחון העצמי הסוחף הזה, לפחות לא בשלב זה. מצב הרוח הלוחמני מרחיק מכם חברים ובני משפחה שאינם מעוניינים להיכנס לעימות",
+      "link": "https://www.israelhayom.co.il/horoscopes/aquarius/article/21950228",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-29T21:30:30.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/pisces/article/21950229",
+      "title": "מזל דגים, תחזית הורוסקופ יומית 30.11.2026",
+      "summary": "מצב רוח מדוכדך למדי. אם תעשו את העבודה הפנימית הדרושה תוכלו להתקדם בכיוון הרצוי כדי להבריא את המערכות החברתיות שלכם",
+      "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/21950229",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-29T21:30:30.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/world-news/anti-israel-pm-heading-out-50-percent-counted",
@@ -597,6 +777,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-29T18:45:26.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/21959622",
+      "title": "הבחירות בפרד: סנצ'ס הודה בתבוסה - הימין חוגג במדריד",
+      "summary": "שיעור הצבעה גבוה טרף את הקלפים בבחירות ההיסטוריות במדינה • מסתמן כי שתי מפלגות הימין זוכות לרוב אבסולוטי בפרלמנט • השמאל הקיצוני במדינה מתרסק, המפלגה שקראה לניתוק הקשר עם ישראל לא תזכה באף מושב",
+      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/21959622",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-29T18:43:33.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/21959622",
@@ -27741,24 +27930,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-11-24T22:18:40.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/bkqdytx17x",
-      "title": "חוסן לאומי מתחיל באנשים",
-      "summary": "עדותה של שורדת השבי אביבה סיגל מול עשרות דיפלומטים הזכירה לנו מה אנחנו באמת מבקשים להגן עליו, ומדוע האחריות לכך משותפת לכולנו",
-      "link": "https://www.ynet.co.il/news/article/bkqdytx17x",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-24T22:08:50.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/skctdfxj7l",
-      "title": "אם העולם היה הפוך",
-      "summary": "איך היו נראות השיחות הקואליציוניות לו נתניהו היה יכול להקים ממשלה עם אלו שעל גבם עשה קמפיינים שלמים? מה היה קורה אם עבאס וטיבי היו עושים גולדקנופף לנתניהו?",
-      "link": "https://www.ynet.co.il/news/article/skctdfxj7l",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-24T22:01:39.000Z"
     }
   ]
 }
