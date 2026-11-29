@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T17:31:05.906Z",
+  "updatedAt": "2026-11-29T17:45:55.007Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,51 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/ayom-bakikar/spanish-journalist-attack-jericho",
+      "title": "הכתבת הספרדייה הותקפה מול המצלמות | פרוש: איזנקוט לא הציע כלום הכל שקר",
+      "summary": "מפתיע? המגעים בין נתניהו לאיזנקוט התפוצצו תוך יממה | ב'ישר' מדווחים על התקדמות עם יהדות התורה פרוש מכחיש | רמלה: 5 פעוטות יצאו ממעון והסתובבו בכביש | יריחו: תיעוד כתבת ספרדייה הותקפה מול המצלמות | ספרד: מיליונים מצביעים בבחירות גורליות | תחזית: עלייה בחום וגשם מקומי בערב | והתיעוד: תאונת דרכים בלתי נתפסת | צפו (היום בכיכר)",
+      "link": "https://www.kikar.co.il/ayom-bakikar/spanish-journalist-attack-jericho",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-11-29T17:43:42.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/news/ahmad-tibi-sets-conditions-support-eisenkot",
+      "title": "אחמד טיבי מציב תנאים לתמיכה באייזנקוט - ומתנער מהצהרת עבאס על חמאס",
+      "summary": "חבר הכנסת אחמד טיבי מהרשימה המשותפת אמר בראיון רדיו כי לא ייכנס לממשלת איזנקוט ללא תנאים, למרות בטחונו של האחרון כי הערבים יספקו לו רשת ביטחון | מוקדם יותר היום אמר חבר כנסת ערבי כי לא יתמכו במלחמה | טיבי התנער גם מאמירתו של עבאס על חמאס (חדשות)",
+      "link": "https://www.kikar.co.il/news/ahmad-tibi-sets-conditions-support-eisenkot",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-11-29T17:43:23.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1393553",
+      "title": "מנהל הספא נאשם בסחיטה, סנגורו טוען: \"המתלונן הוא זה שהונה\"",
+      "summary": "לפי כתב האישום, מנהל ספא במלון בירושלים ניצל את חששו של לקוח חרדי מחשיפת תלונות כוזבות על עבירות מין, וגבה ממנו 40 אלף שקל. כשדרש 200 אלף נוספים, פנה הלקוח למשטרה. הסנגור מכחיש את הטענות",
+      "link": "https://www.maariv.co.il/news/law/article-1393553",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-11-29T17:41:09.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/rys2tffjxx",
+      "title": "הקבינט מתכנס לאישור פריסת הכוח הבינ\"ל בעזה, העיכוב יוצג לטראמפ",
+      "summary": "הקבינט צפוי לאשר צעדים צעדים ליישום תוכנית \"20 הנקודות\" של טראמפ, הכוללים יציאת כ-4,000 פלסטינים שאושרו בשב\"כ להכשרה משטרתית במצרים, והכנסת ציוד להקמת בסיסים לכוח הייצוב. במועצת השלום טוענים כי חמאס הסכים להתפרק מנשקו בסוף יולי. אם הוא לא יעשה זאת מרצון, צה\"ל יפרק בכוח",
+      "link": "https://www.ynet.co.il/news/article/rys2tffjxx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-11-29T17:26:54.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/21959564",
+      "title": "המשטר בטהרן יהיה המרוויח הגדול מהסלמה",
+      "summary": "המצוקה הכלכלית באיראן מחריפה, והקיפאון משרת את הלחץ האמריקני בדרך לניצחון אסטרטגי • חידוש הלחימה יסכן את האינטרסים ארוכי־הטווח • לישראל נכון להתאפק",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21959564",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-29T17:24:50.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1393540",
       "title": "תרגיל חריג של צה\"ל וצבא ארה\"ב - על רקע החשש מפני פגיעה בנקודה הרגישה ומתקפות סייבר",
       "summary": "כחלק מההיערכות להמשך ואף עלייה באיומי הסייבר, ערכו הצבאות של ישראל וארצות הברית תרגיל משותף: \"בשלוש השנים האחרונות נרשמו אלפי ניסיונות של האויב\"",
@@ -39,6 +84,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-11-29T17:19:52.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/21959481",
+      "title": "מירי כהן: \"שחררו מהמשפחה שלי\"",
+      "summary": "אחרי החתונה המשפחתית והתגובות שלא איחרו להגיע, מירי כהן החליטה להגיב בסטורי. בלי להיכנס לכל הפרטים, היא הבהירה מה מבחינתה כבר עבר את הגבול",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/21959481",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-29T17:16:49.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/21959392",
@@ -104,6 +158,15 @@
       "pubDate": "2026-11-29T17:07:58.000Z"
     },
     {
+      "id": "kikar:https://www.kikar.co.il/brenze/ahisamach-man-filmed-photographing-vehicles-parkin",
+      "title": "אירוע נדיר: השגרירה של הוד מלכותו נפגשה עם אנשי עסקים יהודיים בצרפת",
+      "summary": "ביום חמישי שעבר, קיים בנימין עמאר, רואה חשבון מוערך ובעל שם בקהילה העסקית בצרפת, אירוע מכובד של אחווה ואחדות במשרדי פירמת Experts Consulting Group, בלב הרובע ה־16 היוקרתי של פריז | אורחת הכבוד הייתה שגרירת מרוקו, שבירכה על היוזמה לחיבורים בין קהילות (חדשות)",
+      "link": "https://www.kikar.co.il/brenze/ahisamach-man-filmed-photographing-vehicles-parkin",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-11-29T17:07:14.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/haredim/ahisamach-man-filmed-photographing-vehicles-parkin",
       "title": "אימה באחיסמך: אדם תועד מסייר בחניון ומצלם כלי רכב - התושבים חוששים",
       "summary": "תושבים בשכונת גני איילון-אחיסמך בלוד הוזהרו לאחר שאדם הסתובב במהלך הלילה בחניון, ניסה לגנוב מספר כלי רכב ותיעד את המכוניות בחניונים העליון והתחתון | ועד המתחם חושש כי סיורו המקיף של החשוד נועד להיערך לניסיונות גניבה נוספים, וקורא לתושבים להתארגן למשמרות שמירה (חדשות)",
@@ -122,6 +185,15 @@
       "pubDate": "2026-11-29T17:02:57.000Z"
     },
     {
+      "id": "walla:https://www.walla.co.il/news/israel/383963660",
+      "title": "עד 100 מ\"מ בתוך שעות: חשש כבד מהצפות במרכז הארץ",
+      "summary": "אחרי שבקרני שומרון נמדדו 48 מ\"מ של גשם בשעה אחת בלבד, מערכת גשם עוצמתית וממושכת צפויה לפקוד את ישראל מיום שלישי. השיא צפוי ברביעי, עם חשש כבד להצפות",
+      "link": "https://www.walla.co.il/news/israel/383963660",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-11-29T17:01:13.000Z"
+    },
+    {
       "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21959325",
       "title": "לא רק חוק הגיוס: ההצעה המפתה של גוש השינוי ליהדות התורה",
       "summary": "במסגרת המגעים להקמת הממשלה, בגוש השינוי דנים עם יהדות התורה על העברת תפקיד יו\"ר הכנסת לידיה • מדובר בהצעה רצינית המונחת על השולחן, אך המגעים טרם הגיעו לשלב שבו נדרשת הכרעת הרב לנדו • במקביל, בנט דורש לאשר את נוסח חוק הגיוס לפני החתימה על ההסכמים הקואליציוניים",
@@ -138,6 +210,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-11-29T16:52:42.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1393535",
+      "title": "הילדים נעלמו, אף אחד לא הבחין: המחדל שהוביל לסגירת פעוטון ברמלה",
+      "summary": "חמישה פעוטות כבני שלוש יצאו ממעון ברמלה דרך שער חירום שנותר פתוח, מבלי שאנשי הצוות הבחינו בהם. אזרחים שהבחינו בילדים הזעיקו את המשטרה, העירייה סגרה את המעון ונפתחה חקירה",
+      "link": "https://www.maariv.co.il/news/law/article-1393535",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-11-29T16:49:02.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1393535",
@@ -27858,105 +27939,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-24T17:47:36.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/police-traffic-stop-illegal-stay",
-      "title": "השוטר היה בדרך למשמרת, אבל רכב אחד שראה שינה את התוכניות | צפו",
-      "summary": "סייר מסיירת האופנועים הארצית היה בדרכו למשמרת, כשרכב בכביש 264 עורר את חשדו • הוא סימן לנהג לעצור, וזה מה שהתברר לו בבדיקה על ארבעת יושבי הרכב • הנהג, תושב רהט, והנוסעים הועברו לחקירה ונעצרו | תיעוד ממצלמת הגוף (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/police-traffic-stop-illegal-stay",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-24T17:44:35.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/hasidism/rabbi-from-bobov-45-visits-chicago-jewish-communit",
-      "title": "המריא במטוס פרטי: הרבי מבאבוב 45 סחף את יהדות שיקגו בביקור הוד | צפו",
-      "summary": "תושבי שיקגו עדיין נרגשים מביקורו המרומם של האדמו\"ר מבאבוב 45 שהגיע לעיר לשבת שבע ברכות לנכדו, חתן האדמו\"ר מזידיטשוב חודורוב | צפו בתיעוד ענק, מהטיסה במטוס פרטי, ועד למסירת השיעורים בהיכלי הישיבות, והשבת המרוממת שערך האדמו\"ר בקרבם (חסידים)",
-      "link": "https://www.kikar.co.il/hasidism/rabbi-from-bobov-45-visits-chicago-jewish-communit",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-24T17:44:28.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/21924374",
-      "title": "ריטה נאלצת לבטל בגלל מצבה הרפואי: ״לצערי גם אני נדבקתי״",
-      "summary": "ריטה נדבקה ועם חום ונאלצה להודיע לקהל על שינוי של הרגע האחרון במופע שתוכנן למחר בבארבי • בסטורי שהעלתה היא פירטה מה יעלה בגורל הכרטיסים: \"מתנצלת אבל לא אוכל\"",
-      "link": "https://www.israelhayom.co.il/culture/music/article/21924374",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-24T17:40:59.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/design/article/21924408",
-      "title": "8 דברים שאסור לאחסן בארון שמתחת לכיור המטבח - וכולנו חוטאים בזה",
-      "summary": "רובנו משתמשים בחלל שמתחת לכיור המטבח כאל \"פח זבל\" לדברים שאין לנו איפה לשים, אבל המומחים מזהירים: מדובר ב\"אזור רטוב\" ומסוכן שעלול להרוס לכם את הציוד, המזון והבריאות • בדקו את עצמכם – מה ממה שנמצא שם עכשיו אתם חייבים להוציא מיד?",
-      "link": "https://www.israelhayom.co.il/lifestyle/design/article/21924408",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-24T17:39:41.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/s1xbtbqj7l",
-      "title": "גבר במצב בינוני-קשה אחרי שהותקף על ידי חזיר בר בחיפה",
-      "summary": "הגבר הותקף בשכונת הדר עליון בעיר ופונה לביה\"ח בני ציון אחרי שננשך ברגלו על ידי החיה. הוא סיפר כי נפצע כשניסה להימלט מחזיר הבר שהפתיע אותו ברחוב. עדת ראייה תיארה: \"אשתו הגיעה עם ילד קטן, היא הייתה מאוד מבוהלת\"",
-      "link": "https://www.ynet.co.il/news/article/s1xbtbqj7l",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-24T17:35:37.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/s1xbtbqj7l",
-      "title": "גבר במצב קשה אחרי שהותקף על ידי חזיר בר בחיפה",
-      "summary": "הגבר הותקף בשכונת הדר עליון בעיר ופונה לביה\"ח בני ציון כשהוא סובל מחבלות בגפיים. הוא סיפר כי נפצע כשניסה להימלט מחזיר הבר שהפתיע אותו ברחוב",
-      "link": "https://www.ynet.co.il/news/article/s1xbtbqj7l",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-24T17:35:37.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1391914",
-      "title": "שמחה רוטמן נגד המהלך לביטול הרפורמה המשפטית: \"לרמוס את האופוזיציה\"",
-      "summary": "הוועדה המיוחדת החלה לקדם את ביטול השינוי בהרכב הוועדה לבחירת שופטים, ביוזמת ח\"כ אפרת רייטן. התומכים טוענים לפגיעה בעצמאות מערכת המשפט, בעוד המתנגדים מזהירים מפני חקיקה חפוזה ודורסנית בתקופת המעבר",
-      "link": "https://www.maariv.co.il/news/politics/article-1391914",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-24T17:32:06.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1391914",
-      "title": "מחזירים את הגלגל לאחור: המהלך לביטול הרפורמה מעורר סערה בכנסת",
-      "summary": "הוועדה המיוחדת החלה לקדם את ביטול השינוי בהרכב הוועדה לבחירת שופטים, ביוזמת ח\"כ אפרת רייטן. התומכים טוענים לפגיעה בעצמאות מערכת המשפט, בעוד המתנגדים מזהירים מפני חקיקה חפוזה ודורסנית בתקופת המעבר",
-      "link": "https://www.maariv.co.il/news/politics/article-1391914",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-24T17:32:06.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/israelisabroad/article/21924220",
-      "title": "הישראלים בטקס שריפת הגופות: \"מה אמורים לעשות מול רגע הפרידה של משפחה זרה?\"",
-      "summary": "אריק ורוני הגיעו למקדש בקטמנדו, נפאל, שם טקסי שריפת גופות מתקיימים על גדות הנהר לעיני המבקרים • לצד המדורות מתקיימים טקסי תפילה, גברים שמסתפרים, פרות שמסתובבות בחופשיות, במקום שבו המוות הוא חלק בלתי נפרד מהחיים",
-      "link": "https://www.israelhayom.co.il/travel/israelisabroad/article/21924220",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-24T17:31:21.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/israelisabroad/article/21924220",
-      "title": "הישראלים שהגיעו למקום שבו שורפים גופות מול כולם: \"לא מצאנו תשובה טובה\"",
-      "summary": "אריק ורוני הגיעו למקדש בקטמנדו, נפאל, שם טקסי שריפת גופות מתקיימים על גדות הנהר לעיני המבקרים • לצד המדורות מתקיימים טקסי תפילה, גברים שמסתפרים, פרות שמסתובבות בחופשיות, במקום שבו המוות הוא חלק בלתי נפרד מהחיים",
-      "link": "https://www.israelhayom.co.il/travel/israelisabroad/article/21924220",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-24T17:31:21.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/israelisabroad/article/21924220",
-      "title": "\"לא מצאנו תשובה טובה\": ביקור הישראלים במקום שבו שורפים גופות מול כולם",
-      "summary": "אריק ורוני הגיעו למקדש בקטמנדו, נפאל, שם טקסי שריפת גופות מתקיימים על גדות הנהר לעיני המבקרים • לצד המדורות מתקיימים טקסי תפילה, גברים שמסתפרים, פרות שמסתובבות בחופשיות, במקום שבו המוות הוא חלק בלתי נפרד מהחיים",
-      "link": "https://www.israelhayom.co.il/travel/israelisabroad/article/21924220",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-24T17:31:21.000Z"
     }
   ]
 }
