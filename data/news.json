@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T08:46:00.213Z",
+  "updatedAt": "2026-11-29T09:01:16.504Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,60 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/police/bus-safety-violations-continued-driving-police-enf",
+      "title": "הנהג לא הפסיק לזגזג בכביש 1, כשנעצר טען: \"אבא שלי רב איתי אתמול\" | צפו",
+      "summary": "נהג שלא הפסיק לזגזג נעצר בכביש 1, במקביל אוטובוס הורד מהכביש ע\"י המשטרה באילת בגין ליקויי בטיחות • יומיים לאחר מכן נתפס שוב בכביש 1 עם אותם הליקויים בדיוק | תיעוד מפעילות משטרת התנועה (משטרה)",
+      "link": "https://www.kikar.co.il/police/bus-safety-violations-continued-driving-police-enf",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-11-29T08:53:16.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1393317",
+      "title": "אחרי רצף הרעידות בלוס אנג'לס: \"יש סיכוי של 5 אחוזים לרעידת אדמה חזקה יותר\"",
+      "summary": "לפי מודל התחזית של ה־USGS, קיים סיכוי של 40 אחוזים לרעידת משנה נוספת בעוצמה 4.0 ומעלה בשבוע הקרוב, סיכוי של 5 אחוזים לרעידה בעוצמה 5.0 ומעלה. סייסמולוגית בכירה בארה\"ב: \"סיכוי קטן שיתרחש באותו היקף\"",
+      "link": "https://www.maariv.co.il/news/world/article-1393317",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-11-29T08:53:08.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/sjktudyk7e",
+      "title": "זה כוכב הרשת שנדקר בבניין היוקרה - וההסתבכויות",
+      "summary": "",
+      "link": "https://www.ynet.co.il/news/article/sjktudyk7e",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-11-29T08:51:29.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1393310",
+      "title": "המהלך של נתניהו ממלכד את איזנקוט: \"יצטרך להתמודד עם נטישה של גולן, ליברמן ולפיד\"",
+      "summary": "רונן צור, יועץ אסטרטגי ואביב בושינסקי, לשעבר יועץ התקשורת של בנימין נתניהו, על ממשלת האחדות: \"רעיון ממשלת המיעוט נקבר אתמול בלילה\"",
+      "link": "https://www.maariv.co.il/news/politics/article-1393310",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-11-29T08:49:52.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/police/magav-south-diesel-theft-suspects-arrest-beer-tuvi",
+      "title": "חוליית גנבים בדואים נתפסה עם 300 ליטר סולר ומשאבה חשמלית | כך עבדה השיטה",
+      "summary": "לוחמי מג\"ב עצרו שלושה חשודים ברכב עם מיכל סולר ומערכת שאיבה • החשודים מערערה בנגב עוכבו לחקירה | פעילות נגד פשיעה חקלאית (משטרה)",
+      "link": "https://www.kikar.co.il/police/magav-south-diesel-theft-suspects-arrest-beer-tuvi",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-11-29T08:45:45.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1393312",
+      "title": "החבר של אילון מאסק חושף את מה שאיש לא מעז לומר על המלחמה באוקראינה | ד\"ר יבגני קלאובר",
+      "summary": "מייסד אנדוריל פאלמר לאקי טען כי במערב לא באמת רוצים בניצחון אוקראינה והגן על אילון מאסק בפרשת סטארלינק • אלא שסקרים בארה\"ב ובאירופה מציגים תמונה אחרת, ומעלים שאלות על אחריות אילי ההייטק בשיח הציבורי",
+      "link": "https://www.maariv.co.il/news/opinions/article-1393312",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-11-29T08:45:37.000Z"
+    },
+    {
       "id": "walla:https://finance.walla.co.il/item/3877951",
       "title": "חכו עם התדלוק: ההוזלה המשמעותית בבנזין ממחר בחצות",
       "summary": "סמוטריץ' לא חידש את הוזלת מס הדלק, אבל הירידה במחירי הנפט סידרה לנהגים הוזלה",
@@ -57,6 +111,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-11-29T08:34:17.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1393298",
+      "title": "הדוקר הגיע עם מסיכה, הבן התחבא בחדר: גרשותו של אשר בן עוז על ליל האימה במגדל היוקרה",
+      "summary": "לאחר הדיווח הראשוני על ויכוח שהסלים לדקירה, גרושתו של כוכב הרשת מציגה גרסה אחרת: לדבריה, אחד המעורבים הכיר את הנדקר, אדם נוסף עטה מסכה והאירוע היה ניסיון שוד",
+      "link": "https://www.maariv.co.il/news/law/article-1393298",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-11-29T08:32:03.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1393298",
@@ -322,7 +385,7 @@
     {
       "id": "walla:https://www.walla.co.il/news/politics/383963520",
       "title": "פגישת נתניהו ואיזנקוט נפתחה בעדכון ביטחוני",
-      "summary": "השניים שוחחו אמש לאחר הצעת נתניהו לפיה איזנקוט יכהן ראשון כרה\"מ. במקביל לפגישה הישירה שהחלה בת\"א: צוותי המו\"מ משתי המפלגות נועדים בהרצליה",
+      "summary": "השניים נפגשים בקריה לאחר ששוחחו אמש על הצעת נתניהו לפיה איזנקוט יכהן ראשון כרה\"מ. במקביל: צוותי המו\"מ של בנט ואיזנקוט נועדים בהרצליה",
       "link": "https://www.walla.co.il/news/politics/383963520",
       "source": "וואלה",
       "sourceKey": "walla",
@@ -348,7 +411,7 @@
     },
     {
       "id": "kikar:https://www.kikar.co.il/world-news/earthquake-grounds-planes-los-angeles",
-      "title": "\"בטל נחיתה! האדמה רועדת\": רעידת אדמה כמעט הפילה מטוס",
+      "title": "\"בטל נחיתה האדמה רועדת\": רעידת אדמה כמעט הפילה מטוס",
       "summary": "רעידת אדמה בעוצמה 5.0 פקדה את אזור לוס אנג'לס, בעוד מטוסים התקרבו לנמל התעופה הבינלאומי - התיעוד מהמצלמות והקשר האווירי חושף את שהתרחש (חדשות בעולם)",
       "link": "https://www.kikar.co.il/world-news/earthquake-grounds-planes-los-angeles",
       "source": "כיכר השבת",
@@ -420,6 +483,15 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/health/article-1393293",
+      "title": "מי זכאי וכמה זה יעלה? כדור ההרזיה של וויגובי מגיע לכללית ב-50% הנחה",
+      "summary": "הזכאים לתרופה בביטוח המשלים של הכללית יקבלו הנחה של 50 אחוז עבור הגלולה היומית. הגלולה מיועדת להוות חלופה לזריקות ההרזייה ומבוססת על החומר הפעיל סמגלוטייד",
+      "link": "https://www.maariv.co.il/news/health/article-1393293",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-11-29T07:55:33.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/health/article-1393293",
       "title": "בלי זריקות: כדור ההרזיה וויגובי מגיע לכללית בחצי מחיר",
       "summary": "הזכאים לתרופה בביטוח המשלים של הכללית יקבלו הנחה של 50 אחוז עבור הגלולה היומית. הגלולה מיועדת להוות חלופה לזריקות ההרזייה ומבוססת על החומר הפעיל סמגלוטייד",
       "link": "https://www.maariv.co.il/news/health/article-1393293",
@@ -444,6 +516,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-11-29T07:54:56.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/viral/article-1393294",
+      "title": "\"מי רוצה להיות מיליונר?\" נעצרה בעקבות בכי - ההמשך הפתיע את כולם",
+      "summary": "בת ה-19 שיתפה את המנחה בסיפור ילדותה הקשה, באלימות שחוותה ובנתק הממושך מאביה. סערת הרגשות הובילה להפסקה קצרה בצילומים, אך היא הצליחה להתאושש ולהמשיך במשחק",
+      "link": "https://www.maariv.co.il/news/viral/article-1393294",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-11-29T07:54:27.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/viral/article-1393294",
@@ -601,7 +682,7 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/ryb3frkjqg",
       "title": "בגלל סכסוך עם הגרוש: מאפרת מוכרת חשודה במעורבות בירי ובהשלכת רימון ביפו",
-      "summary": "תושבת בת ים בשנות ה-30 לחייה נעצרה בחשד ששלחה אדם שישליך את הרימון ברחוב אליזבט ברגר בעיר. החשודה, לה מאות אלפי עוקבים ברשתות החברתיות, נעצרה - ותובא להארכת מעצר",
+      "summary": "תושבת בת ים בשנות ה-30 לחייה נעצרה בחשד ששלחה אדם שישליך את הרימון ברחוב אליזבט ברגר בעיר. החשודה, לה מאות אלפי עוקבים ברשתות החברתיות, שוחררה לביתה בתנאים מגבילים. עורך דינה: \"אשת עסקים מצליחה ונורמטיבית שמעולם לא דבק בה רבב\"",
       "link": "https://www.ynet.co.il/news/article/ryb3frkjqg",
       "source": "ynet",
       "sourceKey": "ynet",
@@ -27732,96 +27813,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-24T09:01:23.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/synd4nfkml",
-      "title": "נסללה הדרך למינוי אלרון: גוש נתניהו לא יציג מועמדים נוספים למבקר המדינה",
-      "summary": "נציגי הליכוד וש\"ס אמרו בדיון בוועדה המסדרת כי לא יציגו מועמד מול יוסף אלרון בבחירות למבקר המדינה, והסיעות הכריעו כי הוא יישאר המועמד היחיד. המשמעות: שופט העליון בדימוס צפוי להתמנות בשבוע הבא לתפקיד החשוב - שלא מאויש כבר 4 חודשים",
-      "link": "https://www.ynet.co.il/news/article/synd4nfkml",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-24T09:00:21.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/law/383962858",
-      "title": "רצה להרשים את החברה במסוק פרטי – וישלם על כך ביוקר רב",
-      "summary": "טייס הנחית מסוק פרטי בשדה חקלאי שהוכן לזריעה כדי לטייל באזור עם בת הזוג – ונקנס ב-2500 ש\"ח | צפו בתיעוד",
-      "link": "https://www.walla.co.il/news/law/383962858",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-24T08:59:56.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/law/383962858",
-      "title": "טיול עם סוף יקר: הטייס שניסה להרשים את בת הזוג ישלם ביוקר",
-      "summary": "טייס הנחית מסוק פרטי בשדה חקלאי שהוכן לזריעה כדי לטייל באזור עם בת הזוג – ונקנס ב-2500 ש\"ח | צפו בתיעוד",
-      "link": "https://www.walla.co.il/news/law/383962858",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-24T08:59:56.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/21918580",
-      "title": "מתי עדיף לשתות קפה - לפני או אחרי ארוחת הבוקר?",
-      "summary": "רבים מאיתנו לא מסוגלים להתחיל את הבוקר בלי כוס קפה, אבל האם כדאי לשתות אותה מיד כשמתעוררים, לפני שאוכלים משהו, או דווקא אחרי ארוחת הבוקר? • מומחיות מסבירות מה קורה לגוף כששותים קפה על קיבה ריקה, למי כדאי להיזהר מצריכת קפאין ואיך תדעו אם הגיע הזמן להפחית בכמות",
-      "link": "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/21918580",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-24T08:52:35.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1391704",
-      "title": "העולם כבר לא קונה את הסיפור שלנו | יונה ברטל",
-      "summary": "אחרי שיחות בחו\"ל התברר שהעולם כבר לא מסתפק בהסברים על ישראל, אלא מבקש לדעת לאן פניה מועדות. לצד המלחמות והמשברים, הגיע הזמן להציג גם את החדשנות והיצירה הישראלית, ולדרוש מההנהגה חזון ברור לעתיד",
-      "link": "https://www.maariv.co.il/news/opinions/article-1391704",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-24T08:51:52.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/celebs/local-news/383962856",
-      "title": "\"אל תיגעי בי!\": נטלי דדון בעימות עם פעילה פרו-פלסטינית באו\"ם",
-      "summary": "הפעילה החברתית ואושיית הרשת השתתפה בסיור של משפחות שכולות במטה האו\"ם בניו יורק, כשפעילה פרו-פלסטינית הטיחה בחברי המשלחת האשמות קשות וכינתה אותם \"רוצחי תינוקות\". צפו בעימות שהסלים",
-      "link": "https://www.walla.co.il/celebs/local-news/383962856",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-24T08:51:43.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1391702",
-      "title": "החוק האיטלקי הוא הישג - אבל תשואה לא קוצרים בלי השקעה | ענת וידור",
-      "summary": "נוח להתלהב מהכותרת, למחוא כפיים ולהרגיש שסגרנו פינה. אבל ההצבעה ברומא היא קריאת השכמה עבורנו כחברה ישראלית: איפה אנחנו באמת מודדים השקעה בקשר עם התפוצות?",
-      "link": "https://www.maariv.co.il/news/opinions/article-1391702",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-24T08:50:02.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21918984",
-      "title": "נשיא העליון בביקורת חריפה: הפורעים ביו\"ש גורמים לאנטישמיות",
-      "summary": "השופט יצחק עמית מתח ביקורת חריפה על התמודדות כוחות הביטחון עם האלימות נגד פלסטינים ביהודה ושומרון, והשווה את התנהלות הפורעים לפעילות של \"מיליציות\" • בהחלטה חריגה, שאליה צירף תמונות של עצי זית בוערים, כתב עמית כי מעשיהם פוגעים בציונות • אלוף פיקוד המרכז ומפקד ימ\"ר ש\"י יידרשו להגיש תצהירים על הצעדים שננקטו",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21918984",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-24T08:49:26.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/architectural-power-pylons-design",
-      "title": "אדריכלות מחשמלת: מהפכת עמודי החשמל שתשנה את העולם",
-      "summary": "במקום מגדלי המתכת המוכרים, במדינות שונות בעולם כבר הוקמו עמודי חשמל בעיצובים אדריכליים יוצאי דופן, חלקם נראים כמו יצירות אמנות של ממש | מאיטליה ועד בריטניה ושווייץ: הצצה למתקנים שעתידים לשנות את הנוף (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/architectural-power-pylons-design",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-24T08:47:54.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/three-week-old-baby-unconscious-beersheba-grandmot",
-      "title": "תינוק בן 3 שבועות איבד הכרה אצל הסבתא - והוחזר לחיים",
-      "summary": "התינוק איבד את ההכרה בביתה של הסבתא מסיבה לא ברורה • צוותי איחוד הצלה ביצעו החייאה מוצלחת והוא פונה לסורוקה במצב יציב (חדשות חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/three-week-old-baby-unconscious-beersheba-grandmot",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-24T08:46:35.000Z"
     }
   ]
 }
