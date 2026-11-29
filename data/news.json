@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T04:45:49.999Z",
+  "updatedAt": "2026-11-29T05:00:51.544Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,24 @@
     }
   ],
   "items": [
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/yokra14970189",
+      "title": "איראן לא נשברת: כל עוד הנר דולק",
+      "summary": "בלי חיסונים ובלי תרופות, עם אינפלציה בשמיים ומטבע על הקרשים: המערכה הכלכלית של וושינגטון חונקת את המשק האיראני | המשטר, מצידו, לא מאותת על שבירה. עדיין",
+      "link": "https://www.ynet.co.il/news/article/yokra14970189",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-11-29T04:55:02.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/winter-storm-snow-hermon-flooding",
+      "title": "החורף חוזר בעוצמה: שלג ראשון בחרמון, חשש מהצפות וכ-100 מ\"מ גשם בדרך; השיא - ביום רביעי",
+      "summary": "השירות המטאורולוגי מפרסם תחזית חריגה לשבוע הקרוב: מערכת חורפית משמעותית תיבנה בהדרגה מיום שני ותגיע לשיאה ברביעי עם סופות רעמים, משבי רוח עזים ועשרות מילימטרים של גשם ביממה • בהר החרמון צפויה להצטבר שכבת שלג ראשונה לעונה, והסערה עשויה להימשך אל תוך חג החנוכה (מזג האוויר)",
+      "link": "https://www.kikar.co.il/israel-news/winter-storm-snow-hermon-flooding",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-11-29T04:51:33.000Z"
+    },
     {
       "id": "n12:https://www.mako.co.il/news-israel/2026_q4/Article-fa6377c5fa322a1027.htm",
       "title": "התעוררה בחניון ולא זכרה מה קרה: הבדיקה שמעניקה תשובות לנשים שנפגעו",
@@ -87,7 +105,7 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1393212",
-      "title": "גם הצפרדע יכולה לעקוץ | בן כספית",
+      "title": "נתניהו מציע לאיזנקוט את ראשות הממשלה - והעוקץ כבר נחשף | בן כספית",
       "summary": "נתניהו מציע לאיזנקוט להיות ראשון ברוטציה, אך דורש לדחות את חילופי השלטון בכמה חודשים, בגוש השינוי חוששים מתרגיל שנועד לפרק את המחנה, ובנט ניצב בפני מבחן מכריע",
       "link": "https://www.maariv.co.il/news/politics/article-1393212",
       "source": "מעריב",
@@ -153,6 +171,15 @@
       "title": "בכ\"ט בנובמבר העולם עמד לצדנו; היום ישראל ניצבת בפני משבר",
       "summary": "79 שנים לאחר החלטת החלוקה, ישראל היא מעצמה אזורית אך מתמודדת עם משבר לגיטימציה בינלאומי. דווקא כעת נדרשים חינוך לערכים דמוקרטיים, אחריות מוסרית והתמודדות עם הביקורת על ישראל בעולם",
       "link": "https://www.maariv.co.il/news/opinions/article-1393161",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-11-29T04:00:42.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1393212",
+      "title": "גם הצפרדע יכולה לעקוץ | בן כספית",
+      "summary": "נתניהו מציע לאיזנקוט להיות ראשון ברוטציה, אך דורש לדחות את חילופי השלטון בכמה חודשים, בגוש השינוי חוששים מתרגיל שנועד לפרק את המחנה, ובנט ניצב בפני מבחן מכריע",
+      "link": "https://www.maariv.co.il/news/politics/article-1393212",
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-11-29T04:00:42.000Z"
@@ -27534,51 +27561,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-24T05:03:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/security-news/us-investigates-iran-cyber-attacks-energy-tankers",
-      "title": "חשד בוושינגטון: איראן מאחורי מתקפות סייבר על עשרות מכליות אנרגיה",
-      "summary": "גורמים אמריקאיים בודקים חשד למעורבות איראנית בגל תקיפות דיגיטליות נגד כלי שיט המובילים אנרגיה • בחלק מהמקרים הושמעו איומי פיצוץ | החשש מהרחבת העימות (צבא וביטחון)",
-      "link": "https://www.kikar.co.il/security-news/us-investigates-iran-cyber-attacks-energy-tankers",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-24T04:54:48.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/iran-qalibaf-war-diplomacy-deterrence-strategy",
-      "title": "יו\"ר הפרלמנט האיראני: \"אי אפשר להסיר את צל המלחמה רק בדיפלומטיה\"",
-      "summary": "יו\"ר הפרלמנט האיראני מזהיר מפני מצב של \"לא מלחמה ולא שלום\" • לדבריו, האויב מנסה לגרור את איראן למעגל התשה | הדרך להרתעה: שילוב כוח צבאי ומהלכים מדיניים (בעולם)",
-      "link": "https://www.kikar.co.il/world-news/iran-qalibaf-war-diplomacy-deterrence-strategy",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-24T04:53:55.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/security-news/us-investigates-iran-cyber-attacks-energy-tankers",
-      "title": "חשד בוושינגטון: איראן מאחורי מתקפות סייבר על 50 מכליות אנרגיה",
-      "summary": "גורמים אמריקאיים בודקים חשד למעורבות איראנית בגל תקיפות דיגיטליות נגד כלי שיט המובילים אנרגיה • בחלק מהמקרים הושמעו איומי פיצוץ | החשש מהרחבת העימות (צבא וביטחון)",
-      "link": "https://www.kikar.co.il/security-news/us-investigates-iran-cyber-attacks-energy-tankers",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-24T04:53:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/21917718",
-      "title": "אחרי הפרידה: טל טיטו מדברת על נקמה (וידאו)",
-      "summary": "קצת יותר משבוע אחרי הפרידה מתמיר גולן, יוצאת \"האח הגדול\" מגיבה לריאיון של שרון ליברמן בפודקאסט \"סויסה + 1\", מדברת על נקמה ומסבירה למה היא מצדיעה לה",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/21917718",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-24T04:48:04.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra14963006",
-      "title": "מלחמת אוקראינה: החזית קפואה, המלחמה בוערת",
-      "summary": "קרוב לחמש שנים מאז הפלישה הרוסית, מפת המלחמה באוקראינה כמעט שאינה מראה תזוזה | בעוד שהלחימה על הקרקע נעצרה למעשה והמו\"מ לפיתרון תקוע, בירי מהאוויר נשברים עוד ועוד שיאים של אש ודם | בין ההרואיות של זלנסקי לקור הדורסני של פוטין וההבטחות הריקות של טראמפ, החורף כבר מאיים מעבר לפינה",
-      "link": "https://www.ynet.co.il/news/article/yokra14963006",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-24T04:46:16.000Z"
     }
   ]
 }
