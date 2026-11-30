@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T12:45:53.486Z",
+  "updatedAt": "2026-11-30T13:01:18.622Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,42 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/political-news/liberman-rejects-unity-government-netanyahu-golan",
+      "title": "יו\"ר הרשימה המשותפת באמירה מקוממת: \"להדיח את ממשלת ההפקרה והדמים\"",
+      "summary": "יו\"ר ישראל ביתנו הבהיר בישיבת הסיעה כי האופציה אינה עומדת על הפרק • גולן פנה לאיזנקוט: \"יש לך גיבוי מלא, הודע לנשיא שעלה בידך\" | המהלכים בכנסת (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/political-news/liberman-rejects-unity-government-netanyahu-golan",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-11-30T12:57:56.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/hktwjljyxg",
+      "title": "עשרות עצורים פונו: שריפה בחניון בית המשפט המחוזי בתל אביב",
+      "summary": "חמישה צוותי כיבוי פעלו בשריפה שפרצה בחניון בקומה מינוס 1 במתחם בתי המשפט ברחוב ויצמן. לוחמי יחידת נחשון של שב\"ס פינו את העצורים מהתאים למקום בטוח: \"פונו ללא פגע\"",
+      "link": "https://www.ynet.co.il/news/article/hktwjljyxg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-11-30T12:49:25.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/political-news/liberman-rejects-unity-government-netanyahu-golan",
+      "title": "המהלך האחרון: ליברמן תוקף וגולן תומך באיזנקוט",
+      "summary": "יו\"ר ישראל ביתנו הבהיר בישיבת הסיעה כי האופציה אינה עומדת על הפרק • גולן פנה לאיזנקוט: \"יש לך גיבוי מלא, הודע לנשיא שעלה בידך\" | המהלכים בכנסת (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/political-news/liberman-rejects-unity-government-netanyahu-golan",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-11-30T12:48:42.000Z"
+    },
+    {
+      "id": "walla:https://finance.walla.co.il/item/3878095",
+      "title": "בעיצוב פרארי וב-1.2 מיליארד יורו: איטליה משקיעה במטוסי ראווה",
+      "summary": "בזמן שאירופה כולה מתחמשת בעקבות המלחמה באוקראינה, איטליה - שנעדרת הגנה מטילים בליסטים מרוסיה או איראן, מחדשת את הצי המיועד לאווירובטיקה",
+      "link": "https://finance.walla.co.il/item/3878095",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-11-30T12:46:00.000Z"
+    },
+    {
       "id": "walla:https://www.walla.co.il/news/military/383963740",
       "title": "הלוחמות שנעצו סכין פלסים: ההחלטה הדרמטית ביחידת העילית",
       "summary": "מסלול הלוחמות ביחידה המיוחדת עובר משלב הפיילוט למימוש מלא, לאחר שהוגדר כהצלחה מבצעית. המחזור הנוכחי הוא הגדול ביותר מאז החל המסלול, וביחידה כבר סוללים את הדרך לתפקידי פיקוד בכירים",
@@ -39,6 +75,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-11-30T12:45:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383963809",
+      "title": "גולן לאיזנקוט: \"הכרז בפני הנשיא - עלה בידי\"",
+      "summary": "יו\"ר ישראל ביתנו מעריך שבנט יצטרף לממשלה החדשה ולא יערוק לנתניהו. ליברמן הוסיף על תקיפה באיראן: \"למזלנו, זה לא תלוי בנתניהו\"",
+      "link": "https://www.walla.co.il/news/politics/383963809",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-11-30T12:39:00.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/tech/tech-news/383963798",
@@ -27732,105 +27777,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-11-25T13:01:55.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/92794",
-      "title": "מוקד 102 הושבת לחצי שעה בחוף וביו\"ש; התקלה תוקנה",
-      "summary": "תקלה נרחבת במוקדי החירום 102 של כבאות והצלה מנעה היום (רביעי) במשך כחצי שעה קבלת שיחות טלפון במחוזות חוף ויהודה ושומרון. במהלך פרק הזמן שבו התרחשה התקלה, אזרחים שחייגו למוקדים לא קיבלו מענה טלפוני, ונפגעה האפשרות לדווח על אירועי חירום באמצעות קו החירום הרגיל. לאחר כחצי שעה שבה לא פעלו המוקדים כסדרם, תוקנה התקלה והקווים הושבו לפעילות מלאה. בכבאות והצלה מסרו כי מוקדי 102 חזרו לפעול כסדרם, וציינו כי נסיבות התקלה והגורם שהוביל להשבתת המוקדים טרם הובהרו.",
-      "link": "https://www.kikar.co.il/scoop-news/92794",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-25T13:00:04.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/design/article/21929742",
-      "title": "שלב אחר שלב: כך תכינו את הארון לחורף בלי להשתגע",
-      "summary": "בכל שנה אנחנו דוחים את הרגע הזה, אבל כשהימים מתקררים כבר אין ברירה: בגדי הקיץ צריכים לפנות מקום לסריגים, למעילים ולמכנסיים הארוכים • שיטה פשוטה בשלושה שלבים תעזור לכם לעשות סדר, להיפרד ממה שכבר לא צריך ולהתכונן לעונה הקרה",
-      "link": "https://www.israelhayom.co.il/lifestyle/design/article/21929742",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T12:59:19.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/21929764",
-      "title": "55 שנה אחרי, אורנה בנאי מציגה את השינוי: \"יש סיפור\"",
-      "summary": "לכבוד יום הולדתה העגול, השחקנית שיתפה תמונה מיוחדת שלה, וכתבה טקסט חשוף שכולל חשבון נפש: \"פגעה בעצמה לא פעם\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/21929764",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T12:55:49.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3877628",
-      "title": "פרשת המין שהרעידה את הכדורגל הסרבי הסתיימה בכלא",
-      "summary": "אלכס קוראץ', כוכבת רשת טרנסג'נדרית, נידונה ל-14 חודשי מאסר לאחר שהורשעה בניסיון לסחוט את הכדורגלן המפורסם וויאדין קוראץ' איתו ניהלה רומן",
-      "link": "https://sports.walla.co.il/item/3877628",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-25T12:55:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/police/beit-shemesh-minor-driver-riot-false-deserter-rumo",
-      "title": "שמועת שווא על מעצר עריק: בן 16 נחקר, הרכב הושבת ל-30 יום",
-      "summary": "שוטרי מחוז ירושלים חקרו את הקטין בן ה-16 שנתפס בסוף השבוע האחרון נוהג ללא רישיון בעיר בית שמש – אירוע שהצית הפרת סדר אלימה של מאות מתפרעים בעקבות שמועה כוזבת שלפיה מדובר במעצר של \"עריק\" (בארץ)",
-      "link": "https://www.kikar.co.il/police/beit-shemesh-minor-driver-riot-false-deserter-rumo",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-25T12:54:36.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/police/beit-shemesh-minor-driver-riot-false-deserter-rumo",
-      "title": "שמועת שווא על מעצר עריק: נחקר בן 16 שנהג ללא רישיון",
-      "summary": "נער בן 16 נתפס נוהג ללא רישיון בבית שמש • שמועה כוזבת על מעצר עריק הציתה התפרעות אלימה | מפקד התחנה: \"מאות מתפרעים הופעלו בצורה צינית\" (משטרה)",
-      "link": "https://www.kikar.co.il/police/beit-shemesh-minor-driver-riot-false-deserter-rumo",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-25T12:54:36.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/21930215",
-      "title": "\"אין לה שום כלה מעל מידה 36\": הסירוב שפגע בקייסי זפטה",
-      "summary": "יוצרת התוכן רצתה לקבוע פגישה עם מעצבת שמלות כלה מוכרת, אבל התשובה שקיבלה הותירה אותה עם לא מעט שאלות • כשנכנסה לבדוק את עמוד האינסטגרם של המעצבת, הבחינה בפרט שעורר את חשדה • \"זה נורא העליב אותי\"",
-      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/21930215",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T12:54:25.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/health/article/21930253",
-      "title": "נקבע מותה של בת ה-47 שאושפזה בעקבות סיבוכי שפעת",
-      "summary": "נקבע מותה של האישה בת ה-47, ללא מחלות רקע ידועות, שאושפזה במצב קריטי במרכז הרפואי בעקבות סיבוכי שפעת מסוג A • המטופלת הובהלה לבית החולים בקריסת מערכות וחוברה למכשיר אקמו, ובבית החולים ציינו כי היא חוסנה כשבוע לפני שחלתה, בעוד שלגוף נדרשים כשבועיים לפיתוח הגנה מיטבית",
-      "link": "https://www.israelhayom.co.il/health/article/21930253",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T12:54:20.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/tech/how-to/article/21930014",
-      "title": "הטעויות שאתם עושים כל יום עם הטלפון - והורסות לכם את חיי הסוללה",
-      "summary": "בדיקת מעבדה מראה כי סוללות המאוחסנות ב-45 מעלות מאבדות 13.3 אחוזים מהקיבולת ב-300 ימים • הפער לעומת טמפרטורת חדר כמעט כפול • אלו שלוש הפעולות שימנעו מהמכשיר להתחמם",
-      "link": "https://www.israelhayom.co.il/tech/how-to/article/21930014",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T12:52:03.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/92792",
-      "title": "טרגדיה בבית החולים מאיר: נפטרה אישה בת 47 שאושפזה אתמול במצב קריטי בשל סיבוכי שפעת",
-      "summary": "המרכז הרפואי מאיר בכפר סבא הודיע היום (רביעי) על מותה של האישה בת ה-47 שאושפזה אתמול בבית החולים בעקבות סיבוכי מחלת השפעת. האישה הגיעה אתמול ליחידה לטיפול נמרץ במרכז הרפואי כשהיא במצב קריטי, ולמרות מאמצי הצוותים הרפואיים להציל את חייה – נאלצו הרופאים לקבוע את מותה.",
-      "link": "https://www.kikar.co.il/scoop-news/92792",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-25T12:49:29.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/21930186",
-      "title": "גרושתו של ליאור נרקיס נזכרה בתחילת הקשר: \"ברחתי\"",
-      "summary": "ספיר נרקיס סיפרה בתוכנית \"במעבר חד\" בקשת 12 כיצד גילה הזמר בתחילת היכרותם היכן היא עובדת, וחשפה את התגובה החד-משמעית שלו שגרמה לה לנטוש את המשמרת",
-      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/21930186",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T12:49:29.000Z"
     }
   ]
 }
