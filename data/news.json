@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T15:45:59.166Z",
+  "updatedAt": "2026-11-30T16:01:19.398Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,10 +32,55 @@
   ],
   "items": [
     {
-      "id": "kikar:https://www.kikar.co.il/israel-news/what-to-do-when-equity-no-longer-opens-real-estate",
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1393903",
+      "title": "\"עלה בידי\" מתקרב: גוש איזנקוט לוחץ להקים ממשלה - הימין תוקף",
+      "summary": "בגוש איזנקוט דוחקים בו להכריז \"עלה בידי\" ולהקים ממשלה עוד השבוע, בעוד סמוטריץ' תוקף את המהלך וליברמן שולל אחדות עם נתניהו. במוקד המחלוקת: המגעים עם החרדים, חוק הגיוס והקמת ממשלת מיעוט",
+      "link": "https://www.maariv.co.il/news/politics/article-1393903",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-11-30T15:59:33.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/political-news/liberman-coalition-goals-four-objectives-netanyahu",
+      "title": "ליברמן הציג את 4 המטרות של גוש השינוי - בלי מילה על גיוס החרדים",
+      "summary": "יו\"ר ישראל ביתנו פרסם את יעדי הקואליציה המתגבשת • לא הזכיר את נושא גיוס החרדים או את המפלגות הערביות | הרשימה המלאה (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/political-news/liberman-coalition-goals-four-objectives-netanyahu",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-11-30T15:56:15.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/police/missing-person-yishai-meir-choter-bnei-brak-police",
+      "title": "נעדר בבני ברק: המשטרה מבקשת את עזרת הציבור בחיפושים אחר ישי",
+      "summary": "ישי מאיר חוטר, בן 26, תושב בני ברק נעדר • תיאורו: גובה 1.75-1.80 מ', עיניים ושיער שחורים | כל היודע מתבקש לפנות למוקד 100 (משטרה)",
+      "link": "https://www.kikar.co.il/police/missing-person-yishai-meir-choter-bnei-brak-police",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-11-30T15:51:21.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/hasidism/mandela",
+      "title": "פארשפיל, סעודת עניים וחתונה | אלפים חגגו בשמחת בית ויז'ניץ פרמישלאן",
+      "summary": "אלפי חסידים ואנשי מעשה השתתפו בשמחת נישואי הכלה נכדת האדמו\"רים מוויז'ניץ ופרמישלאן, בת להרה\"צ רבי דוד רוזנבוים – עב\"ג החתן נכד הגה\"צ רבי אליעזר ארנסטר, אב\"ד קריית 'מאור החיים' בצפת, והגה\"צ רבי שלמה למברגר, רב ביהמ\"ד מאקאווא באשדוד | הצלם יהושע פרוכטר מגיש גלריה ענקית משמחת הפארשפיל, מסעודת העניים ומשמחת החתונה הגדולה (חסידים)",
+      "link": "https://www.kikar.co.il/hasidism/mandela",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-11-30T15:50:36.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/political-news/netanyahu-praises-mk-peter-maiden-speech-knesset",
+      "title": "נתניהו בירך את ח\"כ פטר לאחר נאום הבכורה: \"אני מתרה באחיי החרדים\"",
+      "summary": "ראש הממשלה שיבח את נאום הבכורה של חבר הכנסת מהליכוד • פטר תקף את בג\"ץ והזהיר את החרדים מפני ממשלת מיעוט | הדברים המלאים במליאה (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/political-news/netanyahu-praises-mk-peter-maiden-speech-knesset",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-11-30T15:45:28.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/savings-investment-alternatives-real-estate",
       "title": "מה עושים כשההון העצמי כבר לא פותח את הדלת לנדל״ן?",
       "summary": "משפחות רבות חוסכות שנים מתוך מחשבה על דירה להשקעה – ומגלות שהיא התרחקה. האם ההון חייב לחכות לה?",
-      "link": "https://www.kikar.co.il/israel-news/what-to-do-when-equity-no-longer-opens-real-estate",
+      "link": "https://www.kikar.co.il/israel-news/savings-investment-alternatives-real-estate",
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-11-30T15:44:15.000Z"
@@ -133,7 +178,7 @@
     {
       "id": "walla:https://www.walla.co.il/news/israel/383963850",
       "title": "יהדות התורה דורשת את תפקיד יו\"ר הכנסת - זו ההצעה של איזנקוט",
-      "summary": "במסגרת המו\"מ נציגי המפלגה החרדית ביקשו לקבל לידיהם את אחד ממוקדי הכוח המשמעותיים בכנסת, שיאפשר להם להשפיע על חקיקה בנושאי גיוס, חינוך ותקציבים",
+      "summary": "במסגרת המו\"מ נציגי המפלגה החרדית ביקשו לקבל את אחד ממוקדי הכוח המשמעותיים בכנסת, שיאפשר להשפיע על חקיקה בנושאי גיוס, חינוך ותקציבים",
       "link": "https://www.walla.co.il/news/israel/383963850",
       "source": "וואלה",
       "sourceKey": "walla",
@@ -165,6 +210,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-30T15:09:31.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3878112",
+      "title": "דווקא עכשיו: התסריט שממנו חוששים בארה\"ב לגבי דני אבדיה",
+      "summary": "ב-CBS בחרו בבלייזרס למנצחים הגדולים של השבוע ב-NBA, בזמן שבארה\"ב ניתחו את השלכות היעדרותו האפשרית של הכוכב הישראלי",
+      "link": "https://sports.walla.co.il/item/3878112",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-11-30T15:09:00.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/israel/article-1393884",
@@ -27597,96 +27651,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-25T16:02:49.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1392249",
-      "title": "הלינץ' בבת ים בשומר חומות: נגזר דינם של תוקפי סעיד מוסא",
-      "summary": "ההמון רדף אחרי רכבו בקריאות \"ערבי, ערבי\", שלף אותו החוצה והיכה אותו באלה, במקל, בשוקר ובקורקינט: יותר מחמש שנים אחרי הלינץ' בסעיד מוסא בבת ים, נגזרו עונשי מאסר על חמישה נאשמים",
-      "link": "https://www.maariv.co.il/news/law/article-1392249",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-25T16:00:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/21932216",
-      "title": "לקראת 2027: צה\"ל הכפיל את האימונים - ומתכנן הרחבה נוספת בשנה הבאה",
-      "summary": "לאחר שנות הלחימה, בזרוע היבשה נערכים להרחבה משמעותית של היקף האימונים בסדיר ובמילואים, תוך חזרה ליסודות והטמעת לקחים מהמלחמה • במסגרת ההיערכות הוקם מתקן אימונים המדמה כפר לבנוני, לצד ענף חדש לאימון לוחמי האיסוף הקרבי • בצה\"ל מדגישים כי בתכנון האימונים מובאת בחשבון גם השחיקה המצטברת של הלוחמים והמפקדים",
-      "link": "https://www.israelhayom.co.il/news/defense/article/21932216",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T15:58:58.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/magazine/shishabat/article/21932065",
-      "title": "ארז איסקוב: \"אמרתי לעצמי - אלה לא החיים שרציתי\"",
-      "summary": "בתוך שנה בלבד הפך ארז איסקוב לאחד מיוצאי הריאליטי הבולטים ביותר, עם קמפיינים ומותג אופנה על שמו - אבל גם לא מעט סערות שחולל בדרך • עכשיו הוא מגיע ל\"גולסטאר פיליפינים\" של HOT • הראיון המלא - מחר באתר",
-      "link": "https://www.israelhayom.co.il/magazine/shishabat/article/21932065",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T15:58:58.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/ryyckb4yqg",
-      "title": "חברות הפרלמנט חסמו את הכניסה לברנע: \"פושע מלחמה!\" | תיעוד - וכך הוא השיב",
-      "summary": "אחרי שהוגשה נגדו תלונה בגרמניה בגין \"פשעי מלחמה\" על מבצע הביפרים בלבנון, ודרישה למעצרו עם כניסתו למדינה, נבחרות ציבור קיצוניות ניסו לחסום את ראש המוסד לשעבר - והניפו תמונות של פצועים מהמבצע. איש ביטחון גרמני תקף: \"לא להאמין. תמונות של טרוריסטים בפרלמנט הגרמני זו כבר עליית מדרגה\"",
-      "link": "https://www.ynet.co.il/news/article/ryyckb4yqg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-25T15:57:34.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/21932240",
-      "title": "בן שנתיים מת במעלה אדומים: גבר בשנות ה-50 לחייו נעצר בחשד לפגע וברח",
-      "summary": "הפעוט נמצא שרוע על הקרקע סמוך לאולם ספורט בעיר כשהוא סובל מחבלת ראש קשה • צוותי מד\"א פינו אותו לבית החולים, שם נאלצו הרופאים לקבוע את מותו • המשטרה איתרה רכב החשוד במעורבות באירוע ועצרה את הנהג בשנות ה-50 לחייו",
-      "link": "https://www.israelhayom.co.il/news/local/article/21932240",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T15:55:50.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/21932240",
-      "title": "בן שנתיים מת במעלה אדומים: המשטרה חוקרת את נסיבות מותו",
-      "summary": "הפעוט נמצא שרוע על הקרקע סמוך לאולם ספורט בעיר כשהוא סובל מחבלת ראש קשה • צוותי מד\"א פינו אותו לבית החולים, שם נאלצו הרופאים לקבוע את מותו • לצד החשד הראשוני לנפילה מגובה, גם בוחני תאונות דרכים הוזעקו לזירה",
-      "link": "https://www.israelhayom.co.il/news/local/article/21932240",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T15:55:50.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/21932240",
-      "title": "לאחר מאבק על חייו: נקבע מותו של הפעוט בן השנתיים שנפל מגובה",
-      "summary": "הפעוט בן השנתיים הובא לצוותי מד\"א עם חבלת ראש ופונה בניידת טיפול נמרץ להדסה הר הצופים • הפראמדיק סיפר: \"הענקנו לו טיפול שכלל הרדמה, הנשמה ומתן תרופות\" • נסיבות האירוע טרם התבררו",
-      "link": "https://www.israelhayom.co.il/news/local/article/21932240",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T15:55:50.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/21932240",
-      "title": "פעוט כבן שנתיים נפל מגובה במהלך משחק במעלה אדומים - מצבו קשה",
-      "summary": "הפעוט בן השנתיים הובא לצוותי מד\"א עם חבלת ראש ופונה בניידת טיפול נמרץ להדסה הר הצופים • הפראמדיק סיפר: \"הענקנו לו טיפול שכלל הרדמה, הנשמה ומתן תרופות\" • נסיבות האירוע טרם התבררו",
-      "link": "https://www.israelhayom.co.il/news/local/article/21932240",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T15:55:50.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/education/article-1392252",
-      "title": "רן ארז: האוצר מוכן לתת כ-20 אלף שקל למורים - והם לא באים",
-      "summary": "יו\"ר ארגון המורים תקף ב-103fm את נתניהו על מינוי קיש והישארותו בתפקיד, וטען כי גם חוזים אישיים בכ-20 אלף שקל אינם מצליחים למשוך מורים חדשים",
-      "link": "https://www.maariv.co.il/news/education/article-1392252",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-25T15:52:30.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/education/article-1392252",
-      "title": "רן ארז מזהיר: \"יש נזק אדיר גם לתלמידים וגם למקצוע ההוראה\"",
-      "summary": "יו\"ר ארגון המורים תקף ב-103fm את נתניהו על מינוי קיש והישארותו בתפקיד, וטען כי גם חוזים אישיים בכ-20 אלף שקל אינם מצליחים למשוך מורים חדשים",
-      "link": "https://www.maariv.co.il/news/education/article-1392252",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-25T15:52:30.000Z"
     }
   ]
 }
