@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T18:01:06.982Z",
+  "updatedAt": "2026-11-30T18:16:08.788Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,42 @@
     }
   ],
   "items": [
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/r1gndxs1me",
+      "title": "ישיר מהכנסת: גוש איזנקוט ממשיך לבטל את חוקי המהפכה המשפטית",
+      "summary": "במקביל למו\"מ להקמת ממשלה, בכנסת ממשיך גוש השינוי לבטל את החוקים שקודמו על ידי ממשלת נתניהו. הח\"כים יצביעו בקריאה ראשונה על ביטול החוק להחלשת היועמ\"ש והחוק לשינוי הרכב הוועדה לבחירת שופטים, מסמלי המהפכה המשפטית",
+      "link": "https://www.ynet.co.il/news/article/r1gndxs1me",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-11-30T18:10:21.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/security-news/zini-cabinet-gaza-aid-concrete-iron-hamas",
+      "title": "ראש השב\"כ חשף בקבינט: הכנסנו לעזה כמויות גדולות מדי של בטון וברזל",
+      "summary": "בישיבה ניתן פירוט על הציוד שהועבר לרצועה לקראת החורף • זיני הזהיר: \"אוכלים טוב בעזה, העברנו כמויות גדולות מדי\" | נתניהו נעל את הדיון (צבא וביטחון)",
+      "link": "https://www.kikar.co.il/security-news/zini-cabinet-gaza-aid-concrete-iron-hamas",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-11-30T18:07:35.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3878102",
+      "title": "חי: הפועל ב\"ש חייבת לנצח את נתניה, אך סובלת ממכה קשה בפתיחה",
+      "summary": "קוז'וך נאלץ לאלתר בהגנה בהיעדר שבעת המושעים, בניסיון לחזור למסלול הניצחונות אחרי שלושה הפסדים רצופים בליגה ובאירופה, ועלה בחוד עם זלאטנוביץ' ואוגריסה ביחד. רוני לוי הציב את ג'אבר במרכז",
+      "link": "https://sports.walla.co.il/item/3878102",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-11-30T18:00:00.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/rkeo9mijqg",
+      "title": "התוכנית של איזנקוט למקרה של כישלון המו\"מ עם החרדים",
+      "summary": "בגוש השינוי פועלים לסגירת ההסכמים הקואליציוניים כדי להשביע את הממשלה בשבוע הבא. אם השיחות עם החרדים לא יבשילו להסכם, בצל אמירת הרב הירש, מתכננים אנשי איזנקוט להציג קואליציה של 48 חברים, כשהנחת העבודה היא שרע\"מ תצביע בעד ויהדות התורה תימנע. ברקע, גובר הלחץ להגיע לחוק גיוס",
+      "link": "https://www.ynet.co.il/news/article/rkeo9mijqg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-11-30T17:56:48.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/political-news/mk-malchieli-praises-omer-adam-zappa-shabbat",
       "title": "כשעומר אדם הגיע לדוכן הכנסת: \"לא פגשתי אותו מימיי, אבל הוא עשה קידוש השם גדול\" | צפו",
@@ -27642,60 +27678,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-25T18:21:29.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383963149",
-      "title": "ביבי וקושנר שוחחו; בכיר לוואלה: ״מצפים להתקדמות בקרוב״",
-      "summary": "השיחה התקיימה לאחר אזהרת קושנר מפני בידוד בינלאומי של ישראל. במקביל, לייטר טען כי יותר מ-60 אלף אוהלים יכולים להיכנס לעזה מייד, והאשים את ארגוני הסיוע בעיכוב העברתם",
-      "link": "https://www.walla.co.il/news/politics/383963149",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-25T18:15:10.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/21933210",
-      "title": "אייל ברקוביץ' או אופירה אסייג: מי מרוויח יותר?",
-      "summary": "כדורגלן העבר הבהיר שלא ימהר לוותר על תפקידו בתקשורת לטובת נבחרת ישראל, ויש לו סיבה טובה לכך • עם אחת המשכורות הגבוהות בתעשייה, יש לו תחרות צמודה עם השותפה לשעבר • המספרים המלאים בפנים",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21933210",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T18:13:59.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/you-may-find-interesting/article/21933212",
-      "title": "אורי איבד את רגלו, אבל במסע בהודו הבין: \"אין משהו שאני לא יכול לעשות\"",
-      "summary": "שמונה ימים אל תוך מלחמת \"חרבות ברזל\", פגע טיל נ\"ט בטנק של אורי אשר בגבול לבנון • מסע השיקום הארוך שאליו יצא הגיע לשיאו במזרח הרחוק, שם למד לחוות את הרגע מבלי לשקוע בעבר, והבין שבכל סיטואציה יידע להסתדר • לרגל יום ההוקרה לפצועי צה\"ל הוא מבקש ממי שעובר דרך דומה: \"אל תנסו להתכחש לכאב - תעברו דרכו ותבינו שאתם בחוויה משנת חיים\"",
-      "link": "https://www.israelhayom.co.il/you-may-find-interesting/article/21933212",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T18:13:56.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/political-news/liberman-justice-ministry-coalition-agreement-eize",
-      "title": "איזנקוט סגר עם ליברמן - והעניק לו את התיק שהדמוקרטים דרשו לקבל",
-      "summary": "ליברמן יקבל 3 תיקים בלבד: ביטחון, משפטים ועליה • ויכוח מאחורי הקלעים: 'הדמוקרטים' ו'ישר' רצו את המשפטים (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/political-news/liberman-justice-ministry-coalition-agreement-eize",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-25T18:08:10.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21933217",
-      "title": "פרסום ראשון: איזנקוט הודיע לשותפיו - ממשלה רזה",
-      "summary": "יו”ר ישר! הבהיר לשותפותיו כי בכוונתו להקים ממשלה מצומצמת, שבה יוקצו לכל מפלגה בין שלושה לארבעה תיקים בלבד • ליברמן, שהגיע ראשון להסכם קואליציוני, זכה בתיקים בכירים, בעוד בנט ולפיד יידרשו להתפשר • ברקע המשבר עם הדמוקרטים: בישר! הבהירו כי לא יעניקו למפלגה את תיקי המשפטים והחינוך",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21933217",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T18:08:02.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/21933110",
-      "title": "ספינה איראנית, משלוח המסתורי - ותקיפה אוקראינית: דרמה בים התיכון",
-      "summary": "לפי \"קוריירה דלה סרה\", ספינת התובלה \"אלבן\", שנפגעה בבנגאזי, נשאה רכיבים ללוחמה אלקטרונית מסין ומהודו עבור משפחת חפתר • הספינה כיבתה את המשדר בדרך והופיעה בלוב תחת שם בדוי • במקביל, חפתר נפגש היום עם ארדואן באנקרה, בביקורו הרשמי הראשון בטורקיה",
-      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/21933110",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T18:04:10.000Z"
     }
   ]
 }
