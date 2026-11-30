@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T06:45:49.924Z",
+  "updatedAt": "2026-11-30T07:00:57.538Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1393654",
+      "title": "מסתירים מהנשיא שי ג'ינפינג חדשות רעות: הפחד בממשל סין",
+      "summary": "הדחתו של צ'ן ג'ינינג, שטיפח את תחום הבינה המלאכותית והסטארטאפים, מעלה שאלות רבות. וההשפעה על ארצות הברית ורוסיה",
+      "link": "https://www.maariv.co.il/news/world/article-1393654",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-11-30T06:48:45.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/hasidism/satmar-rebbe-tears-joy-great-granddaughter-born",
+      "title": "הרבי הוזיל דמעות מהתרגשות | שמחה בסאטמר: נולדה בת נינה בכורה לאדמו\"ר",
+      "summary": "רבבות חסידי סאטמר קיבלו במהלך השבת בשמחה את הבשורה המרנינה על הולדת בת נינה ראשונה לאדמו\"ר • במהלך סעודה שלישית בשבת שבע ברכות פרצו החסידים בשירה, ולאחר ההבדלה עברו לאחל מזל טוב לרבי שהתרגש עד דמעות (חסידים)",
+      "link": "https://www.kikar.co.il/hasidism/satmar-rebbe-tears-joy-great-granddaughter-born",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-11-30T06:46:20.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/donotmiss/383963605",
+      "title": "החשד: רוסיה מגייסת קטינות לפתות חיילים אוקראינים אל מותם",
+      "summary": "הם חשבו שהם יוצאים לדייט, אבל לא שבו ממנו. לפי החוקרים, אנשי מודיעין רוסים מנצלים נערות אוקראיניות במצוקה, חלקן בנות 14 בלבד, ומגייסים אותן בהבטחות לכסף ולעתיד טוב יותר",
+      "link": "https://www.walla.co.il/news/donotmiss/383963605",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-11-30T06:45:00.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/technology-news/019-mobile-nationwide-outage",
       "title": "תקלה ארצית ב-019-Mobile: מנויים נותקו מהשירות",
       "summary": "חברת הסלולר הודיעה על תקלה ארצית המשפיעה על השירות • הצוותים המקצועיים פועלים לפתרון | השירות יחזור לפעילות תקינה באופן אוטומטי (חדשות הטכנולוגיה)",
@@ -39,6 +66,24 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-11-30T06:41:17.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383963722",
+      "title": "הפצת השקרים בטלגרם: \"עמודי חדשות\" הסיתו לטרור יהודי",
+      "summary": "בפעילות משותפת של מחוז ש\"י, שב\"כ ומג\"ב איו\"ש, נעצרו לפנות בוקר חשודים בני 18–32 במקומות שונים ברחבי יהודה ושומרון. על פי החשד, הם פרסמו דברי הסתה, שבח ואהדה לאלימות קיצונית",
+      "link": "https://www.walla.co.il/news/israel/383963722",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-11-30T06:41:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/entertainment/ontheagenda/383963728",
+      "title": "נכנסה לגינס: הכוכבת הישראלית שמופיעה בגיל 97",
+      "summary": "כוכבת התיאטרון הישראלי, שמציינת היום יום הולדת 97, נכנסה לספר השיאים של גינס לאחר שהוכרה כשחקנית המבוגרת בעולם שעדיין פעילה על הבמה. והיא ממש לא מתכוונת לפרוש",
+      "link": "https://www.walla.co.il/entertainment/ontheagenda/383963728",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-11-30T06:41:00.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/dayan-haamet/rabbi-yechiel-michel-stern-jerusalem",
@@ -129,6 +174,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-11-30T06:23:34.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1393655",
+      "title": "החשש בימין: המכתב שנועד להשפיע על הקמת הממשלה",
+      "summary": "מנכ\"ל רגבים שיגר מכתב לחברי הכנסת, בדגש על המתנדנדים, והזהיר מפני השלכות ההישענות על המפלגות הערביות בנגב, ביהודה ושומרון ובירושלים. במקביל, ארגוני ימין נערכים לעצרת חירום מול הכנסת",
+      "link": "https://www.maariv.co.il/news/politics/article-1393655",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-11-30T06:22:53.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1393655",
@@ -27705,105 +27759,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-11-25T07:02:12.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/sj6b0ox1ml",
-      "title": "\"זו לא גזרת גורל\": האמצעים להילחם באלימות - והנשים שנאבקות לחיות מחדש",
-      "summary": "מקלטים, צווי הגנה ופיקוח אלקטרוני: האמצעים למאבק באלימות נגד נשים רבים, אך גם המגבלות והכשלים. לעיתים בן הזוג שולח אחרים לאיים בשמו, ולפעמים כלל לא ניתן צו כי המשטרה לא יכולה להגיע בזמן במקרה של הפרה. רבקה (שם בדוי) שמנסה לשקם את חייה: \"נלחמתי בשיניים, גם במקלט הוא המשיך לחפש אותנו\"",
-      "link": "https://www.ynet.co.il/news/article/sj6b0ox1ml",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-25T07:00:48.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/dwarf-world-cup-brawl",
-      "title": "מהומה במונדיאל הגמדים: שוטרים ירדו למגרש בעקבות קטטה המונית",
-      "summary": "חגיגות הניצחון במונדיאל הגמדים של שחקני קולומביה עוררו את זעמם של היריבים ממרוקו, והאירוע הידרדר במהירות לעימות פיזי (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/dwarf-world-cup-brawl",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-25T06:59:01.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/dwarf-world-cup-brawl",
-      "title": "מונדיאל הגמדים הפך לזירת קרב בעקבות קטטה ההמונית",
-      "summary": "חגיגות הניצחון במונדיאל הגמדים של שחקני קולומביה עוררו את זעמם של היריבים ממרוקו, והאירוע הידרדר במהירות לעימות פיזי (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/dwarf-world-cup-brawl",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-25T06:59:01.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/21926832",
-      "title": "אורנה בנאי: \"היא גורמת לי לסבל\"",
-      "summary": "השחקנית והקומיקאית ציינה יום הולדת 60 בפוסט אישי וחשוף • היא חוזרת אל הילדה בת החמש שהייתה, משווה אותה לאישה שהפכה להיות ומודה בפחד אחד שעדיין לא הצליחה להשלים איתו",
-      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/21926832",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T06:58:51.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/sjhxae4y7x",
-      "title": "אישה מקלנסווה מתה מפצעיה, חצי שנה אחרי שהותקפה כשניסתה להפריד בעימות אלים",
-      "summary": "מקבולה אבו ראס, בשנות ה-70 לחייה, הותקפה באפריל ונפצעה קשה. ביממה האחרונה חלה הידרדרות במצבה והיא מתה בבית החולים. מתחילת השנה נרצחו 211 בני אדם בחברה הערבית",
-      "link": "https://www.ynet.co.il/news/article/sjhxae4y7x",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-25T06:57:44.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3877560",
-      "title": "אופ\"א אדישה, ובטורקיה חגגו מול כל העולם: \"סטירת לחי לישראל\"",
-      "summary": "אוהדי גלאטסראיי התעלמו מהאזהרות מפני ענישה, קראו נגד ישראל וקיבלו גיבוי נרחב בתקשורת המקומית: \"זו הבושה שלך, אופ\"א\"",
-      "link": "https://sports.walla.co.il/item/3877560",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-25T06:53:00.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/israel/article-1392025",
-      "title": "יו\"ר נעמת על השלכות המלחמה: \"הבתים הפכו להיות כמו סיר לחץ מבעבע\"",
-      "summary": "28 נשים נרצח מתחילת השנה, לדברי יו\"ר נעמת חגית פאר. בציון יום המאבק באלימות נגד נשים, היא מתריעה מפני השלכות המלחמה על האלימות במשפחה, מזהירה מהזנחת הטיפול בתופעה וקוראת למדינה לפעול",
-      "link": "https://www.maariv.co.il/news/israel/article-1392025",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-25T06:52:37.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1392022",
-      "title": "ארה\"ב נערכת למלחמה מול איראן - ההתרעה המיוחדת הופעלה",
-      "summary": "אזרחים אמריקאים במזרח התיכון, נקראו לשמור על \"ערנות מוגברת\". על פי ההודעה, איראן ביצעה לאחרונה תקיפות נגד מספר רב של מטרות אמריקאיות. כמו כן, ניתנה גם התייחסות לאיום של החות'ים מתימן",
-      "link": "https://www.maariv.co.il/news/world/article-1392022",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-25T06:51:52.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21926887",
-      "title": "מנסור עבאס: \"מה שאפשרי כעת הוא ממשלת שינוי בתמיכת רע\"ם והחרדים\"",
-      "summary": "ישר! של איזנקוט הגיעה לסיכום על הסכם קואליציוני ראשון עם ישראל ביתנו, וליברמן צפוי לחזור למשרד הביטחון • ליברמן: \"עד השבוע הבא אפשר להציג ממשלה עם רוב יהודי ברור\" • השר שיקלי: \"מכירת חיסול של הציונות. 100% למשתמטים, לסרבנים ולערבים ו-0% למשרתים\"",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21926887",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T06:49:19.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/21926808",
-      "title": "בגיל 12: הבת של משה פרץ גנבה את ההצגה",
-      "summary": "במהלך הופעתו אמש בהיכל מנורה מבטחים, משה פרץ זכה לשותפה מיוחדת על הבמה • בתו הבכורה מיכאלה הצטרפה אליו ורקדה לצלילי הלהיט \"קרמלה\", כחודש בלבד אחרי שחגגה בת מצווה • הרגע המשפחתי שמשך את תשומת הלב",
-      "link": "https://www.israelhayom.co.il/culture/music/article/21926808",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T06:47:14.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1392021",
-      "title": "לאחר ההכרזה על תאריך לממשלה: אביגדור ליברמן מחכה לפחות לשלושה עריקים מהליכוד",
-      "summary": "ליברמן מעריך כי כבר בסוף השבוע הבא ניתן יהיה להכריז על ממשלה חדשה. ל\"מעריב\" נודע כי מאז הבחירות נפגש עם שורת ח\"כים מהליכוד, ובמקביל נרשמת התקדמות במגעים עם יהדות התורה",
-      "link": "https://www.maariv.co.il/news/politics/article-1392021",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-25T06:45:59.000Z"
     }
   ]
 }
