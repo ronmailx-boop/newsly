@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T19:01:01.224Z",
+  "updatedAt": "2026-11-30T19:16:03.269Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,51 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/93238",
+      "title": "בן 5 חודשים נמצא מת בביתו - ההורים נלקחו לחקירה",
+      "summary": "תינוק בן 5 חודשים נמצא ללא רוח חיים בביתו באיכסאל, הוריו נעצרו - המשטרה פתחה בחקירה",
+      "link": "https://www.kikar.co.il/scoop-news/93238",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-11-30T19:14:23.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/tpbwwk",
+      "title": "אנבידיה מתכננת להפוך את ישראל למעצמת בינה מלאכותית",
+      "summary": "אנבידיה ושותפותיה מתכננות להקים בישראל מערך של יותר מ-200 אלף מעבדים עד 2030, בהשקעה שעשויה להגיע לכ-10 מיליארד דולר | אלא שהמיזם השאפתני ניצב בפני אתגרי חשמל, תשתיות, רגולציה ובירוקרטיה שעלולים לעכב את מימושו (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/tpbwwk",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-11-30T19:08:53.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/hjmftssyql",
+      "title": "תינוק מת בביתו, שעות אחר כך הוריו נעצרו",
+      "summary": "המעצר התרחש אחרי שגופת התינוק נשלחה לנתיחה, ולפי המשטרה ההורים נעצרו בהתאם לממצאי החקירה",
+      "link": "https://www.ynet.co.il/news/article/hjmftssyql",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-11-30T19:08:13.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/21967703",
+      "title": "יחזור לליגת העל? דיווח דרמטי: עופרי ארד יעזוב בינואר",
+      "summary": "הקשר בן ה-28 צפוי לעזוב את סטיאווה בוקרשט בחלון ההעברות, על רקע תקרית במשחק האחרון • המאמן הסביר: \"שוחחתי איתו ואני מקווה שהוא הבין\", שוער העבר יצא להגנת הישראלי: \"אתה עלול לגמור אותו\"",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21967703",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-30T18:57:31.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/21967781",
+      "title": "מאמן נבחרת ישראל לשעבר הפתיע: \"תחתימו את רוברט לבנדובסקי\"",
+      "summary": "שחקן באיירן מינכן לשעבר, אנדי הרצוג, הציע לבווארים להחתים את הפולני במקום הארי קיין הפצוע • החלוץ יצא לפגרה בעקבות הדחה מפלייאוף ה-MLS • האוסטרי תמך גם בהחתמה של בן ארצו: \"כשיש לך שחקן בגובה שני מטר, הוא באופן טבעי יכבוש הרבה בבאיירן\"",
+      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/21967781",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-30T18:56:36.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/hkmaghskxe",
       "title": "האם ילדינו יוכלו לשאת בתוצאות ההחלטות שלנו?",
       "summary": "חובתנו לפעול באהבה, בסבלנות ובכבוד, אבל גם בנחישות ובדרך ברורה. להציב יעדים, לדרוש שינוי אמיתי ולעודד יציאה לעבודה, הכשרה, השתלבות ונשיאה באחריות משותפת",
@@ -48,6 +93,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-11-30T18:51:27.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/21967766",
+      "title": "כמעט שנתיים לפני הזמן: אחיו של טל מורד השתחרר מהכלא",
+      "summary": "טום, אחיו הצעיר של טל מורד, שנידון למאסר ארוך בכלא הצבאי בפרשת הוצאת נשק מלבנון, כבר בחוץ ושומר מאז על פרופיל נמוך • מתי בדיוק יצא לחופשי, במה הורשע הלוחם לשעבר, ומה אמר טל כשהפרשה נחשפה לראשונה",
+      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/21967766",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-30T18:48:36.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1393960",
@@ -75,6 +129,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-11-30T18:34:56.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/21967335",
+      "title": "התוכנית לשיקום עזה מתקדמת - ובחמאס ממשיכים \"לעשות תרגילים\"",
+      "summary": "מקורות בארגון הטרור מסרו כי לא יינקטו צעדים לפירוק הנשק ללא נסיגה ישראלית מלאה, וטענו - בניגוד למציאות בשטח - כי בידיהם נותר \"רק נשק אישי להגנה עצמית\" • במקביל, בכיר חמאס בריאיון ל\"אל-ג'זירה\": \"נסיגה מהסכם הפסקת האש על השולחן\"",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21967335",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-30T18:33:10.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1393952",
@@ -120,6 +183,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-11-30T18:26:47.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/21967617",
+      "title": "500 חיילים זרים בעזה: נתניהו נכנע ללחץ - אך התעקש על דבר אחד",
+      "summary": "הכוח מאוגנדה ואינדונזיה יפעל לשיטור פנים מעבר לקו הצהוב בפיקוד אמריקני • ל\"היום\" נודע כי נתניהו דרש לתקן את מסמך 15 הנקודות וסירב ליציאת שוטרים פלסטינים לאימון במצרים • במועצת הביטחון כבר מדברים על חזרת הרשות לרצועה",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21967617",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-30T18:25:30.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/21967617",
@@ -183,6 +255,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-30T18:15:18.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383963878",
+      "title": "דנון תקף את הנציג הפלסטיני באו\"ם - ועקץ את ביתו \"היפהפה\"",
+      "summary": "שגריר ישראל האשים את ריאד מנסור בהתעלמות מאחריות ארגון הטרור לעזה, וטען: \"לאחר ההאשמות, הוא חוזר לביתו היפהפה על שפת אגם בפלורידה\". בנוסף, דנון התעמת עם בכיר האו\"ם טום פלטשר בנוגע להכנסת ציוד לרצועה",
+      "link": "https://www.walla.co.il/news/israel/383963878",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-11-30T18:13:08.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383963878",
@@ -27597,168 +27678,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-25T19:24:43.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3877620",
-      "title": "הצטרפו לדיווח: משחק משוגע בין אלופת היורוליג להפועל ת\"א",
-      "summary": "מחצית התקפית בפיראוס: אחרי רבע ראשון מטורף, החבורה של איטודיס רצה 0:12 בזכות מיציץ' ובלייקני וכבר פתחה פער מהיוונים, אך אלופת היורוליג חזרה במהירות בזכות ג'וזף הבלתי עציר והתעוררות של וזנקוב. אוטורו",
-      "link": "https://sports.walla.co.il/item/3877620",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-25T19:15:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/legendary-influencer-cries-childrens-question",
-      "title": "מרגש: המשפיע האגדי פרץ בבכי כששמע את השאלה של הילדים | צפו",
-      "summary": "לקראת י״ט כסלו, המגיד הנודע הרב יוסף יצחק ג׳ייקובסון מדבר על המהפכה של הבעל שם טוב ובעל התניא, שהפכו את היגון לשמחה והראו כיצד ניתן למצוא את הקב״ה דווקא מתוך המקום שבו אנו נמצאים | פותח בסיפור מטלטל מסמרקנד על כמה ילדים סקרנים, מורה סובייטי ותשובה אחת שהותירה את החסיד הוותיק בדמעות | צפו (יהדות)",
-      "link": "https://www.kikar.co.il/haredim-news/legendary-influencer-cries-childrens-question",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-25T19:09:55.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rjyjfjn1xe",
-      "title": "המפכ\"ל: לא ייתכן ששוטרים ישתתפו באירועי סולחה בין חמולות",
-      "summary": "בסולחה שנערכה בין משפחות ג'רושי ושמאלי בלוד לקחו חלק אנשי משטרה, ולאירוע אף קדמה פגישה בתחנת המשטרה ברמלה. המפכ\"ל לוי הבהיר בישיבת סגל הפיקוד הכללי: לא ייתכן שאנשי משטרה ייקחו חלק באירועים מסוג זה",
-      "link": "https://www.ynet.co.il/news/article/rjyjfjn1xe",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-25T19:08:26.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/21933505",
-      "title": "השפלה: הפועל תל אביב הובסה 104:79 מול אולימפיאקוס",
-      "summary": "החבורה של דימיטריס איטודיס יצאה מהעשירייה הראשונה ביורוליג לאחר שהפסידה 32:13 ברבע האחרון וירדה למאזן 7:7 • איש ויינרייט הוביל עם 17 נקודות, קורי ג'וזף ואוון פורנייה להטו בצד השני",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21933505",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T19:07:16.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/21933505",
-      "title": "השפלה: הפועל תל אביב הובסה 79:104 מול אולימפיאקוס",
-      "summary": "החבורה של דימיטריס איטודיס יצאה מהעשירייה הראשונה ביורוליג לאחר שהפסידה 32:13 ברבע האחרון וירדה למאזן 7:7 • איש ויינרייט הוביל עם 17 נקודות, קורי ג'וזף ואוון פורנייה להטו בצד השני",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21933505",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T19:07:16.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/21933505",
-      "title": "חי מהיורוליג: אולימפיאקוס - הפועל תל אביב 66:81",
-      "summary": "מחזור 14: אלופת אירופה פתחה את הרבע הרביעי בריצת 0:9, שקבעה יתרון דו ספרתי לראשונה בהתמודדות • האורחת מתקשה לקלוע גם ממצבים פנויים לחלוטין • תאבד את המאזן החיובי?",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21933505",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T19:07:16.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/21933505",
-      "title": "חי מהיורוליג: אולימפיאקוס - הפועל תל אביב 58:61",
-      "summary": "מחזור 14: קצב גבוה באתונה • וסיליה מיציץ' ואנטוניו בלייקני בולטים מול ההגנה היוונית, אך קורי ג'וזף וחבריו ביצעו מהפך בסיום המחצית עם ריצת 0:7 • החבורה של דימיטריס איטודיס תאבד את המאזן החיובי?",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21933505",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T19:07:16.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/21933505",
-      "title": "חי מהיורוליג: אולימפיאקוס - הפועל תל אביב 44:49",
-      "summary": "מחזור 14: קצב גבוה באתונה • וסיליה מיציץ' ואנטוניו בלייקני בולטים מול ההגנה היוונית, אך קורי ג'וזף וחבריו ביצעו מהפך בסיום המחצית עם ריצת 0:7 • החבורה של דימיטריס איטודיס תאבד את המאזן החיובי?",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21933505",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T19:07:16.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/21933505",
-      "title": "חי מהיורוליג: אולימפיאקוס - הפועל תל אביב 44:45",
-      "summary": "מחזור 14: קצב גבוה באתונה • וסיליה מיציץ' ואנטוניו בלייקני עושים כמעט כרצונם מול ההגנה היוונית, אך קורי ג'וזף וחבריו נשארים צמודים עם נקודות בתוך הצבע • החבורה של דימיטריס איטודיס תאבד את המאזן החיובי?",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21933505",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T19:07:16.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/21933505",
-      "title": "חי מהיורוליג: אולימפיאקוס - הפועל תל אביב 12:15",
-      "summary": "מחזור 14: קצב גבוה באתונה • איש ויינרייט ודן אוטורו פתחו נהדר את המשחק, אבל קורי ג'וזף לוהט מנגד בדרך לסקור גבוה בפתיחה • החבורה של דימיטריס איטודיס תאבד את המאזן החיובי?",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21933505",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T19:07:16.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/21933505",
-      "title": "חי מהיורוליג: אולימפיאקוס - הפועל תל אביב 0:0",
-      "summary": "מחזור 14: אחרי ארבעה הפסדים בחמשת המשחקים האחרונים, הקבוצה הישראלית תנסה לצאת מהמשבר דווקא באחד המפגשים הקשים ביותר בלוח השנה שלה • אלופת אירופה סובלת מחיסורים רבים בעמדות הגארד, אבל קיבלה חזרה את הסנטר המוביל",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21933505",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T19:07:16.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383963153",
-      "title": "ארבעה ימים אחרי מות האישה מכלבת: כלבה נגועה אותרה במודיעין",
-      "summary": "כלבה שנצפתה באזור הר אמיר במכבים ובספורטק מוריה נמצאה חיובית לכלבת בבדיקת מעבדה. העירייה ביקשה מהורים שילדיהם שהו בספורטק לברר אם באו במגע עם הכלבה",
-      "link": "https://www.walla.co.il/news/israel/383963153",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-25T19:07:04.000Z"
-    },
-    {
-      "id": "walla:https://cars.walla.co.il/item/3877659",
-      "title": "הסינים וטסלה בתחתית: מבחן חדש חושף בעיות במערכות העזר לנהג",
-      "summary": "מבחן של אוטו אקספרס הבריטי בחן את מערכות ה-ADAS ב-7 דגמים פופולריים וחשף פערים גדולים ברמתן. דגמי ג'אקו וליפמוטור הסיניים דורגו אחרונים בגלל אזהרות שווא רבות, וגם טסלה חטפה",
-      "link": "https://cars.walla.co.il/item/3877659",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-25T19:06:39.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/hkz51h4jme",
-      "title": "קושנר דחק בנתניהו: \"תיישמו את חלקכם בתוכנית 20 הנקודות, סייעו לעזה בחורף\"",
-      "summary": "חתנו ויועצו של טראמפ, שלאחרונה הזהיר את ישראל מכך שתהפוך ל\"מדינה מוקצית\", שוחח עם ראש הממשלה על יישום ההסדר לרצועת עזה. גורמים במועצת השלום: \"הייתה אווירה חיובית. הבנות? זה ייבחן בימים הקרובים\"",
-      "link": "https://www.ynet.co.il/news/article/hkz51h4jme",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-25T19:06:23.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/21933693",
-      "title": "חרדים חוסמים אוטובוס בירושלים, עימותים עם שוטרים בהפגנה | תיעוד",
-      "summary": "עימותים נרשמו הערב בין שוטרים למפגינים חרדים בצומת גבעת משה בירושלים, על רקע המחאה נגד מעצרי עריקים • המפגינים חוסמים אוטובוסים וכלי רכב בצמתים באזור, כוחות המשטרה פועלים לפינויים",
-      "link": "https://www.israelhayom.co.il/news/local/article/21933693",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T19:03:58.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/mayriv/netanyahu-legal-battles-haredi-politics",
-      "title": "טרור משפטי - נתניהו נלחם החרדים נכנעו: אשר תועד מחבק את איזנקוט | מעייריב",
-      "summary": "רעידת אדמה משפטית ופוליטית - תיקי נתניהו קרסו באולם בית המשפט | גוש איזנקוט מנע את ביטול מעצרי העריקים: ש\"ס גינו - דגל התורה שתקו | עשרות שנים של 'חזקות' ושליטה בוטלו: שינויים דרמטיים בציון הרשב\"י | שורת מעצרי העריקים בנתב\"ג מובילה למשבר חמור בענף הדרייברים | התיעוד שחרך את הרשתות: עמית סגל הופיע בשיעורו של הרב סטפנסקי (מעייריב)",
-      "link": "https://www.kikar.co.il/mayriv/netanyahu-legal-battles-haredi-politics",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-25T19:02:46.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news-interviews/avichai-yosef",
-      "title": "\"הפרקליטות בטר\"ש מוחלט, צריך להקים ועדת חקירה\": פרקליטו לשעבר של נתניהו בריאיון מטלטל",
-      "summary": "עו\"ד אביחי יוסף, ששימש בצוות ההגנה של בנימין נתניהו בתיקי 1000 ו-2000 ומייצג כיום את עד המדינה ניר חפץ, מנתח בריאיון ליוסי סרגובסקי את המלצת השופטים לסגת מתיק 4000 • \"אני איש שמאל שמעולם לא הצביע לימין, אבל אחרי שקראתי הררים של קלסרים – מדובר באחד מראשי הממשלה הנקיים ביותר שהיו כאן\"",
-      "link": "https://www.kikar.co.il/news-interviews/avichai-yosef",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-25T19:01:36.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1392307",
-      "title": "אחרי שני סבבי לחימה מול איראן: הבשורה שמגיעה לחיל האוויר",
-      "summary": "400 טירונים התגייסו למערך ההגנה האווירית של חיל האוויר, עלייה של 20% לעומת מחזורי גיוס קודמים. מחצית מהמתגייסים הן נשים, ובתום שמונה חודשי הכשרה ישתלבו הלוחמים והלוחמות בהפעלת מערכות היירוט",
-      "link": "https://www.maariv.co.il/news/military/article-1392307",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-25T19:01:11.000Z"
     }
   ]
 }
