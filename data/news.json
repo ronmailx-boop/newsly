@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T09:01:04.038Z",
+  "updatedAt": "2026-11-30T09:15:58.804Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,51 @@
   ],
   "items": [
     {
+      "id": "walla:https://www.walla.co.il/tech/privacy-and-security/383963733",
+      "title": "מחשבונות הבנק ועד סודות מדינה: התרחיש שמסעיר את עולם ה-AI",
+      "summary": "שמועות על פיצוח מנגנון ההצפנה RSA-2048 באמצעות בינה מלאכותית מסעירות את הקהילה המדעית. מהו מנגנון ההצפנה הזה, מדוע הוא חשוב כל כך ומה עלול לקרות אם ייפרץ?",
+      "link": "https://www.walla.co.il/tech/privacy-and-security/383963733",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-11-30T09:13:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383963697",
+      "title": "\"חיסול ישראל\"? לא מדובר באמירה אנטישמית",
+      "summary": "דוח שהוזמן על ידי ממשלת קנדה מצא כי 55% מהנשאלים אינם מזהים את הטענה שליהודים השפעה מופרזת על הכלכלה כאנטישמית, ו-39% אינם רואים בהכחשת השואה ביטוי לאנטישמיות. ארגונים יהודיים קוראים לפעולה",
+      "link": "https://www.walla.co.il/news/world/383963697",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-11-30T09:09:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/icon-of-the-seas-cruise-ship",
+      "title": "מפלצת האוקיינוס: הספינה שגדולה פי חמישה מהטיטאניק",
+      "summary": "היא נראית כמו גורד שחקים שהחליט לצאת להפלגה, אבל המספרים שמאחורי כלי השיט הזה מדהימים אפילו יותר מהמראה שלו (חדשות בעולם)",
+      "link": "https://www.kikar.co.il/world-news/icon-of-the-seas-cruise-ship",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-11-30T09:08:21.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1393726",
+      "title": "עדיין לא נתפס: הכריז מלחמה על המוניות האוטונומיות של גוגל - והשיטה שלו מפתיעה",
+      "summary": "גבר מסתורי בדנבר הצליח לשתק שוב ושוב את כלי הרכב האוטונומיים של חברת Waymo באמצעות שיטה פשוטה במיוחד. החברה תיעדה כ-30 תקריות, אחד הנוסעים סיפר על החוויה החריגה - והרשויות עדיין מתלבטות כיצד לעצור",
+      "link": "https://www.maariv.co.il/news/opinions/article-1393726",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-11-30T09:03:31.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/health/article-1393727",
+      "title": "עשרות אלפים מתים מדי שנה: המגפה השקטה של רוסיה",
+      "summary": "נתונים חדשים חושפים כי בין 30 ל־35 אלף נשאי HIV מתים מדי שנה ברוסיה, וגיל המוות הממוצע עומד על 40 עד 44. מומחים מזהירים מהסתרת מידע, ממחסור בטיפול ומהשפעת המלחמה באוקראינה על התפשטות המגפה",
+      "link": "https://www.maariv.co.il/news/health/article-1393727",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-11-30T09:01:00.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1393725",
       "title": "מנחם הורוביץ מזהיר: העקרונות נשכחו בדרך להקמת הממשלה",
       "summary": "מנחם הורוביץ הסביר מדוע המפלגות החרדיות עשויות להצטרף לממשלה ללא נתניהו, מתח ביקורת על סדר העדיפויות שלהן והציע לרבני הציונות הדתית לשקול מחדש את עמדתם",
@@ -41,6 +86,24 @@
       "pubDate": "2026-11-30T08:58:08.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21962404",
+      "title": "מתנת פרידה לערוץ 14: קרעי משנה את דמי הרישיון - ערוץ 12 ישלם יותר",
+      "summary": "שר התקשורת היוצא חתם על הוראת שעה עד סוף 2027, הקובעת תשלום אחיד של 1.5% מההכנסות השנתיות לרשות השנייה • דמי הרישיון של ערוץ 12 צפויים לעלות מכ-11 מיליון לכ-14 מיליון שקלים בשנה, ואילו ערוצים 9, 13, 14 ו-i24 צפויים לשלם פחות • קשת טענה לאפליה לטובת ערוץ 14 ולהחלה רטרואקטיבית - ונדחתה • קרעי: \"מי שמכניס יותר ישלם יותר\"",
+      "link": "https://www.israelhayom.co.il/news/politics/article/21962404",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-30T08:57:01.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383963730",
+      "title": "חיל האוויר הופעל: פולין עצרה טיסות והקפיצה מטוסי קרב",
+      "summary": "חיל האוויר הפולני החל בפעילות מנע בעקבות המתקפות של מוסקבה בשטח אוקראינה, ובנמל התעופה בז'שוב הופסקה זמנית הפעילות האזרחית. ההחלטה התקבלה על רקע שורת תקריות ביטחוניות שהגבירו את המתיחות",
+      "link": "https://www.walla.co.il/news/world/383963730",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-11-30T08:56:00.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/opinions/article-1393723",
       "title": "הגיע הזמן לחשב את מחיר היעדר השלום | גרשון בסקין",
       "summary": "ישראל נדרשת לשנות את תפיסת הביטחון שלה: לא להסתפק בניצחון במלחמות, אלא לפעול למניעתן. יוזמת שלום עם הפלסטינים עשויה לפתוח בפניה הזדמנויות מדיניות, ביטחוניות וכלכליות ולשנות את מעמדה במזרח התיכון כולו",
@@ -48,6 +111,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-11-30T08:55:39.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/21962282",
+      "title": "\"רגע של אחדות\": שלומית קלמנזון ביקשה מהח\"כים - והם נענו",
+      "summary": "אלמנתו של אלחנן שנפל בבארי ב-7 באוקטובר, קראה לח\"כים לפעול להקמת ממשלה ציונית רחבה • בקשתה הובילה לרגע יוצא דופן בוועדת החוקה, שחצה את המחלוקות הפוליטיות • יו\"ר הוועדה גלעד קריב הודה לה",
+      "link": "https://www.israelhayom.co.il/news/local/article/21962282",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-30T08:54:53.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/haredim-news/ashkelon-daycare-abuse-parents-testimony",
@@ -95,6 +167,24 @@
       "pubDate": "2026-11-30T08:50:00.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21962284",
+      "title": "בתו של מתי כספי: \"לא ניתן לחיות לצד כאב בסדר גודל כזה\"",
+      "summary": "לרגל יום הולדתו ה-77 של המוזיקאי המנוח, שחל ב-30 בנובמבר, פרסמה בתו פוסט חשוף וכואב על היום הראשון בלעדיו ועל המתנה האחרונה שהעניקה לו: \"אני לא מעכלת שהגעתי ליום שכזה\"",
+      "link": "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21962284",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-30T08:49:52.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/21961788",
+      "title": "וסיליה מיציץ' הפתיע: \"לא יודע איך נראית הטבלה\"",
+      "summary": "כוכב הפועל תל אביב לבש לראשונה מאז היורובאסקט את מדי נבחרת סרביה ועזר לה לרשום ניצחון חשוב במאבק העלייה לאליפות העולם: \"כל משחק מרגיש כמו הבכורה שלי כאן, מקווה שנתאחד שוב בפברואר ונעשה את העבודה כמו שצריך\"",
+      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/21961788",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-30T08:48:05.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/r1k110j9kqg",
       "title": "גוש איזנקוט מתקדם בביטול מהפכת לוין | החוקים שיעלו, והחרם של הקואליציה",
       "summary": "ההצעות לביטול חוק החלשת היועמ\"ש ושינוי הרכב הוועדה לבחירת שופטים יעלו לקריאה ראשונה במליאה, כחלק מהמאמצים לבטל את המהפכה המשפטית. בצל רוב חברי הקואליציה היוצאת החרימו את הדיון בוועדה המיוחדת, רוטמן תקף: \"זו פארסה מהתחלה ועד הסוף\". רייטן: \"ההסדר שנחקק בכנסת הקודמת הוא מסוכן\"",
@@ -122,6 +212,15 @@
       "pubDate": "2026-11-30T08:44:58.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/21962062",
+      "title": "קרן פלס: \"הפרידה ארוכה, אין אותי בכלל\"",
+      "summary": "הזמרת והיוצרת שהיא גם האקסית של נועם טור שוב נמצאת בתקופה שעליה להתנתק מביתה ומאהוביה. \"כל הכבוד לילדים שלי שגדלים ומתפתחים בצורה נורמלית כשזאת המציאות\"",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/21962062",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-30T08:44:53.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1393713",
       "title": "חוק היועמ\"ש אושר בקריאה ראשונה: \"ההסדר שנחקק בכנסת הקודמת מסוכן\"",
       "summary": "הוועדה המיוחדת, בראשות אפרת רייטן, אישרה היום את הצעת החוק לביטול היועמ\"ש. ח\"כ שרון שרעבי: \"נחקוק חוק חדש שכל אזרח יוכל לסמוך עליו\"",
@@ -138,6 +237,33 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-11-30T08:44:34.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/21962273",
+      "title": "שחקן הפועל תל אביב פרש מהנבחרת - וכבר נמצא לו יורש",
+      "summary": "תומאש סטורנסקי סיים את דרכו בנבחרת צ'כיה אחרי 17 שנים עם תשע נקודות, 11 אסיסטים ושישה ריבאונדים בניצחון על בלגיה, וזכה לטקס פרידה מרגש • באותו משחק ערך את הופעת הבכורה שלו מארק האוסקה בן ה-17, שנחשב לכישרון מבטיח בכדורסל האירופי",
+      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/21962273",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-30T08:43:51.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21962254",
+      "title": "בנט לפעילים: \"אי אפשר לסמוך על נתניהו - אבל היה שווה לנסות\"",
+      "summary": "בהודעה שנשלחה לחברי מטה בנט בירושלים מוסברת אסטרטגיית המשא ומתן במקביל בכמה ערוצים, על רקע התוצאות המאכזבות של גוש השינוי ושל \"ביחד\" • במטה מגדירים ממשלת אחדות בראשות איזנקוט כ\"אופציה הגרועה פחות\", ומדגישים כי בנט נלחם על ועדת הכספים \"כדי שתהיה בידינו ולא בידי החרדים\" • עוד הובהר כי בנט ויש עתיד ימשיכו כסיעה משותפת, אך בנפרד ברמת השטח",
+      "link": "https://www.israelhayom.co.il/news/politics/article/21962254",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-30T08:43:07.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/business/real-estate/article/21962248",
+      "title": "בדרך לביצוע: שני מגדלים בלב הוד השרון - עם גשרים למתחם גג משותף",
+      "summary": "הוועדה המקומית אישרה בתנאים את הבקשות להיתרים בפרויקט ההתחדשות העירונית \"רמתיים Square\" של אב-גד • חמישה בניינים ישנים ייהרסו ובמקומם יוקמו 186 דירות בשני מגדלים בני 26 ו-21 קומות, לצד שטחי מסחר ותעסוקה",
+      "link": "https://www.israelhayom.co.il/business/real-estate/article/21962248",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-30T08:41:00.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/haredim-news/vacuum-with-water-jet-studio-test",
@@ -183,6 +309,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-11-30T08:32:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/films/article/21962102",
+      "title": "7 שנים: מייקל ג'יי פוקס הסתיר את מחלתו - ואולץ לחשוף אותה",
+      "summary": "כוכב \"בחזרה לעתיד\" שמר על אבחנת הפרקינסון בסוד במשך שנים • קולגה לשעבר סיפר כי לחץ תקשורתי חודרני אילץ אותו לחשוף את מצבו",
+      "link": "https://www.israelhayom.co.il/culture/films/article/21962102",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-30T08:30:22.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/21962034",
@@ -232,7 +367,7 @@
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/21961933",
       "title": "מאיר, אורי או אור? אלו השמות הנפוצים בישראל לחנוכה",
-      "summary": "לכבוד חנוכה תשפ\"ז, רשות האוכלוסין וההגירה חושפת כמה ישראלים נושאים שמות של אור • הפרסום הוקדש לזכרו של של רס\"ר אורי דנינו ז\"ל שנפל בעזה • איזה שם כבש את הפסגה, וכמה בנות נקראות מאיר? • הנתונים המלאים",
+      "summary": "לכבוד חנוכה תשפ\"ז, רשות האוכלוסין וההגירה חושפת כמה ישראלים נושאים שמות של אור • הפרסום הוקדש לזכרו של של רס\"ר אורי דנינו ז\"ל שנפל בעזה • איזה שם כבש את הפסגה, וכמה נשים נקראות מאיר? • הנתונים המלאים",
       "link": "https://www.israelhayom.co.il/news/local/article/21961933",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
@@ -663,6 +798,15 @@
     },
     {
       "id": "walla:https://www.walla.co.il/sheva/south-news/383963679",
+      "title": "באמצע הטיול: אלימות הנערים היהודים כלפי הבדואים - וההתנצלות",
+      "summary": "אירוע התנכלות מצד נערים ממצפה רמון כלפי קבוצת בני נוער בדואים יצא משליטה, כעת ראש המועצה מגיב ומגנה ״המעשים הללו אינם מייצגים את מצפה רמון״",
+      "link": "https://www.walla.co.il/sheva/south-news/383963679",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-11-30T07:24:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/sheva/south-news/383963679",
       "title": "נערים יהודים התנכלו בטיול לנוער בדואי; במצפה רמון התנצלו",
       "summary": "אירוע התנכלות מצד נערים ממצפה רמון כלפי קבוצת בני נוער בדואים יצא משליטה, כעת ראש המועצה מגיב ומגנה ״המעשים הללו אינם מייצגים את מצפה רמון״",
       "link": "https://www.walla.co.il/sheva/south-news/383963679",
@@ -723,6 +867,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-11-30T07:14:34.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/21961390",
+      "title": "סערת שיפוט בפרמייר ליג: \"החלטה מחפירה, זה פנדל בכל יום בשבוע\"",
+      "summary": "ההחלטה שלא לשרוק לפנדל לזכות ארסנל בעקבות נגיעת יד של ויקטור יוקרס עוררה זעם באנגליה • בדיקה חוזרת הראתה כי הכדור פגע תחילה בידו המושטת של החלוץ • וגם: מדוע משיכת השיער של ג'רמי דוקו לא הובילה להרחקה?",
+      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/21961390",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-11-30T07:12:42.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/21961390",
@@ -27723,168 +27876,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-11-25T09:17:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/21927745",
-      "title": "כבר עכשיו: חמישה יעדים שכדאי לבדוק לחופשה המשפחתית בקיץ 2027",
-      "summary": "החופש הגדול אומנם נמצא במרחק של יותר מחצי שנה, אבל תכנון מוקדם עשוי לחסוך למשפחות מאות דולרים ולהגדיל את אפשרויות הבחירה • בדקנו אילו יעדים מוצעים כבר עכשיו וכמה תעלה הטיסה לכל המשפחה",
-      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/21927745",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T09:15:41.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/real-estate/article/21927861",
-      "title": "המהפך שמתכננת חיפה: אלפי דירות ומרכז עסקים חדש בכניסה לעיר",
-      "summary": "כ-3,400 דירות, כמעט מיליון מ\"ר לתעסוקה ומסחר ומרכז עסקים חדש: עיריית חיפה מתכננת לשנות את פני הכניסה המזרחית לעיר • בלב המהלך מקדמת קבוצת אלפא את פרויקט אקספו חיפה, המשלב נכס מסחרי מניב עם פוטנציאל לפיתוח עתידי של מאות אלפי מ\"ר למגורים, מסחר ומשרדים",
-      "link": "https://www.israelhayom.co.il/business/real-estate/article/21927861",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T09:15:08.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rydq4mvjmx",
-      "title": "קודמה ההצעה לביטול חוק השידורים, קרעי הורחק: \"המסיבה שלך נגמרה\"",
-      "summary": "שר התקשורת הוצא תוך שהוא מאשים את הייעוץ המשפטי של הכנסת ב\"רמיסה פוליטית\". החוק שהוביל קרעי בכנסת הקודמת תואר ככזה ש\"יוצר סיכון מוגבר לדמותה של תקשורת חופשית בישראל\" - וכעת נסללה הדרך לביטולו בקריאה ראשונה",
-      "link": "https://www.ynet.co.il/news/article/rydq4mvjmx",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-25T09:13:37.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rydq4mvjmx",
-      "title": "בתום דיון סוער: אושרה לקריאה ראשונה ההצעה לביטול חוק השידורים, קרעי הורחק",
-      "summary": "שר התקשורת הוצא תוך שהוא מאשים את הייעוץ המשפטי של הכנסה ב\"רמיסה פוליטית\". החוק שהוביל קרעי בכנסת הקודמת תואר ככזה ש\"יוצר סיכון מוגבר לדמותה של תקשורת חופשית בישראל\" - וכעת נסללה הדרך לביטולו בקריאה ראשונה",
-      "link": "https://www.ynet.co.il/news/article/rydq4mvjmx",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-25T09:13:37.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21927741",
-      "title": "\"זרק עלי כוס\": יריב אופנהיימר הותקף בתל אביב",
-      "summary": "איש התקשורת הותקף הבוקר בתל אביב לאחר שהסיע את ילדיו לגנים • לדבריו, אדם שקורא לו בקביעות \"קאפו\", זרק עליו כוס, רץ אחריו ונתן לו מכות בראש • אופנהיימר: \"למעלה משלושים שנה אני בפעילות ציבורית, מכות כאלו מעולם לא ספגתי. ברחוב. ליד הבית\"",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21927741",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T09:13:24.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21927741",
-      "title": "יריב אופנהיימר הותקף באלימות: \"נחצה הגבול\"",
-      "summary": "איש התקשורת הותקף הבוקר בתל אביב לאחר שהסיע את ילדיו לגנים • לדבריו, אדם שקורא לו בקביעות \"קאפו\", זרק עליו כוס, רץ אחריו ונתן לו מכות בראש • אופנהיימר: \"למעלה משלושים שנה אני בפעילות ציבורית, מכות כאלו מעולם לא ספגתי. ברחוב. ליד הבית\"",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21927741",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T09:13:24.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/21927924",
-      "title": "חזיר בר נצפה ברמת גן",
-      "summary": "מיד עם קבלת הדיווח, החלו צוותי המקצוע בעירייה והשירות הווטרינרי",
-      "link": "https://www.israelhayom.co.il/news/local/article/21927924",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T09:12:30.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/police/burglary-suspect-arrested-idna-operation",
-      "title": "במהירות החץ: פורץ דירות מבוקש נעצר בפשיטה מודיעינית בדרום",
-      "summary": "יחידת 'חץ יהודה' פשטה על ביתו של חשוד פלסטיני בכפר אידנא • החשוד הוכרז כמבוקש בגין פריצות לדירות בדרום | במקרה נוסף: נעצר חשוד בהסעת שב\"חים (משטרה)",
-      "link": "https://www.kikar.co.il/police/burglary-suspect-arrested-idna-operation",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-25T09:12:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/15_minutes/article/21927886",
-      "title": "אחרי \"הישרדות\": שחר סאול ולרה גרינסס שוב ביחד",
-      "summary": "אחרי שהכירו בצילומי \"הישרדות\" והקשר ביניהם נמשך גם בישראל, לפי המידע שהגיע ל-ForReal שחר סאול צילם קליפ לשיר חדש שנכתב על לרה גרינסס - והיא משתתפת בו בעצמה",
-      "link": "https://www.israelhayom.co.il/forreal/15_minutes/article/21927886",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T09:11:52.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/21927920",
-      "title": "עדן הראל ועודד מנשה מודים: \"מביא אותנו לסיטואציה קיצונית\"",
-      "summary": "בפרק חדש של הפודקאסט \"דיבורים מגן עדן\" ענו עדן הראל ועודד מנשה לשאלות העוקבים על המריבות שמלוות אותם גם אחרי קרוב לשני עשורים של נישואין • הוא הודה במה שקורה לו ברגעי לחץ, והיא חשפה איך זה משפיע עליה מיד",
-      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/21927920",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T09:09:06.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/celebs/local-news/383963026",
-      "title": "עם בוז מהקהל: ההישג הישראלי בתחרות מיס יוניברס",
-      "summary": "אחרי 21 שנה שבהן אף נציגה ישראלית לא הצליחה להתברג בין 30 המתמודדות האחרונות, דניאל יבלונקה שוברת את הרצף, מתייחסת לשריקות הבוז שספגה על הבמה ומסיימת את התחרות עם מסר חד למבקרים",
-      "link": "https://www.walla.co.il/celebs/local-news/383963026",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-25T09:09:00.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/celebs/local-news/383963026",
-      "title": "אחרי 21 שנה: הנציגה הישראלית חזרה לטופ 30 של מיס יוניברס",
-      "summary": "אחרי 21 שנה שבהן אף נציגה ישראלית לא הצליחה להתברג בין 30 המתמודדות האחרונות, דניאל יבלונקה שוברת את הרצף, מתייחסת לשריקות הבוז שספגה על הבמה ומסיימת את התחרות עם מסר חד למבקרים",
-      "link": "https://www.walla.co.il/celebs/local-news/383963026",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-25T09:09:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/haredi-education-reading-comprehension-pisa",
-      "title": "שנים לעגו לחרדים בגלל הטכנולוגיה ואז הגיעו התוצאות",
-      "summary": "בחדשות 12 הציגו השבוע תמונה מדאיגה: תלמידים מצטיינים מתקשים בהבנת הנקרא, וההישגים בישראל צונחים. המומחים הצביעו בין היתר על הטכנולוגיה והמסכים, אבל נתון אחד נותר מחוץ לכתבה: הבנות החרדיות מובילות בהבנת הנקרא בפער מובהק סטטיסטית. דווקא הציבור שסופג ביקורת על ההסתייגות שלו מטכנולוגיה מציג הישגים שמזמינים מחשבה מחודשת על חינוך, למידה ומה שביניהם (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/haredi-education-reading-comprehension-pisa",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-25T09:07:25.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/sheva/south-news/3877575",
-      "title": "הדרישה של הפרופסור הערבי מסורוקה - מגדי איזנקוט",
-      "summary": "״לא רק להחליף את השלטון, אלא להיות שותפים לו״: הרופא מסורוקה בדרישה לאיזנקוט",
-      "link": "https://www.walla.co.il/sheva/south-news/3877575",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-25T09:05:00.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/sheva/south-news/3877575",
-      "title": "הפרופסור הערבי מסורוקה: \"אנו צריכים להיות שותפים לשלטון\"",
-      "summary": "״לא רק להחליף את השלטון, אלא להיות שותפים לו״: הרופא מסורוקה בדרישה לאיזנקוט",
-      "link": "https://www.walla.co.il/sheva/south-news/3877575",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-25T09:05:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/21927764",
-      "title": "בלה חדיד מודה: \"אני צריכה לחזור לטיפול פסיכולוגי\"",
-      "summary": "הדוגמנית הצטלמה ללא בגדים למגזין האופנה וסיפרה על המשבר הרפואי שחוותה לפני שעלתה למסלול • על הביקורת שספגה על משקלה בגיל 17 ועל הרצון לפרוש לחיים שקטים בעיירה קטנה",
-      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/21927764",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T09:03:39.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/21927749",
-      "title": "יעל שלביה כמו שלא ראיתם: כך היא נראתה כתינוקת",
-      "summary": "הדוגמנית ובת זוגו של נהג הפורמולה 1 לאנס סטרול פתחה את אלבום התמונות המשפחתי לרגל יום הולדתו של אביה • אלא שדווקא ביום החגיגי שלו, הייתה זו שלביה שקיבלה מתנה מפתיעה מהוריה: \"אתם ההשראה שלי\"",
-      "link": "https://www.israelhayom.co.il/sport/offside/article/21927749",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-25T09:03:15.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/yeshiva-student-arrested-route-90-military-police",
-      "title": "נעצר בכביש 90 בדרכו מים המלח: אברך מגני תקווה הוסגר למשטרה הצבאית",
-      "summary": "ר' אלימלך מתתיהו, תלמיד ישיבת קיבוץ נווה יעקב וכיום אברך בכולל 'עמלי תורה', נעצר בכביש 90 והוסגר למשטרה הצבאית (חדשות חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/yeshiva-student-arrested-route-90-military-police",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-25T09:01:43.000Z"
     }
   ]
 }
