@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T07:45:55.093Z",
+  "updatedAt": "2026-12-01T08:01:05.776Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,51 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/china-xi-jinping-anti-corruption-purges",
+      "title": "8 מיליון נענשו, 628 אלף בדרך לכלא: הטיהורים שמשתקים את סין",
+      "summary": "מאז עלייתו לשלטון ב-2012, שי ג'ינפינג מוביל מסע חסר תקדים נגד בכירים ופקידי ממשל - כעת מתברר כיצד המהלך משפיע על התנהלות המדינה כולה (חדשות בעולם)",
+      "link": "https://www.kikar.co.il/world-news/china-xi-jinping-anti-corruption-purges",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-01T07:59:27.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1393999",
+      "title": "החיים במקטעים של סבבים: המחיר שכולנו חייבים להכיר בו | חגית גניש גיל",
+      "summary": "מאחורי כל סבב מילואים עומדת משפחה שלמה שמשלמת מחיר כבד, גם הרבה אחרי החזרה הביתה. הפגיעה בפרנסה, בזוגיות ובנפש לא תמיד נראית לעין, והגיע הזמן להכיר בה ולתת לה מענה אמיתי",
+      "link": "https://www.maariv.co.il/news/opinions/article-1393999",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-01T07:58:55.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/hasidism/trump-satmar-rescue-day-letter",
+      "title": "ביום ההצלה | מה כתב הנשיא טראמפ לאדמו\"רים מסאטמר?",
+      "summary": "רבבות חסידי סאטמר חגגו אמש (שני) את יום ההצלה של האדמו\"ר בעל ה'ויואל משה' מסאטמר זי\"ע | לכבוד המאורע שיגר נשיא ארה\"ב איגרת מיוחדת לאחים האדמו\"רים מסאטמר בה העלה על נס את תקומת החסידות לאחר השואה | בסיום המכתב הזכיר הנשיא את הפגישה ההיסטורית בבית הלבן | המכתב המלא (חסידים)",
+      "link": "https://www.kikar.co.il/hasidism/trump-satmar-rescue-day-letter",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-01T07:56:48.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/rk7kle3jqe",
+      "title": "תיעוד ממעוף הציפור: צה\"ל השלים את המכשול שחוצה את הרצועה",
+      "summary": "הושלמה הקמת המכשול בקו הצהוב בדרום עזה, שמורכב מתעלה ומסוללה, כך לפי צה\"ל. אמש: חיל האוויר תקף בחאן יונס להסרת איומים מיידיים לאחר שבוצע ירי לעבר הכוחות בקו הצהוב",
+      "link": "https://www.ynet.co.il/news/article/rk7kle3jqe",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-01T07:46:58.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/opinions/383963931",
+      "title": "אחרי הפגישה הלילית: הסכם קואליציוני עשוי להיסגר עוד היום",
+      "summary": "סוגיית הגיוס כבר אינה עומדת כתנאי לשיתוף הפעולה בין השניים. בסביבת איזנקוט שואפים להכריז על \"עלה בידי\" בימים הקרובים, אך המשא ומתן עם החרדים עלול לחייב בקשת הארכה מהנשיא",
+      "link": "https://www.walla.co.il/news/opinions/383963931",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-01T07:41:33.000Z"
+    },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/hkj3nyhyml",
       "title": "תאילנד על סירוב הכניסה לישראלי: \"לא הסביר את תוכנית הטיול\" | נחשף ב-ynet",
@@ -192,6 +237,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-01T06:58:10.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/law/383963913",
+      "title": "צה\"ל: הצתת הכנסיות היא בעיה לאומית של מדינת ישראל",
+      "summary": "צה\"ל: הצתת הכנסיות היא בעיה לאומית של מדינת ישראל",
+      "link": "https://www.walla.co.il/news/law/383963913",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-01T06:57:45.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/tech/tech-news/383963924",
@@ -466,7 +520,7 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/sjw11fyh1ml",
       "title": "איזנקוט שוחח לראשונה עם טראמפ, ביוזמת הבית הלבן",
-      "summary": "בבית הלבן נערכים לחילופי שלטון בישראל? נשיא ארה\"ב יזם את השיחה עם יו\"ר ישר, אחרי שהעביר מסר פומבי לנתניהו שלפיו הוא מתנגד לתקיפה באיראן \"לפני השבעת ממשלה יציבה\". טראמפ שאל את איזנקוט אם \"תהיה ממשלה עם ביבי\" - והוא השיב: \"לדעתי לא\". השניים דיברו גם על איראן, עזה והסכמי אברהם: \"מצפה לעבוד איתך\"",
+      "summary": "בבית הלבן נערכים לחילופי שלטון בישראל? נשיא ארה\"ב יזם את השיחה עם יו\"ר ישר, אחרי שהעביר מסר פומבי לנתניהו שלפיו הוא מתנגד לתקיפה באיראן \"לפני השבעת ממשלה יציבה\". טראמפ שאל את איזנקוט אם תהיה ממשלה עם נתניהו - והוא השיב: \"לדעתי לא\". השניים דיברו גם על איראן, עזה והסכמי אברהם: \"מצפה לעבוד איתך\"",
       "link": "https://www.ynet.co.il/news/article/sjw11fyh1ml",
       "source": "ynet",
       "sourceKey": "ynet",
@@ -27894,105 +27948,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-11-26T08:01:16.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1392407",
-      "title": "הקלפים השתנו לטובת נתניהו – אבל הזמן לא בהכרח משחק לטובתו",
-      "summary": "אחרי הצהרת השופטים, ארבע אפשרויות עומדות בפני בהרב מיארה, וגם נתניהו נדרש להכריע. למרות השיפור במצבו המשפטי, המשך ניהול התיקים טומן בחובו סיכונים שעשויים להשפיע על עתידו הפוליטי",
-      "link": "https://www.maariv.co.il/news/law/article-1392407",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-26T07:59:49.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1392406",
-      "title": "חובות של מיליוני שקלים במיסים: 24 כלי רכב עוקלו",
-      "summary": "בפעילות משותפת של שוטרי מחוז צפון ועובדי רשות המסים, נתפסו ועוקלו 24 כלי רכב של חייבי מס ביישוב עין מאהל. צפו בתיעוד",
-      "link": "https://www.maariv.co.il/news/law/article-1392406",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-26T07:59:40.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/dayan-haamet/rabbi-eliezer-nahari-passes-away",
-      "title": "ראש הכולל וממשיך מסורת יהודי תימן; הגאון רבי אליעזר נהרי זצ\"ל נפטר לאחר ייסורים",
-      "summary": "אבל כבד ביהדות תימן: לאחר תקופה ממושכת של ייסורים קשים אותם קיבל באהבה, הסתלק אמש (רביעי) לבית עולמו הגאון רבי אליעזר נהרי זצ\"ל, מראשי הכוללים בבני ברק • במשך עשרות שנים שימר את מסורת יהודי תימן המפוארת והעמיד דורות של תלמידים • הלווייתו היום (דיין האמת)",
-      "link": "https://www.kikar.co.il/dayan-haamet/rabbi-eliezer-nahari-passes-away",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T07:55:11.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/maariv-lanoar/interviews/article/21936149",
-      "title": "מהי הדרך לכבוש את ליבו של און רפאלי?",
-      "summary": "הדוגמן והשחקן און רפאלי חושף מה הדבר שהכי מפחיד אותו, עם מי היה רוצה לאכול ארוחת ערב וגם איזה הרגל מוזר יש לו",
-      "link": "https://www.israelhayom.co.il/maariv-lanoar/interviews/article/21936149",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T07:50:24.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/aviation/article/21936101",
-      "title": "אחרי שהזהירה מפני קריסה - חברת התעופה מבטלת טיסות",
-      "summary": "חברת הלואוקוסט נורס אטלנטיק, שנקלעה למצוקה פיננסית חמורה, השעתה את פעילות הטיסות שלה ללא הודעה מוקדמת",
-      "link": "https://www.israelhayom.co.il/travel/aviation/article/21936101",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T07:49:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/aviation/article/21936101",
-      "title": "אחרי שהזהירה מפני קריסה - חברת התעופה החלה לבטל טיסות",
-      "summary": "חברת הלואוקוסט נורס אטלנטיק, שנקלעה למצוקה פיננסית חמורה, השעתה חלק מפעילות הטיסות שלה ללא הודעה מוקדמת",
-      "link": "https://www.israelhayom.co.il/travel/aviation/article/21936101",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T07:49:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/21935541",
-      "title": "החשש בגליל: הבנייה הערבית מתפשטת - \"חונקת את היישובים היהודיים\"",
-      "summary": "תנועת רגבים פנתה לרשויות התכנון בדרישה לפעול נגד 16 מבנים שלטענתה הוקמו ללא היתר באזור הררית • בתנועה מזהירים כי הבנייה תסכל את התרחבות הבנייה באזור • \"קובעים עובדות בשטח שחונקות את היישובים היהודיים\"",
-      "link": "https://www.israelhayom.co.il/news/local/article/21935541",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T07:48:43.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/21935864",
-      "title": "רגעים לפני מותו: ליעם הפעוט תועד יוצא לבד לרחוב; אמו: \"לימד אותנו לאהוב\"",
-      "summary": "מצלמות האבטחה תיעדו את ליעם ירוחם וויינשטיין בן השנתיים יוצא מהמתנ\"ס, ואת אמו יוצאת כחצי דקה לאחר מכן • הנהג החשוד בדריסתו למוות נצפה במצלמות מגיע לאזור - אך רגע הפגיעה עצמו לא צולם • על רכבו של החשוד, תושב העיר בשנות ה-50 לחייו, לא נמצאו סימני פגיעה • פרטים חדשים מהטרגדיה במעלה אדומים",
-      "link": "https://www.israelhayom.co.il/news/local/article/21935864",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T07:47:24.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/21935864",
-      "title": "רגעים לפני מותו: ליעם הפעוט תועד יוצא לרחוב - ללא אימו",
-      "summary": "מצלמות האבטחה תיעדו את ליעם ירוחם וויינשטיין בן השנתיים יוצא מהמתנ\"ס, ואת אמו יוצאת כחצי דקה לאחר מכן • הנהג החשוד בדריסתו למוות נצפה במצלמות מגיע לאזור - אך רגע הפגיעה עצמו לא צולם • על רכבו של החשוד, תושב העיר בשנות ה-50 לחייו, לא נמצאו סימני פגיעה • פרטים חדשים מהטרגדיה במעלה אדומים",
-      "link": "https://www.israelhayom.co.il/news/local/article/21935864",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T07:47:24.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/21935864",
-      "title": "הפעוט תועד יוצא לרחוב - ואז החשוד הגיע | חקירת המוות במעלה אדומים",
-      "summary": "מצלמות האבטחה תיעדו את הפעוט יוצא מהמתנ\"ס ואת אמו יוצאת כחצי דקה לאחר מכן • הנהג החשוד בדריסת בן השנתיים למוות נצפה במצלמות מגיע לאזור - אך רגע הפגיעה עצמו לא צולם • על רכבו של החשוד, תושב העיר בשנות ה-50 לחייו, לא נמצאו סימני פגיעה • פרטים חדשים מהטרגדיה במעלה אדומים",
-      "link": "https://www.israelhayom.co.il/news/local/article/21935864",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T07:47:24.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383963203",
-      "title": "אחרי המשבר, הדמוקרטים ונציגי איזנקוט ייפגשו לשיחות",
-      "summary": "אחרי המשבר, הדמוקרטים ונציגי איזנקוט ייפגשו לשיחות",
-      "link": "https://www.walla.co.il/news/politics/383963203",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-26T07:46:09.000Z"
     }
   ]
 }
