@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T16:31:04.027Z",
+  "updatedAt": "2026-12-01T16:45:56.966Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,69 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/political-news/bismuth-haredi-draft-law-interview",
+      "title": "ח\"כ בועז ביסמוט במסר לחרדים: \"יהדות התורה - תישארו איתנו, במשפחה, אנחנו אוהבים אתכם\"",
+      "summary": "בריאיון מיוחד ממשכן הכנסת, מתייחס יו\"ר ועדת חוץ וביטחון לשעבר, ח\"כ בועז ביסמוט, לסערת חוק הגיוס ותוקף את צביעות התקשורת: \"פתאום המילה 'השתמטות' התאדתה מהשפה\" • על אפשרות של ממשלה בתמיכת מנסור עבאס: \"טירוף, אחרי ה-7 באוקטובר אסור שתקום משוכה כזו\" • ויש לו גם קריאה מיוחדת לחבריו מ'יהדות התורה': \"תישארו איתנו\" | צפו בריאיון (פוליטי)",
+      "link": "https://www.kikar.co.il/political-news/bismuth-haredi-draft-law-interview",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-01T16:42:39.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/h1dvvw2y7x",
+      "title": "סופה חריגה בלוס אנג'לס: צפי לכמות גשם של חודשיים תוך יממה, אטרקציות נסגרו",
+      "summary": "רמת סיכון 4 מתוך 4: סופה עוצמתית פוקדת את דרום קליפורניה, והרשויות קראו לתושבים להישאר בבית ככל שיוכלו. בתי הספר יצדיקו היעדרויות, גן החיות נשאר סגור - וגם אולפני יוניברסל. צווי פינוי לבתים בשכונות שנשרפו כמעט כליל, וקריאות יוצאות דופן: \"אל תקשיבו לטרולים שמקלים ראש\"",
+      "link": "https://www.ynet.co.il/news/article/h1dvvw2y7x",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-01T16:39:24.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1394328",
+      "title": "בני סבטי על איראן: \"חיילים מוכרים את המדים בשוק יד שנייה\"",
+      "summary": "חוקר איראן בני סבטי מסביר ב-103FM למה טהרן עוקבת מקרוב אחרי המגעים להקמת ממשלה בישראל ומקווה לפיצוץ, ומתאר משטר שלא נכנס אליו דולר אחד: חיילים בלי אוכל מוכרים את המדים שלהם בשוק בטהרן",
+      "link": "https://www.maariv.co.il/news/military/article-1394328",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-01T16:32:38.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/death-notices/zelda-kaminker-passing",
+      "title": "טרגדיה נוראית: הפעוטה זלדה קמינקר ע״ה נפטרה | זה מה שביקשו הוריה",
+      "summary": "התינוקת זלדה קמינקר, בתם של שלוחי חב״ד הרב מענדי ושטרנא קמינקר, מהאקנסק שבניו ג'רזי, נפטרה בגיל חצי שנה. בחודשים האחרונים קיבלו על עצמם רבים מצוות לזכותה. הוריה פרסמו הודעה לאחר פטירתה (דיין האמת)",
+      "link": "https://www.kikar.co.il/death-notices/zelda-kaminker-passing",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-01T16:31:10.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/s1xwsd21ml",
+      "title": "טראמפ: \"נספק לטורקיה מטוסי F-35, הם הסכימו להיפטר ממערכות ההגנה הרוסיות\"",
+      "summary": "התקדמות לעבר העסקה שמדאיגה את ישראל: נשיא ארה\"ב אמר כי טורקיה הסכימה להעברת מערכות ההגנה האווירית S-400 למדינה אחרת, כך שיוסר החסם המרכזי מעל מכירת מטוסי הקרב המתקדמים עבורה",
+      "link": "https://www.ynet.co.il/news/article/s1xwsd21ml",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-01T16:29:45.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383964037",
+      "title": "טראמפ חושף: הצעד של טורקיה לקראת קבלת מטוסי F-35 אמריקאים",
+      "summary": "נשיא ארה\"ב אמר במהלך ביקור נשיא אזרבייג'ן כי טורקיה תוותר על מערכות ההגנה האווירית שלה. שר ההגנה הבהיר כי תחילה יהיה צורך לוודא שהמערכות הועברו",
+      "link": "https://www.walla.co.il/news/world/383964037",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-01T16:29:01.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/21975557",
+      "title": "רגע לפני הגט: אברהם אקלום במתקפה על ספיר בורגיל",
+      "summary": "אחרי שספיר בורגיל שיתפה את עוקבותיה בפרטים אינטימיים על חייה מאז הפרידה, אברהם אקלום פרסם תגובה חריפה בחשבון האינסטגרם שלו • הדברים מגיעים יממה לפני המועד שנקבע לדיון נוסף בגירושיהם • \"אני פשוט מתבייש\"",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/21975557",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-01T16:25:50.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/news/eisenkot-coalition-talks-arabs-haredim",
       "title": "איזנקוט דוהר לממשלה עם ערבים: קשיים במשא ומתן עם יהדות התורה | מאחורי הקלעים",
       "summary": "מי שהיה הרמטכ\"ל של ישראל צפוי להקים ממשלה בתמיכתן של המפלגות הערביות, רע\"מ במקרה שיהדות התורה תצטרף, והמשותפת בנוסף במידה והמגעים ייכשלו | היום דווח על קשיים משמעותיים בשיחות בין הצדדים וכי \"הפערים גדולים\" | השאלה שנותרה אם ליברמן יצטרף לממשלה שנתמכת לחלוטין על קולות ערביים לאחר שהתחייב שלא לעשות זאת (חדשות)",
@@ -39,6 +102,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-01T16:24:48.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/law/article/21975415",
+      "title": "\"הסתירו חומרים מהותיים\": אחרי חשיפת דברי פלדשטיין - הדרישה של רוזנפלד",
+      "summary": "בעקבות הסרת החיסיון מגרסת פלדשטיין ברשת ה\"בילד\", בהם התגלה כי טען ש\"כל הלשכה מעורבת באירוע\", עורכי דינו של רוזנפלד הגישו בקשה לדיון דחוף במחיקת כתב האישום נגדו • ההגנה: \"התגלו שוב חומרים מהותיים שלא הועברו אלינו, והפרקליטות עדיין מסתירה גרסאות סותרות\"",
+      "link": "https://www.israelhayom.co.il/news/law/article/21975415",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-01T16:22:15.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1394321",
@@ -66,6 +138,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-01T16:16:13.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/21969689",
+      "title": "ליאור ברקוביץ' נגד ארז איסקוב: \"אין אמונה באף אחד\"",
+      "summary": "בנו של אייל ברקוביץ' צפה בפרק של \"גולסטאר\" וסגר חשבון עם כוכב \"האח הגדול\", שאיים עליו במהלך הצילומים: \"אני אשבור לו את הרגל\" • גם התקרית סביב הענקת סרט הקפטן לשורד השבי איתי רגב לא עברה בשתיקה",
+      "link": "https://www.israelhayom.co.il/sport/offside/article/21969689",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-01T16:15:47.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/security-news/khan-younis-hamas-tunnels-exposed",
@@ -453,6 +534,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-01T15:05:45.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383963978",
+      "title": "סוכם: בנט לאוצר ולפיד לחוץ - ומה עם החרדים?",
+      "summary": "לאחר החתימה על הסכם עם בנט, איזנקוט וחבריו צפויים \"לתאם מהלכים\". התיקים שחולקו, והמחלוקות האחרונות - לקראת הכרזת יו\"ר ישר 'עלה בידי'",
+      "link": "https://www.walla.co.il/news/politics/383963978",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-01T15:05:00.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/politics/383963978",
@@ -27849,78 +27939,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-26T16:46:56.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/21942655",
-      "title": "הלוואת בלון לרכב: למי מתאים החזר חודשי נמוך, ומה עושים בסוף התקופה?",
-      "summary": "רוצים רכב חדש, אבל ההחזר החודשי במימון רגיל גבוה מדי בשבילכם? הלוואת בלון לרכב היא המענה המדויק לפער הזה: חלק מהסכום נדחה לתשלום אחד בסוף התקופה, וההחזר החודשי יורד בהתאם. את הסוף הזה מתכננים כבר ביום החתימה על ההלוואה",
-      "link": "https://www.israelhayom.co.il/mumlazim/article/21942655",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T16:44:04.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/21942692",
-      "title": "פיצויים של עד עשרה מיליון שקלים: הזכות שנפגעי טרור עלולים להחמיץ",
-      "summary": "החוק שנכנס לתוקף ביום 01 ביוני 2024 מאפשר לנפגעי טרור וליורשיהם של מי שנרצחו בפיגועים לתבוע מהרשות הפלסטינית פיצויים בסך חמישה ועשרה מיליון שקלים",
-      "link": "https://www.israelhayom.co.il/mumlazim/article/21942692",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T16:42:08.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1392626",
-      "title": "יוותר על השלטון? חמאס מציג נכס אסטרטגי חדש ברצועת עזה",
-      "summary": "חשיפה של צה\"ל והשב\"כ מציגה את מתחם העינויים החדש של חמאס ברצועת עזה, שהיה בעבר מתחם בתוך בית החולים מעמדאני. צה\"ל בחר גם להוציא הודעה בנושא לתושבי עזה",
-      "link": "https://www.maariv.co.il/news/military/article-1392626",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-26T16:41:20.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1392626",
-      "title": "העינויים והחקירות הקיצוניות: הפרטים החדשים שנחשפו על החמאס בעזה",
-      "summary": "חשיפה של צה\"ל והשב\"כ מציגה את מתחם העינויים החדש של חמאס ברצועת עזה, שהיה בעבר מתחם בתוך בית החולים מעמדאני. צה\"ל בחר גם להוציא הודעה בנושא לתושבי עזה",
-      "link": "https://www.maariv.co.il/news/military/article-1392626",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-26T16:41:20.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/tv/383963317",
-      "title": "“סביבת עבודה עוינת ליהודים”: ה-BBC נחקר בחשד לאנטישמיות",
-      "summary": "לורד ג’ון מאן יבחן תלונות של עובדים יהודים בתאגיד השידור הבריטי, שלדבריו חוששים להתלונן בתוך הארגון. הבדיקה באה כחודש לאחר הסדר הפיצויים עם המפיקה היהודייה לוסי קון, שטענה כי סבלה מאנטישמיות מעמיתיה",
-      "link": "https://www.walla.co.il/entertainment/tv/383963317",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-26T16:37:14.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/21942272",
-      "title": "\"הלכתם רחוק מדי\": המערכון של \"ארץ נהדרת\" תחת אש",
-      "summary": "מערכון חדש שהציג גרסה סאטירית של משחק המחשב GTA ביהודה ושומרון עורר תגובות חריפות ברשת • גולשים מתחו ביקורת על האופן שבו הוצגו המתיישבים והזהירו מהשלכות המסר • \"סרטון מסית ואנטישמי\"",
-      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/21942272",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T16:35:04.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/21942284",
-      "title": "אחרי הניצחון במכבי תל אביב: הצעד הגדול של רומן סורקין",
-      "summary": "הסנטר רשם השבוע את משחק השיא העונה ביורוליג • לכך הוא הוסיף עוד רגע שיא - הצעת נישואים לבת זוגו מאיה קרן • צפו בתמונות מההצעה",
-      "link": "https://www.israelhayom.co.il/sport/offside/article/21942284",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T16:34:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21942274",
-      "title": "לקראת הכרעה: בגוש השינוי מסתתר עימות נוסף מתחת לפני השטח",
-      "summary": "הפגישה בין בנט לאיזנקוט שהייתה אמורה להתקיים הערב בוטלה • המתיחות בין בנט ללפיד גוברת על רקע המגעים הקואליציוניים, בעוד ליברמן ואיזנקוט מתקרבים להסכמות עם המפלגות החרדיות",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21942274",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T16:32:01.000Z"
     }
   ]
 }
