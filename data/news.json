@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T18:16:09.825Z",
+  "updatedAt": "2026-12-01T18:31:10.947Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/93356",
+      "title": "החלה הפגנה נגד הקמת ממשלת שמאל-ערבים מול הכנסת",
+      "summary": "",
+      "link": "https://www.kikar.co.il/scoop-news/93356",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-01T18:19:36.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/news/trump-eisenkot-you-were-general-quote",
       "title": "טראמפ לאיזנקוט: \"אתה היית גנרל, מה אתה חושב?\" | ציטוטים מלאים מהשיחה",
@@ -78,12 +87,30 @@
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/s1pr4l2y7l",
+      "title": "אלפים מחוץ לכנסת, קריאות \"בוגד\" לאיזנקוט. איציק בונצל: \"נהפוך את הרחובות\"",
+      "summary": "אלפים בודדים נענו לקריאת נתניהו להפגין מול הכנסת בקריאה להקמת \"ממשלת אחדות ציונית\". על הבמה: מתקפות חריפות נגד חברי גוש השינוי. ח\"כים ושרים הגיעו למחאה, ברדוגו: \"ניצחנו בבחירות. הם רוצים להקים ממשלת זדון\". בונצל להורים השכולים מגוש איזנקוט: \"אין חלקי עימכם בבית העלמין\"",
+      "link": "https://www.ynet.co.il/news/article/s1pr4l2y7l",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-01T18:04:38.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/s1pr4l2y7l",
       "title": "נתניהו קרא להגיע להפגין מול הכנסת, כ-2,000 נענו; ברדוגו: \"ניצחנו בבחירות\"",
       "summary": "אחרי סגירת ההסכמים בגוש השינוי, כ-2,000 מוחים הגיעו להפגנה מול הכנסת בקריאה להקמת \"ממשלת אחדות ציונית\". במקביל מתנהל קרב הבלימה של הליכוד, חברי כנסת הגיעו למחאה, ברדוגו: \"הם רוצים להקים ממשלת זדון\"",
       "link": "https://www.ynet.co.il/news/article/s1pr4l2y7l",
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-01T18:04:38.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3878215",
+      "title": "חי: מכבי תל אביב עם שינויים, תתבסס במקום הראשון?",
+      "summary": "מוליכת הטבלה רוצה להתבסס במקום הראשון, והמשיכה עם בן חמו וסוקלר בהרכב הפותח, בעוד דוידה חזר על חשבון לאיוס ונוי במקום סיסוקו. שינויים גם אצל המארחת",
+      "link": "https://sports.walla.co.il/item/3878215",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-01T18:00:00.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/21975947",
@@ -483,7 +510,7 @@
     },
     {
       "id": "walla:https://www.walla.co.il/news/world/383964037",
-      "title": "טראמפ מודיע במפתיע: \"נספק לטורקיה את מטוסי ה-F-35\"",
+      "title": "טראמפ מודיע במפתיע: \"נספק לטורקיה את מטוסי הF-35\"",
       "summary": "נשיא ארה\"ב אמר כי עמדתו של יו\"ר ישר בנוגע לאיראן דומה לזאת של נתניהו, וכמו כן חשף את הצעד של טורקיה לקראת קבלת מטוסי F-35",
       "link": "https://www.walla.co.il/news/world/383964037",
       "source": "וואלה",
@@ -2442,6 +2469,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-01T11:08:41.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383963978",
+      "title": "לאחר פגישת ראשי גוש השינוי: איזנקוט עשוי להכריז 'עלה בידי'",
+      "summary": "ראשי המפלגות ייפגשו בשעה 21:00, אחרי שפתרו מחלוקות בנוגע להסכמים הקואליציוניים. בנט צפוי לקבל את האוצר ולפיד את תיק החוץ, אך סוגיית הגיוס טרם נפתרה",
+      "link": "https://www.walla.co.il/news/politics/383963978",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-01T11:07:04.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/politics/383963978",
@@ -27651,69 +27687,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-11-26T18:33:25.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/magazine/hashavua/article/21941473",
-      "title": "האמת על \"הנשק המיוחד\" של איראן - והאם זו סיבה לפתוח במלחמה",
-      "summary": "נתניהו להוט לתקוף באיראן - ודוחק הצידה כל דיון ענייני בדבר הנחיצות והדחיפות למהלך • ישראל עלולה להיגרר למערכה בלי תשובות לשאלות הבסיסיות על היום שאחרי, ותלויה במעט הבלמים שעוד נותרו • וגם: השיח הפוליטי חוצה קווים אדומים",
-      "link": "https://www.israelhayom.co.il/magazine/hashavua/article/21941473",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T18:29:01.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1392661",
-      "title": "ביקר את התנאים, במשרד בדקו מה כתב על נתניהו: עכשיו הוא תובע 145 אלף שקל",
-      "summary": "אסף גרטי מבקש מבית הדין לעבודה לבטל את הנזיפה שהטיל עליו משרד העלייה והקליטה ולמחוק מתיקו האישי את רישומי ההליך המשמעתי. בינתיים הוא מתמודד בשני מכרזי קידום ומבקש להקפיא את הנזיפה",
-      "link": "https://www.maariv.co.il/news/law/article-1392661",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-26T18:26:24.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1392661",
-      "title": "העובד תובע 145 אלף שקל לאחר שקיבל נזיפה - בגלל פוסט בפייסבוק",
-      "summary": "אסף גרטי מבקש מבית הדין לעבודה לבטל את הנזיפה שהטיל עליו משרד העלייה והקליטה ולמחוק מתיקו האישי את רישומי ההליך המשמעתי. בינתיים הוא מתמודד בשני מכרזי קידום ומבקש להקפיא את הנזיפה",
-      "link": "https://www.maariv.co.il/news/law/article-1392661",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-26T18:26:24.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/21943294",
-      "title": "למשך 20 דקות: הפסקות חשמל ברחבי הארץ - זו הסיבה לתקלה",
-      "summary": "תושבים בשורת יישובים דיווחו על הפסקות חשמל שנמשכו כ-20 דקות • קצר באחת מיחידות הייצור הוביל לניתוק זמני של אספקת החשמל • בעקבות הפעלת יחידות ייצור חלופיות חזרה האספקה לכלל הצרכנים",
-      "link": "https://www.israelhayom.co.il/news/local/article/21943294",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T18:25:37.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/magazine/hashavua/article/21942457",
-      "title": "חיכיתי לרגע הזה במשפט נתניהו שנים - כדי להשיג תיקון לאבא שלי",
-      "summary": "בספטמבר 2019 כתבתי את הטור הראשון ב\"ישראל היום\" על תיקי נתניהו. מאז, 67 טורים, 60,341 מילים • כל השנים חשבתי שהמחויבות שלי היא לחוק - אבל היא היתה גם לילד שנכנס למיטה ההיא כדי לנחם את אביו",
-      "link": "https://www.israelhayom.co.il/magazine/hashavua/article/21942457",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T18:23:39.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1392650",
-      "title": "מסומליה ועד פקיסטן: ארדואן ממשיך לחזק את האחיזה סביב ישראל| עמית יגור",
-      "summary": "מהסכם ההגנה עם קטאר ועד המתקנים הימיים בסומליה: טורקיה מרחיבה את פעילותה בשש זירות אסטרטגיות. עמית יגור ממפה את המהלכים וטוען כי מאחורי ההתרחבות מסתתר גם ניסיון להסיט את תשומת הלב מהמשברים מבית",
-      "link": "https://www.maariv.co.il/news/opinions/article-1392650",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-26T18:22:13.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/hasidism/admor-pinsk-karlin-mezuzah-staten-island-yeshiva",
-      "title": "ביקור הוד בארה\"ב | האדמו\"ר מפינסק קרלין קבע מזוזה בישיבה בסטטן איילנד",
-      "summary": "האדמו''ר מפינסק קרלין אשר ביקר בשבועיים האחרונים בארה\"ב, ערך ביקור רב רושם בהיכל הישיבה גדולה 'תורת יהודה' בסטטן אייילנד | הרבי קבע מזוזה באגף החדש ונתן שיחה חיזוק (עולם הישיבות)",
-      "link": "https://www.kikar.co.il/hasidism/admor-pinsk-karlin-mezuzah-staten-island-yeshiva",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T18:17:06.000Z"
     }
   ]
 }
