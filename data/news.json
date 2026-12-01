@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T14:01:18.112Z",
+  "updatedAt": "2026-12-01T14:16:03.376Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,24 @@
     }
   ],
   "items": [
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/ry1y2h3yqe",
+      "title": "מנכ\"ל אנבידיה מעיד בקונגרס: \"בגדתי באשתי, טעיתי. לא האמנתי שהיא מרגלת סינית\"",
+      "summary": "לראשונה מאז השערורייה שהסתיימה בחזרתו לכיסא המנכ\"ל, ג'נסן הואנג מעיד בדלתיים סגורות מול ועדת החוץ והוועדה המיוחדת לענייני סין. ההליך צפוי לקחת כ-7 שעות, והואנג יתייצב שוב ביום חמישי - הפעם לדיון פומבי. המנכ\"ל צפוי להגיד שלא תודרך על חשש לריגול, ושלמיטב ידיעתו - החברה בראשות אליס הואנג לא העבירה שבבים לסין",
+      "link": "https://www.ynet.co.il/news/article/ry1y2h3yqe",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-01T14:02:55.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1394200",
+      "title": "מערכת הגנה חדשה תגן על מכ\"מים בלי לשבש את פעילותם",
+      "summary": "מערכת Radar Guard משלבת הטעיה אלקטרונית והגנה היקפית של 360 מעלות מפני טילים מתבייתים ואיומים נוספים, תוך שמירה על פעילות המכ\"ם. בתעשייה האווירית צופים ביקוש בינלאומי לפיתוח",
+      "link": "https://www.maariv.co.il/news/military/article-1394200",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-01T14:00:41.000Z"
+    },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/21973665",
       "title": "אחרי שנתיים וחצי: המסעדה של אייל שני בתל אביב נסגרת",
@@ -66,6 +84,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-01T13:56:55.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383964013",
+      "title": "ראש ממשלת איטליה: \"תקיפות המתנחלים נגד הכנסיות - מעשי טרור\"",
+      "summary": "ג'ורג'ה מלוני גינתה את התקיפות החמורות כנגד כנסיות ואת חילול האתרים הקדושים ביהודה ושומרון. עוד הבהירה כי על ממשלת ישראל מוטלת האחריות להיאבק באלימות נגד הפלסטינים באזור",
+      "link": "https://www.walla.co.il/news/world/383964013",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-01T13:56:27.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/21973388",
@@ -493,7 +520,7 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/s14u0e31ql",
       "title": "הושגו הסכמים עם כל מפלגות הגוש. איזנקוט: נשביע ממשלה בהקדם - ונפעל להרחיבה",
-      "summary": "יו\"ר ישר הגיע לסיכומים עם שלוש השותפות בגוש, אחרי ההודעה על הסכם קואליציוני גם עם בנט ולפיד. \"אנחנו מתואמים וקרובים מתמיד לשינוי, ימים חשובים לפנינו\", הצהיר איזנקוט. הוא רמז לאפשרות של הקמת ממשלת מיעוט: \"נפעל להרחיב את הממשלה, בטרם השבעתה או לאחריה\"",
+      "summary": "יו\"ר ישר הגיע לסיכומים עם 3 השותפות, אחרי ההודעה על הסכם קואליציוני עם בנט ולפיד. \"אנחנו מתואמים וקרובים מתמיד לשינוי, ימים חשובים לפנינו\", הצהיר. הוא רמז לאפשרות של הקמת ממשלת מיעוט: \"נפעל להרחיב את הממשלה, בטרם השבעתה או לאחריה\". הערב: פגישת רבני דגל התורה, שיכריעו אם להתקדם לחתימה",
       "link": "https://www.ynet.co.il/news/article/s14u0e31ql",
       "source": "ynet",
       "sourceKey": "ynet",
@@ -27696,204 +27723,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-26T14:18:39.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1392579",
-      "title": "נתניהו - בין המאבק של דרייפוס לבין הנחישות והמנהיגות של צ'רצ'יל | ד\"ר איתן לסרי",
-      "summary": "מאלטלנה ועד משפט האלפים: חוט השני של איפוק, עמידה בלחצים ומנהיגות לאומית, מעל הכאב האישי: המבחן ההיסטורי שבין רדיפה, אחריות ממלכתית והכרעה לאומית",
-      "link": "https://www.maariv.co.il/news/opinions/article-1392579",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-26T14:15:32.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/political-news/democrats-four-ministries-coalition-agreement-gola",
-      "title": "הדמוקרטים מקבלים 4 תיקים בממשלה: יאיר גולן יחליף את בן גביר",
-      "summary": "הסכמות עקרוניות על חלוקת התיקים בממשלת השינוי | הדמוקרטים וישר הודיעו על חתימה קרובה של הסכם קואליציוני | גולן יקבל ביטחון פנים מורחב, עבודה, תקשורת ותרבות | המשא ומתן מתקדם לקראת חתימה (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/political-news/democrats-four-ministries-coalition-agreement-gola",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T14:14:21.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/magazine/shishabat/article/21937337",
-      "title": "מומיה מסתורית בישראל, קללות ואוצרות: מצרים העתיקה קמה מהקבר",
-      "summary": "עוד לפני שהסרט החדש בסדרת \"המומייה\" יגיע לקולנוע, מצרים העתיקה וצפונותיה מעסיקים המונים בעולם ובישראל • אילו איחולים שלחו המצרים למי שהפר את מנוחת המתים, מה קרה לארכיאולוגים שהעזו - ואיך חפץ שכל אחד מכיר נולד בכלל כדי שהמנוח לא יתבלבל בניווט",
-      "link": "https://www.israelhayom.co.il/magazine/shishabat/article/21937337",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T14:11:23.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/bjtx9hskml",
-      "title": "שני איטלקים נהרגו במתקפת כטב\"מים איראנית בכוויית, טהרן טוענת: לא תקפנו",
-      "summary": "לפי דיווחים באיטליה, שני ההרוגים היו טכנאים שעבדו עבור ענקית התעשיות הביטחוניות הגרמנית ריינמטאל. משרד ההגנה הכווייתי מסר כי כמה כטב\"מים שוגרו לעבר המדינה, וכי מהרסיסים נפצעו גם אזרח מקומי ואזרח פקיסטני",
-      "link": "https://www.ynet.co.il/news/article/bjtx9hskml",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-26T14:10:44.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/bjtx9hskml",
-      "title": "שני איטלקים נהרגו במתקפת כטב\"מים איראנית בכוויית: \"היעד היה אתר חיוני\"",
-      "summary": "לפי דיווחים באיטליה, שני ההרוגים היו טכנאים שעבדו עבור ענקית התעשיות הביטחוניות הגרמנית ריינמטאל. משרד ההגנה הכווייתי מסר כי כמה כטב\"מים שוגרו לעבר המדינה, וכי מהרסיסים נפצעו גם אזרח מקומי ואזרח פקיסטני",
-      "link": "https://www.ynet.co.il/news/article/bjtx9hskml",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-26T14:10:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/article/21941133",
-      "title": "דיווח: שני איטלקים נהרגו במזרח התיכון בעקבות תקיפה איראנית",
-      "summary": "לפי סוכנות הידיעות האיטלקית ANSA, השניים היו עובדי החברה הביטחונית הגרמנית ריינמטאל • הם נהרגו בעקבות יירוט כטב\"מים שכוונו לעבר מתקן אסטרטגי במדינה • אזרח כוויתי ואזרח פקיסטני נפצעו באירוע, ונגרם נזק לרכוש",
-      "link": "https://www.israelhayom.co.il/news/world-news/article/21941133",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T14:09:40.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1392575",
-      "title": "גדי איזנקוט לקח לנפתלי בנט את תיק החלומות - ועשוי לפנצ'ר לו את חלום הממשלה בשבוע הבא",
-      "summary": "ראש הממשלה לשעבר הבהיר כי הוא ממשיך לפעול להקמת ממשלת אחדות בראשות איזנקוט, אך אינו נלהב מחלוקת התיקים המסתמנת. יו\"ר ישראל ביתנו הזהיר מפני הצעת רוטציה אפשרית של נתניהו",
-      "link": "https://www.maariv.co.il/news/politics/article-1392575",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-26T14:06:42.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1392575",
-      "title": "בנט מסתייג ממשלת המיעוט וחותר לממשלה עם נתניהו - ומציב תנאי",
-      "summary": "ראש הממשלה לשעבר הבהיר כי הוא ממשיך לפעול להקמת ממשלת אחדות בראשות איזנקוט, אך אינו נלהב מחלוקת התיקים המסתמנת. יו\"ר ישראל ביתנו הזהיר מפני הצעת רוטציה אפשרית של נתניהו: \"זהו תרגיל בלבד\"",
-      "link": "https://www.maariv.co.il/news/politics/article-1392575",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-26T14:06:42.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/from-moroccan-town-to-knesset-gadi-eisenkot-roots",
-      "title": "ראש הממשלה המזרחי הראשון? מעיירת המקובלים במרוקו ועד לכנסת - השורשים של גדי איזנקוט",
-      "summary": "לקראת השבעת הממשלה האפשרית בראשות גדי איזנקוט, 'כיכר השבת' במחקר היסטורי מתחקה אחר מקורו של שם המשפחה המרוקאי העתיק, בוחן את ההסברים לצליל האירופאי וחושף שושלת של רבנים, דיינים ומחברי ספרים בקהילות מרוקו • וגם: איך הגיע השם \"אזנקוט\" אל ראש הממשלה הבא, גדי איזנקוט? (מגזין כיכר)",
-      "link": "https://www.kikar.co.il/haredim-news/from-moroccan-town-to-knesset-gadi-eisenkot-roots",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T14:01:44.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/kollel-acceptance-process-challenges",
-      "title": "הסיוט של האברכים הטריים: כשמסע הקבלה לכולל הופך למפרך ומשפיל | זעקה כואבת",
-      "summary": "לא ברור אם כמות האברכים גדלה או שכמות המקומות בכוללים קָטְנָה, כך או כך, אברכים טריים שמצפים להתחיל ללמוד בכולל לאחר החתונה נתקלים בחומה גבוהה | אם אין \"קשרים\" ברקע, המסע אל הכולל הופך למפרך ומשפיל: גיוס רבנים ל\"בירורים\" והמלצות, ומבחנים שמזכירים קבלה לישיבה קטנה | זעקה (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/kollel-acceptance-process-challenges",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T14:01:42.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/political-news/coalition-agreements-supreme-court",
-      "title": "קואליציה פינת בג\"ץ: הקלפים הנסתרים של המפלגות",
-      "summary": "הם נראים כמו חוזים מפורטים, אך אינם ניתנים לאכיפה בבית המשפט; הם נועדו להבטיח יציבות שלטונית, אבל מזמינים עתירות חוקתיות | מבט מעמיק על כללי המשחק, התקדימים ההיסטוריים והקווים האדומים שמעצבים את המתח שבין הפוליטיקאים לשופטי בג\"ץ (פוליטי)",
-      "link": "https://www.kikar.co.il/political-news/coalition-agreements-supreme-court",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T14:01:40.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/political-news/coalition-agreements-supreme-court",
-      "title": "קואליציה פינת בג\"ץ: הקלפים הנסתרים של ההסכמים הקואליציוניים",
-      "summary": "הם נראים כמו חוזים מפורטים, אך אינם ניתנים לאכיפה בבית המשפט; הם נועדו להבטיח יציבות שלטונית, אבל מזמינים עתירות חוקתיות | מבט מעמיק על כללי המשחק, התקדימים ההיסטוריים והקווים האדומים שמעצבים את המתח שבין הפוליטיקאים לשופטי בג\"ץ (פוליטי)",
-      "link": "https://www.kikar.co.il/political-news/coalition-agreements-supreme-court",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T14:01:40.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/law-and-courts/yosef-elron-state-comptroller-profile",
-      "title": "אחרי העימות בעליון: השופט שהגן על דרעי בדרך לכס המבקר",
-      "summary": "לאחר שהתפקיד נותר ריק מאז יולי בעקבות פסילת הבחירות הקודמות בבג\"ץ ופרישתו של עו\"ד מיכאל ראבילו, צפוי שופט העליון בדימוס יוסף אלרון להיבחר בשבוע הבא למבקר המדינה | מבט על הקריירה בחיפה ובעליון, הגישה השמרנית והאתגרים שמחכים לו (בארץ)",
-      "link": "https://www.kikar.co.il/law-and-courts/yosef-elron-state-comptroller-profile",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T14:01:39.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/harry-meghan-return-britain-king-charles-abdicatio",
-      "title": "החזרה של הארי ומייגן - והחשיפה: המלך חולה מאוד | מאחורי הקלעים של ניסיונות הפיוס",
-      "summary": "שש שנים אחרי העזיבה הדרמטית, הנסיך הארי ומייגן מרקל חזרו לבריטניה עם הילדים ארצ'י וליליבת | הילדים החליפו בית ספר בגלל חששות ביטחוניים והמלך צ'ארלס פנה למייגן לאחר מעצר אביה | דיווחים על מצבו הבריאותי של המלך מעלים את השאלה: האם יעביר את הכתר לוויליאם? | מאחורי הקלעים של ניסיונות הפיוס המשפחתי, הקרע עם וויליאם והמאבק על האבטחה (מגזין כיכר)",
-      "link": "https://www.kikar.co.il/world-news/harry-meghan-return-britain-king-charles-abdicatio",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T14:01:37.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/d-day-weather-forecast-stagg",
-      "title": "והרי התחזית: החזאי שהכריע על הפלישה הגדולה בהיסטוריה",
-      "summary": "בעוד יותר מ־150 אלף חיילים המתינו לפקודה לחצות את תעלת למאנש, גורל המבצע הצבאי הגדול בהיסטוריה היה תלוי גם באדם אחד, שלא נשא נשק ולא פיקד על חיילים | ג'יימס סטאג, החזאי הבריטי שהצליח לזהות חלון קצר של מזג אוויר מתאים, עמד בפני לחץ אדיר והיה שותף להחלטה ששינתה את פני מלחמת העולם השנייה (מגזין כיכר)",
-      "link": "https://www.kikar.co.il/world-news/d-day-weather-forecast-stagg",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T14:01:36.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/matchmaking/matchmaking-2",
-      "title": "\"הזלזול שלו הותיר אותה בהלם\" | סוד מצמרר נחשף באמצע הפגישה",
-      "summary": "כששיתפה אותו במה שאחותה לומדת הוא הניף את ידו בביטול ואמר את המשפט הזה, שהפחיד אותה כל כך | בחורת סמינר משתפת את סיפורה (שידוכים)",
-      "link": "https://www.kikar.co.il/matchmaking/matchmaking-2",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T14:01:34.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/real-estate/p-ui-binui-rules-change",
-      "title": "פינוי בינוי: הכללים משתנים // יעקב רייניץ",
-      "summary": "המגמה בשוק הנדל\"ן של הפינוי-בנוי ברורה: התמורות לבעלי הדירות במגמת ירידה! ככל שהזמן עובר, בעלי הדירות עשויים לגלות שההצעות שמקבלים היום לא בהכרח יחכו להם גם מחר (נדל\"ן)",
-      "link": "https://www.kikar.co.il/real-estate/p-ui-binui-rules-change",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T14:01:32.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/matchmaking/shidduch-dating-instagram-deception",
-      "title": "הפגישה זרמה, השדכנית לחצה לסגור - ואז אחותי הראתה לי את האינסטגרם של הבחורה | סיפור מטלטל",
-      "summary": "התמונות שהופיעו שם היו רחוקות מאוד מהדמות שפגשתי כמה שעות קודם לכן. מדובר היה בתמונות בחוסר צניעות משמעותי, תמונות שלא התאימו כלל לאורח החיים הרוחני שעליו אני מבקש לבסס את הבית שלי (מגזין כיכר)",
-      "link": "https://www.kikar.co.il/matchmaking/shidduch-dating-instagram-deception",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T14:01:30.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/educating-children/adhd-reduction-six-simple-steps",
-      "title": "ללא תרופות: שישה צעדים פשוטים שיעזרו להפחית הפרעת קשב וריכוז",
-      "summary": "ההתמודדות עם הפרעת קשב וריכוז אינה מסתכמת בטיפול התרופתי או הרגשי. גם להרגלים היומיומיים שלנו עשויה להיות השפעה משמעותית על חומרת התסמינים ועל יכולת התפקוד | החל ממחסור בשעות שינה ובפעילות גופנית, דרך סביבת חיים מבולגנת והרגלי תזונה לקויים | בטור הרביעי בסדרה נכיר שישה גורמים שעלולים להקשות על ההתמודדות עם ההפרעה, ונלמד כיצד שינויים קטנים בשגרת החיים עשויים לחולל שינוי משמעותי בקרב ילדים ומבוגרים כאחד (מגזין כיכר)",
-      "link": "https://www.kikar.co.il/educating-children/adhd-reduction-six-simple-steps",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T14:01:29.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/real-estate/real-estate-magazine-column",
-      "title": "טור הנדל\"ן הפופולרי על צומת דרכים - וכעת אתם תחליטו על היעד הבא | כל הפרטים",
-      "summary": "אחרי עשרות טורים על כל ערי הצפון, שעשו לכם סדר במפת הנדל\"ן בכל עיר ועיר, הגענו אט אט לאזור המרכז וכעת ההגה בידיכם - הקוראים | סקירת ערים, המשך המרכז או דילוג לערי הדרום - מחכה לתגובות שלכם | עושים לכם סדר (מגזין, נדל\"ן)",
-      "link": "https://www.kikar.co.il/real-estate/real-estate-magazine-column",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T14:01:24.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/law-and-order/bride-mother-falls-breaks-ankle-wedding",
-      "title": "בדרך לחופה: אם הכלה נפלה במדרגות ושברה את הקרסול | 3 פסקי דין שכדאי לכם להכיר",
-      "summary": "חוות דעת שקבעה כי חתימת אב זויפה לא מנעה את העברת דירתו, אם הכלה שנפלה בדרך לחופה תפוצה, ועובד חדר לחשבון הוואטסאפ של עמיתתו וישלם | שלושה פסקי דין, הסיפורים שמאחוריהם והמשמעות עבורכם (מגזין כיכר, משפט)",
-      "link": "https://www.kikar.co.il/law-and-order/bride-mother-falls-breaks-ankle-wedding",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T14:01:22.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/katonti-mikol-hachasadim-uri-avraham",
-      "title": "קטוֹנתי מכל החסדים | אורי אברהם",
-      "summary": "\"מי אם לא אתה\", זה לא סתם סיסמה, זוהי הבנה עמוקה שצומחת מתוך החיים בעצמם, בכל יום שעובר מתחדדת בי ההבנה, שאין קרבה גדולה יותר לבורא עולם, מאשר להבין שהוא הסוף וההתחלה של הבריאה כולה (מגזין כיכר)",
-      "link": "https://www.kikar.co.il/haredim-news/katonti-mikol-hachasadim-uri-avraham",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T14:01:21.000Z"
     }
   ]
 }
