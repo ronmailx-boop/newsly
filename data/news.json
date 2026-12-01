@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T15:46:00.491Z",
+  "updatedAt": "2026-12-01T16:01:25.949Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/nvidia-huang-congress-testimony-china-espionage",
+      "title": "ג'נסן הואנג בחקירה חשאית בקונגרס: \"לא האמנתי שהיא מרגלת סינית\"",
+      "summary": "מנכ\"ל אנבידיה נחקר בדלתיים סגורות על קשריו לאישה סינית חשודה | הואנג הודה בהיכרות עם המרגלת אך אמר כי לא ידע על כך | הסערה בוושינגטון נמשכת (בעולם)",
+      "link": "https://www.kikar.co.il/world-news/nvidia-huang-congress-testimony-china-espionage",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-01T15:54:09.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1394311",
+      "title": "לאחר הצתת הכנסייה: המנהיג הרוחני של ש\"ס הוציא דין רודף",
+      "summary": "כוחות צה\"ל והמנהל אזרחי החלו בתיקון הנזקים של הכנסיות והמנזר שהושחתו הלילה | מנהיגה הרוחני של תנועת ש\"ס הוציא באופן חריג דין רודף על מציתי הכנסייה",
+      "link": "https://www.maariv.co.il/news/military/article-1394311",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-01T15:54:03.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim/chief-rabbi-yosef-harsh-letter-din-rodef",
+      "title": "הראשל\"צ הגר\"י יוסף במכתב חריף במיוחד: \"יש להם דין רודף\"",
+      "summary": "הראשון לציון וחבר מועצת חכמי התורה הגאון רבי יצחק יוסף יצא במכתב נוקב ונדיר בחריפותו נגד אלה שהציתו כנסייה | הרב פסק: \"יש להם דין רודף\" | המכתב המלא (חרדים)",
+      "link": "https://www.kikar.co.il/haredim/chief-rabbi-yosef-harsh-letter-din-rodef",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-01T15:46:30.000Z"
+    },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1394308",
       "title": "ברל'ה, ברדוגו וגנץ: צוות החילוץ של נתניהו יוצא לדרך",
@@ -165,6 +192,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-01T15:07:31.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383964025",
+      "title": "\"איום קיומי דרמטי\": האזהרה הבהולה של מזכ\"ל האו\"ם הפורש",
+      "summary": "אנטוניו גוטרש הזהיר מפני כוונות של חלקים בממשלת ישראל לספח את הגדה המערבית, הדגיש כי פתרון שתי המדינות הוא הדרך היחידה לשלום והטיל על ארה\"ב ומדינות נוספות אחריות להבטיח את קיום המשפט הבינלאומי בעזה",
+      "link": "https://www.walla.co.il/news/world/383964025",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-01T15:05:45.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/world/383964025",
@@ -27786,60 +27822,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-11-26T16:02:00.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/hktapib1qx",
-      "title": "גישור פלילי על הפרק: בהרב-מיארה הייתה רוצה להמשיך במשפט כרגיל - אבל זה לא קביל עוד",
-      "summary": "איש בצוות התביעה במשפט נתניהו לא ציפה לבליץ משפטי כזה מצד השופטים. היועמ\"שית עדיין מאמינה באישומים כפי שהם, אבל ככל הנראה היא תנסה למצוא פשרה ולמזער נזקים. החשש שלה: מה יעלה בגורל המאבק בשחיתות השלטונית",
-      "link": "https://www.ynet.co.il/news/article/hktapib1qx",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-26T16:01:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/magazine/shishabat/article/21941759",
-      "title": "החיים ברשימה השחורה: \"כשחטפתי סנקציות הבנתי שאני עושה משהו נכון\"",
-      "summary": "הקפאת חשבונות, איסורי כניסה לחו\"ל וצווי הבאה בחשד לפשעי מלחמה: הסנקציות של בריטניה, אוסטרליה וצרפת פוגעות ישירות בכיס ובחופש התנועה של ישראלים • עכשיו האנשים שהפכו בוקר אחד למוחרמים מספרים על המחיר ועל תחושת ההפקרה מצד המדינה, ולמה הם מסרבים להרים ידיים",
-      "link": "https://www.israelhayom.co.il/magazine/shishabat/article/21941759",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T15:58:43.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/peoples/musician-shmili-landau-marries-us",
-      "title": "צפו בשמחה: המוזיקאי שמילי לנדאו התחתן באירוע יוקרתי בארה\"ב",
-      "summary": "המוזיקאי שמילי לנדאו התחתן השבוע בארצות הברית עם שפרינצי ניישטאדט, באירוע יוקרתי בהשתתפות בכירי תעשיית המוזיקה • צפו",
-      "link": "https://www.kikar.co.il/peoples/musician-shmili-landau-marries-us",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T15:56:59.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383963311",
-      "title": "יו\"ר המשותפת מאותת לגוש השינוי - ומציג דרישות לממשלה הבאה",
-      "summary": "פרופ' יוסף ג'בארין קרא למנהיגי גוש השינוי לכבד את רצון הבוחרים, והציג את דרישותיו מהממשלה הבאה: מיגור הפשיעה בחברה הערבית, הפסקת הריסות הבתים וקידום תוכנית פיתוח רב-שנתית",
-      "link": "https://www.walla.co.il/news/politics/383963311",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-26T15:55:41.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/goldknopf-liberman-apologized-statements-against-h",
-      "title": "גולדקנופף חשף: \"ליברמן התנצל בפניי על אמירותיו נגד החרדים\"",
-      "summary": "גולדקנופף טען כי ליברמן התנצל בפניו על אמירות העבר, ואף התחייב לשוחח איתו על האפשרות לפרסם את ההתנצלות בפומבי (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/goldknopf-liberman-apologized-statements-against-h",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T15:52:10.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/21942025",
-      "title": "בגיל 87: דוגמנית העל הראשונה בעולם הלכה לעולמה",
-      "summary": "ורושקה, הדוגמנית הגרמנייה שכבשה את עולם האופנה בשנות ה-60 הסוערות ונחשבת לאחת מדוגמניות העל הראשונות בעולם, הלכה לעולמה בגיל 87 • מה עשה אביה נגד היטלר • ובאיזה סרט ג'יימס בונד הופיעה דווקא כשהייתה כבר בת 67",
-      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/21942025",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T15:48:40.000Z"
     }
   ]
 }
