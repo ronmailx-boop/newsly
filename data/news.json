@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T09:45:56.571Z",
+  "updatedAt": "2026-12-01T10:01:12.375Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,42 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/security-news/magav-arrests-hamas-wanted-jalazone",
+      "title": "פשיטה חשאית בג'לזון: מסתערבי מג\"ב בהכוונת שב\"כ עצרו שלושה מבוקשי חמאס",
+      "summary": "מסתערבי מג\"ב איו\"ש פשטו במחנה הפליטים ג'לזון בהכוונת שב\"כ מדויקת • שלושה פעילי חמאס מבוקשים נעצרו בו-זמנית ללא חריגים | מבצע חטיבתי בהובלת חטיבת בנימין (צבא וביטחון)",
+      "link": "https://www.kikar.co.il/security-news/magav-arrests-hamas-wanted-jalazone",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-01T09:58:24.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/ryl3vmnk7x",
+      "title": "כך נדע אם מקדמים חוק גיוס אמיתי",
+      "summary": "איך נדע אם המתווה שיגובש, ובוודאי יפורסם בקרוב לציבור, הוא שינוי ממשי מהחוקים שנפסלו בעבר? 7 נקודות",
+      "link": "https://www.ynet.co.il/news/article/ryl3vmnk7x",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-01T09:51:47.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/tassel/rabbi-ifargan-rentgen-60-birthday-netivot",
+      "title": "כך חגגו לאדמו\"ר המקובל הרב איפרגן 'הרנטגן' את יום הולדתו ה-60",
+      "summary": "אולמי 'לוריא' בנתיבות התמלאו ברבנים ואנשי ציבור, שהתאספו לחגוג את יום הולדתו ה-60 של הרנטגן • הזמר ישי סודרי הופקד על החלק המוזיקלי | תיעוד מהאירוע (חרדים)",
+      "link": "https://www.kikar.co.il/tassel/rabbi-ifargan-rentgen-60-birthday-netivot",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-01T09:48:25.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/dream-apartment-lottery-surprise-1-plus-1-promotio",
+      "title": "הפתעה בהגרלת דירת החלומות: מבצע 1+1 והגרלת 15,000$ במזומן",
+      "summary": "עכשיו מקבלים כרטיס הגרלה נוסף במתנה, ועוד לפני הגרלת דירת היוקרה בירושלים תתקיים הגרלת ביניים על 15,000 שקל. כל הפרטים על המבצע הנדיר בפנים (חרדים)",
+      "link": "https://www.kikar.co.il/haredim-news/dream-apartment-lottery-surprise-1-plus-1-promotio",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-01T09:43:36.000Z"
+    },
     {
       "id": "walla:https://special.walla.co.il/eggedmovingforward",
       "title": "מה יוציא אותנו מהפקקים? העתיד של התחבורה בישראל",
@@ -471,6 +507,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-01T08:32:37.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/entertainment/tvreview/383963927",
+      "title": "צפייה ב\"שיטת דרעי\" מציפה שאלה לא נוחה על משפט נתניהו",
+      "summary": "\"שיטת דרעי\", הסדרה התיעודית שהפרק האחרון שלה שודר אמש, התכוונה לשפוך אור על עלייתו, הסתבכותו והחמצתו של אריה דרעי, אבל הניחה כלים להבין את המתחולל במשפט אחר ומסעיר יותר",
+      "link": "https://www.walla.co.il/entertainment/tvreview/383963927",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-01T08:32:28.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/entertainment/tvreview/383963927",
@@ -27894,105 +27939,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-11-26T10:03:27.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/restaurant-reviews/article/21932951",
-      "title": "מצאנו את 10 הסופגניות הכי טעימות בארץ לחנוכה 2026",
-      "summary": "הן הגיעו עם קצפות, דיסקיות שוקולד ואפילו ליקרים אלכוהוליים, אבל לא פעם דווקא הריבה הפשוטה ניצחה • כולן יפות, כולן משמינות רצח, אבל מנצחת יש רק אחת • טעמתי את קולקציות החג של המאפיות המובילות ובחרתי את המצטיינות",
-      "link": "https://www.israelhayom.co.il/food/restaurant-reviews/article/21932951",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T10:00:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/restaurant-reviews/article/21932951",
-      "title": "מצאנו את 10 הסופגניות הכי טעימות בישראל לחנוכה 2026",
-      "summary": "הן הגיעו עם קצפות, דיסקיות שוקולד ואפילו ליקרים אלכוהוליים, אבל לא פעם דווקא הריבה הפשוטה ניצחה • כולן יפות, כולן משמינות רצח, אבל מנצחת יש רק אחת • טעמתי את קולקציות החג של המאפיות המובילות ובחרתי את המצטיינות",
-      "link": "https://www.israelhayom.co.il/food/restaurant-reviews/article/21932951",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T10:00:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/iran-robot-death-to-israel-tehran-rally",
-      "title": "סרטון ויראלי מאיראן: הרובוט שמשך את תשומת הלב של הקהל | צפו",
-      "summary": "רובוט דמוי-אדם תועד במהלך עצרת המונים לילית בטהרן כשהוא משלהב את הקהל וקורא קריאות \"מוות לישראל\". על פי דיווחים בתקשורת האיראנית והירדנית, מדובר במיצג שהוצג ימים ספורים קודם לכן בתערוכת טכנולוגיה עירונית בבירה האיראנית, וכעת גויס לטובת תעמולת המשטר ברחובות העיר (בארץ)",
-      "link": "https://www.kikar.co.il/world-news/iran-robot-death-to-israel-tehran-rally",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T09:56:21.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/iran-robot-death-to-israel-tehran-rally",
-      "title": "רובוט נגד ישראל: המיצג הראוותני שסחף המונים על הבמה בטהרן | צפו",
-      "summary": "רובוט דמוי-אדם תועד במהלך עצרת המונים לילית בטהרן כשהוא משלהב את הקהל וקורא קריאות \"מוות לישראל\". על פי דיווחים בתקשורת האיראנית והירדנית, מדובר במיצג שהוצג ימים ספורים קודם לכן בתערוכת טכנולוגיה עירונית בבירה האיראנית, וכעת גויס לטובת תעמולת המשטר ברחובות העיר (בארץ)",
-      "link": "https://www.kikar.co.il/world-news/iran-robot-death-to-israel-tehran-rally",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T09:56:21.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/iran-robot-death-to-israel-tehran-rally",
-      "title": "הרכש החריג של המשטר באיראן: רובוט ששונא את ישראל | צפו",
-      "summary": "רובוט דמוי-אדם תועד במהלך עצרת המונים לילית בטהרן כשהוא משלהב את הקהל וקורא קריאות \"מוות לישראל\". על פי דיווחים בתקשורת האיראנית והירדנית, מדובר במיצג שהוצג ימים ספורים קודם לכן בתערוכת טכנולוגיה עירונית בבירה האיראנית, וכעת גויס לטובת תעמולת המשטר ברחובות העיר (בארץ)",
-      "link": "https://www.kikar.co.il/world-news/iran-robot-death-to-israel-tehran-rally",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T09:56:21.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/21937620",
-      "title": "\"לקח שלא תשכח\": המחאה הפרו־פלסטינית מול הפועל באר שבע",
-      "summary": "בתקשורת הטורקית מלהיטים את הרוחות לקראת המפגש בבאטומי • לפי דיווח מקומי, לא רק אוהדי בשיקטאש עשויים להביע תמיכה בפלסטינים, אלא גם שחקני הקבוצה באמצעות חגיגות השערים שלהם",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21937620",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T09:51:39.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/north-korea-nuclear-warheads-kim-jong-un",
-      "title": "הכרזת מלחמה? קים ג'ונג און בחן פצצות מימן וראשי נפץ גרעיניים",
-      "summary": "שליט צפון קוריאה הגיע לביקור חריג, והתמונות שיצאו ממנו חושפות הצצה נדירה למה שמתרחש מאחורי דלתות תוכנית הגרעין של פיונגיאנג (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/north-korea-nuclear-warheads-kim-jong-un",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T09:51:23.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/north-korea-nuclear-warheads-kim-jong-un",
-      "title": "העולם עוקב בדאגה: קים ג'ונג און בחן מקרוב את ראשי הנפץ הגרעיניים",
-      "summary": "שליט צפון קוריאה הגיע לביקור חריג, והתמונות שיצאו ממנו חושפות הצצה נדירה למה שמתרחש מאחורי דלתות תוכנית הגרעין של פיונגיאנג (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/north-korea-nuclear-warheads-kim-jong-un",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T09:51:23.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/21937448",
-      "title": "קרבות בתימן: הקואליציה הסעודית תקפה את בירת החות'ים",
-      "summary": "סעודיה ובעלי בריתה הפציצו עמדות של המורדים השיעים במדינה בעיקר במחוז אל-ג'רף • הממשלה הלגיטימית של תימן הודיעה על שינויים במבנה הפיקוד על מנת להדוף את המתקפה החות'ית על עדן",
-      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21937448",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T09:49:04.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/trending-online/article/21937344",
-      "title": "התלמידים הביטו להר - וגילו \"פיקאצ'ו\" ענק",
-      "summary": "בזמן שהמבוגרים חלפו על פניו בלי לשים לב, ילדי בית ספר יסודי בעיר נגאוקה שביפן הבחינו שעלי השלכת הזהובים של עץ גינקו יצרו את הדמות הכי מוכרת מ\"פוקימון\"• קומיקאית מקומית תיעדה את האשליה האופטית - והתמונות גרפו מיליון צפיות",
-      "link": "https://www.israelhayom.co.il/news/trending-online/article/21937344",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T09:47:14.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/consumers/article/21937078",
-      "title": "הרווח הנקי צנח, ההכנסות ירדו: המשבר של שופרסל - והחזרה למותג הוותיק",
-      "summary": "על רקע הצניחה של הרווח ב-21% וירידת ההכנסות ב-4.6%, רשת הקמעונאות הגדולה מחזירה את המותג היפר נטו שהיה מזוהה עם שנות ה-90 • במקביל, החברה מדווחת על השלמת שדרוג מערך ההפצה של האונליין, מרחיבה את פעילות המותגים הבינלאומיים וממשיכה להשקיע בנדל”ן",
-      "link": "https://www.israelhayom.co.il/business/consumers/article/21937078",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T09:46:08.000Z"
     }
   ]
 }
