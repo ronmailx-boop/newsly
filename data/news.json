@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T08:16:06.161Z",
+  "updatedAt": "2026-12-01T08:31:14.770Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,60 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1394116",
+      "title": "89% לאיזנקוט - 8% לנתניהו: המהפך בשוק התחזיות בתוך שבוע",
+      "summary": "בתוך כשבוע נרשם שינוי חד בהסתברויות שמייחס שוק התחזיות לזהות ראש הממשלה הבא. הפער בין איזנקוט לנתניהו התרחב משמעותית, וגם בנט וליברמן איבדו גובה. הנתונים אינם סקרי דעת קהל",
+      "link": "https://www.maariv.co.il/news/politics/article-1394116",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-01T08:26:09.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1394115",
+      "title": "בליכוד מסמנים את מלינובסקי, בגוש השינוי חוששים מהפתעה בהצבעה על הממשלה",
+      "summary": "בליכוד מסמנים יעד חדש במאמציהם לסכל את הקמת הממשלה של גוש השינוי: ח\"כ יוליה מלינובסקי מישראל ביתנו - לאחר שנודע כי אביגדור ליברמן מתכוון למנות את אלכס קושניר לתפקיד שר העלייה והקליטה",
+      "link": "https://www.maariv.co.il/news/politics/article-1394115",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-01T08:26:01.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/rishon-lezion",
+      "title": "סגירת מעגל מרגשת בארגנטינה; הראשל\"צ ביקר בכולל בו מסר אביו, מרן זצ\"ל שיעור",
+      "summary": "במהלך מסע החיזוק המיוחד לקהילות היהודיות בארגנטינה, הגיע הראשון לציון הגאון רבי יצחק יוסף לביקור מרומם בכולל 'שובה ישראל' • ראש הכולל הזכיר בהתרגשות את ביקורו ההיסטורי של אביו, מרן הגר\"ע יוסף זצוק\"ל • הראשל\"צ העניק לו את ספרו החדש ומסר שיעור מעמיק במשך למעלה משעה • תיעוד וסיקור (חרדים)",
+      "link": "https://www.kikar.co.il/haredim-news/rishon-lezion",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-01T08:21:06.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/political-news/eitam-knesset-speech-unity-government",
+      "title": "\"את אחיי אנוכי מבקש\": נאומו הנוקב של ח\"כ איתמר איתם על ממשלה עם ערבים",
+      "summary": "ח\"כ איתמר איתם קרא במליאה להקים ממשלת אחדות וציטט את יוסף: \"את אחיי אנוכי מבקש\" • תקף הישענות על מפלגות ערביות במקום הסכמה פנימית | הנאום המלא (כיכר בכנסת)",
+      "link": "https://www.kikar.co.il/political-news/eitam-knesset-speech-unity-government",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-01T08:20:00.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/rjc0hln17e",
+      "title": "הגינויים להצתת הכנסיות - ודרישת השגריר למעצרים: \"טרוריסטים שמביישים את ישראל\"",
+      "summary": "שורת גינויים בעקבות ההצתות וההשחתה בשתי כנסיות ומנזר סמוך לרמאללה. השגריר האמריקני הפרו-ישראלי מייק האקבי תקף, ודרש מהממשלה למצות את הדין עם הפורעים: \"אזרחים אמריקנים חיים בקהילות אלה ומתפללים בהן\". הנשיא הרצוג: \"הדבר מצער במיוחד, בהינתן שאנו נמצאים בפתחה של תקופת חג המולד\"",
+      "link": "https://www.ynet.co.il/news/article/rjc0hln17e",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-01T08:19:18.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/military/383963939",
+      "title": "מרוקו על המפה בעזה: הכוח הבינלאומי שיציב אתגר חדש לצה\"ל",
+      "summary": "בזמן שחמאס מאתגר את כוחות צה״ל לאורך קו הצהוב, משקם מנהרות ומייצר רקטות, מתגבשת פריסת מאות חיילים ממרוקו ומאפריקה ברפיח. בפיקוד הדרום מזהירים מהכאוס שבדרך",
+      "link": "https://www.walla.co.il/news/military/383963939",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-01T08:15:24.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/security-news/katz-condemns-church-arson-west-bank",
       "title": "שר הביטחון כ\"ץ על הצתת הכנסיות ביו\"ש: \"חציית קו אדום שאסור להשלים עימו\"",
       "summary": "שר הביטחון גינה בחריפות את הצתת הכנסיות בכפרים טייבה ועאבוד • קרא למשטרה ולשב\"כ לאתר את העבריינים ולמצות עימם את הדין | הדרישה המלאה (צבא וביטחון)",
@@ -39,6 +93,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-01T08:14:36.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/21970333",
+      "title": "התחקיר חשף: הכלי ההנדסי שזוהה בלילה לא דווח למפקדים – הבית הפלסטיני נהרס",
+      "summary": "תחקיר צה\"ל על הרס הבית בכפר ג'אלוד חשף כשלים בהעברת מידע ובמענה המבצעי: חשודים יצאו מיישוב ישראלי סמוך עם כלי הנדסי ופגעו בבית ובתשתית של מבנה נוסף √ חייל זיהה את הכלי ודיווח בקבוצת הביטחון היישובית, אך המידע לא הועבר למפקדים √ הרמטכ\"ל הורה להציב כוח צבאי קבוע באזור",
+      "link": "https://www.israelhayom.co.il/news/defense/article/21970333",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-01T08:13:31.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/world-news/sanchez-mariachi-band-protest",
@@ -95,6 +158,15 @@
       "pubDate": "2026-12-01T08:09:07.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/21970327",
+      "title": "אופירה אסייג חשפה: יאיר שרקי נפרד - וזה היה בן זוגו",
+      "summary": "הם כמעט לא סיפקו הצצות לחייהם האישיים, אבל אחרי כמה שנות זוגיות מתחת לרדאר הגיעה הפרידה • יאיר שרקי ונאור יחיא, מי שהיה דוברו של בנימין נתניהו, סיימו את הקשר",
+      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/21970327",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-01T08:06:38.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/hasidism/vizhnitz",
       "title": "ריקודי קודש על פי סוד | אלפי ילדי ויז'ניץ הרעידו את ההיכל בשמחתו של האדמו\"ר",
       "summary": "מעמד מרומם נערך אתמול (שני) לאלפי ילדי חסידות ויז'ניץ, לרגל שמחת שבע ברכות לנינת האדמו\"ר מויז'ניץ • בשיא המעמד פצחו הילדים בריקודי הקודש המיוחסים כפי שמנחיל הרבי במשך השנים • צפו בתיעוד (חסידים)",
@@ -111,6 +183,24 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-01T08:05:18.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/21970127",
+      "title": "\"אני עדיין בקשר קבוע עם אנשי מכבי תל אביב\"",
+      "summary": "מאמן מכבי תל אביב לשעבר מתייחס לראשונה לשמועות סביבו בחודשים האחרונים, לקשר עם מכבי חיפה (\"יש הרבה שקרים\"), לאפשרות שיאמן את נבחרת ישראל ולחיבור לכדורגל המקומי (\"חלק מהחיים שלי\") • וגם: מה דעתו על הסגל של הצהובים?",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21970127",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-01T08:03:55.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/21970245",
+      "title": "דווקא עכשיו: רשת הנעליים שפותחת חמישה סניפים חדשים",
+      "summary": "על רקע הטלטלות בענף ההנעלה וסגירת רשתות, SCOOP משקיעה כ־8 מיליון שקל בפתיחת חנויות חדשות בפריסה ארצית • וגם: כמה סניפים נוספים מתוכננים להיפתח עד סוף 2027?",
+      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/21970245",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-01T08:00:31.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/world-news/china-xi-jinping-anti-corruption-purges",
@@ -201,6 +291,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-01T07:46:58.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21969922",
+      "title": "\"לא מסכימים להגדרות\": אחמד טיבי סירב לכנות את חמאס ארגון טרור",
+      "summary": "סגן יו\"ר הכנסת משך את חתימתו מהצעת חוק משום שחמאס הוגדר בה ארגון טרור • בריאיונות לתקשורת הערבית הסביר את המהלך ואמר שהוא \"מסרב להגדרות והתניות\" • ההחלטה המקוממת עוררה ביקורת חריפה: \"מחר ישנו את הנוסח לחמאס ארגון צדקה?\"",
+      "link": "https://www.israelhayom.co.il/news/politics/article/21969922",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-01T07:46:42.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21969922",
@@ -330,6 +429,15 @@
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383963930",
+      "title": "ערימות אפר של 315 גופות אדם בלב המדבר",
+      "summary": "מטייל שנתקל בערימות אפר לצד דרך עפר בנבאדה חשף במקרה פרשה מקברית. יותר משנה לאחר מכן, מנהל בית לוויות לשעבר מואשם בהשלכת שרידיהם של 315 בני אדם במדבר. אלא שזהותם של מרבית המתים כנראה לא תיוודע לעולם",
+      "link": "https://www.walla.co.il/news/israel/383963930",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-01T07:18:30.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383963930",
       "title": "ערימות של אפר של 315 גופות אדם בלב המדבר",
       "summary": "מטייל שנתקל בערימות אפר לצד דרך עפר בנבאדה חשף במקרה פרשה מקברית. יותר משנה לאחר מכן, מנהל בית לוויות לשעבר מואשם בהשלכת שרידיהם של 315 בני אדם במדבר. אלא שזהותם של מרבית המתים כנראה לא תיוודע לעולם",
       "link": "https://www.walla.co.il/news/israel/383963930",
@@ -345,6 +453,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-01T07:13:57.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21969744",
+      "title": "פערים בין בנט לאיזנקוט: מתווה הגיוס עוד לא הוצג",
+      "summary": "יום עמוס בוועדות הכנסת: שתי ועדות מיוחדות יתכנסו לדיוני הכנה לקראת קריאה שנייה ושלישית בחוק יסוד: השפיטה • מתיחות בישראל ביתנו: מלינובסקי לא תגיע להצבעות",
+      "link": "https://www.israelhayom.co.il/news/politics/article/21969744",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-01T07:13:18.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21969744",
@@ -606,6 +723,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-01T06:38:36.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/environment/article-1394057",
+      "title": "התושבים נחנקו מהעשן - ראש העיר יצא להפגין: \"לא נאפשר טרור סביבתי\"",
+      "summary": "תושבים במעלה אדומים מתלוננים על עשן שחודר לבתיהם וגורם לתסמינים בריאותיים. ראש העיר הצטרף למחאה נגד הרשויות, בעוד נתונים ודוחות חושפים את היקף התופעה ואת הכשלים בטיפול בה",
+      "link": "https://www.maariv.co.il/news/environment/article-1394057",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-01T06:37:53.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/environment/article-1394057",
@@ -1366,7 +1492,7 @@
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/21969179",
       "title": "חשד לפשיעה לאומנית: ניסו להצית כנסיות - כתובות נאצה רוססו",
-      "summary": "שלושה אירועים קשים התרחשו במהלך הלילה • בעבוד דווח על פגיעה בשני כלי רכב וריסוס כתובות \"נקמה\" • בטייבה רוססו כתובות גרפיטי נוספות • במנזר פרן דלת הכניסה של המקום נשברה • טרם נעצרו חשודים במעורבות באירוע • דובר צה\"ל: \"הכתובות על שריפת תפילין על ידי כוחות הביטחון - שקר מוחלט\"",
+      "summary": "שלושה אירועים קשים התרחשו במהלך הלילה • בעבוד דווח על פגיעה בשני כלי רכב וריסוס כתובות \"נקמה\" • בטייבה רוססו כתובות גרפיטי נוספות • במנזר פרן דלת הכניסה של המקום נשברה • טרם נעצרו חשודים במעורבות באירוע • השגריר האמריקני מייק האקבי: \"מעשים שמביישים את ישראל\"",
       "link": "https://www.israelhayom.co.il/news/defense/article/21969179",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
@@ -27849,168 +27975,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-26T08:31:16.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/putin-almost-falls-kremlin-meeting",
-      "title": "תיעוד מביך מהקרמלין: פוטין כמעט התהפך לאחור מול הסולטן",
-      "summary": "הפגישה המדינית הפכה למופע בלתי צפוי: הרגע שתועד בקרמלין עורר גל תגובות, וגולשים הבחינו בפרט נוסף שלא ניתן להתעלם ממנו (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/putin-almost-falls-kremlin-meeting",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T08:31:08.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1392419",
-      "title": "ביישוב הערבי השקט בגליל נדהמו: צעיר בן 23 מהכפר תכנן לרצוח איש כוחות הביטחון",
-      "summary": "צעיר בן 23 מכאוכב אבו אל-היג'א, עקב לפי החשד אחרי איש כוחות ביטחון ולמד את שגרת יומו לקראת פיגוע דקירה; היום יוגש נגדו כתב אישום בגין הכנה למעשה טרור של רצח בנסיבות מחמירות",
-      "link": "https://www.maariv.co.il/news/military/article-1392419",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-26T08:30:51.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1392419",
-      "title": "מעקב, תכנון ויעד בצומת מנוף: כתב אישום נגד אחמד מנסור",
-      "summary": "צעיר בן 23 מכאוכב אבו אל-היג'א, עקב לפי החשד אחרי איש כוחות ביטחון ולמד את שגרת יומו לקראת פיגוע דקירה; היום יוגש נגדו כתב אישום בגין הכנה למעשה טרור של רצח בנסיבות מחמירות",
-      "link": "https://www.maariv.co.il/news/military/article-1392419",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-26T08:30:51.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/21936181",
-      "title": "\"טיפלנו בשרידי הנרצחים - ונשכחנו\": המחדל שממשיך לרדוף את אנשי המילואים",
-      "summary": "עשרות משרתי מילואים שטיפלו בממצאים קשים לאחר טבח 7 באוקטובר טוענים כי צה\"ל מעכב במשך חודשים את ההכרה בהם ואת זכאותם לסיוע נפשי ולהטבות • צה\"ל: \"הנושא מוכר ונמצא בטיפול, המשרתים יקבלו הכרה בהקדם\"",
-      "link": "https://www.israelhayom.co.il/news/defense/article/21936181",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T08:29:35.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/law-and-order/netanyahu-trial-mandelblit-returns-testify",
-      "title": "משפט נתניהו: אחרי הדרמה עם היועמ\"שית, מנדלבליט חוזר להעיד",
-      "summary": "לאחר שהשופטים הציגו בפני גלי בהרב-מיארה את הקשיים בתיקי נתניהו והציעו לשקול לוותר על האישום בתיק 4000, עדותו של היועמ\"ש לשעבר אביחי מנדלבליט נמשכת (משפט)",
-      "link": "https://www.kikar.co.il/law-and-order/netanyahu-trial-mandelblit-returns-testify",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T08:27:36.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rkbvulrjxx",
-      "title": "מאות רחפנים נתפסו: המאבק נגד התרחיש שמאיים על יו\"ש - וערי מרכז הארץ",
-      "summary": "יותר מ-530 רחפנים הוחרמו ביהודה ושומרון מתחילת השנה, בהם 15 במבצע לילי. בצה\"ל חוששים מהתבססות יכולות התקפיות, ובהן הפעלה מתואמת של להקות רחפנים - שמציבים אתגר בפני מערכות הגילוי - במרחק קצר מיישובים, כבישים ומרכזי אוכלוסייה בישראל",
-      "link": "https://www.ynet.co.il/news/article/rkbvulrjxx",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-26T08:27:06.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/21935764",
-      "title": "מבצעי בלאק פריידי: אלה חמשת הפריטים שהכי כדאי לחפש",
-      "summary": "בין ערימות המבצעים וההנחות, יש כמה פריטים ששווה במיוחד להכניס לסל הקניות • מג'ינס בגזרה הנכונה ועד תיק זמש וחולצת משבצות שחוזרת לאופנה - אלה חמשת הטרנדים שכדאי להכיר לפני שמתחילים שופינג",
-      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/21935764",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T08:25:57.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/businessman-breaks-silence-blood-libel-delayed-bur",
-      "title": "העסקן שובר שתיקה במכתב חריף: \"טפלו עלילת דם על יהודים ועיכבו את הקבורה\"",
-      "summary": "עסקן בכיר ומקורבו של הדיין הגאון רבי חיים יוסף דוד וייס, גאב\"ד סאטמר באנטווערפן, מפרסם מכתב גילוי דעת חריף לאחר עיכוב הקבורה של הנרצח מאומן, ר' יצחק אלמקייס הי\"ד במשך כחודשיים | \"הרב התיר להלין עד 48 שעות בלבד כדי שהמשטרה תברר את הרצח - כל מה שפורסם בשמו לאחר מכן הוא שקר וכזב\" | המכתב המלא (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/businessman-breaks-silence-blood-libel-delayed-bur",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T08:25:28.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/ben-gvir-haredi-public-appeal",
-      "title": "בן גביר בפנייה לציבור החרדי: ״החלטה כזו עלולה להיות בכייה לדורות״",
-      "summary": "ולפוליטיקאים החרדים, רגע לפני שאתם מקבלים החלטה שתקרע את הגוש האמוני מבפנים, זכרו את אחיכם, הציבור המסורתי, את הצעירים, את חוזרי התשובה, את המשפחות ואת האנשים הפשוטים שנשאו במשך שנים את החיבור הזה על כתפיהם | איתמר בן גביר בטור סוער ל'כיכר השבת' - על רקע המגעים הקואליציוניים בין המפלגות החרדיות לגוש השינוי (פוליטי)",
-      "link": "https://www.kikar.co.il/haredim-news/ben-gvir-haredi-public-appeal",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-26T08:24:31.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/tvreview/383963187",
-      "title": "אחרי הצפייה בסרט על נוהל יתוש, ברור מי צריך לתת את הדין",
-      "summary": "תדע כל אם, גם אם היא סבורה שצריך לשטח את עזה, שלוחמי צה\"ל מתעמתים עם דילמות מוסריות שכופה עליהם המצב בשטח, בעוד הפיקוד הבכיר נמלט מאחריות - ולא בפעם הראשונה",
-      "link": "https://www.walla.co.il/entertainment/tvreview/383963187",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-26T08:24:16.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/bj8iobbjmg",
-      "title": "ליעם נהרג בתאונה במעלה אדומים, הנהג טען בחקירתו: לא ידעתי שפגעתי בו",
-      "summary": "הרכב שפגע למוות בליעם ויינשטיין בן השנתיים נמצא ליד אולם ספורט בעיר - וכעבור זמן קצר אותר הנהג שעוכב לחקירה. בחקירתו טען כי לא היה מודע לפגיעה. אימו של ליעם: \"השמחה שלו האירה את כל הבית. תודה למי שהתפלל בשבילנו\"",
-      "link": "https://www.ynet.co.il/news/article/bj8iobbjmg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-26T08:21:06.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/21933989",
-      "title": "מכבי תל אביב קיבלה תמיכה ממקום לא צפוי: \"קמע המזל\"",
-      "summary": "העיתונאית הגרמנייה שרה ויצ'ורק הגיעה למשחק מול באיירן מינכן יחד עם כוכבת \"לאב איילנד\" • היא קיוותה לראות ניצחון מקומי, אבל כנראה שהביאה את המזל דווקא לצהובים • \"שוב נכשלתי\", היא כתבה בהומור",
-      "link": "https://www.israelhayom.co.il/sport/offside/article/21933989",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T08:20:39.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1392411",
-      "title": "נתניהו דוחף לתקיפה באיראן: הבכיר שישב בבור נדהם - \"אלוהים אדירים, לא יכול להיות\"",
-      "summary": "ראש המל\"ל לשעבר, ד\"ר איל חולתא, מותח ביקורת חריפה על העיסוק התקשורתי בתקיפה באיראן, ותוהה אם מאחורי ההצהרות עומדים מניעים אחרים. הוא מזהיר מפני תקיפה שלא תשיג את מטרתה: \"יש סכנה מאוד גדולה\"",
-      "link": "https://www.maariv.co.il/news/politics/article-1392411",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-26T08:20:10.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1392411",
-      "title": "בצל אמירות שר הביטחון: ראש המל\"ל לשעבר תוקף \"לא ככה מטפלים בזה\"",
-      "summary": "ראש המל\"ל לשעבר, ד\"ר איל חולתא, מותח ביקורת חריפה על העיסוק התקשורתי בתקיפה באיראן, ותוהה אם מאחורי ההצהרות עומדים מניעים אחרים. הוא מזהיר מפני תקיפה שלא תשיג את מטרתה: \"יש סכנה מאוד גדולה\"",
-      "link": "https://www.maariv.co.il/news/politics/article-1392411",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-26T08:20:10.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/21936444",
-      "title": "עידן עמדי חושף: \"עברתי ניתוח נוסף לפני שבועיים\"",
-      "summary": "הזמר והשחקן, שנפצע קשה בלחימה ברצועת עזה בינואר 2024, חשף כי עבר ניתוח נוסף בעקבות פציעתו, שבגללו אינו מופיע החודש • במסגרת שבוע ההוקרה לפצועי צה\"ל ביקש עמדי להפנות את תשומת הלב גם למי שפציעותיהם אינן נראות לעין",
-      "link": "https://www.israelhayom.co.il/culture/music/article/21936444",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T08:18:41.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/bycagisjxl",
-      "title": "מכלית דלק התהפכה, מכוניות עלו באש: 31 הרוגים באסון בכביש המהיר במצרים | תיעוד",
-      "summary": "שריפת ענק פרצה בכביש הטבעת המקיף את קהיר בעקבות התהפכות משאית שהובילה מוצרי נפט. לפחות 21 בני אדם נפצעו ו-27 כלי רכב נשרפו, בתיעודים מהזירה נראו להבות ענק ועשן שחור סמיך. \"המכוניות נדבקו זו לזו בגלל האש, לאנשים לא היה זמן לצאת והם נשרפו בתוכן. זה היה מזעזע\", סיפרו עדי ראייה",
-      "link": "https://www.ynet.co.il/news/article/bycagisjxl",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-26T08:17:55.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/21935568",
-      "title": "\"חוששים ממלחמת אזרחים\": צבי יחזקאלי בלב המעוז המוסלמי של צרפת",
-      "summary": "צבי יחזקאלי נכנס לתוך גל המהומות וההפגנות בצרפת כשהוא מוצא את ארגוני \"האחים המוסלמים\" • בביקור בעיירה טראפ, שבה התרחש פיגוע דמים נגד קהילת המהגרים, הוא מצא חשש מפני אובדן שליטה ואלימות אך גם רצון לשנות את צרפת לבלי היכר",
-      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/21935568",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T08:17:33.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/21935568",
-      "title": "\"חוששים ממלחמת אזרחים\": כתב ישראלי בלב המעוז המוסלמי של צרפת",
-      "summary": "צבי יחזקאלי נכנס לתוך גל המהומות וההפגנות בצרפת כשהוא מוצא את ארגוני \"האחים המוסלמים\" • בביקור בעיירה טראפ, שבה התרחש פיגוע דמים נגד קבילת המהגרים, הוא מצא חשש מפני אובדן שליטה ואלימות אך גם רצון לשנות את צרפת לבלי היכר",
-      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/21935568",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-26T08:17:33.000Z"
     }
   ]
 }
