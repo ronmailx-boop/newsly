@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T14:01:19.936Z",
+  "updatedAt": "2026-12-02T14:16:01.880Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,42 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/haredim/thief-caught-kol-torah-yeshiva-jerusalem",
+      "title": "דרמה בבית וגן: גנב פרץ לפנימיית ישיבת קול תורה - הבחורים לא חיכו למשטרה",
+      "summary": "חשוד פרץ לחדרי בחורים בפנימיית קול תורה בבית וגן וגנב ציוד אלקטרוני וכרטיסי אשראי • תלמידים תפסו ואזקו אותו עד הגעת השוטרים | גל גניבות בישיבה (חדשות חרדים)",
+      "link": "https://www.kikar.co.il/haredim/thief-caught-kol-torah-yeshiva-jerusalem",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-02T14:07:35.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383964218",
+      "title": "מיליוני מסמכים עדיין חסויים? המהלך החדש בפרשת אפשטיין",
+      "summary": "בית הנבחרים האמריקני אישר ברוב של 419 תומכים מול ארבעה מתנגדים הצעת חוק שתאפשר לנפגעות ולחברי קונגרס לנקוט הליכים משפטיים נגד משרד המשפטים בגין אי-פרסום חומרי החקירה",
+      "link": "https://www.walla.co.il/news/world/383964218",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-02T14:03:00.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/bknxbjpjxe",
+      "title": "מנהל בית אבות ועובדות נחקרו: חשד שזייפו צוואות של קשישות להשתלטות על דירות",
+      "summary": "האפוטרופוס הראשי גילה במסמכי 3 הקשישות שבינתיים נפטרו שמות בעלי תפקידים בבית האבות בגבעתיים, ובעקבות כך נעשתה פנייה למשטרה. לפי החשד, המנהל ו-4 עובדות ניצלו במרמה את מצב הקשישות כדי לגרוף מיליוני שקלים",
+      "link": "https://www.ynet.co.il/news/article/bknxbjpjxe",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-02T14:01:06.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/maariv-lanoar/test-yourself/article/21983020",
+      "title": "אוהבים את חנוכה? בואו נראה עד כמה אתם מכירים את החג",
+      "summary": "מי לא אוהב את חנוכה? סופגניות, סביבונים וכמובן חופש מבית הספר! אבל כמה אתם באמת יודעים על חג החנוכה? הגיע הזמן לגלות!",
+      "link": "https://www.israelhayom.co.il/maariv-lanoar/test-yourself/article/21983020",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-02T13:57:46.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/world-news/us-officer-slams-mother-to-ground",
       "title": "'אני לא יכולה לנשום': שוטר הטיח את האם לרצפה לעיני בתה הקטנה",
       "summary": "רגעים קשים תועדו במחוז אל פאסו שבקולורדו: ילדה קטנה נראית בוכה ומנסה להרחיק שוטר מאמה, רגע לאחר שהעימות ביניהם הידרדר למעצר אלים (חדשות בעולם)",
@@ -39,6 +75,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-02T13:55:53.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/education/article/21982912",
+      "title": "סכנת נפשות: כיתות מוצפות במועצה האזורית שבה 15 אלף תלמידים",
+      "summary": "בנווה מדבר מתריעים מפני ליקויי בטיחות חמורים במוסדות החינוך ומאשימה את משרד החינוך בהפרת התחייבויות ובעיכוב תקציבים • מנכ\"ל המועצה הודיע כי לא יוכל להמשיך לספק שירותי חינוך",
+      "link": "https://www.israelhayom.co.il/news/education/article/21982912",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-02T13:47:55.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1394654",
@@ -59,6 +104,24 @@
       "pubDate": "2026-12-02T13:43:46.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/21982798",
+      "title": "כולל מאמן בכיר: המתקפה על דני אבדיה ב-NBA",
+      "summary": "כריס פינץ', מאמן מינסוטה, האשים את כוכב פורטלנד בהתחזויות, וגם ב\"האתלטיק\" הצטרפו לביקורת והגדירו אותו כ\"אחד מסוחטי העבירות הגדולים בליגה\" • מנגד, מייקה נורי התייחס לתסכול של הישראלי מהשופטים וסיפק לו גיבוי: \"התשוקה והאש שלו הן מה שהופך אותו לשחקן טוב\"",
+      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/21982798",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-02T13:43:35.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/21982569",
+      "title": "\"מה אמרת על אמא שלי?\": הפיצוץ בין רון נשר לג'ובאני רוסו ב\"גולסטאר\"",
+      "summary": "תוכנית הריאליטי ממשיכה לספק שערוריות וריבים על המסך, כאשר הפעם הראפר וכוכב הכדורגל לשעבר נקלעו לעימות שגלש לפסים אישיים וקללות קשות - וכמעט עימות פיזי",
+      "link": "https://www.israelhayom.co.il/sport/offside/article/21982569",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-02T13:42:54.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1394639",
       "title": "מהיר קטן ועצבני - קטין מרהט גנב רכב",
       "summary": "מה שהחל בדיווח על רכב חשוד בכפר תראבין הסתיים במעצר קטין ובהפרות סדר. כוחות מג\"ב והמשטרה פתחו בחקירה",
@@ -68,6 +131,24 @@
       "pubDate": "2026-12-02T13:39:18.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/tech/archaeology/article/21982792",
+      "title": "ארכיאולוגית טוענת: \"חשפתי את קברו האבוד של אלכסנדר הגדול\"",
+      "summary": "אחרי כמעט שני עשורים של חפירות מתחת לפארק ציבורי באלכסנדריה נחשף מבנה ענק בעומק כעשרה מטרים • החוקרת היוונית טוענת שזה המאוזוליאום האגדי • במצרים מצננים את ההתלהבות",
+      "link": "https://www.israelhayom.co.il/tech/archaeology/article/21982792",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-02T13:38:16.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/restaurant-reviews/article/21980277",
+      "title": "7 שקלים ו-70 דקות בתור: בדקתי את טירוף הסופגניות באור יהודה",
+      "summary": "סרטוני הטיקטוק מבטיחים סופגניות ענקיות, טריות וזולות, אבל לא תמיד מצליחים להעביר את אורך התור • הגעתי לדוכן המדובר באור יהודה, טעמתי ארבע סופגניות וגיליתי שלא כל מה שמשתלם בכסף משתלם גם בזמן",
+      "link": "https://www.israelhayom.co.il/food/restaurant-reviews/article/21980277",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-02T13:34:48.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/world-news/snake-catcher-vs-bottle-battle-of-wits",
       "title": "מול נחש המוות: לוכד ובקבוק – מי ניצח בקרב המוחות?",
       "summary": "תיעוד יוצא דופן מאינדונזיה מציג מפגש מסוכן עם רב-פתן מלכותי ענק, שבמהלכו מתבצעת פעולה חריגה במיוחד מול מצלמות (חדשות בעולם)",
@@ -75,6 +156,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-02T13:33:44.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21982847",
+      "title": "הלחץ בתוך ישר! גובר: זו דרישת איזנקוט מהח\"כים ששוקלים להתנגד",
+      "summary": "קבוצה משמעותית של חברי כנסת במפלגה מעדיפה ממשלת אחדות על פני ממשלת מיעוט בתמיכת המפלגות הערביות • בסביבת איזנקוט דורשים ממי שלא יתמוך בממשלה להתפטר • כהנא ואיפרגן פרסמו הודעות תמיכה ביו\"ר המפלגה",
+      "link": "https://www.israelhayom.co.il/news/politics/article/21982847",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-02T13:33:16.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/21982780",
@@ -29199,60 +29289,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-27T14:21:03.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1392878",
-      "title": "גדי איזנקוט הזהיר: \"אל תטעו בי\"; הליכוד משיב: \"על מי אתה חושב שאתה יכול לעבוד?\"",
-      "summary": "איזנקוט מאשים את הליכוד במריחת זמן, חושף את הפשרות שהציע ומצהיר כי יקים ממשלה בתוך שמונה ימים. בליכוד טוענים כי כבר סיכם על הקמת ממשלה אחרת ותוקפים בחריפות את התנהלותו במשא ומתן",
-      "link": "https://www.maariv.co.il/news/politics/article-1392878",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-27T14:14:33.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1392878",
-      "title": "\"הרוטציה היא רק קצה הקרחון\": איזנקוט חושף את המשבר במגעים עם הליכוד",
-      "summary": "איזנקוט מאשים את הליכוד במריחת זמן, חושף את הפשרות שהציע ומצהיר כי יקים ממשלה בתוך שמונה ימים. בליכוד טוענים כי כבר סיכם על הקמת ממשלה אחרת ותוקפים בחריפות את התנהלותו במשא ומתן",
-      "link": "https://www.maariv.co.il/news/politics/article-1392878",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-27T14:14:33.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21947291",
-      "title": "בנט: מעדיפים ממשלת אחדות ציונית, אם לא נצליח נתקדם לאפשרות הפחות טובה",
-      "summary": "יו\"ר מפלגת ביחד פנה לחיילי הסדיר, למשרתי הקבע ולמילואימניקים, והתחייב לבחון כל מתווה גיוס והסכם קואליציוני לפי תרומתם להקלת הנטל • בנט הבהיר כי הוא מעדיף ממשלת אחדות ציונית בראשות גדי איזנקוט, על בסיס ברית המשרתים",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21947291",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-27T14:14:23.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21947328",
-      "title": "\"סכנה למדינה\": נתניהו תוקף את עבאס, ומאשים את איזנקוט בספינים",
-      "summary": "ראש הממשלה תקף את יו\"ר רע\"ם וטען כי הוא מציג מסרים שונים בעברית ובערבית, והזכיר ביקורים אצל משפחות מחבלים והשתתפות בכנס לצד בכירי חמאס • במקביל, דובר הליכוד האשים את יו\"ר מפלגת ישר כי כבר סגר ממשלה עם השמאל וחילק את תיקיה • בנט: מעדיפים ממשלת אחדות ציונית, אם לא נצליח נתקדם לאפשרות הפחות טובה",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21947328",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-27T14:14:02.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21947328",
-      "title": "לחץ מבפנים על נתניהו: תסכים להיות שני ברוטציה כדי למנוע ממשלה עם רע״ם",
-      "summary": "פרטים נוספים מיד",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21947328",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-27T14:14:02.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/21947297",
-      "title": "כמעט עשירית מהמין כולו: 26 יצורים נדירים נתפסו במזוודה",
-      "summary": "26 צבים מאחד המינים הנדירים בעולם נתפסו במזוודה של נוסע שעשה עצירת ביניים בסכיפהול בדרכו ממקסיקו להונג קונג • הדרך שבה הוסתרו מסבירה איך כמעט עשירית מהאוכלוסייה בטבע נדחסה לתיק אחד, וכמה כל אחד מהם שווה",
-      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/21947297",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-27T14:10:19.000Z"
     }
   ]
 }
