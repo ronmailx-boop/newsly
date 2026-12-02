@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T17:15:56.180Z",
+  "updatedAt": "2026-12-02T17:31:00.977Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/s1e004a6yqx",
+      "title": "איזנקוט נפגש שוב עם נתניהו: \"לא הצליח לדבר מעבר לסיסמאות שטחיות על אחדות\"",
+      "summary": "",
+      "link": "https://www.ynet.co.il/news/article/s1e004a6yqx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-02T17:28:43.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1394729",
+      "title": "בת 3 נשכחה בגן נעול ביבנה: שתי סייעות עוכבו לחקירה",
+      "summary": "פעוטה בת שלוש נשכחה בגן נעול ביבנה, עד שאמה הגיעה ומצאה את הדלת סגורה. השוטרים הזעיקו את הצוות, הגן נפתח והילדה נמצאה ישנה לבדה בחושך. שתי סייעות נחקרות בחשד לרשלנות",
+      "link": "https://www.maariv.co.il/news/law/article-1394729",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-02T17:18:12.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/netanyahu-pressures-eisenkot-releases-video",
+      "title": "נתניהו מגביר את הלחץ - ומפרסם סרטון נוסף: \"שומע את המועקה\"",
+      "summary": "בסרטון שפרסם הערב פונה ראש הממשלה בקריאה ישירה להקמת ממשלת אחדות לאומית, מדגיש כי הצעתו לוותר על הבכורה ברוטציה עודנה תקפה, וטוען כי ניתן להגיע להסכמות בתוך ימים אחדים | צפו (פוליטי)",
+      "link": "https://www.kikar.co.il/israel-news/netanyahu-pressures-eisenkot-releases-video",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-02T17:14:54.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/israel-news/netanyahu-pressures-eisenkot-releases-video",
       "title": "נתניהו מגביר את הלחץ על איזנקוט ומפרסם סרטון: \"שומע את המועקה, היד מושטת\"",
       "summary": "בסרטון שפרסם הערב פונה ראש הממשלה בקריאה ישירה להקמת ממשלת אחדות לאומית, מדגיש כי הצעתו לוותר על הבכורה ברוטציה עודנה תקפה, וטוען כי ניתן להגיע להסכמות בתוך ימים אחדים | צפו (פוליטי)",
@@ -39,6 +66,24 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-02T17:14:54.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/21984439",
+      "title": "\"הפועל תל אביב יכולה לחזור למאבק על אליפות היורוליג, כרגע זה נראה רע\"",
+      "summary": "בפרק החדש בפודקאסט של אתר \"באסקטניוז\" דנו על החודש הרע של האדומים ביורוליג, בו הפסידו בחמישה מתוך שישה משחקים: \"עדיין אין להם הגנה. עדיין קל מדי ליריבות לקלוע נגדם, בלי קשר לחמישייה שהם מעלים\" • וגם: סוגיית אלייז'ה בראיינט: \"לא סיפק את הסחורה\"",
+      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21984439",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-02T17:12:46.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383964294",
+      "title": "הילדה זועקת, האם נעצרת והסיבה מקוממת: התיעוד שהסעיר את ארה\"ב",
+      "summary": "יותר מ-2.7 מיליון צפיות לסרטון שבו נראה שוטר בקולורדו כורע על גבה של אם בעקבות עימות על גרירת רכבה, בעוד ילדתה זועקת ומנסה לחלץ אותה מידיו.",
+      "link": "https://www.walla.co.il/news/world/383964294",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-02T17:11:00.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/news/eisenkot-bloc-transition-government-scenario",
@@ -59,9 +104,27 @@
       "pubDate": "2026-12-02T17:07:00.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/magazine/hashavua/article/21984231",
+      "title": "טראמפ הבין את המסר: הצעד של איזנקוט שפגע בברית עם ארה\"ב",
+      "summary": "את כל הסיבות להתנגדותו של נשיא ארה\"ב לתקוף באיראן אפשר למצוא בבחירה הפוליטית שעשה יו\"ר ישר! • איזנקוט ושאר חבריו לגוש השמאל הפכו את השנאה וההונאה לאמנות • ומי בירושלים עדיין נחוש למנוע את אוסלו 2",
+      "link": "https://www.israelhayom.co.il/magazine/hashavua/article/21984231",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-02T17:05:23.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/21984541",
+      "title": "אחרי אופירה אסייג ומוריה אסרף: השותפה החדשה של אייל ברקוביץ'",
+      "summary": "אחרי שעזב לI24NEWS, מתברר מי תחלוק את שולחן השידור עם מגיש הטלוויזיה • במקביל, מי שמלווה אותו בתקופה האחרונה ברשת 13 קיבלה החלטה דרמטית לגבי עתידה • כל הפרטים",
+      "link": "https://www.israelhayom.co.il/culture/tv/article/21984541",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-02T17:04:41.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1394724",
       "title": "בעקבות הירי: המועדון של כוכב \"האח הגדול\" נסגר ל-30 יום",
-      "summary": "בעקבות אירוע הירי במועדון שבבעלות יוצא \"האח הגדול\" תום חיימוב, הוציאה המשטרה צו סגירה ל-30 יום. שניים מהפצועים יובאו להארכת מעצר, בהם גורם בארגון פשיעה, והמצוד אחר החשוד בירי נמשך",
+      "summary": "בעקבות אירוע הירי במועדון שבבעלות יוצא \"האח הגדול\", הוציאה המשטרה צו סגירה ל-30 יום. שניים מהפצועים יובאו להארכת מעצר, בהם גורם בארגון פשיעה, והמצוד אחר החשוד בירי נמשך",
       "link": "https://www.maariv.co.il/news/law/article-1394724",
       "source": "מעריב",
       "sourceKey": "maariv",
@@ -174,6 +237,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-02T16:36:32.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1394713",
+      "title": "למה דווקא עכשיו נחשף חץ 4: ההסבר של בכיר צה\"ל לשעבר",
+      "summary": "90% יירוט ב'שאגת הארי' וב'עם כלביא', ועכשיו מצטרפת חץ 4: לשעבר מפקד מערך ההגנה האווירית, תא\"ל במיל' רן כוכב, בריאיון ל-103FM על המערכת החדשה, על עיתוי החשיפה ועל העזרה מסוללות ה-THAAD האמריקאיות",
+      "link": "https://www.maariv.co.il/news/military/article-1394713",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-02T16:35:19.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1394713",
@@ -30000,24 +30072,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-27T17:35:09.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383963422",
-      "title": "צבא ארה״ב השבית אוניית סוחר שניסתה להפר את המצור על איראן",
-      "summary": "*לפי סנטקום, האונייה ״פסיפיק ארצ׳ר״ יצאה מנמל בנדר עבאס וצוותה התעלם מאזהרות חוזרות. מטוס אמריקני פגע בירכתיים והשבית את מערכת ההנעה. לפי הצבא האמריקני, הצוות האזרחי לא נפגע",
-      "link": "https://www.walla.co.il/news/world/383963422",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-27T17:29:51.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/21947352",
-      "title": "צבא ארה״ב: תקפנו ספינה איראנית שניסתה לפרוץ את המצור הימי",
-      "summary": "פיקוד המרכז האמריקני הודיע כי כלי טיס תקף את הספינה Pacific Archer, לאחר שניסתה להפר את המצור הימי חרף אזהרות חוזרות ונשנות • חימוש מדויק פגע בירכתיים והשבית את מערכת ההנעה, ללא נפגעים בקרב אנשי הצוות • צבא ארה\"ב: 158 כלי שיט הוסטו ממסלולם ושש ספינות הושבתו לאחר שלא נענו להוראות",
-      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21947352",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-27T17:26:38.000Z"
     }
   ]
 }
