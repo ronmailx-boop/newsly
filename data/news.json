@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T07:45:52.806Z",
+  "updatedAt": "2026-12-02T08:01:07.621Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,60 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/news/macron-statement-stuns-french-viewers",
+      "title": "לא התפטרנו ממנו: המשפט של מקרון שהדהים את הצופים הצרפתים",
+      "summary": "נשיא צרפת עמנואל מקרון העניק ראיון לפוליטיקו, והתייחס גם לסיום תפקידו במאי הקרוב כאשר לפי החוקה הצרפתית הוא אינו רשאי להתמודד פעם שלישית | מקרון שיגר גם אזהרה חריפה במיוחד לנשיא טראמפ (בעולם)",
+      "link": "https://www.kikar.co.il/news/macron-statement-stuns-french-viewers",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-02T07:54:12.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1394496",
+      "title": "תבע את שופרסל בגלל איחורים במשלוחים - וחויב ב-30 אלף שקל",
+      "summary": "ירון מאירי ביקש להגיש תביעה ייצוגית נגד שופרסל בעקבות איחורים במשלוחים ומוצרים חסרים. השופטת קבעה כי לא הוכחה הפרה שיטתית, דחתה את הבקשה וחייבה אותו בהוצאות של 30 אלף שקל",
+      "link": "https://www.maariv.co.il/news/law/article-1394496",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-02T07:52:27.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/qatar-washington-influence-billions",
+      "title": "1.2 מיליון דולר לכל אזרח: כך קטאר קנתה את וושינגטון",
+      "summary": "מחקרים חושפים את מנגנון ההשקעות העצום של קטר בכלכלה ובפוליטיקה האמריקאית • לובינג, אוניברסיטאות ועסקאות נשק של מאות מיליארדי דולרים | כך קנתה האמירות הקטנה השפעה חסרת תקדים (בעולם)",
+      "link": "https://www.kikar.co.il/world-news/qatar-washington-influence-billions",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-02T07:51:09.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3878285",
+      "title": "המאמן תקף את אבדיה בפומבי: \"עושה הרבה פלופים\"",
+      "summary": "כריס פינץ' סיפק אמירה חריפה אחרי הניצחון על פורטלנד: \"קשה מאוד לשמור עליו ועדיין לשמור על קור רוח\". במקביל שיבח את קומינגה על ההתמודדות מול הישראלי",
+      "link": "https://sports.walla.co.il/item/3878285",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-02T07:51:01.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1394493",
+      "title": "משפט נתניהו: מנדלבליט שב להעיד ונחקר נגדית בידי הפרקליטות",
+      "summary": "היועץ המשפטי לממשלה לשעבר שב לדוכן העדים במסגרת החקירה הנגדית של הפרקליטות, שתתמקד באישורים לפתיחת החקירות נגד נתניהו. ברקע: המלצת השופטים לסגת מהאישומים בתיק 4000",
+      "link": "https://www.maariv.co.il/news/law/article-1394493",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-02T07:50:25.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1394492",
+      "title": "הניסוי הסודי של סין בנשק חלל שמדאיג את ארה\"ב",
+      "summary": "סין מבצעת ניסויים סודיים בנשק חלל חדש במסלול סביב כדור הארץ, ארה\"ב בתגובה השיקה את נשק חלל משלה - \"כיפת הזהב\" בהיקף של 180 מיליארד דולר ורוסיה לא נותרת מאחור",
+      "link": "https://www.maariv.co.il/news/world/article-1394492",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-02T07:48:42.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/viral/article-1394420",
       "title": "הכתמים באסלה חוזרים שוב ושוב? הצבע שלהם עשוי לחשוף את הסיבה",
       "summary": "כתמים לבנים, ורודים, שחורים או חומים באסלה אינם בהכרח סימן ללכלוך. מומחים מסבירים כיצד לזהות את מקורם לפי הצבע והמרקם, ומה צריך לעשות כדי להיפטר מהם",
@@ -39,6 +93,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-02T07:43:33.000Z"
+    },
+    {
+      "id": "walla:https://finance.walla.co.il/item/3878283",
+      "title": "בנט רוצה לשחזר את המהלך של כחלון - אבל יש לו מכשול בעייתי",
+      "summary": "שר האוצר המיועד הגיע למסקנה שהצלחתו בטיפול במשרתים מחייבת גם קבלת אחריות על ועדת הכספים ומנהל מקרקעי ישראל",
+      "link": "https://finance.walla.co.il/item/3878283",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-02T07:31:31.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/21978753",
@@ -84,6 +147,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-02T07:19:25.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/celebs/local-news/383964116",
+      "title": "פצצה: מור ממן ודוד אזולאי יינשאו (שוב) כבר בשבוע הבא",
+      "summary": "בצל סערת ההיריון של בת זוגו לשעבר של אזולאי, לוואלה סלבס נודע כי השניים יעמדו שוב תחת החופה ביום שישי הבא, בחתונה אינטימית שתיערך בבית כנסת עם 50 מוזמנים בלבד",
+      "link": "https://www.walla.co.il/celebs/local-news/383964116",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-02T07:17:05.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/celebs/local-news/383964116",
@@ -183,6 +255,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-02T07:06:45.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/b1yyestk7e",
+      "title": "צורכי צה\"ל בכלל לא על הפרק: פערים בין ישר ליהדות התורה אחרי עדכון הרבנים",
+      "summary": "4 ימים למנדט של איזנקוט, אם לא יבקש הארכה: צוותי המו\"מ של יהדות התורה וישר ינסו לתת הזדמנות נוספת. המחלוקת סובבת סביב פטור מגיוס לחרדים: אצל איזנקוט סבורים שבג\"ץ לא יאשר חוק שאינו תחום, הרבנים מסרבים - וצורכי צה\"ל כלל לא על הפרק. העיתונות החרדית מציגה: חילוקי דעות גם בתוך המפלגה",
+      "link": "https://www.ynet.co.il/news/article/b1yyestk7e",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-02T07:04:53.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/b1yyestk7e",
@@ -27723,51 +27804,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-11-27T08:10:29.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3877813",
-      "title": "אירופה בוערת: הצדעה נאצית ותקרית דיפלומטית במארסיי",
-      "summary": "מנכ\"ל לבסקי סופיה טען שמאות תוקפים היו מצוידים באלות, חלקם גם בסכינים, ודרש להעניש בחומרה את המארחת. נשיא צרפת ונשיאת בולגריה גינו את האלימות",
-      "link": "https://sports.walla.co.il/item/3877813",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-27T07:57:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/dayan-haamet/rabbi-shalom-deutsch-passing-satmar",
-      "title": "7 שנים אחרי שבנו נרצח בפיגוע - העסקן הרב שלום דייטש ז\"ל הלך לעולמו",
-      "summary": "ברוך דיין האמת: מארה\"ב מגיעה הבשורה הקשה והמרה על פטירתו של העסקן הוותיק הרב שלום דייטש ז\"ל, אשר השיב נשמתו הזכה לבוראו עטור במעשים טובים והוא בן 60 בלבד | מסע הלוויה ייצא היום מוויליאמסבורג לקרית יואל (דיין האמת)",
-      "link": "https://www.kikar.co.il/dayan-haamet/rabbi-shalom-deutsch-passing-satmar",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-27T07:56:31.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383963372",
-      "title": "בדרך לממשלה? עבאס צפוי להכריז על חמאס כארגון טרור",
-      "summary": "ברע\"ם מעריכים כי עבאס יבצע את המהלך ההיסטורי עד יום א' כדי להקל על השתלבות המפלגה בקואליציה. במפלגה לא שוללים את האפשרות שיכהן כשר",
-      "link": "https://www.walla.co.il/news/politics/383963372",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-27T07:48:34.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1392700",
-      "title": "הבנות ראשוניות בין ישר לליכוד - והדרישה: האיש הזה יישאר מחוץ לממשלה",
-      "summary": "במגעים לממשלת אחדות, ישר מתנגדת לצירוף בן גביר ונתניהו טרם הסכים להותירו בחוץ • הבנות ראשוניות הושגו בנוגע למערכת המשפט, אך הרוטציה במחלוקת • בגוש השינוי חוששים מתרגיל של נתניהו ומתקיפה באיראן",
-      "link": "https://www.maariv.co.il/news/politics/article-1392700",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-27T07:47:21.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1392700",
-      "title": "הבנות ראשוניות בין ישר לליכוד - והדרישה: המפלגה הזו תישאר מחוץ לממשלה",
-      "summary": "במגעים לממשלת אחדות, ישר מתנגדת לצירוף בן גביר ונתניהו טרם הסכים להותירו בחוץ • הבנות ראשוניות הושגו בנוגע למערכת המשפט, אך הרוטציה במחלוקת • בגוש השינוי חוששים מתרגיל של נתניהו ומתקיפה באיראן",
-      "link": "https://www.maariv.co.il/news/politics/article-1392700",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-27T07:47:21.000Z"
     }
   ]
 }
