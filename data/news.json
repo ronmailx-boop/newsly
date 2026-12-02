@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T13:31:03.635Z",
+  "updatedAt": "2026-12-02T13:45:53.060Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,9 +32,54 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/bjtsct6k7x",
+      "title": "המבחן של המבקר החדש: האם אלרון יאתגר את המערכת שממנה בא, או יישר איתה קו?",
+      "summary": "בעוד שקודמו בתפקיד נמנע מעימות חזיתי עם בתי המשפט והפרקליטות, כניסתו של שופט העליון בדימוס לתפקיד מציבה אותו בצומת דרכים רגיש - בין שמרנות מרוסנת ומגבלות בג\"ץ, לבין הכרעות נפיצות על ניגודי עניינים של שרים והגנה על חושפי שחיתויות",
+      "link": "https://www.ynet.co.il/news/article/bjtsct6k7x",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-02T13:43:46.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1394639",
+      "title": "מהיר קטן ועצבני - קטין מרהט גנב רכב",
+      "summary": "מה שהחל בדיווח על רכב חשוד בכפר תראבין הסתיים במעצר קטין ובהפרות סדר. כוחות מג\"ב והמשטרה פתחו בחקירה",
+      "link": "https://www.maariv.co.il/news/law/article-1394639",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-02T13:39:18.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/snake-catcher-vs-bottle-battle-of-wits",
+      "title": "מול נחש המוות: לוכד ובקבוק – מי ניצח בקרב המוחות?",
+      "summary": "תיעוד יוצא דופן מאינדונזיה מציג מפגש מסוכן עם רב-פתן מלכותי ענק, שבמהלכו מתבצעת פעולה חריגה במיוחד מול מצלמות (חדשות בעולם)",
+      "link": "https://www.kikar.co.il/world-news/snake-catcher-vs-bottle-battle-of-wits",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-02T13:33:44.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/21982780",
+      "title": "ירדנה ארזי בווידוי מפתיע על רמי וריטה: \"לא סיפרתי\"",
+      "summary": "אחרי 40 שנים, הזמרת האגדית נזכרה בהצעה שקיבלה - והחליטה לדחות, בגלל חוסר ניסיון: \"ככה פספסתי\"",
+      "link": "https://www.israelhayom.co.il/culture/music/article/21982780",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-02T13:30:09.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/21982463",
+      "title": "אילנה אביטל: ''אף אחד לא עבר את מה שאני עברתי''",
+      "summary": "הזמרת חזרה לימים שבהם הייתה מלכת הבקתה של \"הישרדות VIP\", ואמרה משפט שהקפיץ את שי חי מהכיסא • היא סיפרה מה באמת קורה כשאתה לבד לגמרי על אי בסוף העולם • ואיך נראתה השיחה היחידה שהייתה לה שם",
+      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/21982463",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-02T13:26:22.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1394645",
       "title": "דרמה בשיא המגעים: בגוש השינוי מאשימים - מקורבי בנט ניסו לחולל מרד",
-      "summary": "בגוש השינוי זועמים על סביבת בנט וטוענים כי נעשו ניסיונות לשכנע ח\"כים בישר שלא לתמוך בממשלה שתישען על הסיעות הערביות. במקביל, אם לא יושגו הסכמות עם יהדות התורה עד הערב, השבעת הממשלה תידחה לשבוע הבא.",
+      "summary": "בגוש השינוי זועמים על סביבת בנט וטוענים כי נעשו ניסיונות לשכנע ח\"כים בישר שלא לתמוך בממשלה שתישען על הסיעות הערביות. במקביל, בגוש נערכים שהשבעת הממשלה תידחה לשבוע הבא",
       "link": "https://www.maariv.co.il/news/politics/article-1394645",
       "source": "מעריב",
       "sourceKey": "maariv",
@@ -138,6 +183,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-02T12:52:02.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/israel/article-1394628",
+      "title": "אחרי 3 שנים: תל אביב נפרדת מאתר ההנצחה בכיכר דיזנגוף",
+      "summary": "עיריית תל אביב הודיעה כי תפנה את התמונות, החפצים והמיצגים שהוצבו בכיכר דיזנגוף לזכר נרצחי 7 באוקטובר וחללי המלחמה, בשל מזג האוויר הסוער הצפוי. המשפחות נקראות לאסוף את חפציהן לפני הפינוי",
+      "link": "https://www.maariv.co.il/news/israel/article-1394628",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-02T12:51:33.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/israel/article-1394628",
@@ -282,6 +336,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-02T12:28:38.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1394618",
+      "title": "חשדה שגנבו לה חבילה מהדלת - ואז גילתה מה עשה השליח של וולט",
+      "summary": "תושבת תל אביב גילתה במצלמות האבטחה כי שליח וולט שהגיע למסור משלוח לשכנתה חשוד בלקיחת חבילה בשווי של יותר מ-1,100 שקל מפתח ביתה. לדבריה, החברה ניתקה את ההתקשרות עם השליח, אך החבילה לא הוחזרה",
+      "link": "https://www.maariv.co.il/news/law/article-1394618",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-02T12:28:06.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1394618",
@@ -1740,6 +1803,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-02T09:31:14.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21979656",
+      "title": "יוזמה חדשה: המהלך לשינוי תנאי היועצים הפרלמנטריים בכנסת",
+      "summary": "הסתדרות עובדי המדינה פנתה להנהלת הכנסת בבקשה לאגד את היועצים הפרלמנטריים בשורותיה • אם היוזמה תאושר, הם יוכלו ליהנות ממלגות לימודים, הטבות צרכניות, פעילויות רווחה מסובסדות והכשרות מקצועיות",
+      "link": "https://www.israelhayom.co.il/news/politics/article/21979656",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-02T09:27:49.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21979656",
@@ -29145,15 +29217,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-27T13:54:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21947216",
-      "title": "איזנקוט: הליכוד מושך זמן, אקים ממשלה חדשה",
-      "summary": "יו\"ר מפלגת ישר עדכן בפוסט לקראת השבת על מצב המגעים לממשלת אחדות עם הליכוד • לדבריו, נציגיו \"מתבצרים בעמדותיהם באופן שנועד להכשיל כל התקדמות\" • הוא הבהיר כי ידו עדיין מושטת לשותפות אמיתית, אך חזר והתחייב לממש את המנדט שניתן לו - ולהקים ממשלה במהלך שמונת הימים שנותרו • בליכוד תוקפים את איזנקוט: ביד אחת שלחת צוות למו״מ ובשנייה כבר סגרת ממשלה",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21947216",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-27T13:37:46.000Z"
     }
   ]
 }
