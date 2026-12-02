@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T13:01:21.125Z",
+  "updatedAt": "2026-12-02T13:16:07.612Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,42 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/world-news/russian-corn-ship-sinks-off-iran",
+      "title": "אסון מסתורי: ספינת תירס רוסית טבעה לפתע מול חופי איראן",
+      "summary": "הספינה יצאה מרוסיה בדרכה לאיראן, אך לא הגיעה ליעדה | בשעות הבוקר הוזעקו כוחות החילוץ לאירוע שהסתיים באסון כבד (חדשות בעולם)",
+      "link": "https://www.kikar.co.il/world-news/russian-corn-ship-sinks-off-iran",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-02T13:12:22.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/news/shikli-slams-police-protest-ban-kahana",
+      "title": "השר שיקלי חושף את הצביעות; \"מפגינים הסתערו עלי הרכב שלי וילדיי בפנים\"",
+      "summary": "השר תיאר הפגנות יומיומיות מול ביתו ומשפחתו במשך שנתיים • המשטרה אסרה קיום הפגנות סביב יישוב מגוריו של השר כהנא | \"חוק אחד לימין ואחד לשמאל\" (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/news/shikli-slams-police-protest-ban-kahana",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-02T13:06:29.000Z"
+    },
+    {
+      "id": "walla:https://finance.walla.co.il/item/3878288",
+      "title": "24 שעות, שתי עסקאות ענק: אלביט והתעשייה האווירית מסתערות",
+      "summary": "בהפרש של יממה, הכריזו שתי ענקיות הביטחון הישראליות על הקמת מיזמים עסקיים ותעשייתיים משותפים עם חברת אל-נאסר מערכות",
+      "link": "https://finance.walla.co.il/item/3878288",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-02T13:06:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383964182",
+      "title": "משבר חדש באיראן: הדיפלומטים גורשו, השגריר האירופי ננזף",
+      "summary": "לאחר שארבעה איראנים נחשדו בריגול וגורשו מבוסניה, משרד החוץ האיראני זמן את שגריר בוסניה במדינה לשיחת נזיפה. ברקע, טענות איראניות נגד הסתה אמריקאית",
+      "link": "https://www.walla.co.il/news/world/383964182",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-02T13:02:00.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/s100h6upk7l",
       "title": "\"אגרת גודש? מעתיקים רעיון בלי להתאים אותו לישראל. יהיו נתיבים לעשירים בלבד\"",
       "summary": "מנהל תחום התחבורה במכללת הגליל מתח ביקורת על הפתרון המוצע לבעיית הפקקים בוועידת התחבורה, התשתיות והאנרגיה של ynet ו\"ידיעות אחרונות\": \"אומרים 'זה עבד בלונדון' ומעתיקים. לא יוותרו על הרכב הפרטי ללא שיפור ברמת התחב\"צ, גם אם ישלמו הרבה מאוד כסף\". חוקר בעמותת \"תחבורה בדרך שלנו\": \"צריך שינוי פסיכולוגי, לא רק תשתיתי - אגרת גודש תנכיח את המחירים\"",
@@ -48,6 +84,24 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-02T12:58:09.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/recommendations/article/21982284",
+      "title": "איך לא ידענו לפני: 7 כלים שחייבים לאמץ בכל מטבח בישראל",
+      "summary": "יוצר תוכן קולינרי חשף שבעה כלי מטבח פשוטים וזולים שהפכו לחלק קבוע משגרת הבישול שלו, מפינצטה רפואית ועד תבניות קרח עם מכסה • כך תייעלו את העבודה מול הכיריים בלי ציוד יקר.",
+      "link": "https://www.israelhayom.co.il/food/recommendations/article/21982284",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-02T12:52:13.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/21982513",
+      "title": "הרב שמואל אליהו על הצתת הכנסיות: \"מעשה קונדס - לא טרור\"",
+      "summary": "בניגוד לגינויים החריפים בצמרת הרבנות הראשית, רבה של העיר צפת טוען כי הגינויים באשר להצתת הכניסות ביו\"ש מוגזמים וכי לא מדובר בטרור • \"כתבו גרפיטי ויש קצת פיח, אל תשוו את זה לרצח או עריפת ראשים\" • מנגד, הרב יצחק יוסף קבע: \"יש עליהם דין רודף\"",
+      "link": "https://www.israelhayom.co.il/news/local/article/21982513",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-02T12:52:02.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/israel/article-1394628",
@@ -104,6 +158,42 @@
       "pubDate": "2026-12-02T12:45:19.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21982510",
+      "title": "נתניהו שוחח עם הרב הירש במוצאי השבת האחרונה | פרסום ראשון",
+      "summary": "במהלך פגישה של עו\"ד ציון אמיר במעונו של מנהיג \"דגל התורה\", הועלה ראש הממשלה במפתיע על הקו - והשניים שוחחו ארוכות • בבית הרב הירש ובליכוד מכחישים: \"לא היה ולא נברא\"",
+      "link": "https://www.israelhayom.co.il/news/politics/article/21982510",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-02T12:42:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/21981700",
+      "title": "הפריט הראשון שנשים מעיפות מהארון של בן הזוג יפתיע אתכם",
+      "summary": "מתברר שלא מעט נשים לא רק קונות לבני הזוג שלהן בגדים בלי לשאול, אלא גם מחליטות אילו פריטים הגיע זמנם להגיע לפח",
+      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/21981700",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-02T12:39:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/other/article/21982142",
+      "title": "הפוליטיקאי שגלגל עיניים והחזיר לחיים את תיאוריית \"אנשי הלטאה\"",
+      "summary": "סרטון ויראלי של פוליטיקאי מניו-יורק עורר מחדש את אחת מתיאוריות הקונספירציה המפורסמות בעולם, שלפיה יצורים דמויי זוחלים מסתתרים בקרב בעלי הכוח וההשפעה • אלא שלתנועת העיניים החריגה יש ככל הנראה הסבר הרבה פחות מסתורי",
+      "link": "https://www.israelhayom.co.il/news/world-news/other/article/21982142",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-02T12:38:14.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/recipes/article/21980888",
+      "title": "בדיוק למזג האוויר הזה: המרק הכי מנחם שיש",
+      "summary": "לא צריך לבלות שעות במטבח כדי להכין מרק מנחם באמת • הסוד של המתכון הזה הוא בשילוב בין המרקם הקטיפתי לתוספת שהופכת אותו לארוחה שלמה • הוא לא דורש יותר מדי עבודה ומספק בדיוק את מה שמתחשק לאכול כשבחוץ יורד גשם",
+      "link": "https://www.israelhayom.co.il/food/recipes/article/21980888",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-02T12:35:30.000Z"
+    },
+    {
       "id": "walla:https://www.walla.co.il/news/politics/383964200",
       "title": "מסתייגים: כהנא יתקשה לתמוך בממשלה שתישען על המשותפת",
       "summary": "גדי איזנקוט זקוק לתמיכת החרדים, אך טרם נמצא פתרון משפטי למתווה הגיוס שיהיה מקובל על הרמטכ\"ל ועל הרב לנדו ויעמוד במבחן בג\"ץ",
@@ -120,6 +210,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-02T12:35:25.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21982391",
+      "title": "הנאום שריגש את 120 חברי הכנסת: \"אין לנו ניצחון, אם בדרך נפסיד זה את זה\"",
+      "summary": "חברת הכנסת ממפלגת \"ישר!\", אמו של ענר שפירא ז\"ל שנרצח ב-7 באוקטובר, נשאה את נאום הבכורה שלה במליאה • בדמעות פנתה אל משפחות השכול מכל הקשת הפוליטית וקראה לאחות את הקרעים: \"שכחנו כמה יפה המגוון והשוני - זו המשימה הגדולה שלי בבית הזה\"",
+      "link": "https://www.israelhayom.co.il/news/politics/article/21982391",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-02T12:30:19.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/world-news/azerbaijan-president-unusual-gift-trump",
@@ -381,6 +480,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-02T11:56:00.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/rkntn86yxx",
+      "title": "אשדוד עקפה את ת\"א, כבישים נחסמו בדרום: שיאניות הגשם והתיעודים | צפו במכ\"ם",
+      "summary": "בעוד ששיא המערכת עד כה נרשם בתחנת פלמחים של השירות המטאורולוגי עם 78 מ\"מ, באשדוד כבר נמדדו 60 מ\"מ גשם, ואחריה ת\"א ואשקלון עם 45 מ\"מ. הגשם הכבד הגיע גם לירושלים - ובמזרח העיר תועדו הצפות. כביש 90 נחסם באזור נחל עשוש בגלל שיטפון",
+      "link": "https://www.ynet.co.il/news/article/rkntn86yxx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-02T11:54:23.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/rkntn86yxx",
@@ -1038,6 +1146,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-02T10:34:35.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/21980501",
+      "title": "חודש אחרי שעזבה את הארץ: מגישת ערוץ 14 משתפת",
+      "summary": "יערה זרד שהודיעה בסוף חודש אוקטובר האחרון על עזיבת תוכניתה \"חמש\" בערוץ 14 פרסמה היום לפני זמן קצר תמונות מרהיבות כשהיא הרחק מישראל",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/21980501",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-02T10:32:55.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/21980501",
@@ -29028,24 +29145,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-11-27T13:17:05.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/health/article-1392859",
-      "title": "המקרה השלישי מאז מות הצעירה: כלב נגוע בכלבת נלכד בעיר מע'אר",
-      "summary": "רצף אירועים של גילויי כלבת בצפון ובמרכז הארץ, עם 122 מקרי כלבת בישראל מאז תחילת השנה. ביקורת ציבורית נשמעה על אוזלת היד של משרדי הממשלה בטיפול - שמותיר את הרשויות המקומיות להתמודד לבדן מול התופעה",
-      "link": "https://www.maariv.co.il/news/health/article-1392859",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-27T13:06:21.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383963409",
-      "title": "בן גביר תבע את אולמרט במאות אלפי שקלים - וזה מה שקבע השופט",
-      "summary": "כמעט שלוש שנים לאחר הגשת תביעת לשון הרע, סכום התביעה יופחת ביותר ממחצית. בית המשפט הורה למחוק פרטים מעברו הפלילי של אולמרט מכותרת כתב התביעה",
-      "link": "https://www.walla.co.il/news/politics/383963409",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-27T13:06:00.000Z"
     }
   ]
 }
