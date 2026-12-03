@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T20:16:00.453Z",
+  "updatedAt": "2026-12-03T20:31:16.808Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/law-and-courts/former-lawyer-forged-deceased-signatures-6-years-prison",
+      "title": "עו\"ד לשעבר הורשע בהונאת ענק: 6 שנות מאסר בחיפה",
+      "summary": "עורך דין לשעבר ניצל את מעמדו במשך 16 שנים כדי להונות בעלי קרקעות, רשויות ואת לשכת רישום המקרקעין בפרשה חמורה שנחשפה בחקירת המשטרה ורשות המסים; בית משפט השלום בחיפה שלח אותו למאסר ממושך והטיל עליו קנס ופיצויים כבדים לעשרות הקורבנות (בית המשפט)",
+      "link": "https://www.kikar.co.il/law-and-courts/former-lawyer-forged-deceased-signatures-6-years-prison",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-03T20:25:24.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/h11d21jlmg",
+      "title": "ראש מטה במשרד רה\"מ יועמד לדין משמעתי: \"מסר מידע כוזב בקו\"ח\"",
+      "summary": "הפרקליטות הגישה תובענה משמעתית נגד עו\"ד רואי כחלון, ראש המטה לטיפול באלימות בחברה הערבית. בין השאר, נטען שמסר מידע כוזב שניהל מועדון כושר ושניהל 50 עובדים בפרקליטות. עו\"ד כחלון: \"זו התעמרות. לא אירתע ולא אשתוק\"",
+      "link": "https://www.ynet.co.il/news/article/h11d21jlmg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-03T20:24:29.000Z"
+    },
+    {
       "id": "walla:https://sports.walla.co.il/item/3878473",
       "title": "בשיחה עם ערן זהבי: אייל ברקוביץ' הסביר את העזיבה הדרמטית",
       "summary": "אגדת מכבי ת\"א השיק פודקאסט חדש ואירח את \"הקוסם\", אחרי העזיבה שלו את ערוץ 13: \"ברגע שהשעו אותי, משהו בי כבה. הרגשתי שאנחנו הולכים לכיוונים שונים\"",
@@ -57,6 +75,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-03T20:04:30.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/21994373",
+      "title": "ההסבר של רן קוז'וך ליכולת הרעה של הפועל באר שבע",
+      "summary": "מאמן האלופה, שספר משחק חמישי ברציפות ללא ניצחון לאחר 0:0 עם בני סכנין, נימק את הסיבות לחוסר כיבוש השערים: \"הכנו את הקבוצה לדבר אחד ואז בזבזנו מחצית, שחקנים איבדו את הביטחון שלהם\"",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21994373",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-03T20:02:31.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/hj6m41yxml",
@@ -34599,96 +34626,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-11-28T20:32:32.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/21952101",
-      "title": "לאחר שהתגרה בשוער והוחלף: ירדן שועה הגיב על הפציעה",
-      "summary": "כוכב בית\"ר ירושלים הסביר לאחר האירוע החריג: \"אוהבים לעשות מכל דבר פיל\" • אלמוג כהן הבין את הקהל (\"יכול להיות שגם אני הייתי שורק בוז\"), אך היה מרוצה מהשינוי: \"השתחרר הרבה לחץ\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21952101",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-28T20:29:55.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/21952101",
-      "title": "אלמוג כהן: \"במחצית יכול להיות שגם אני הייתי שורק בוז\"",
-      "summary": "מאמן בית\"ר ירושלים הבין את הקהל, אך היה מרוצה מהשינוי של קבוצתו: \"השתחרר הרבה לחץ, זה חשוב בשביל הקהל\" • על ירדן שועה לא היה מוכן לדבר: \"לא יכול לספר הרבה, אני לא יודע מה קרה\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21952101",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-28T20:29:55.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/21952131",
-      "title": "\"כל הבניין שלי רעד\": שתי רעידות אדמה טלטלו את דרום קליפורניה",
-      "summary": "שתי רעידות אדמה בעוצמות 5.0 ו־5.1 הורגשו בתוך כשעתיים בדרום קליפורניה, סמוך ללוס אנג'לס, באחד מסופי השבוע העמוסים בשנה • בנמל התעופה LAX נרשמו שיבושים, חלונות התנפצו, לוחות תקרה נפלו ומטוס נאלץ לחזור על עקבותיו • הרשויות בוחנות נזקים ומזהירות מפני רעידות משנה",
-      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21952131",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-28T20:25:15.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/ben-gvir-tells-interpol-police-chief-not-represent",
-      "title": "בן גביר הודיע לאינטרפול: \"המפכ\"ל לא מייצג את ישראל\"",
-      "summary": "עימות חריג התפתח בין בן גביר למפכ\"ל המשטרה דני לוי סביב נסיעתו המתוכננת של האחרון לכנס האינטרפול העולמי | בן גביר הודיע כי יציאתו של המפכ\"ל לחו\"ל לא אושרה על ידו, וכי לוי אינו מייצג את עמדת השר בנסיעתו (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/ben-gvir-tells-interpol-police-chief-not-represent",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-28T20:24:38.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/environment/article/21951488",
-      "title": "שיא היסטורי במקרי הכלבת: אלו הסיבות לזינוק",
-      "summary": "עם יותר מ-122 מקרים מאומתים והערכה כי הנתון יזנק לכ-150, ישראל רושמת את התפרצות הכלבת החמורה ביותר מאז הקמת המדינה • בחסות המלחמה ואיסוף לא מבוקר של כלבים משוטטים מאזורי קרב, הנגיף הקטלני חדר ללב ערי השרון וגוש דן • ימים לאחר מותה הטרגי של צעירה ממרכז הארץ, וטרינרים זועמים על אוזלת היד ברשויות",
-      "link": "https://www.israelhayom.co.il/news/environment/article/21951488",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-28T20:24:19.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/environment/article/21951488",
-      "title": "שיא היסטורי במקרי הכלבת: מה גרם לזינוק?",
-      "summary": "עם יותר מ-122 מקרים מאומתים והערכה כי הנתון יזנק לכ-150, ישראל רושמת את התפרצות הכלבת החמורה ביותר מאז הקמת המדינה • בחסות המלחמה ואיסוף לא מבוקר של כלבים משוטטים מאזורי קרב, הנגיף הקטלני חדר ללב ערי השרון וגוש דן • ימים לאחר מותה הטרגי של צעירה ממרכז הארץ, וטרינרים זועמים על אוזלת היד ברשויות",
-      "link": "https://www.israelhayom.co.il/news/environment/article/21951488",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-28T20:24:19.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21952176",
-      "title": "ללא אישור השר: המפכ\"ל יוצא להונג קונג - בן גביר תוקף",
-      "summary": "רנ\"צ דני לוי ישתתף בכנס האינטרפול העולמי • בלשכת השר לביטחון לאומי מבקרים את ההתעלמות מישיבת הקבינט מחר: \"אין כל סיבה ממשית שלא יישאר בארץ\" • במשטרה מנגד מסבירים מדוע הטיסה חיונית דווקא עכשיו",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21952176",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-28T20:23:36.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21949421",
-      "title": "איזנקוט הידעת? כשנתניהו אמר לגנץ \"מסכים להיות שני ברוטציה\"",
-      "summary": "על רקע חוסר האמון הבולט, ראש הממשלה הציעה פעמיים ליו\"ר כחול לבן להיכנס לפניו ללשכת ראש הממשלה • בנוסף, גם בנט קיבל הצעה דומה רגע לפני שהוקמה הממשלה עם לפיד • הפעם זה ייגמר אחרת?",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21949421",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-28T20:22:15.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/hasidism/rebbe-of-tsanz-celebrates-vizhnitz-rebbes",
-      "title": "בהיכל רוזנברג; הרבי מצאנז פיאר בשמחתם של האחים האדמו\"רים לבית ויז'ניץ",
-      "summary": "האדמו\"ר מצאנז פיאר ביום חמישי האחרון את שמחת שבע הברכות לנכד מחותנו, הגה\"צ רבי מנחם ארנסטר ראש ישיבת ויז'ניץ, עם הכלה נכדת האחים האדמו\"רים מוויז'ניץ ויליאמסבורג וויז'ניץ בית שמש, שנערך בהיכל רוזנברג בקריית צאנז בנתניה (חסידים)",
-      "link": "https://www.kikar.co.il/hasidism/rebbe-of-tsanz-celebrates-vizhnitz-rebbes",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-28T20:20:45.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/article/21952028",
-      "title": "עושים סדר: 5 משרדי הממשלה שמקבלים את התקציב הגדול ביותר",
-      "summary": "לאן הולך הכסף שלנו? יואב אברהמי וצהיי הגוס מדרגים בפינת \"טופ 5\" של \"היום פלוס\" את חמשת משרדי הממשלה המתוקצבים בישראל",
-      "link": "https://www.israelhayom.co.il/lifestyle/article/21952028",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-28T20:16:07.000Z"
     }
   ]
 }
