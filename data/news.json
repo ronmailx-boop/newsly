@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T12:31:02.544Z",
+  "updatedAt": "2026-12-03T12:46:07.753Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,60 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/ryzqir01xx",
+      "title": "ראובן הגיבור נקבר בישראל, שנה אחרי הטבח באוסטרליה: \"משאלת חייו\"",
+      "summary": "שנה אחרי הפיגוע בחוף בונדיי בסידני, ראובן מוריסון הובא למנוחות בהר הזיתים בירושלים: \"זו הייתה משאלתו\". משפחתו הגיעה במיוחד, בזק\"א סייעו: \"זכות גדולה\". זה סיפורו של בן ה-62 שהיגר מברית המועצות - ונרצח בהגנה על אחרים",
+      "link": "https://www.ynet.co.il/news/article/ryzqir01xx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-03T12:34:38.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1395041",
+      "title": "מעצמה גרעינית נכנסת לתמונה: המהלך החדש נגד החות'ים",
+      "summary": "פקיסטן נערכת להצטרף לסעודיה במערכה נגד החות'ים בתימן, לאחר שפרסה עשרות אלפי חיילים בממלכה. שר ההגנה מבטיח פעולה בימים הקרובים, בעוד שהמהלך מציב את המעצמה הגרעינית בפני עימות אפשרי עם איראן",
+      "link": "https://www.maariv.co.il/news/world/article-1395041",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-03T12:31:51.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/security-news/israel-space-satellite-constellation-defense",
+      "title": "מלחמת החלל: עשרות מיליארדים לכיסוי מודיעיני 24/7",
+      "summary": "ראש מנהלת החלל במפא\"ת מכריז על מעבר לרשת לוויינים צפופה • עשרות מיליארדי שקלים יושקעו בעשור הקרוב | כיסוי מודיעיני בכל שעה ובכל מזג אוויר (תקיפה והגנה)",
+      "link": "https://www.kikar.co.il/security-news/israel-space-satellite-constellation-defense",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-03T12:31:30.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/93536",
+      "title": "לה פן מטילה פצצה: אם אבחר - אבטל את ההכרה במדינת פלסטין",
+      "summary": "",
+      "link": "https://www.kikar.co.il/scoop-news/93536",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-03T12:31:16.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/viral/article-1395031",
+      "title": "משל העקרב והשוואה לנז\"א: ברשת לא מרחמים על נפתלי בנט",
+      "summary": "לאחר המרד של חברי מפלגתו, בנט הפך למוקד ללעג ברשתות החברתיות. הגולשים הציפו ממים, סרטונים סאטיריים ותגובות עוקצניות, ולא חסכו בביקורת על התנהלותו ועל עתידו הפוליטי",
+      "link": "https://www.maariv.co.il/news/viral/article-1395031",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-03T12:30:13.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/films/article/21989484",
+      "title": "\"הלם העתיד\": פסטיבל קולנוע דוקומנטרי חדש בסינמטק תל אביב יעסוק בבינה מלאכותית",
+      "summary": "סרטים תיעודיים מהארץ ומהעולם, חלקם בהקרנת בכורה, לצד שיחות והרצאות של חוקרי מוח וטכנולוגיה • על הפרק: שכפול בני אדם, מעקב דיגיטלי בסין ובוט של מנכ\"ל OpenAI • מדי ערב תוקרן עבודת וידאו מאפינג על חזית בניין הסינמטק",
+      "link": "https://www.israelhayom.co.il/culture/films/article/21989484",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-03T12:29:59.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/haredim-news/bondi-beach-terror-attack-one-year-later",
       "title": "שנה למתקפת הטרור שטלטלה את אוסטרליה – בונדיי ביץ' עדיין מדממת",
       "summary": "שנה למתקפת הטרור בבונדיי ביץ' שבאוסטרליה, הטבח שגבתה את חייהם של 16 יהודים במסיבת חנוכה של חב\"ד: הקהילה בבונדי מתקשה למלא את החלל שהותיר הרב אלי שלנגר הי\"ד, שוטרים חמושים מאבטחים את המוסדות ללא הפסקה – ובאוסטרליה מנסים כעת לאחות את הקרע מול הקהילה היהודית (חרדים)",
@@ -39,6 +93,33 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-03T12:29:25.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/21990316",
+      "title": "אחרי כשנתיים: קרן פלס מכריזה על שיר חדש בהפתעה",
+      "summary": "הזמרת פרסמה היום הצצה ראשונה לסינגל \"אין לי סיבה להיות עצובה\", שיהיה זמין להאזנה ביום שני הקרוב • בטיזר קצר מהאולפן ומהבית היא חושפת שורות ראשונות מתוך השיר החדש",
+      "link": "https://www.israelhayom.co.il/culture/music/article/21990316",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-03T12:28:26.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21990550",
+      "title": "\"תעצור\": האיש שהזהיר את בנט שיישאר לבד",
+      "summary": "בעיצומם של המגעים להקמת ממשלה בראשות איזנקוט, נשמע איש אמונו של יו\"ר ביחד צועק עליו, בניסיון למנוע את הצהרתו • \"אתה תישאר חבר כנסת בודד\", הטיח בו • בנט, שטען בפני מקורביו כי לא יעבור שוב מסע השמצות, סרב להקשיב - והתחזית התגשמה • בנט נשאר כמעט בלי אנשים לצדו",
+      "link": "https://www.israelhayom.co.il/news/politics/article/21990550",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-03T12:27:52.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/hk8pj1kemg",
+      "title": "מרין לה פן: אבטל את הכרת צרפת במדינה פלסטינית. זו מדינת טרור",
+      "summary": "המועמדת לנשיאות צרפת הכריזה כי אם תיבחר, תוביל לביטול ההכרה במדינה פלסטינית. \"ההכרזה של מקרון חיזקה את חמאס\", טענה",
+      "link": "https://www.ynet.co.il/news/article/hk8pj1kemg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-03T12:27:29.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/hk8pj1kemg",
@@ -57,6 +138,42 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-03T12:26:50.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/global/article/21990542",
+      "title": "נציגת פולין באירוויזיון פרשה: \"אזרחים בעזה משלמים את המחיר\"",
+      "summary": "אחרי שהעפילה לשלב הבא בקדם הפולני, הזמרת הודיעה על פרישה שתוכננה מראש. בסטורי שהעלתה הסבירה למה חיכתה לרגע הזה, וגם הזכירה פוליטיקאי ישראלי מוכר",
+      "link": "https://www.israelhayom.co.il/forreal/global/article/21990542",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-03T12:23:24.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/21989933",
+      "title": "מי מפנק יותר בדמי החנוכה? הפער המפתיע בין דתיים לחילונים",
+      "summary": "סקר חדש לקראת חנוכה חושף כי 89% מהציבור החרדי מתכוונים להעניק דמי חנוכה או מתנות, לעומת 61% מהציבור החילוני • אלא שדווקא החילונים נוטים לשלם יותר: 30% מהם מתכננים לרכוש ביותר מ־100 שקלים לילד, לעומת 18% מהדתיים • וכמה מוציאים בממוצע על כל ילד?",
+      "link": "https://www.israelhayom.co.il/news/local/article/21989933",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-03T12:20:27.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21990411",
+      "title": "על חשבון החינוך הבלתי פורמלי: 2.6 מיליון שקלים צפויים לעבור לבתי הדין הרבניים",
+      "summary": "הצעת החלטה חדשה מבקשת לשנות את חלוקת הכספים הקואליציוניים בתקציב 2026 • הכסף מיועד בין היתר לטיפול בתיקי עגינות ולהכשרת דיינים • 3 מיליון שקלים נוספים יוקצו למכינות הקדם־צבאיות בעקבות גידול במספר החניכים • בסך הכול מדובר בהעברה מתוכננת של 5.6 מיליון שקלים, שעדיין טרם אושרה סופית",
+      "link": "https://www.israelhayom.co.il/news/politics/article/21990411",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-03T12:18:41.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/21990587",
+      "title": "8 נרות, 8 הרגלים: כך תכניסו יותר בריאות לחיים",
+      "summary": "למה אנחנו יודעים מה טוב לנו, ובכל זאת מתקשים לעשות את זה? לקראת חנוכה, שמונה צעדים קטנים שיעזרו להצית מחדש את המוטיבציה, לאמץ הרגלים בריאים ולהתמיד בהם - ויש גם שמש אחד שמזכיר לנו למה בכלל התחלנו",
+      "link": "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/21990587",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-03T12:18:32.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1395035",
@@ -129,6 +246,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-03T12:08:18.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/21990133",
+      "title": "\"אם הייתם אומרים לי שאני אתחיל את השנה רווק ואסיים נשוי לא הייתי מאמין\"",
+      "summary": "חודשים ספורים לאחר שנישא לסשה ישראלוביץ', הזמר התייחס לשינוי בחייו והקדיש מסר אישי לאשתו ולקהל",
+      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/21990133",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-03T12:05:56.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/21990133",
@@ -33618,24 +33744,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-11-28T12:48:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/21949372",
-      "title": "כוכב מכבי תל אביב נקט בצעד משמעותי - ומבוקש באולימפיאקוס",
-      "summary": "אלופת היורוליג מחפשת מחליף לז'אן מונטרו הפצוע וסימנה את ג'ימי קלארק • הגארד הצטרף לסוכנות של סוכן העל מישקו רזנטוביץ', ואין לו סעיף יציאה מהחוזה בצהוב",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21949372",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-28T12:36:45.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383963460",
-      "title": "4 עובדי חשמל הותקפו בבנימין - שניים מהם ישראלים",
-      "summary": "שלושה עובדי חברת החשמל המזרח ירושלמית נפצעו בתקיפת רעולי פנים בכפר אל-מוע'ייר שבבנימין, בעת שעסקו בתיקון עמוד חשמל. כוחות צה\"ל ומג\"ב הוזעקו למקום, והמשטרה פתחה בחקירה. בתיעוד נשמעו זועקים: ״מה עשינו?״",
-      "link": "https://www.walla.co.il/news/israel/383963460",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-28T12:34:00.000Z"
     }
   ]
 }
