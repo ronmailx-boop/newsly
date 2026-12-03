@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T03:31:02.010Z",
+  "updatedAt": "2026-12-03T03:45:53.466Z",
   "sources": [
     {
       "key": "ynet",
@@ -273,6 +273,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-02T21:39:34.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/celebs/local-news/383964330",
+      "title": "לאחר שתמכה בו בבחירות: מעיין אדם מגיבה להצהרת בנט",
+      "summary": "אשת התקשורת, שתמכה בבנט בבחירות, הגיבה לראשונה להצהרה שלו כי לא ייכנס לממשלה בתמיכת הרשימה המשותפת, על אף ההבטחה להחליף את השלטון הקיים",
+      "link": "https://www.walla.co.il/celebs/local-news/383964330",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-02T21:35:58.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/skv2lwc1xx",
@@ -31116,24 +31125,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-11-28T03:50:05.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1392969",
-      "title": "אשת עסקים ישראלית נעצרה בשדה התעופה בתאילנד",
-      "summary": "הילה סוויסה, אשת עסקים ישראלית בת 34, נעצרה בנמל התעופה בקוסמוי בחשד לרכישת קרקעות שלא כחוק ולמסירת מידע כוזב לרשויות • המעצר בוצע במסגרת מבצע אכיפה נרחב בתאילנד • סוויסה מכחישה את החשדות",
-      "link": "https://www.maariv.co.il/news/world/article-1392969",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-28T03:42:56.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/21948426",
-      "title": "בגלל פציעה: ממדאני יחמיץ את מצעד חג ההודיה בניו יורק",
-      "summary": "ראש העיר עבר בהצלחה ניתוח לתיקון קרע בגיד אכילס ברגלו הימנית, לאחר שנפצע במהלך משחק כדורגל עם אנשי לשכתו • הוא שוחרר לביתו וצפוי להחלים באופן מלא • בעקבות הוראות הרופאים, ייעדר מהמצעד המסורתי של Macy’s, שייערך השנה בפעם ה-100 ונדחה בשל מזג האוויר הסוער",
-      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21948426",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-28T03:42:34.000Z"
     }
   ]
 }
