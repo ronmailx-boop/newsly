@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:16:04.453Z",
+  "updatedAt": "2026-12-03T18:31:08.174Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,60 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1395192",
+      "title": "מניו יורק ועד לונדון: המצוד אחרי זרועות הטרור של איראן | עמית יגור",
+      "summary": "​המלחמה של הביון המערבי מול זרועות התמנון של איראן ברחובות אירופה וארה\"ב: האם זו תחילת הסוף של עצימת העיניים במערב?",
+      "link": "https://www.maariv.co.il/news/opinions/article-1395192",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-03T18:29:49.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383964463",
+      "title": "הילודה ביפן סוף סוף בעלייה, לא רק בגלל קמפיין שידוכים בבירה",
+      "summary": "הרווקים היפנים עדיין מעדיפים לישון לבד, אבל גל חתונות מאוחר, מבצע שידוכים של עיריית טוקיו ותאריך עם שלוש שמיניות שברו רצף ירידות של עשר שנים",
+      "link": "https://www.walla.co.il/news/world/383964463",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-03T18:26:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/huang-grilled-live-nvidia-ceo-breaks-down",
+      "title": "הואנג שוב על הגריל - והפעם בשידור חי: מנכ\"ל אנבידיה נשבר מול המצלמות",
+      "summary": "הואנג מתייצב בפני חברי ועדת הבנקאות של הסנאט האמריקאי, לאחר שמוקדם יותר השבוע העיד בבית הנבחרים | הסנאטורים חוקרים את המנכ\"ל על קשריו עם המרגלת הסינית - והפעם הוא גם מודה לראשונה (חדשות)",
+      "link": "https://www.kikar.co.il/world-news/huang-grilled-live-nvidia-ceo-breaks-down",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-03T18:18:47.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/law-and-courts/beitar-illit-bdatz-ruling-annulled-debt-case",
+      "title": "182 אלף שקל חוב: בית המשפט ביטל פסק בוררות של בד\"ץ ביתר",
+      "summary": "הבד\"ץ עיכב גבייה של 182 אלף שקל בטענת פרעון • השופט קבע כי הוסמך לדון רק בפשקווילים | ההוצאה לפועל תתחדש (בית המשפט)",
+      "link": "https://www.kikar.co.il/law-and-courts/beitar-illit-bdatz-ruling-annulled-debt-case",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-03T18:16:45.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3878429",
+      "title": "בלומפילד קפץ אחרי 64 שניות, ואז הפועל הכפילה",
+      "summary": "פפו בשערים: אחרי ההפסד המפתיע במחזור שעבר, האדומים סיפקו תגובה מוחצת: למקין פתח וכבש כבר אחרי דקה ושלוש שניות, אלקוקין הכפיל את היתרון בדקה השישית מבישול של טוריאל, ששב ל-11 לאחר כחודש וחצי",
+      "link": "https://sports.walla.co.il/item/3878429",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-03T18:14:49.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/21994000",
+      "title": "כריסטיאנו רונאלדו לא יגיע: נגנז שיתוף הפעולה הנדיר עם ליונל מסי",
+      "summary": "שני הענקים הוזמנו למשחק הפרידה מקרלוס טבס, אבל רק הארגנטינאי יוכל להגיע • הפורטוגלי לא יוכל להתייצב בשל משחק של אל נאסר באותו התאריך • האם השניים יפרשו מבלי לשתף פעולה אפילו פעם אחת?",
+      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/21994000",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-03T18:14:40.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/opinions/article-1395184",
       "title": "תלמידי התלמוד הזהירו אז - מנפתלי בנט של היום | שלמה שמיר",
       "summary": "\"כל תלמיד חכם שאין בו דעת נבלה טובה הימנו\", קבעו חז\"ל באמירה חריגה בחריפותה, והכותב מוצא בה תיאור להתנהלותו של נפתלי בנט, שלטענתו מחבל בסיכוי לשינוי השלטון",
@@ -39,6 +93,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-03T18:13:54.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/magazine/shishabat/article/21987711",
+      "title": "המקום הכי מפורסם בדרך לאילת השתנה לנצח: מה קורה בק\"מ ה־101?",
+      "summary": "3 שנים למותו, ילדיו של שמעון (כושי) רימון ז\"ל, המייסד המיתולוגי של \"פונדק ה־101\" בכביש הערבה, מפעילים את המקום בלי האב ההרפתקן, שהסתנן לפטרה, היה לוחם אמיץ ופרנס אינספור סקנדלים ומעשי קונדס • חשבנו שיחיה עד גיל 200, עכשיו משעמם בלעדיו. אבא היה העניין\"",
+      "link": "https://www.israelhayom.co.il/magazine/shishabat/article/21987711",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-03T18:13:04.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/world/383964481",
@@ -57,6 +120,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-03T18:04:26.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383964479",
+      "title": "החורף נדלק: הגשם ימשך בחג, שלג ראשון בפסגות ומתי תחזור השמש?",
+      "summary": "מחר הגשמים יתחזקו ויתמקדו במישור החוף המרכזי, בגוש דן, בשפלה ובשרון. בשבת יוסיפו לרדת גשמים מדי פעם, אך במהלך היום לא צפויות הצפות. ביום ראשון גשם לפרקים, מלווה בסופות רעמים, ירד בצפון הארץ ובמרכזה",
+      "link": "https://www.walla.co.il/news/israel/383964479",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-03T18:01:00.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383964479",
@@ -120,6 +192,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-03T17:54:44.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/21993947",
+      "title": "חי מליגת העל: הפועל תל אביב - מכבי נתניה 0:2",
+      "summary": "האדומים עלו ליתרון כפול בבלומפילד כבר אחרי שש דקות • עמית למקין הבקיע ראשון (2), סתיו טוריאל חזר מפציעה ובישל לרועי אלקוקין (6)",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21993947",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-03T17:47:22.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/21993947",
@@ -1069,7 +1150,7 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/s1n002lyx7e",
       "title": "הואנג התגונן מול המצלמות, סנאטורים הטיחו בו: \"שקרן, מכרת את המדינה\"",
-      "summary": "מנכ\"ל אנבידיה התייחס לראשונה בפומבי לסערה סביבו וסביב החברה שלו ואמר בשימוע בפני ועדת הבנקאות של הסנאט כי לא הבין \"עד לאחרונה את החשיבות הגיאופוליטית של אנבידיה\". הוא הודה בטעויות בחיים האישיים והאשים \"שרשראות אספקה מורכבות\" בדליפת טכנולוגיה וגם שיבח חברה ישראלית. סנאטור הטיח בו: \"מכרת את המדינה שלך רק כדי לשמור על שוק המניות גבוה\"",
+      "summary": "מנכ\"ל אנבידיה התייחס לראשונה בפומבי לסערה סביבו וסביב החברה שלו ואמר בשימוע בפני ועדת הבנקאות של הסנאט כי לא הבין \"עד לאחרונה את החשיבות הגיאופוליטית של אנבידיה\". הוא הודה בטעויות בחיים האישיים וגם שיבח חברה ישראלית. סנאטור הטיח בו: \"מכרת את המדינה שלך רק כדי לשמור על שוק המניות גבוה\". מנגד, טראמפ צייץ הודעת תמיכה: \"תנו לבייב רות' של השבבים להמשיך\"",
       "link": "https://www.ynet.co.il/news/article/s1n002lyx7e",
       "source": "ynet",
       "sourceKey": "ynet",
@@ -34545,69 +34626,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-28T18:34:24.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/21951481",
-      "title": "חצו את הגבול: המאמן של דניאל פרץ תקף את הקבוצה ושחקנה היהודי",
-      "summary": "סרטון מתריס, שיר של אואזיס וקופסת טישו למאמן היריבה: הניצחון של סאות'המפטון על מידלסברו עורר סערה באנגליה • טונדה אקרט ביקר את התנהלות המועדון והבהיר כי ישוחח עם המנכ\"ל: \"אני מקווה שכל מה שאנחנו עושים, אנחנו עושים עם קלאסה\"",
-      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/21951481",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-28T18:28:36.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/21951481",
-      "title": "חצו את הגבול: המאמן של דניאל פרץ יצא נגד הקבוצה",
-      "summary": "סרטון מתריס, שיר של אואזיס וקופסת טישו למאמן היריבה: הניצחון של סאות'המפטון על מידלסברו עורר סערה באנגליה • טונדה אקרט ביקר את התנהלות המועדון והבהיר כי ישוחח עם המנכ\"ל: \"אני מקווה שכל מה שאנחנו עושים, אנחנו עושים עם קלאסה\"",
-      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/21951481",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-28T18:28:36.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/two-soldiers-arrested-hebron-shooting-incident",
-      "title": "שני חיילים נעצרו בעקבות תקרית ירי בחברון: \"התפתח אירוע אלים\"",
-      "summary": "דובר צה\"ל הגיב לראשונה לאירוע ירי שהתרחש בכפר א-תוואני שבדרום הר חברון, כאשר פלסטיני נפצע בחזה באורח קשה | \"בעקבות המקרה נפתחה חקירה\" (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/two-soldiers-arrested-hebron-shooting-incident",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-28T18:27:43.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/bjkkuo00j7e",
-      "title": "התרגיל שעשו הרוצחים לפאטמה, והמסרים לחברותיה: \"מאיימים עליי, אני אמות\"",
-      "summary": "חברותיה של פאטמה אבו חולתם, שנרצחה ביום שישי, סיפרו כי זמן קצר לפני הרצח קיבלה שיחת טלפון שבעקבותיה יצאה לרחוב, לשם הגיעו גם הרוצחים. תיעוד מג'סר א-זרקא: חמוש נכנס לעסק - ופצע בינוני עד קשה את הבעלים",
-      "link": "https://www.ynet.co.il/news/article/bjkkuo00j7e",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-28T18:22:50.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1393154",
-      "title": "דני דנון במתקפה חריפה על האו\"ם: דורש להסיר תערוכה על עזה",
-      "summary": "שגריר ישראל לאו\"ם דני דנון דורש להסיר תערוכה על ההרס בעזה, שלטענתו מתעלמת מחמאס ומטבח 7 באוקטובר ומציגה נתוני נפגעים מטעים • דנון דורש גם לחשוף מי אישר ומימן את התערוכה",
-      "link": "https://www.maariv.co.il/news/politics/article-1393154",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-28T18:21:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21951411",
-      "title": "פיצול ביהדות התורה: פרוש מתייצב לצד נתניהו - השאר נגדו",
-      "summary": "נכונות רה\"מ לכהן שני ברוטציה חשפה את הפיצול במפלגה החרדית • בזמן שמאיר פרוש עודכן מראש ומגבה את המהלך, בכיר בסיעה מזהיר: \"מוכן לזרוק את החרדים כדי להישאר בשלטון\" • וכיצד מתפצלים המנדטים מול איזנקוט",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21951411",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-28T18:18:34.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21951307",
-      "title": "הדלק צפוי לרדת - זהו המחיר המסתמן",
-      "summary": "למרות שהסבסוד על הבלו פוקע, ירידת הנפט תאפשר הקלה בכיס לנהגים • ההוזלה צפויה להיכנס לתוקף בלילה שבין שני לשלישי • וגם: האם תהיה השפעה על הריבית?",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21951307",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-28T18:16:32.000Z"
     }
   ]
 }
