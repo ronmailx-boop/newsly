@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T12:45:58.045Z",
+  "updatedAt": "2026-12-04T13:01:17.382Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/security-news/syria-border-incident-helicopters-strike-suspects",
+      "title": "תקרית חריגה בגבול סוריה: מסוקי קרב וטנקים תקפו חשודים שירו על רחפן צה\"לי; תושבים מסתגרים בבתים",
+      "summary": "כוחות צה\"ל זיהו חמישה חשודים חמושים בשטח סוריה שהתקרבו למרחב האבטחה בדרום רמת הגולן, כאשר חלקם לבושים בשחור. לאחר שהחשודים פתחו באש לעבר רחפן צה\"לי, הוקפצו למקום מסוקי קרב שתקפו את החוליה במקביל לירי טנקים - וזוהו פגיעות | בעקבות האירוע הוקפצה כיתת הכוננות ביישוב חיספין ושעריו נסגרו, והתושבין נקראו להסתגר בבתים (צבא)",
+      "link": "https://www.kikar.co.il/security-news/syria-border-incident-helicopters-strike-suspects",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-04T12:55:26.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383964568",
+      "title": "לראשונה: נתניהו מסכים לוועדת חקירה ממלכתית - אבל יש לו תנאים",
+      "summary": "ראש הממשלה הצהיר כי הוא מוכן להקמת ועדת חקירה ממלכתית עם שופט מוסכם, להקפאת הרפורמה המשפטית ולחוק גיוס שיעבור בבג\"ץ. על הצעת הרוטציה לאיזנקוט: \"ויתור לא קל\"",
+      "link": "https://www.walla.co.il/news/politics/383964568",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-04T12:48:47.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/political-news/netanyahu-unity-call-hanukkah-coalition",
+      "title": "נתניהו שוב קורא לממשלת אחדות: \"ידי מושטת\" | זו הצעתו המעודכנת",
+      "summary": "ראש הממשלה בנימין נתניהו קרא לממשלת אחדות ערב הדלקת נר ראשון • הציע ועדת חקירה ממלכתית, הקפאת הרפורמה המשפטית וחוק גיוס מוסכ (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/political-news/netanyahu-unity-call-hanukkah-coalition",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-04T12:46:24.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1395360",
       "title": "כוחות צה\"ל נתקלו בחמושים בדרום סוריה - וסגרו את הצירים ברמת הגולן",
       "summary": "שישה חמושים, ככל הנראה מחבלים, הגיעו למרחב החיץ בדרום רמת הגולן באזור שמול מושב נוב. צה\"ל העביר הנחיות לתושבי דרום הגולן, וסגר את צירי התנועה בצד הישראלי של האזור",
@@ -51,8 +78,8 @@
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/hkuagnxeqe",
-      "title": "נתניהו: מוכנים לוועדת חקירה ממלכתית עם שופט מוסכם",
-      "summary": "",
+      "title": "נתניהו: \"מוכנים לוועדת חקירה ממלכתית - עם שופט מוסכם\"",
+      "summary": "רגע לפני פקיעת המנדט של איזנקוט, ובניסיון לסכל הקמת ממשלה ללא הליכוד, רה\"מ הביע לראשונה הסכמה לוועדת חקירה ממלכתית ל-7/10 - אבל עם \"שופט מוסכם\". הוא קרא שוב לאחדות: \"מוכנים להקפיא את הרפורמה המשפטית\". סמוטריץ' קרא למרד באיזנקוט: \"מתן, חילי, שירה, אליסף, טל - תהיו מכבים\"",
       "link": "https://www.ynet.co.il/news/article/hkuagnxeqe",
       "source": "ynet",
       "sourceKey": "ynet",
@@ -120,6 +147,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-04T12:04:44.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/bjagjmlemx",
+      "title": "דרמה בגבול סוריה: חמושים ירדו על רחפן של צה\"ל, מסוק חיסל כמה מהם",
+      "summary": "חמושים לבושים בשחור פתחו באש על רחפן שעקב אחריהם במרחב האבטחה בדרום רמת הגולן. מסוקי קרב הוזנקו לאזור, ואחד מהם חיסל כמה מהחשודים. בחיספין הונחו תושבים להישאר בבתים, הועלתה כוננות גם ביישובים סמוכים",
+      "link": "https://www.ynet.co.il/news/article/bjagjmlemx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-04T12:03:38.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/bjagjmlemx",
@@ -32295,141 +32331,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-29T13:01:43.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/hy00tu9tyxg",
-      "title": "התרגיל של בנט",
-      "summary": "יו\"ר ביחד בעצם טרף את הקלפים על הראש של גוש השינוי, וכאילו אמר: ״אותי ניסיתם לדחוק לפינה? עכשיו תראו למה אני מסוגל!״",
-      "link": "https://www.ynet.co.il/news/article/hy00tu9tyxg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-29T13:00:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/21957280",
-      "title": "אחרי 4 חודשים: ענבל אלדן ואביתר עוזרי נפרדו",
-      "summary": "רק בספטמבר סיפר יוצר התוכן עד כמה הוא מאושר מהזוגיות החדשה • עכשיו מגיעה תפנית מפתיעה בסיפור שהשניים ניסו בתחילה לשמור לעצמם",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/21957280",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T13:00:00.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/ontheagenda/383963609",
-      "title": "עוד לפני ששודר: יו\"ר ועדת הכספים נגד התחקיר של ערוץ 14",
-      "summary": "לקראת שידור תחקיר בעניינה, ח\"כ לירן אבישר בן חורין שיגרה מכתבי התראה לבכירי ערוץ 14 ולפרופ' משה כהן-אליה, בטענה לפרסום לשון הרע, להתבטאות מיזוגינית ולהשמטה מכוונת של חלק משם משפחתה",
-      "link": "https://www.walla.co.il/entertainment/ontheagenda/383963609",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-29T12:59:05.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/stage/383963575",
-      "title": "מפלצת הבידור ממשיכה לדהור, ואמיר בנאי הוא הכוכב האמיתי",
-      "summary": "הפסטיגל חוזר עם 15 כוכבים, תפאורה מסנוורת, אליאנה תדהר הנצחית והופעת אורח נוצצת של עדן בן זקן. הפקת הדגל של חנוכה מספקת לילדים בדיוק את מנת החג שהם מחפשים",
-      "link": "https://www.walla.co.il/entertainment/stage/383963575",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-29T12:58:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/21957048",
-      "title": "עמית סגל וליהיא גרינר יצאו לבלות",
-      "summary": "כוכבי הריאליטי, אנשי החדשות ואפילו כוכב \"יומני הערפד\" הגיעו להשקת תערוכת האורות הבינלאומית בגן הבוטני בירושלים. התמונות לפניכם",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/21957048",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T12:57:37.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/21956934",
-      "title": "איגוד הכדורסל דורש להשעות את שחקן מכבי תל אביב",
-      "summary": "תובע האיגוד דורש מבית הדין עונש של קנס כספי כבד בנוסף להשעייה לשני משחקים לטי ג'יי ליף על סירובו להגיע לנבחרת ישראל: \"התעלמות מזימון או סירוב לו הם פגיעה באיגוד ובמדינת ישראל\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21956934",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T12:56:26.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/israel/article-1393439",
-      "title": "יריב אופנהיימר על העימות עם מי שלטענתו תקף אותו: \"אשתך עשתה את זה\"",
-      "summary": "יריב אופנהיימר סיפר ב-103fm כי אדם שנהג לקלל אותו סמוך לביתו השליך לעברו כוס זכוכית, רדף אחריו והיכה אותו. לאחר שפונה לבית החולים ופנה למשטרה, הופתע לשמוע את גרסתו של האיש בעימות ביניהם",
-      "link": "https://www.maariv.co.il/news/israel/article-1393439",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-29T12:55:04.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/gaon-rabbi-aryeh-levi-tefillin-bar-mitzvah",
-      "title": "ברגשי קודש | הגאון רבי אריה לוי הניח תפילין לנכדו והסב לסעודת בר המצווה",
-      "summary": "ברגשי קודש נעלים הניח חבר מועצת גדולי התורה וראש הישיבה, הגאון רבי אריה לוי, את התפילין לראשונה על ראש נכדו חתן המצוות, בן לחתנו הרה\"ג ר' הלל גרוסברד | לעת ערב הסב ראש הישיבה לסעודת בר המצווה בהשתתפות בני המשפחה ותלמידים (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/gaon-rabbi-aryeh-levi-tefillin-bar-mitzvah",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-29T12:54:53.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/21955921",
-      "title": "2027 כבר כאן: ארבעה טרנדים אופנתיים שכדאי להכיר לפני כולם",
-      "summary": "אחרי תקופה שבה המינימליזם והיוקרה השקטה שלטו במלתחה, האופנה מתחילה לחפש קצת יותר עניין, צבע ופרטים שלא נשארים ברקע. חגורות כפולות, תיקי חרוזים, הדפסי נחש וסגירות דקורטיביות הם רק חלק מהמגמות שצפויות לבלוט בשנה הבאה • ויש גם חדשות טובות: יכול להיות שחלק מהן כבר מחכות לכן בארון",
-      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/21955921",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T12:53:00.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1393438",
-      "title": "36 מדינות ייהנו מהקלות בנשק משווייץ - ישראל נשארה בחוץ",
-      "summary": "לפי התחזית, 54% מהמצביעים תמכו בהקלת ההגבלות על יצוא נשק ל־36 מדינות שותפות. ישראל אינה ברשימה, אך מתנגדי התיקון הזהירו במהלך הקמפיין כי ציוד צבאי שווייצרי עלול להגיע אליה דרך מדינה שלישית",
-      "link": "https://www.maariv.co.il/news/world/article-1393438",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-29T12:52:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/21957102",
-      "title": "בשמלה נוצצת עם גב חשוף: אדל בספלוב כובשת את פריז",
-      "summary": "אחרי שכיכבה על המסלול בשבוע האופנה האחרון, השמלה המוזהבת של המעצבת תאי ביטון יוצאת לסיבוב ראשון בעיר האורות, ואדל בספלוב היא הראשונה ללבוש אותה, עם מפתח גב נועז שאי אפשר להתעלם ממנו",
-      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/21957102",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T12:51:17.000Z"
-    },
-    {
-      "id": "walla:https://food.walla.co.il/item/3877977",
-      "title": "לרעב של הסתיו: 5 תבשילים מחממים שמכינים ב-10 דקות בדיוק",
-      "summary": "סיר פרגיות שילדים אוהבים, פשטידת כרישה קלה של כוהנת הדיאטיות חלי ממן, ופסטה מ-3 מצרכים שהיא שיחוק של ממש | לכבוד החורף שנזכר להגיע, 5 מנות מחממות לבטן וללב",
-      "link": "https://food.walla.co.il/item/3877977",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-29T12:51:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/travel-in-israel/article/21955616",
-      "title": "השארנו את המדריך בבית: צ’אט-GPT ארגן לנו טיול בזכרון יעקב",
-      "summary": "אנחנו מתייעצים עם בינה מלאכותית כל יום – אז החלטנו לבדוק מה יקרה אם נסמוך רק עליה לתכנון טיול, בלי עזרה מבני אדם • זה נגמר במסעדה הלא נכונה",
-      "link": "https://www.israelhayom.co.il/travel/travel-in-israel/article/21955616",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T12:50:03.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/real-estate/article/21955970",
-      "title": "מ־89 ל־356 דירות: מגדל בן עד 60 קומות יוקם בסמוך למתחם הבורסה ברמת גן",
-      "summary": "הוועדה המקומית לתכנון ולבנייה המליצה להפקיד את תוכנית הפינוי־בינוי שמקדמת חברת יובלים סיטי במתחם ארלוזורוב–יכין בשכונת הראשונים. כ־40% מהדירות בפרויקט יהיו דירות קטנות בשטח של עד 65 מ\"ר. התוכנית כוללת גם שטחי מסחר, הרחבת מוסדות החינוך ושדרוג המרחב הציבורי",
-      "link": "https://www.israelhayom.co.il/business/real-estate/article/21955970",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T12:48:44.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/law-and-order/tzarfi-chuta-house-arrest-razi-murder-case",
-      "title": "דרמה בפרשת הרצח בשבת בירושלים: הנאשמות שוחררו למעצר בית",
-      "summary": "בית המשפט המחוזי בירושלים הורה על שחרור אגם צרפי ושילת חוטה למעצר בית עם איזוק אלקטרוני, הפרקליטות ביקשה לעכב את ההחלטה ולערער לבג\"ץ | התפתחות נוספת בפרשת רצח בניהו רזי בירושלים (חוק ומשפט)",
-      "link": "https://www.kikar.co.il/law-and-order/tzarfi-chuta-house-arrest-razi-murder-case",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-29T12:47:17.000Z"
     }
   ]
 }
