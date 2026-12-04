@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T06:01:09.178Z",
+  "updatedAt": "2026-12-04T06:16:01.912Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,51 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/bjyptaq17l",
+      "title": "36 תלונות, 0 כתבי אישום: \"חלאה, נבלה, אמחק אותך\" | הנשים שבשבי של אלימות גם אחרי הפרידה",
+      "summary": "זו המציאות הכואבת של אלפי נשים. מאיה פנתה שוב ושוב למשטרה נגד הגרוש, נכנסה למקלט עם הבת המשותפת - אבל כל התלונות נסגרו: \"מפחדת, זה רק נהיה יותר גרוע\". בעלה לשעבר של ת' כתב לה עשרות פעמים \"בבקשה תמותי\": \"איים שישסף וידפוק נבוט בראש, אבל גם את צו ההרחקה הוא הפר - והעונש היה אלף שקל שהוא לא שילם\". המשטרה: \"מתייחסים בכובד ראש לכל תלונה\"",
+      "link": "https://www.ynet.co.il/news/article/bjyptaq17l",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-04T06:12:49.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/elephant-kills-french-tourist-injures-israeli",
+      "title": "טרגדיה בהודו: פיל פראי רמס למוות תיירת צרפתייה, ישראלי נפצע מאותה תקיפה",
+      "summary": "פיל פראי רמס למוות תיירת צרפתייה בת 61 באסאם שבהודו • תייר ישראלי שהיה עמה נפצע בתקרית | עדר הפילים שוטט באזור ימים קודם לכן (בעולם)",
+      "link": "https://www.kikar.co.il/world-news/elephant-kills-french-tourist-injures-israeli",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-04T06:03:22.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1395227",
+      "title": "\"ליבי יוצא אל בנט\", אמר לפיד למי שאמר: \"זה אירוע פסיכולוגי. הוא קרס תחת הלחץ\"",
+      "summary": "ביום רביעי, גם אחרי העריקה של בנט מגוש השינוי, לפיד שמר על פאסון. \"ליבי יוצא אליו\", אמר למי שאמר, \"זה אירוע פסיכולוגי. הוא קרס תחת הלחץ. זה מכמיר לב\" | בנט הוכיח - הוא נתניהו מ-TEMU",
+      "link": "https://www.maariv.co.il/news/opinions/article-1395227",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-04T06:00:41.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/21990367",
+      "title": "סריג קלאסי וגרביונים מחממים: 5 פריטים לסופ\"ש חורפי",
+      "summary": "מגרביונים תרמיים שמאפשרים להמשיך ללבוש שמלות ועד שמיכה מפנקת לערב בבית - חמישה פריטים שיכניסו קצת סטייל וחמימות לסוף השבוע",
+      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/21990367",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-04T05:59:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21995599",
+      "title": "בלי גיוס ובלי ליבה: ממשלת איזנקוט תעביר מיליארדים לישיבות ולרשתות חינוך חרדיות",
+      "summary": "ממשלת איזנקוט, אם תוקם, תישען על מפלגה חרדית שתחזיק בידיה מנופי וטו על החקיקה ועל התקציב • מתקציבי הישיבות, דרך רשתות החינוך והטבות שנשללו בעקבות פסיקות בג\"ץ ועד למנגנון העמותות • ובמקביל: רע\"ם והרשימה המשותפת מציגות דרישות תקציביות בהיקף של עשרות מיליארדי שקלים",
+      "link": "https://www.israelhayom.co.il/news/politics/article/21995599",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-04T05:54:04.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/world-news/beirut-protests-third-night-hezbollah-clashes",
       "title": "תיעוד הכאת נער בחנות מצית סערה בלבנון; המונים זעקו 'לפקודתך נסראללה'",
       "summary": "תומכי חיזבאללה חסמו כבישים מרכזיים בביירות • תיעוד הכאת נער בחנות הצית סערה ציבורית | שבעה עצורים בעימותים עם הצבא (העולם הערבי)",
@@ -57,6 +102,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-04T05:45:35.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/article/21995601",
+      "title": "שלישי רק לקרי והארדן: קליי תומפסון עקף את ריי אלן",
+      "summary": "הגארד של מיאמי היט עלה למקום השלישי ברשימת קלעי השלשות בכל הזמנים בניצחון 121:125 על וושינגטון • קליבלנד ניצחה 104:116 בשיקגו",
+      "link": "https://www.israelhayom.co.il/sport/article/21995601",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-04T05:44:01.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/news/yesh-party-coalition-dispute-kahana-horowitz",
@@ -34194,177 +34248,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-11-29T06:18:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/21953220",
-      "title": "מכבי תל אביב עוקבת אחרי אליאל פרץ, והיא לא היחידה בליגת העל",
-      "summary": "קשר הפועל באר שבע מסיים חוזה בתום העונה ונמצא על הכוונת של מספר קבוצות בישראל, בהן הצהובים • סוכנו הבהיר שייתן עדיפות במגעים לקבוצתו הנוכחית - זו צפויה להיות דרישת השכר שלו • וגם: מצבם של ניקולאסקו, בליץ', גרופר ואסאנטה הפצועים",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21953220",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T06:15:12.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383963522",
-      "title": "בדרך לעסקת טיעון? נתניהו הסכים לתהליך גישור בבית הנשיא",
-      "summary": "נשיא המדינה חידש את הצעתו לקיים שיחות בין הצדדים בחסות בית הנשיא, לאחר שהשופטים המליצו לשקול מחדש את האישומים בתיקי 4000 ו-2000. בבית הנשיא ציינו כי היועמ\"שית נענתה להצעה הקודמת, אך נתניהו לא נענה לה",
-      "link": "https://www.walla.co.il/news/politics/383963522",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-29T06:14:57.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383963522",
-      "title": "בעקבות המלצת השופטים: ההצעה של הרצוג לסיים את משפט נתניהו",
-      "summary": "נשיא המדינה חידש את הצעתו לקיים שיחות בין הצדדים בחסות בית הנשיא, לאחר שהשופטים המליצו לשקול מחדש את האישומים בתיקי 4000 ו-2000. בבית הנשיא ציינו כי היועמ\"שית נענתה להצעה הקודמת, אך נתניהו לא נענה לה",
-      "link": "https://www.walla.co.il/news/politics/383963522",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-29T06:14:57.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/political-news/herzog-offers-talks-end-netanyahu-trial",
-      "title": "הרצוג מציע לנתניהו וליועמ\"שית: בואו להידברות תחת בית הנשיא",
-      "summary": "בעקבות הודעת בית המשפט על תיקי ראש הממשלה, הנשיא הרצוג מציע שוב הידברות תחת חסותו במטרה להגיע להסכמות ולסיים את המשפט (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/political-news/herzog-offers-talks-end-netanyahu-trial",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-29T06:12:41.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21953034",
-      "title": "\"אתם רוצים אחדות כשאתם חלשים\": מהלכי גוש השינוי לביטול חוקי הממשלה היוצאת",
-      "summary": "עוד לפני השלמת הרכבת הממשלה בראשות גדי איזנקוט, נמשכים הדיונים בכנסת • על הפרק: השינויים בהרכב הוועדה לבחירת שופטים, סמכויות היועמ\"שית ורפורמת התקשורת",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21953034",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T06:09:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21953034",
-      "title": "בצל המגעים הקואליציוניים: ארבע ועדות יתכנסו היום לקידום מהלכי גוש השינוי",
-      "summary": "עוד לפני השלמת הרכבת הממשלה בראשות גדי איזנקוט, נמשכים הדיונים בכנסת על ביטול שורת חוקים שקידמה הממשלה היוצאת • על הפרק: השינויים בהרכב הוועדה לבחירת שופטים, סמכויות היועמ\"שית ורפורמת התקשורת • במקביל תתכנס ועדת החוץ והביטחון בראשות אביגדור ליברמן",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21953034",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T06:09:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/21953111",
-      "title": "עודד מנשה על התשוקה בזוגיות: \"זה מאבד את הכיף\"",
-      "summary": "בפודקאסט של עדן הראל נשאלו השניים כיצד אפשר לשמור על הניצוץ לאורך השנים • מנשה לא היסס להשיב, ובהמשך הסביר מה לדעתו גורם לשחיקה • \"לא נולדתי בבני ברק\"",
-      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/21953111",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T06:07:30.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/law/article/21953191",
-      "title": "הרצוג ליועמ\"שית ולסנגורו של נתניהו: להקשיב לשופטים, דלתי להידברות עדיין פתוחה",
-      "summary": "הנשיא יצא בקריאה לצדדים להגיע לפגישה ולהגיע להסכמות ולסיום המשפט • זאת על רקע דברי השופטים שקראו לתביעה לוותר על תיק 4000 ולשקול מחדש את תיק 2000 • גם עו\"ד עמית חדד וגם היועמ\"שית הביעו הסכמה להיפגש",
-      "link": "https://www.israelhayom.co.il/news/law/article/21953191",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T06:06:31.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/law/article/21953191",
-      "title": "הרצוג מגיב לקריסת תיקי נתניהו: \"להגיע להסכמות לסיום המשפט\"",
-      "summary": "חמישה ימים לאחר הפצצה שהטילו השופטים, הנשיא הציע להקים הידברות תחת חסותו • נציגיו של ראש הממשלה מסרו כי \"יגיעו לפגישה בבית הנשיא\"",
-      "link": "https://www.israelhayom.co.il/news/law/article/21953191",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T06:06:31.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/law/article/21953191",
-      "title": "הרצוג לאחר הדרמה במשפט נתניהו קורא \"להגיע להסכמות לסיום ההליך\"",
-      "summary": "חמישה ימים לאחר הפצצה שהטילו השופטים, הנשיג מגיב • הציע להקים הידברות תחת חסותו והזכיר כי להצעה דומה ראש הממשלה ונציגו \"לא השיבו\"",
-      "link": "https://www.israelhayom.co.il/news/law/article/21953191",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T06:06:31.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21953114",
-      "title": "מסתמן: התקדמות גדולה במגעים בין איזנקוט-בנט",
-      "summary": "הצדדים מתקרבים להסכם קואליציוני • נתניהו ואיזנקוט נפגשו במשך שעתיים • רה\"מ ממשיך בניסיון לפרק את יהדות התורה",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21953114",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T06:03:56.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21953114",
-      "title": "לאחר כשעתיים: תמה פגישת נתניהו-איזנקוט",
-      "summary": "גם השר לשעבר דרמר השתתף • במקביל, צוותי המו\"מ של ישר! וביחד נועדו גם כן • אמש נתניהו הצהיר כי הוא מוכן שאיזנקוט יהיה ראשון ברוטציה",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21953114",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T06:03:56.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21953114",
-      "title": "נתניהו ואיזנקוט נפגשים בקריה, הערכה: איזנקוט יכריז בקרוב \"עלה בידי\"",
-      "summary": "במקביל, צוותי המו\"מ של ישר! וביחד נועדים גם כן • גם השר לשעבר דרמר משתתף • אמש נתניהו הצהיר כי הוא מוכן שאיזנקוט יהיה ראשון ברוטציה",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21953114",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T06:03:56.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21953114",
-      "title": "החלה פגישת נתניהו-איזנקוט בקריה",
-      "summary": "במקביל, צוותי המו\"מ של ישר! וביחד נועדים גם כן • גם השר לשעבר דרמר משתתף • אמש נתניהו הצהיר כי הוא מוכן שאיזנקוט יהיה ראשון ברוטציה",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21953114",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T06:03:56.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21953114",
-      "title": "פגישת נתניהו-איזנקוט עברה לקריה ותחל בעדכון ביטחוני",
-      "summary": "השניים היו אמורים להיפגש במלון דן אכדיה • אמש נתניהו הצהיר כי הוא מוכן שאיזנקוט יהיה ראשון ברוטציה",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21953114",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T06:03:56.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/haredi-community-abuse-allegations",
-      "title": "שני בניו של הרב חשודים בפגיעות ממושכות בקטינים; הרב ניסה להשתיק את הפרשה",
-      "summary": "פרשה חמורה נחשפת בקהילה חרדית בבירה: שני נערים התלוננו כי שני בניו של רב הקהילה פגעו בהם באופן סדרתי מאז שהיו ילדים • חוקרי המשטרה השיגו הקלטות שבהן נשמע אחד החשודים מודה במעשים, וכן הקלטה שבה הרב מנסה לשכנע את ההורים שלא לפנות החוצה: \"לא צריכים את כל האנשים מסביבנו שעושים מהנמלה פיל\" • סנגורי החשודים: \"מדובר בהפללה ובתלונות שווא, הם שוחררו ללא תנאים\" (חדשות)",
-      "link": "https://www.kikar.co.il/haredim-news/haredi-community-abuse-allegations",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-29T06:03:30.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/travel/news-travel/383963299",
-      "title": "שינויי האקלים: החזונות הפרועים מהמאה ה-19 שמתקרבים למציאות",
-      "summary": "חופים אמיתיים עלולים להפוך לנופים דמיוניים, ואילו חזונות פרועים של סופרים מהמאה ה-19 עשויים להתקרב למציאות. כך שינויי האקלים משכתבים את הספרות בלי לשנות בה אפילו מילה",
-      "link": "https://www.walla.co.il/travel/news-travel/383963299",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-29T06:02:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/21953109",
-      "title": "היא כבר למדה לרצוח. עכשיו מישהו מתחיל לחקות אותה",
-      "summary": "אלה פרנל, כוכבת \"פולאאוט\" ו\"הצהובות\", חוזרת לעונה השנייה של קומדיית הפשע השחורה \"מתוקה רצח\" • סרט תיעודי חדש עוקב אחר כוכבת הפורנו והשערורייה שהפכה אותה לתופעת רשת • המותחן ההיסטורי \"5 בספטמבר\" מגיע לנטפליקס • עונה חדשה של \"כללי המשחק\" בהוט ועוד תכנים שעולים היום (ראשון) בטלוויזיה בישראל",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/21953109",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T06:01:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/21953100",
-      "title": "צפירה אחת בחניון הובילה לעימות אלים ולכריתת אצבע",
-      "summary": "ויכוח בין שני נהגים הידרדר לעימות פיזי, שבמהלכו נפצע אחד מהם באורח קשה • החשוד, תושב אבן יהודה בן 42, טען בבית המשפט כי הותקף ופעל מתוך הגנה עצמית • לפי החשד, החשוד השתמש במברג ובסכין וגרם לכריתה מלאה של אחת מאצבעות המתלונן",
-      "link": "https://www.israelhayom.co.il/news/crime/article/21953100",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T06:01:18.000Z"
     }
   ]
 }
