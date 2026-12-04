@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:16:00.496Z",
+  "updatedAt": "2026-12-04T07:31:11.388Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,42 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1395289",
+      "title": "\"המתנחלים המציתים\": עוד לילה של פרעות בחווארה, רכבים הוצתו",
+      "summary": "במערכת הבטחון פתחו בחקירה בניסיון לאתר את החשודים שפעלו הלילה בעירה חווארה. בצה״ל אומרים כי הפעולה הלילה היתה חמורה והיא כללה הצתת כלי רכב",
+      "link": "https://www.maariv.co.il/news/military/article-1395289",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-04T07:26:41.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1395286",
+      "title": "מתג הפעלה ישראלי במטוסי הקרב במזרח התיכון: קונספירציה חדשה בטורקיה",
+      "summary": "טענה חריגה שהוצגה בטורקיה, מציגה כביכול מצב שבו יש לישראל שליטה על מטוסי הקרב שנמכרו ע\"י ארצות הברית לאיחוד האמירויות. גם גנרלים בחיל האוויר הטורקי הואשמו",
+      "link": "https://www.maariv.co.il/news/world/article-1395286",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-04T07:16:30.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1395284",
+      "title": "נתפס על חם: חשוד שצילם נשים בשירותים והשמיד את הראיות",
+      "summary": "המשטרה עצרה חשוד בן 34 ממושב תלמים בחשד שצילם נשים ללא הסכמתן בתאי שירותים. לפי החשד, בפעם בה נתפס הספיק למחוק את התיעודים ממכשיר הטלפון שלו בטרם המשטרה החרימה אותו. הוארך מעצרו בחמישה ימים",
+      "link": "https://www.maariv.co.il/news/law/article-1395284",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-04T07:16:17.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/health/article/21995717",
+      "title": "פרופ' אדלסון: \"התעקשתי להקים מרפאה בבית חולים, התמכרות היא מחלה גופנית\"",
+      "summary": "מו\"לית \"ישראל היום\" סיפרה בוועידה הרפואית של ארגון \"למענכם\" על האתגרים של הרפואה הישראלית מול האנטישמיות בעולם, ועל המאבק להקמת המרפאה להתמכרויות באיכילוב • במהלך הוועידה הוענק לה פרס מיוחד על מפעל חיים לאור פועלה בנושא ההתמכרויות",
+      "link": "https://www.israelhayom.co.il/health/article/21995717",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-04T07:13:14.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/law-and-courts/kafr-qasim-ramming-indictment-filed",
       "title": "כתב אישום חמור בפרשת הדריסה בכפר קאסם: 'תכנן לנקום על 7 באוקטובר'",
       "summary": "הפרקליטות: הנאשם בן 52 תכנן לפגוע באזרחים ערבים כנקמה על 7 באוקטובר • חמישה נפגעו בשלוש זירות דריסה שונות | בקשה למעצר עד תום ההליכים (פשע ופלילים)",
@@ -48,6 +84,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-04T07:08:45.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/21995715",
+      "title": "נקמה על 7 באוקטובר: נאשם בניסיון לרצוח חמישה ערבים בכפר קאסם",
+      "summary": "כתב אישום הוגש נגד תושב קריית אתא בן 52, שלפי הפרקליטות פגע במכוון בצעיר ובארבע נשים, בהן אם ובתה, בשל מוצאם הערבי • בנוסף, על פי כתב האישום מיוחסות לו גם עבירות טרור",
+      "link": "https://www.israelhayom.co.il/news/crime/article/21995715",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-04T07:01:12.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/rjcqua1gql",
@@ -33987,96 +34032,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-29T07:31:21.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/21953482",
-      "title": "נועה קירל ודניאל פרץ ברגע מרגש: \"לפני שנה\"",
-      "summary": "שוער נבחרת ישראל ניצל את פסק הזמן הקצר בין משחקי סאות'המפטון כדי להגיע לארץ ולתמוך באשתו עם פתיחת הופעות הפסטיגל • הזמרת התרגשה מהמחווה ושיתפה ברגע שהחזיר אותה לחתונתם לפני שנה, כשגם בעלה לא נותר אדיש",
-      "link": "https://www.israelhayom.co.il/sport/offside/article/21953482",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T07:29:53.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/21953482",
-      "title": "אחרי שנה: נועה קירל ודניאל פרץ מתרגשים",
-      "summary": "שוער נבחרת ישראל ניצל את פסק הזמן הקצר בין משחקי סאות'המפטון כדי להגיע לארץ ולתמוך באשתו עם פתיחת הופעות הפסטיגל • הזמרת התרגשה מהמחווה ושיתפה ברגע שהחזיר אותה לחתונתם לפני שנה, כשגם בעלה לא נותר אדיש",
-      "link": "https://www.israelhayom.co.il/sport/offside/article/21953482",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T07:29:53.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/21949664",
-      "title": "טל טיטו על הפרידה מתמיר: \"שמעתי כל מיני שמועות\"",
-      "summary": "כוכבת \"האח הגדול\" דיברה על מה שבאמת קרה מאחורי הקלעים, חושפת למה הזוגיות נגמרה למרות האהבה ומספקת ציטוטים שיעשו לכם סדר: \"זה לא קרה מחוסר אהבה\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/21949664",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T07:26:23.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/ryb3frkjqg",
-      "title": "בגלל סכסוך עם הגרוש: מאפרת מוכרת חשודה במעורבות בירי ובהשלכת רימון ביפו",
-      "summary": "תושבת בת ים בשנות ה-30 לחייה נעצרה בחשד ששלחה אדם שישליך את הרימון ברחוב אליזבט ברגר בעיר. החשודה, לה מאות אלפי עוקבים ברשתות החברתיות, שוחררה לביתה בתנאים מגבילים. עורך דינה: \"אשת עסקים מצליחה ונורמטיבית שמעולם לא דבק בה רבב\"",
-      "link": "https://www.ynet.co.il/news/article/ryb3frkjqg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-29T07:24:58.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/hasidism/modzhitz-rebbe-writes-torah-scroll-grandson",
-      "title": "האדמו\"ר ממודז'יץ החל בכתיבת ספר תורה לעילוי נשמת נכדו הפעוט שנפטר בגיל 3",
-      "summary": "לפני עריכת השולחן הטהור לרגל הילולת זקנו בעל ה'אמרי שאול' זצ\"ל, החל האדמו\"ר ממודז'יץ בכתיבת ספר תורה לעילוי נשמת נכדו הילד ישראל דן טאוב ז\"ל, שנפטר לפני כחודש לאחר מחלה קשה • בהמשך נשא האדמו\"ר דברים על מעלת כתיבת ספר תורה לעילוי נשמת הילד המנוח ז\"ל (חסידים)",
-      "link": "https://www.kikar.co.il/hasidism/modzhitz-rebbe-writes-torah-scroll-grandson",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-29T07:23:31.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/21953701",
-      "title": "אילה חסון הקפיצה את הרייטינג - וינון מגל פתח פער",
-      "summary": "מהדורת מוצאי השבת של ערוץ 14 זינקה ל-7.1% ול-204 אלף צופים עם אילה חסון, תוספת של 65 אלף צופים לעומת השבוע שעבר • אחרי השוויון עם רוני קובן בריאיון של אחמד טיבי, \"הפטריוטים\" התחזקה ל-7% ופתחה פער של 2.5 נקודות רייטינג • \"הזמר במסכה\" ממשיכה להוביל, \"אברי ושרקי\" מזנקת, ובשישי שי שטרן הצליח לעקוף את קשת 12",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/21953701",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T07:22:58.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/aviation/article/21953648",
-      "title": "תקועה בטרמינל, ישנה על ספסל: התיעוד של שליחת האו\"ם האנטי-ישראלית",
-      "summary": "פרנצ'סקה אלבנזה, שכניסתה לקוסטה ריקה סורבה בעקבות קשרים לטרור, נותרה במשך כמעט יומיים בנמל התעופה • היא נאלצה לישון על כיסאות בטרמינל, עד שבית המשפט הורה לאפשר לה לצאת למלון • את טקס הענקת תואר הכבוד באוניברסיטה היא נאלצה לקיים מרחוק באמצעות שיחת וידאו",
-      "link": "https://www.israelhayom.co.il/travel/aviation/article/21953648",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T07:22:08.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/taliban-women-names-afghanistan",
-      "title": "השפלה שלא נגמרת: הטליבאן מוחק את שמות הנשים - \"עז\" ו\"פרה\"",
-      "summary": "אחרי שורה ארוכה של הגבלות על חיי הנשים, מגיעה הוראה חדשה שמעמיקה את הדרתן מהמרחב הציבורי | גם במקומות שבהם השם הפרטי חיוני, הוא הופך לבעיה (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/taliban-women-names-afghanistan",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-29T07:22:01.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383963536",
-      "title": "כתבת ספרדייה הותקפה באלימות בידי מתנחלים ביו\"ש | צפו בתיעוד",
-      "summary": "רשת הטלוויזיה הספרדית טלסינקו פרסמה תיעוד של תקיפת כתבת החדשות שלה, לאורה דה צ'יקלאנה, בעת שעבדה על כתבה העוסקת באלימות מתנחלים נגד פלסטינים בגדה המערבית",
-      "link": "https://www.walla.co.il/news/israel/383963536",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-29T07:17:24.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/law-and-order/channel-14-lawsuit-lost-life-work",
-      "title": "תביעת ענק נגד ערוץ 14: \"איבדה את מפעל חייה\"",
-      "summary": "בעלת מרפאת שיניים בראשון לציון תובעת 2.5 מיליון שקל מערוץ 14, בטענה שפרסום שקשר את המרפאה לפרשת סמים הוביל לקריסת העסק ולאיומים על חייה | בערוץ 14 דחו את הטענות והבהירו כי הכתבה התבססה על הודעת דוברות המשטרה וכי עומדות להן הגנות מכוח חוק איסור לשון הרע (משפט)",
-      "link": "https://www.kikar.co.il/law-and-order/channel-14-lawsuit-lost-life-work",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-29T07:16:15.000Z"
     }
   ]
 }
