@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:31:11.163Z",
+  "updatedAt": "2026-12-04T08:46:05.066Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/news/raam-joint-list-eizenkot-government-support",
+      "title": "לפני ההכרעה הגורלית: עבאס יצביע בעד איזנקוט, במשותפת שוקלים לדרוש מחיר",
+      "summary": "מנסור עבאס הבהיר לחברי סיעתו כי בכוונתם להצביע בעד הממשלה • ברשימה המשותפת דנים בשאלת התנאים לתמיכה | ג'בארין: נתניהו איום קיומי (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/news/raam-joint-list-eizenkot-government-support",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-04T08:37:37.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383964491",
+      "title": "אימפריית פשע בלב הג'ונגל: קרטלים ברזילאים משתלטים על האמזונס",
+      "summary": "סחר בקוקאין, מכרות זהב בלתי חוקיים והשתלטות על אדמות: דוח חדש חושף כי ארגוני פשיעה פועלים ביותר ממחצית הרשויות המקומיות באמזונס הברזילאי. הקהילות הילידיות נמצאות תחת איום וההשלכות עלולות להיות הרסניות",
+      "link": "https://www.walla.co.il/news/world/383964491",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-04T08:26:12.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1395299",
       "title": "\"מותקפים רק משום שהם יהודים\": עלייה בפשעי שנאה אנטישמיים בניו יורק",
       "summary": "על אף שמהווים מיעוט בניו יורק, כמחצית מפשעי השנאה בעיר האייקונית כוונו נגד יהודים. הנתונים, שמפורסמים על ידי משטרת ניו יורק, מצביעים על מגמת עלייה מדאיגה ומצטברים למאות אירועים בשנה",
@@ -39,6 +57,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-04T08:25:44.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21995986",
+      "title": "איזנקוט לחברי מפלגתו: מי שמתכוון להתנגד לממשלה - שיתפטר עכשיו",
+      "summary": "סערה בישיבת סיעת ישר: \"המתווה הוא יריקה בפרצוף של המשרתים\" • כמה חברי כנסת בסיעה תקפו אמש את מתווה הגיוס שגובש עם יהדות התורה וכינו אותו \"כניעה לחרדים\" • איזנקוט הציע למתנגדים להתפטר כבר עכשיו, כדי שמחליפיהם ייכנסו לכנסת לפני ההשבעה המתוכננת ביום שני, אבל אף אחד לא נענה",
+      "link": "https://www.israelhayom.co.il/news/politics/article/21995986",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-04T08:23:40.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/byi27geeml",
@@ -56,6 +83,15 @@
       "link": "https://www.walla.co.il/news/israel/383964538",
       "source": "וואלה",
       "sourceKey": "walla",
+      "pubDate": "2026-12-04T08:16:54.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1395220",
+      "title": "הפחד הגדול מכולם: התרחיש שמוביל את החרדים לזרועותיו של גדי איזנקוט | מתי טוכפלד",
+      "summary": "בגוש השינוי מבינים שדרישות חברי הכנסת הערבים הן רק ההתחלה | החרדים מבינים שגם אם יצליחו לבלום פה ושם מהלכים בכנסת, במשרדי הממשלה האולטרה־ליברליים לא תהיה להם שום שליטה",
+      "link": "https://www.maariv.co.il/news/opinions/article-1395220",
+      "source": "מעריב",
+      "sourceKey": "maariv",
       "pubDate": "2026-12-04T08:16:54.000Z"
     },
     {
@@ -258,6 +294,15 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1395286",
+      "title": "בטורקיה טוענים: מטוסי הקרב נמכרו לאיחוד האמירויות בתנאי אחד בלבד",
+      "summary": "טענה חריגה שהוצגה בטורקיה, מציגה כביכול מצב שבו יש לישראל שליטה על מטוסי הקרב שנמכרו ע\"י ארצות הברית לאיחוד האמירויות. גם גנרלים בחיל האוויר הטורקי הואשמו",
+      "link": "https://www.maariv.co.il/news/world/article-1395286",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-04T07:16:30.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1395286",
       "title": "מתג הפעלה ישראלי במטוסי הקרב במזרח התיכון: קונספירציה חדשה בטורקיה",
       "summary": "טענה חריגה שהוצגה בטורקיה, מציגה כביכול מצב שבו יש לישראל שליטה על מטוסי הקרב שנמכרו ע\"י ארצות הברית לאיחוד האמירויות. גם גנרלים בחיל האוויר הטורקי הואשמו",
       "link": "https://www.maariv.co.il/news/world/article-1395286",
@@ -304,7 +349,7 @@
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/21995715",
       "title": "נקמה על 7 באוקטובר: נאשם בניסיון לרצוח חמישה ערבים בכפר קאסם",
-      "summary": "כתב אישום הוגש נגד תושב קריית אתא בן 52, שלפי הפרקליטות פגע במכוון בצעיר ובארבע נשים, בהן אם ובתה, בשל מוצאם הערבי • בנוסף, על פי כתב האישום מיוחסות לו גם עבירות טרור",
+      "summary": "תושב קריית אתא בן 52 נאשם בדריסת צעיר וארבע נשים בשל מוצאם הערבי • בחקירתו הודה כי התכוון להרוג את הנפגעים ולגרום להם סבל, והבהיר כי אינו מתחרט על מעשיו • בחקירתו השלישית הכחיש את המעשים באופן גורף",
       "link": "https://www.israelhayom.co.il/news/crime/article/21995715",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
@@ -33600,123 +33645,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-29T08:46:52.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/police/magav-south-diesel-theft-suspects-arrest-beer-tuvi",
-      "title": "חוליית גנבים בדואים נתפסה עם 300 ליטר סולר ומשאבה חשמלית | כך עבדה השיטה",
-      "summary": "לוחמי מג\"ב עצרו שלושה חשודים ברכב עם מיכל סולר ומערכת שאיבה • החשודים מערערה בנגב עוכבו לחקירה | פעילות נגד פשיעה חקלאית (משטרה)",
-      "link": "https://www.kikar.co.il/police/magav-south-diesel-theft-suspects-arrest-beer-tuvi",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-29T08:45:45.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1393312",
-      "title": "החבר של אילון מאסק חושף את מה שאיש לא מעז לומר על המלחמה באוקראינה | ד\"ר יבגני קלאובר",
-      "summary": "מייסד אנדוריל פאלמר לאקי טען כי במערב לא באמת רוצים בניצחון אוקראינה והגן על אילון מאסק בפרשת סטארלינק • אלא שסקרים בארה\"ב ובאירופה מציגים תמונה אחרת, ומעלים שאלות על אחריות אילי ההייטק בשיח הציבורי",
-      "link": "https://www.maariv.co.il/news/opinions/article-1393312",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-29T08:45:37.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/21953690",
-      "title": "הלחץ האמריקני גובר: הקבינט ידון בצעדים לקידום תוכנית טראמפ בעזה",
-      "summary": "על רקע האזהרות שהועברו לנתניהו, שרי הקבינט צפויים לדון הערב בקידום פעילות הכוח הרב־לאומי, בהכשרת שוטרים פלסטינים ובתחילת עבודות שיקום ברצועה • במועצת השלום דורשים גם הפסקה זמנית של החיסולים, אך חמאס עדיין מחזיק בנשקו • גורם במועצה ל\"היום\": \"נגמר לנו הזמן לחכות\"",
-      "link": "https://www.israelhayom.co.il/news/geopolitics/article/21953690",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T08:39:28.000Z"
-    },
-    {
-      "id": "walla:https://finance.walla.co.il/item/3877951",
-      "title": "חכו עם התדלוק: ההוזלה המשמעותית בבנזין ממחר בחצות",
-      "summary": "סמוטריץ' לא חידש את הוזלת מס הדלק, אבל הירידה במחירי הנפט סידרה לנהגים הוזלה",
-      "link": "https://finance.walla.co.il/item/3877951",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-29T08:37:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/21954233",
-      "title": "עודד מנשה לעדן: \"איך אפשר להחזיק\"",
-      "summary": "מגישת ערוץ 14 עדן הראל אירחה את בעלה ואבי ילדיה עודד מנשה לפודקאסט שבו דיברו על הסוד הזוגי שלהם. \"מאבד את הכיף. אחרי איזו תקופה זה יורד\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/21954233",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T08:34:38.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/violent-protesters-police-drone-downed-destroyed",
-      "title": "מפגינים אלימים הפילו רחפני גז מדמיע והציתו משרדי ממשלה",
-      "summary": "הפגנות סוערות נגד הממשלה בבירת אלבניה הגיעו לעימות חריג, כאשר המפגינים הצליחו לפגוע באמצעי המעקב האווירי של כוחות הביטחון (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/violent-protesters-police-drone-downed-destroyed",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-29T08:34:27.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/article/21954331",
-      "title": "הבור התקציבי: באוצר שוקלים לפגוע בהטבות המס לחוסכים",
-      "summary": "\"ועדת השלושה\", בראשות יו\"ר אגף התקציבים ובהשתתפות מנהל רשות המסים והכלכלן הראשי, בוחנת דרכים להגדלת הכנסות המדינה לקראת סגירת הקתציב הבא • בין האפשרויות: צמצום הטבות המס בקרנות ההשתלמות ובקרנות הפנסיה וביטול הטבות מס ליישובים",
-      "link": "https://www.israelhayom.co.il/business/article/21954331",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T08:34:25.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/law-and-courts/worker-fired-exploiting-83000-food-budget-loophole",
-      "title": "83 אלף שקל חריגה: פוטר העובד שניצל פרצה במערכת",
-      "summary": "עובד ברשות האוכלוסין וההגירה גילה פרצה טכנולוגית והזמין מזון בהיקף של 83,000 שקלים • בית הדין אישר את פיטוריו וביטל חיוב כספי על הרשות | פסק דין מנומק (בית המשפט)",
-      "link": "https://www.kikar.co.il/law-and-courts/worker-fired-exploiting-83000-food-budget-loophole",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-29T08:34:17.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1393298",
-      "title": "אשר בן עוז נדקר בצווארו: גרושתו מתארת מה התרחש בתוך הבית",
-      "summary": "לאחר הדיווח הראשוני על ויכוח שהסלים לדקירה, גרושתו של כוכב הרשת מציגה גרסה אחרת: לדבריה, אחד המעורבים הכיר את הנדקר, אדם נוסף עטה מסכה והאירוע היה ניסיון שוד",
-      "link": "https://www.maariv.co.il/news/law/article-1393298",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-29T08:32:03.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1393298",
-      "title": "הדוקר הגיע עם מסיכה, הבן התחבא בחדר: גרשותו של אשר בן עוז על ליל האימה במגדל היוקרה",
-      "summary": "לאחר הדיווח הראשוני על ויכוח שהסלים לדקירה, גרושתו של כוכב הרשת מציגה גרסה אחרת: לדבריה, אחד המעורבים הכיר את הנדקר, אדם נוסף עטה מסכה והאירוע היה ניסיון שוד",
-      "link": "https://www.maariv.co.il/news/law/article-1393298",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-29T08:32:03.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1393298",
-      "title": "הדוקר הגיע עם מסיכה, הבן התחבא בחדר: גרשותו של כוכב הרשת על ליל האימה במגדל היוקרה",
-      "summary": "לאחר הדיווח הראשוני על ויכוח שהסלים לדקירה, גרושתו של כוכב הרשת מציגה גרסה אחרת: לדבריה, אחד המעורבים הכיר את הנדקר, אדם נוסף עטה מסכה והאירוע היה ניסיון שוד",
-      "link": "https://www.maariv.co.il/news/law/article-1393298",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-29T08:32:03.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1393307",
-      "title": "בזמן הפגישה של איזנקוט ונתניהו: ההודעה החריגה יצאה: \"היערכות מיוחדת\"",
-      "summary": "פגישת נתניהו ואיזנקוט הסתיימה לאחר כשעתיים, אך לפי ההערכות לא מסתמנת פריצת דרך במגעים להקמת ממשלת אחדות. במקביל, נמשכים המגעים עם יהדות התורה ובנט",
-      "link": "https://www.maariv.co.il/news/politics/article-1393307",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-29T08:31:41.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1393307",
-      "title": "נתניהו פתח את הדלת לאיזנקוט - אבל ייתכן שהרכבת כבר יצאה מהתחנה: \"השבעה בימים הקרובים\"",
-      "summary": "פגישת נתניהו ואיזנקוט מתקיימת כעת בקריה, אך ההערכה היא כי לא תחול פריצת דרך במגעים • במקביל, צוותי ישר וביחד נועדים, ובגוש השינוי צופים הסכם עם יהדות התורה • איזנקוט חותר להשבעת ממשלה בימים הקרובים",
-      "link": "https://www.maariv.co.il/news/politics/article-1393307",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-29T08:31:41.000Z"
     }
   ]
 }
