@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:16:06.868Z",
+  "updatedAt": "2026-12-04T09:30:55.922Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1395311",
+      "title": "ח\"כים מ\"ישר\" נדהמו מההסכם עם החרדים - גדי איזנקוט הותיר להם שתי ברירות",
+      "summary": "לאחר יציאתם של שישה מחברי הכנסת במפלגתו של בנט לדרך עצמאית, נודע כי גם במפלגתו של איזנקוט לא הכל ורוד. מספר ח\"כים לא מסכימים למתווה שצפוי להיות מוגש לחרדים וכעת יש להם שלוש אפשרויות",
+      "link": "https://www.maariv.co.il/news/politics/article-1395311",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-04T09:19:46.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1395308",
+      "title": "לא רק בנט: אחיזתו של דונלד טראמפ במפלגה הרפובליקנית מתרופפת",
+      "summary": "מביקורת על תוספות התקציב לצבא, לשימוע האגרסיבי של הסנאט את ג'נסן הואנג ועד חזרת פרשת ג'פרי אפשטיין - הרפובליקנים כבר לא בכיס של הנשיא האמריקאי דונלד טראמפ",
+      "link": "https://www.maariv.co.il/news/world/article-1395308",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-04T09:17:20.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/sjcdm11elmx",
+      "title": "חיילות זיהו מצלמה נסתרת בשירותי המרכז המסחרי - וחשוד נעצר",
+      "summary": "תושב מושב תלמים שבדרום נעצר בחשד שהתקין מצלמה נסתרת בשירותים ציבוריים ליד בסיס ג'וליס, ותיעד נשים ונערות. חיילות שזיהו את המצלמה הזעיקו את המשטרה, מעצרו של החשוד הוארך",
+      "link": "https://www.ynet.co.il/news/article/sjcdm11elmx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-04T09:16:17.000Z"
+    },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/21996224",
       "title": "התקין מצלמה נסתרת בשירותים ציבוריים בדרום, תיעד נשים ונערות – ונעצר",
@@ -282,6 +309,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-04T07:56:22.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1395295",
+      "title": "ניסיון ההפיכה באיראן: ההודעה המצמררת שנשלחה להורי המפגינים",
+      "summary": "תחקיר מקיף של העיתון \"וול סטריט ג'ורנל\" מציג פרטים חדשים מזוועות הטבח באיראן, לפני כמעט שנה. בין הגילויים: אלפי גופות שנמצאו במחסן אחד",
+      "link": "https://www.maariv.co.il/news/world/article-1395295",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-04T07:55:44.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1395295",
@@ -33348,177 +33384,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-29T09:31:22.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/interlight-flood-light-recall-safety-warning",
-      "title": "ריקול דחוף: פנס הצפה עלול לגרום להתחשמלות ושריפה | אלו ההנחיות",
-      "summary": "חברת אינטרלייט קוראת להפסיק שימוש מיידי במוצר • בדיקות הממונה על התקינה חשפו ליקויים מסוכנים | הנחיות להחזרת המוצר (צרכנות)",
-      "link": "https://www.kikar.co.il/israel-news/interlight-flood-light-recall-safety-warning",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-29T09:30:46.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/security-news/smuggling-method-evades-idf-detection-southern-bor",
-      "title": "עוקפת את מערכות הגילוי של צה\"ל? כך פועלת שיטת ההברחה החדשה בגבול הדרום",
-      "summary": "הבוקר הודיע דובר צה\"ל כי אמש זוהה בלון שחצה לשטח מדינת ישראל ואותר בבסיס צבאי בדרום הארץ | הכתבים הצבאיים חשפו כי מדובר בבסיס רמון, המרוחק כ-20 קילומטרים מהגבול, מה שאומר שהבלונים שוטטו באין מפריע לעומק המדינה ונחתו בבסיס הרגיש | כיצד פועלת השיטה והאם יש לצה\"ל פתרון נגדה? יצאנו לבדוק (צבא)",
-      "link": "https://www.kikar.co.il/security-news/smuggling-method-evades-idf-detection-southern-bor",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-29T09:30:37.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/hysnhikj7l",
-      "title": "מנסור עבאס: \"לא נתתי שום דבר בחינם\"",
-      "summary": "יו\"ר רע\"מ הסביר את החלטתו להגדיר את חמאס כארגון טרור, שזכתה להדים גם בעולם הערבי: \"זו עמדה שאינה קשורה לוויתורים פוליטיים\". הוא סיפר שאחרי ההכרזה קיבל פניות גם מגורמים בימין, בהם אנשים שעבדו לצד נתניהו. \"הסיכונים המאיימים על החברה הערבית גדולים מהסיכונים שבמסלול הפוליטי\", אמר",
-      "link": "https://www.ynet.co.il/news/article/hysnhikj7l",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-29T09:28:35.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383963574",
-      "title": "היערכות מיוחדת במפלגת ישר להשבעת ממשלה",
-      "summary": "בלי קיזוזים וללא נסיעות לחו\"ל: בגוש השינוי מתכוננים להצבעה הדרמטית; כך ינהג איזנקוט בח\"כים שיעדיפו ממשלה עם נתניהו. התקדמות במו\"מ עם בנט",
-      "link": "https://www.walla.co.il/news/politics/383963574",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-29T09:26:31.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383963574",
-      "title": "ההערכה בישר: כשליש מהסיעה מעדיפים אחדות",
-      "summary": "גורמים המעורים בהצעת נתניהו מעריכים שרק חלק מהמפלגה של איזנקוט בעד ממשלת רוטציה. לפי ההערכה, כך ינהג איזנקוט בח\"כים שיתעקשו על ממשלה עם נתניהו",
-      "link": "https://www.walla.co.il/news/politics/383963574",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-29T09:26:31.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/skbo8wfkql",
-      "title": "פארסה: המפכ\"ל בהונג קונג ומחפש מי יאשר לו לייצג את ישראל, בן גביר קידם קצינים",
-      "summary": "אחרי המכתב של בן גביר, רנ\"צ לוי פנה לנתניהו, הרצוג וסער כדי שאחד מהם יאשר לו לייצג את ישראל בכנס האינטרפול שבו משתתפים גם המפכ\"לים של טורקיה ואיראן, כך שיוכל לנאום - ובמקביל השר לביטחון לאומי אישר במפתיע 16 מתוך 185 המינויים שעיכב, רגע לפני שהוא עשוי לפנות את תפקידו. גורם בכיר: \"ניסיון לסכסך בין קצינים\"",
-      "link": "https://www.ynet.co.il/news/article/skbo8wfkql",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-29T09:24:47.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/skbo8wfkql",
-      "title": "המפכ\"ל בהונג קונג - ומחפש גורם שיאשר לו לייצג את ישראל בכנס האינטרפול",
-      "summary": "השר לביטחון לאומי התנגד לנסיעתו של רב-ניצב לוי ושלח מכתב שלפיו \"המפכ\"ל אינו מייצג את ישראל\". לוי פנה לנתניהו, הרצוג וסער כדי שיאשרו לו לייצג את ישראל - כך שיוכל לשאת נאום; המשלחת צפויה לשוחח עם בכירי אינטרפול על טיפול בצווי מעצר בינלאומיים נגד חיילי צה\"ל ואנשי ממשלה",
-      "link": "https://www.ynet.co.il/news/article/skbo8wfkql",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-29T09:24:47.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/21954746",
-      "title": "עשרות קטינים, אלכוהול ואלפי שקלים שהוסתרו בשירותים: המסיבה שנחשפה בכפ\"ס",
-      "summary": "כ־60 בני נוער בגילי 11-17 השתתפו באירוע שנערך בלופט באזור התעשייה בעיר • כל משתתף שילם 100 שקלים עבור הכניסה, ובמקום נמצאו בקבוקי משקאות חריפים רבים • נער בן 16, החשוד בארגון האירוע, עוכב לבירור ושני מעורבים נוספים זומנו לתחנת המשטרה • מנהל המקום זומן לשימוע",
-      "link": "https://www.israelhayom.co.il/news/crime/article/21954746",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T09:24:25.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/real-estate/article/21954764",
-      "title": "קבוצת יהודה לוי רכשה קרקע ברכסים בכ־20 מיליון שקל להקמת 75 דירות",
-      "summary": "היקף ההשקעה הכולל בפרויקט צפוי לעמוד על כ־100 מיליון שקל. הקבוצה מתכננת לקדם את הפרויקט במסלול רישוי עצמי, ותחילת השיווק צפויה במהלך 2027",
-      "link": "https://www.israelhayom.co.il/business/real-estate/article/21954764",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T09:23:06.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/21954972",
-      "title": "חמאס חושש: ישראל עשויה לנסות שוב לחסל את ח'ליל אל-חיה",
-      "summary": "שלושה מקורות בארגון הטרור מסרו לעיתון הסעודי \"א-שרק אל-אווסט\" כי אינם שוללים ניסיון חיסול נוסף של בכירי הארגון השוהים בחו\"ל, על רקע האיומים הישראליים והמאמצים לקדם את הסכם הפסקת האש • בנו של אל-חיה שהותקף היה מפקד שטח בגדוד סג'עייה",
-      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21954972",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T09:22:31.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21954975",
-      "title": "הערכה בגוש השינוי: איזנקוט יכריז ביומיים הקרובים \"עלה בידי\"",
-      "summary": "למרות המו״מ שמתקיים עם הליכוד בגוש השינוי סבורים שמדובר בבזבוז זמן • הממשלה לפי הערכה הזו תושבע בסוף השבוע הקרוב או בראשון - ותכלול את רע\"מ והחרדים",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21954975",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T09:21:38.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/travel/news-travel/383963553",
-      "title": "שיעור בנימוסים: כך הממשלה תנסה לעצור את מבוכות הישראלים",
-      "summary": "אחרי התקריות בפאי ובקופנגן, המחאה בבנגקוק והשיחות עם בכירי המשטרה התאילנדית, משרד החוץ יפיק קמפיין לשיפור התנהגות הישראלים במדינה באמצעות סוכני נסיעות, רשתות חברתיות וחומרי הסברה",
-      "link": "https://www.walla.co.il/travel/news-travel/383963553",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-29T09:21:00.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/travel/news-travel/383963553",
-      "title": "הישראלים עושים בושות בתאילנד. זו הפעולה של המדינה לעצור זאת",
-      "summary": "אחרי התקריות בפאי ובקופנגן, המחאה בבנגקוק והשיחות עם בכירי המשטרה התאילנדית, משרד החוץ יפיק קמפיין לשיפור התנהגות הישראלים במדינה באמצעות סוכני נסיעות, רשתות חברתיות וחומרי הסברה",
-      "link": "https://www.walla.co.il/travel/news-travel/383963553",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-29T09:21:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/21954951",
-      "title": "אחרי 24 שנה: רשת ההנעלה הזולה סוגרת את כל הסניפים",
-      "summary": "רשת TO GO שהציעה נעליים במחירים נגישים והגיעה בשיאה ל-70 סניפים, סוגרת את 34 החנויות האחרונות שלה • המעבר לקניות באינטרנט, התחרות מצד רשתות האופנה והעלייה בהוצאות התפעול הכריעו את הכף",
-      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/21954951",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T09:20:46.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim/suspect-released-rabbi-lando-incident-court",
-      "title": "החשוד שפרץ לביתו של הגר\"ד לנדו – שוחרר | השופטת נזפה במשטרה; \"איומים?\"",
-      "summary": "בית המשפט הורה על שחרור בערבות ובתנאים מגבילים • השופטת מתחה ביקורת חריפה על המשטרה: 'מה רשמתם בכלל איומים?' | החשוד חייב לעבור בדיקה פסיכיאטרית (חרדים)",
-      "link": "https://www.kikar.co.il/haredim/suspect-released-rabbi-lando-incident-court",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-29T09:20:27.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1393326",
-      "title": "ממשלת אחדות עם יאיר גולן ובן גביר? אלישע מדן: \"לא רוצה להוציא את השוליים\"",
-      "summary": "ח\"כ אלישע מדן טען ב-103fm כי הוויתור של נתניהו על הבכורה ברוטציה מאפשר להתגבר על חוסר האמון בו. באשר לממשלת אחדות עם הדמוקרטים ועוצמה יהודית, הבהיר: \"כולם מוזמנים פנימה\"",
-      "link": "https://www.maariv.co.il/news/politics/article-1393326",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-29T09:19:36.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/trending-online/article/21954471",
-      "title": "תופעה נדירה: עבר ניתוח מוח - והחל לראות עיני חתול על פני אנשים",
-      "summary": "קארל בן ה-28 פותח את הבוקר במבט בחתולה שלו לונה, ובהמשך היום הפסים והאישונים שלה מופיעים על פניהם של זרים • החוקרים מסבירים: לא מדובר בהפרעה על רקע פסיכיאטרי, אלא בעיוות תפיסתי שנגרם משילוב של שתי הפרעות ראייה נדירות",
-      "link": "https://www.israelhayom.co.il/news/trending-online/article/21954471",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T09:18:03.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/21954304",
-      "title": "המתחרה החדש של לה פן: ראש העיר שמטלטל את המרוץ לנשיאות צרפת",
-      "summary": "חמישה חודשים לפני הבחירות, ראש העיר קאן מזנק בסקרים ומסתמן כמתחרה משמעותי במחנה הימין • עם הבטחות לקיצוץ של 200 מיליארד אירו בהוצאות הציבוריות, צמצום הבירוקרטיה והקשחת המדיניות נגד הגירה, ליסנר מנסה להציג אלטרנטיבה למועמדים המובילים • הקמפיין הוויראלי שלו כבר מעורר סערה בקרב יריביו",
-      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/21954304",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T09:17:24.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/faith-and-tradition/article/21954811",
-      "title": "אודיה אזולאי מבקשת עזרה: \"מי שיכול שיתפלל\"",
-      "summary": "הזמרת פתחה את השבוע בפנייה אישית וחריגה מהתכנים שהיא נוהגת לשתף • צילום המסך שהעלתה חושף למען מי היא מבקשת את תפילות הציבור",
-      "link": "https://www.israelhayom.co.il/lifestyle/faith-and-tradition/article/21954811",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T09:17:12.000Z"
     }
   ]
 }
