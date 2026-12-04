@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:01:05.316Z",
+  "updatedAt": "2026-12-04T19:10:00.934Z",
   "sources": [
     {
       "key": "ynet",
@@ -41,6 +41,33 @@
       "pubDate": "2026-12-04T18:59:19.000Z"
     },
     {
+      "id": "walla:https://www.walla.co.il/news/world/383964580",
+      "title": "מסתבך: היועץ לביטחון לאומי לשעבר של טראמפ ירצה 6 חודשי מאסר",
+      "summary": "היועץ לביטחון לאומי לשעבר הודה במסגרת הסדר טיעון בהחזקה בלתי חוקית של מידע מסווג שכלל ברשימותיו האישיות ושלח לבני משפחתו, וישלם קנס של 2.25 מיליון דולר. טראמפ בירך: \"לא שירת את ארצנו כראוי״",
+      "link": "https://www.walla.co.il/news/world/383964580",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-04T18:57:01.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/21998222",
+      "title": "\"הוטמנה פצצה בכיתה\": תלמידי בית ספר יהודי במנהטן פונו",
+      "summary": "אלמוני התקשר למוסד החינוכי עם תחילת חג החנוכה ואיים כי הוטמן בו מטען • בתום סריקות המשטרה לא נמצא דבר • נשיא ארגון המורים היהודים בעיר פנה לראש העיר ממדאני: \"הגיע הזמן שתפעל מיד להגנה על ילדים יהודים\"",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21998222",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-04T18:55:39.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/21998211",
+      "title": "\"כוכב על בפוטנציה\": אוריין גורן בדרך לבכורה בברצלונה",
+      "summary": "ב\"ספורט\" ניתחו את ההתקדמות המטאורית של הקשר הישראלי בן ה-17, שצפוי להיכלל בסגל מול סלטה ויגו • שלושה פרשנים הרעיפו עליו מחמאות: \"יש לו מגע קסם\", \"הוא שחקן עם 100 אחוז DNA של ברצלונה\", \"מזכיר את דני אולמו ופדרי\"",
+      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/21998211",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-04T18:54:15.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/skve00yggql",
       "title": "בהנחיית נתניהו, בלעדיו: הביקור החשאי של איזנקוט בקריה",
       "summary": "בפעם השנייה תוך שלושה ימים: יו\"ר ישר הגיע לקריה ונפגש עם ראשי מערכת הביטחון בנוכחות שר הביטחון. הוא קיבל סקירות עומק על האיום האיראני, בצל הטענות על הצורך בפעולה דחופה נגד טהרן - ועמדת צה\"ל כי ניתן להמתין איתה",
@@ -60,6 +87,15 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1395429",
+      "title": "בשעה 8:45 חשכו עיניו של נפתלי בנט: \"הוא התחנן בפניו\"",
+      "summary": "העיתונאי ברק סרי פרסם עוד פרטים מהדרמה הגדולה בסופה נשאר נפתלי בנט לבד, ללא ששת חברי סיעתו",
+      "link": "https://www.maariv.co.il/news/politics/article-1395429",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-04T18:42:50.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1395429",
       "title": "בשעה 8:45 חשכו עיניו של נפתלי בנט: שלא תעיז לפרסם",
       "summary": "העיתונאי ברק סרי פרסם עוד פרטים מהדרמה הגדולה בסופה נשאר נפתלי בנט לבד, ללא ששת חברי סיעתו",
       "link": "https://www.maariv.co.il/news/politics/article-1395429",
@@ -75,6 +111,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-04T18:42:50.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/21995205",
+      "title": "יגיע להפועל תל אביב? המשרה לה סירב אלכסנדר דז'יקיץ'",
+      "summary": "למאמן הפועל ירושלים בעבר, שכעת משמש כמאמן נבחרת גאורגיה אותה מוביל למרחק קצר מאליפות העולם, הוצעה משרת אימון בישראל, כך חשף פיני גרשון ב\"על הבאזר\" • הוא סירב לבוא בתחילה, אך מאמן העבר לא פסל הגעה אפשרית לקבוצה גדולה: \"זה עולם אחר\"",
+      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21995205",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-04T18:36:36.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/21997989",
@@ -174,6 +219,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-04T16:58:45.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/other-sports/article/21998020",
+      "title": "יעל שלביה בדרך - ולאנס סטרול קיבל נזיפה",
+      "summary": "נהג אסטון מרטין חזר למסלול באבו דאבי אחרי פציעת הגב, אך כבר באימון היה מעורב בתקרית מסוכנת כשכמעט גרם לתאונה עם אוסקר פיאסטרי • שופטי המרוץ זימנו את הקנדי לבירור ונזפו בו",
+      "link": "https://www.israelhayom.co.il/sport/other-sports/article/21998020",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-04T16:53:57.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/other-sports/article/21998020",
@@ -31044,51 +31098,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-11-29T19:11:01.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1393577",
-      "title": "הפלונטר הפוליטי היה יכול להיפתר - עם שינוי אחד בקלפי | דני רובין",
-      "summary": "קרוב לעשור אנחנו עוסקים בחשבון המנדטים, באיחוד ובפיצול מפלגות, ברוטציות ובדיונים על העלאת אחוז החסימה או הורדתו. ייתכן שהפלונטר הנוכחי היה נפתר אילו היו לראשי המפלגות עוד אינדיקציות. זו הצעתי לשינוי",
-      "link": "https://www.maariv.co.il/news/opinions/article-1393577",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-29T19:09:40.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1393577",
-      "title": "הבעיה היא לא רק ליברמן ואיזנקוט - אלא מי שנתן להם את הכוח | דני רובין",
-      "summary": "קרוב לעשור אנחנו עוסקים בחשבון המנדטים, באיחוד ובפיצול מפלגות, ברוטציות ובדיונים על העלאת אחוז החסימה או הורדתו. ייתכן שהפלונטר הנוכחי היה נפתר אילו היו לראשי המפלגות עוד אינדיקציות. זו הצעתי לשינוי",
-      "link": "https://www.maariv.co.il/news/opinions/article-1393577",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-29T19:09:40.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1393577",
-      "title": "הפלונטר הקואליציוני הוא גם כשל של שיטת הבחירות | דני רובין",
-      "summary": "קרוב לעשור אנחנו עוסקים בחשבון המנדטים, באיחוד ובפיצול מפלגות, ברוטציות ובדיונים על העלאת אחוז החסימה או הורדתו. ייתכן שהפלונטר הנוכחי היה נפתר אילו היו לראשי המפלגות עוד אינדיקציות. זו הצעתי לשינוי",
-      "link": "https://www.maariv.co.il/news/opinions/article-1393577",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-29T19:09:40.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/aviation/article/21960158",
-      "title": "מטוס לישראל ביצע סיבוב פרסה: אזרח תוניסיה התגלה בין אנשי הצוות",
-      "summary": "לאחר ההמראה מאזרבייג'ן התברר כי בין אנשי הצוות נמצא אזרח של מדינה שאינה מקיימת יחסים דיפלומטיים עם ישראל • משרד התחבורה זיהה את החריגה והורה על החזרת המטוס • נבדק האם הרכב הצוות שונה ברגע האחרון",
-      "link": "https://www.israelhayom.co.il/travel/aviation/article/21960158",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T19:08:48.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/teenage-girl-to-mother-of-five-bnei-olam",
-      "title": "מהנערה המתבגרת ועד האם לחמישה: הצד האחר של בוני עולם",
-      "summary": "יש שאלות שלא שואלים בקבוצת המשפחה, ויש כתובת שלא חשבתם לפנות אליה. הכירו את השירותים של בוני עולם שעשויים להיות רלוונטיים גם לכם (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/teenage-girl-to-mother-of-five-bnei-olam",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-29T19:08:25.000Z"
     }
   ]
 }
