@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:45:54.531Z",
+  "updatedAt": "2026-12-04T20:01:07.672Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,24 @@
     }
   ],
   "items": [
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/yokra14977577",
+      "title": "השר להפצת שנאה",
+      "summary": "התשובה של עמיחי שיקלי למאמרו של פרופ' אהרן ברק היא גיבוב של צביעות, שקרים וגזענות כלפי ערבים. שר התפוצות, שמחבק נציגי מפלגות אנטישמיות וניאו–נאציות באירופה, למד מהם לא מעט",
+      "link": "https://www.ynet.co.il/news/article/yokra14977577",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-04T19:55:19.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/yokra14979431",
+      "title": "מוכרחים לדבר על בנט",
+      "summary": "מה שראינו ברביעי בלילה ובחמישי בהודעת הנטישה של ששת חברי \"ביחד\" זה סיפור יצרי, כמעט שייקספירי, על קנאה, אגו, הסתה ופחד, ועל הרס עצמי מתמשך – שהסתיים בשידור חי",
+      "link": "https://www.ynet.co.il/news/article/yokra14979431",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-04T19:49:31.000Z"
+    },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/21998311",
       "title": "הבקשה לעיכוב נדחתה: המחבל מפורט הוד יוצא להורג מחר",
@@ -30873,96 +30891,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-11-29T20:03:54.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383963688",
-      "title": "\"לא ציפו לזה\": כוכב הרשת שהדקר בביתו חושף מה קרה",
-      "summary": "לאחר ששוחרר מבית החולים, אשר בן עוז משחזר את התקיפה בביתו, שולל קיומו של סכסוך כספי וחושף מה לדעתו רצו התוקפים: ״הם חשבו שאני אפתח את הכספת, אתן להם כמה מאות אלפי שקלים. פתאום אני הפתעתי אותם והגבתי״",
-      "link": "https://www.walla.co.il/news/israel/383963688",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-29T20:00:08.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383963688",
-      "title": "ניסיון חיסול? כוכב הרשת אשר בן עוז שנדקר בביתו מדבר",
-      "summary": "לאחר ששוחרר מבית החולים, אשר בן עוז משחזר את התקיפה בביתו, שולל קיומו של סכסוך כספי וחושף מה לדעתו רצו התוקפים: ״הם חשבו שאני אפתח את הכספת, אתן להם כמה מאות אלפי שקלים. פתאום אני הפתעתי אותם והגבתי״",
-      "link": "https://www.walla.co.il/news/israel/383963688",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-29T20:00:08.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/military/383963687",
-      "title": "הקבינט אישר לכוח הבינלאומי להיכנס לעזה",
-      "summary": "אושר פיילוט ראשון לכוח בינלאומי בעזה, שנועד לפרק את חמאס מנשקו. התנאי של ישראלי והמדינות המשתתפות",
-      "link": "https://www.walla.co.il/news/military/383963687",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-29T19:59:46.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/military/383963687",
-      "title": "נתניהו נכנע ללחץ: הקבינט אישר לכוח הבינלאומי להיכנס לעזה",
-      "summary": "אושר פיילוט ראשון לכוח בינלאומי בעזה, שנועד לפרק את חמאס מנשקו. התנאי של ישראלי והמדינות המשתתפות",
-      "link": "https://www.walla.co.il/news/military/383963687",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-29T19:59:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/21960430",
-      "title": "ליאל כהן מ\"ווארט\": \"הייתי בהיריון, אבל עברתי הפלה\"",
-      "summary": "שאלה ישירה אחת על הנישואים הקודמים פתחה אצל ליאל כהן מריאליטי השידוכים \"ווארט\" פצע שהיא סוחבת כבר שנים • היא מספרת על הניסיונות, הבדיקות אצל המומחים והשאלות שלא הפסיקו לרדוף אותה, ועל החלום שעדיין לא ויתרה עליו",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/21960430",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T19:57:56.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rjgzz11cj7g",
-      "title": "אחרי הלחץ האמריקני הכבד: הקבינט החליט לאפשר לכוח הבינ\"ל להיכנס לעזה",
-      "summary": "במועצת השלום איימו \"לזרוק את המפתחות של עזה בחזרה לאו\"ם\", קושנר התבטא בחריפות - והקבינט אישר כניסה של 4,000 חיילים בינלאומיים לרצועה: \"פיילוט ראשון, המשימה - פירוק חמאס מנשקו\". השר היחיד שהתנגד - בן גביר",
-      "link": "https://www.ynet.co.il/news/article/rjgzz11cj7g",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-29T19:54:17.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1393593",
-      "title": "השר קרעי בדיון לביטול החוק שלו: \"הפכתם את הכנסת לחותמת גומי\"",
-      "summary": "בפתח הדיון מחה שר התקשורת, ח\"כ שלמה קרעי, על התנהלות הוועדה והייעוץ המשפטי לכנסת. במהלך הדיון פרצה מהומה קצרה כאשר ח״כ בן ארי האשימה את השר קרעי: \"דרסת את הפרדת הרשויות\"",
-      "link": "https://www.maariv.co.il/news/politics/article-1393593",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-29T19:52:29.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/21960057",
-      "title": "נחשף: האיחוד האירופי מממן את הספורטאית האנטישמית הקיצונית",
-      "summary": "אמילי גומיס, כוכבת נבחרת צרפת לשעבר, הורשעה באמירות מזעזעות ומרבה להפיץ תאוריות קונספירציה נגד ישראל • תחקיר מיוחד ב\"לאקיפ\" חשף כי למרות זאת העמותה שלה מתוקצבת בעשרות אלפי יורו",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/21960057",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T19:50:15.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/cabinet-approves-international-force-gaza",
-      "title": "הקבינט אישר את הכנסת הכוח הבין-לאומי לעזה",
-      "summary": "",
-      "link": "https://www.kikar.co.il/israel-news/cabinet-approves-international-force-gaza",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-29T19:50:13.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/yisrael-beiteinu-utj-draft-coalition-agreement",
-      "title": "רגעי הכרעה: יו\"ר יהדות התורה ונציגי איזנקוט מנסחים הסכם קואליציוני",
-      "summary": "‏בשעות האחרונות מתקיימת פגישה בין יו\"ר יהדות התורה ח\"כ יעקב אשר לנציגיו של גדי איזנקוט על נוסח חוק הגיוס המוסכם | מוקדם יותר פרסמנו לראשונה את רשימת הדרישות המלאה של המפלגה (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/yisrael-beiteinu-utj-draft-coalition-agreement",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-29T19:48:37.000Z"
     }
   ]
 }
