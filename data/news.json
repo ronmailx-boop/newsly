@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T17:15:58.549Z",
+  "updatedAt": "2026-12-04T17:31:12.797Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,42 @@
     }
   ],
   "items": [
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/sj11uhwle7e",
+      "title": "בצה\"ל הופתעו מדברי כ\"ץ: משתמש במודיעין על האיום הכימי לצרכים פוליטיים",
+      "summary": "חשיפה: בכירים בצבא מתחו ביקורת חריפה על שר הביטחון שטען שאיראן מקדמת יכולות שיאפשרו לה לשגר לישראל טילים עם חומרי לחימה כימיים - כדי להצדיק ממשלת אחדות. \"יש פער בין האמירות למציאות. זה לא אחראי\", האשימו. בינתיים, אין מחלוקת בצמרת הביטחונית על הצורך לפעול נגד טהרן - אלא על העיתוי",
+      "link": "https://www.ynet.co.il/news/article/sj11uhwle7e",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-04T17:26:29.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/military/383964572",
+      "title": "בצל הסערה: צה\"ל נערך לתרחיש של מתקפת פתע איראנית",
+      "summary": "מזג האוויר צפוי להקשות על האיסוף בגבולות, אך במערכת הביטחון מבהירים כי האיום מטהרן הוא שמכתיב את הדריכות. בצה\"ל תרגלו תרחיש של אירוע מתפרץ הכולל מטחים כבדים יותר מב\"מבצע שאגת הארי\"",
+      "link": "https://www.walla.co.il/news/military/383964572",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-04T17:15:53.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/hk00k8dxgmx",
+      "title": "תרגיל של פוטין? \"שיחת המנהיגים\" המפוקפקת שמהדהד הקרמלין",
+      "summary": "בניסיון להרחיק את אירופה מהמו\"מ לסיום המלחמה, אנשי אמונו של נשיא רוסיה הדהדו \"תמליל שיחה\" שפרסם בלוגר אנונימי בין מקרון לברנהאם: \"רקמו מזימה להארכת המלחמה עד 2029\". שגרירי בריטניה וצרפת במוסקבה זומנו לשיחה, בבריטניה ובצרפת זעמו: \"מגוחך לחלוטין\"",
+      "link": "https://www.ynet.co.il/news/article/hk00k8dxgmx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-04T17:14:10.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/21998066",
+      "title": "כבוד גדול: דני אבדיה נכנס לראשונה לטופ 10 במרוץ ל-MVP",
+      "summary": "כוכב פורטלנד טיפס שני מקומות בדירוג המועמדים לתואר שחקן העונה באתר הרשמי של ה-NBA • הישראלי מקדים כעת את שיי גילג'ס אלכסנדר, שזכה בתואר בעונה שעברה",
+      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/21998066",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-04T17:13:10.000Z"
+    },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/other-sports/article/21998020",
       "title": "לפני שיעל שלביה הצטרפה: לאנס סטרול כמעט גרם לתאונה",
@@ -471,6 +507,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-04T12:46:24.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1395360",
+      "title": "שישה חמושים עם RPG ומסוק שנפגע: בצה\"ל חושדים בהכוונה מאיראן",
+      "summary": "שישה חמושים זוהו במרחב החיץ בדרום סוריה וירו לעבר רחפן צה\"ל. מסוק קרב שהוזעק למקום נפגע מירי נשק קל, אך המשיך במשימתו עד לחיסול החמושים. לאחר מכן נחת בבטחה ברמת הגולן, ללא נפגעים בצוות",
+      "link": "https://www.maariv.co.il/news/military/article-1395360",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-04T12:41:58.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1395360",
@@ -31368,51 +31413,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-29T17:35:04.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rys2tffjxx",
-      "title": "הקבינט מתכנס לאישור פריסת הכוח הבינ\"ל בעזה, העיכוב יוצג לטראמפ",
-      "summary": "הקבינט צפוי לאשר צעדים צעדים ליישום תוכנית \"20 הנקודות\" של טראמפ, הכוללים יציאת כ-4,000 פלסטינים שאושרו בשב\"כ להכשרה משטרתית במצרים, והכנסת ציוד להקמת בסיסים לכוח הייצוב. במועצת השלום טוענים כי חמאס הסכים להתפרק מנשקו בסוף יולי. אם הוא לא יעשה זאת מרצון, צה\"ל יפרק בכוח",
-      "link": "https://www.ynet.co.il/news/article/rys2tffjxx",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-29T17:26:54.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/21959564",
-      "title": "המשטר בטהרן יהיה המרוויח הגדול מהסלמה",
-      "summary": "המצוקה הכלכלית באיראן מחריפה, והקיפאון משרת את הלחץ האמריקני בדרך לניצחון אסטרטגי • חידוש הלחימה יסכן את האינטרסים ארוכי־הטווח • לישראל נכון להתאפק",
-      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21959564",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T17:24:50.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1393540",
-      "title": "תרגיל חריג של צה\"ל וצבא ארה\"ב - על רקע החשש מפני פגיעה בנקודה הרגישה ומתקפות סייבר",
-      "summary": "כחלק מההיערכות להמשך ואף עלייה באיומי הסייבר, ערכו הצבאות של ישראל וארצות הברית תרגיל משותף: \"בשלוש השנים האחרונות נרשמו אלפי ניסיונות של האויב\"",
-      "link": "https://www.maariv.co.il/news/military/article-1393540",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-29T17:19:52.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/21959481",
-      "title": "מירי יוצאת להגנת בתה אלין כהן: \"תשחררו\"",
-      "summary": "אחרי החתונה המשפחתית והתגובות שלא איחרו להגיע, מירי כהן החליטה להגיב בסטורי. בלי להיכנס לכל הפרטים, היא הבהירה מה מבחינתה כבר עבר את הגבול",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/21959481",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T17:16:49.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/21959481",
-      "title": "מירי כהן: \"שחררו מהמשפחה שלי\"",
-      "summary": "אחרי החתונה המשפחתית והתגובות שלא איחרו להגיע, מירי כהן החליטה להגיב בסטורי. בלי להיכנס לכל הפרטים, היא הבהירה מה מבחינתה כבר עבר את הגבול",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/21959481",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T17:16:49.000Z"
     }
   ]
 }
