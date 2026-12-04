@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T05:45:54.911Z",
+  "updatedAt": "2026-12-04T06:01:09.178Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/beirut-protests-third-night-hezbollah-clashes",
+      "title": "תיעוד הכאת נער בחנות מצית סערה בלבנון; המונים זעקו 'לפקודתך נסראללה'",
+      "summary": "תומכי חיזבאללה חסמו כבישים מרכזיים בביירות • תיעוד הכאת נער בחנות הצית סערה ציבורית | שבעה עצורים בעימותים עם הצבא (העולם הערבי)",
+      "link": "https://www.kikar.co.il/world-news/beirut-protests-third-night-hezbollah-clashes",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-04T05:51:36.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/b1q6wa1xmx",
+      "title": "הציתו רכבים וריססו: \"חנוכה שמח\" | רעולי פנים תועדו מגיעים עם מוטות לחווארה",
+      "summary": "חשד לאירוע פשיעה לאומנית נוסף: לפי הפלסטינים פגעו בבתי מגורים והציתו שלושה כלי רכב, לפני שנמלטו. בתיעוד הם נראים משחיתים מצלמות אבטחה",
+      "link": "https://www.ynet.co.il/news/article/b1q6wa1xmx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-04T05:51:15.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/security-news/idf-hanukkah-preparations-sufganiyot-menorahs",
+      "title": "345 אלף סופגניות, 40 אלף חנוכיות פח: צה\"ל נערך לחג החנוכה בשטח",
+      "summary": "כ-6,500 מארזי חג יחולקו ליחידות הקצה ולוחמים בשטח • אלפי חנוכיות טקטיות יונפקו לגזרות השונות | כך נערך הצבא לקראת ימי החג (צבא וביטחון)",
+      "link": "https://www.kikar.co.il/security-news/idf-hanukkah-preparations-sufganiyot-menorahs",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-04T05:45:35.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/news/yesh-party-coalition-dispute-kahana-horowitz",
       "title": "חילוקי דעות בישר!: ההסכמים עם הערבים, החרדים, ממשלת האחדות והאזהרה מ'מלחמת אחים מטורפת'",
@@ -336,6 +363,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-04T03:48:26.000Z"
+    },
+    {
+      "id": "walla:https://cars.walla.co.il/item/3878496",
+      "title": "צפו: דני קושמרו מצא קטנוע שגרם לו לקנא באמת",
+      "summary": "קימקו X-Tera מאובזר כמו כלי סיני, זול יותר ומגיע בכלל מיצרנית טייוואנית. וחשוב יותר: הוא לא מפחד מכביש 6 ומהעליות לירושלים",
+      "link": "https://cars.walla.co.il/item/3878496",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-04T03:43:37.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/21995459",
@@ -804,6 +840,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-03T20:59:57.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3878484",
+      "title": "איטודיס בדרך לפיטורים, זה המועמד המוביל להחליפו",
+      "summary": "הזעזוע קרוב: אחרי ההפסד למילאנו וההידרדרות למאזן שלילי לראשונה ביורוליג, הפועל תל אביב עומדת בפני שינוי על הקווים, כשהבעלים עופר ינאי יצטרך להיות זה שיקבל את ההחלטה. האיטלקי שאימן את ריאל מדריד אשתקד",
+      "link": "https://sports.walla.co.il/item/3878484",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-03T20:58:00.000Z"
     },
     {
       "id": "walla:https://sports.walla.co.il/item/3878477",
@@ -34320,33 +34365,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-29T06:01:18.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383963520",
-      "title": "פגישת נתניהו ואיזנקוט תיפתח בעדכון ביטחוני",
-      "summary": "השניים שוחחו אמש לאחר הצעת נתניהו לפיה איזנקוט יכהן ראשון כרה\"מ. בשעה 10:00 תיערך ביניהם פגישה ישירה, בזמן שאיזנקוט צפוי להשביע השבוע את ממשלתו",
-      "link": "https://www.walla.co.il/news/politics/383963520",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-29T05:52:14.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/maariv-lanoar/zbang/article/21953095",
-      "title": "הזבנג היומי, התוכנית של גברת זעפני",
-      "summary": "",
-      "link": "https://www.israelhayom.co.il/maariv-lanoar/zbang/article/21953095",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-29T05:51:12.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/security-news/balloon-drugs-military-base-south-israel",
-      "title": "בלון חשוד נחת בבסיס צבאי בדרום: זה החומרים שהתגלו בו",
-      "summary": "בלון שחצה ממערב לישראל אותר בבסיס צבאי בדרום • חבילות החשודות כסמים מסוגים שונים חוברו אליו | צה\"ל בודק את נסיבות האירוע (צבא וביטחון)",
-      "link": "https://www.kikar.co.il/security-news/balloon-drugs-military-base-south-israel",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-29T05:48:28.000Z"
     }
   ]
 }
