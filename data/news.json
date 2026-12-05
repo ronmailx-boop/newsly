@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T06:15:44.873Z",
+  "updatedAt": "2026-12-05T06:30:52.126Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,24 @@
     }
   ],
   "items": [
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383964606",
+      "title": "גבר ואישה כבני 70 נמצאו ללא רוח חיים בבית באשקלון",
+      "summary": "צוותי מד\"א הוזעקו הבוקר לבית בעיר בעקבות דיווח על שני מחוסרי הכרה, ונאלצו לקבוע את מותם במקום. פראמדיק מד\"א סיפר: \"ראינו גבר ואישה כשהם מחוסרי הכרה, ללא דופק וללא נשימה\"",
+      "link": "https://www.walla.co.il/news/israel/383964606",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-05T06:20:13.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/b10chxbexx",
+      "title": "גבר ואישה כבני 70 נמצאו מתים בבית באשקלון, הנסיבות בבדיקה",
+      "summary": "צוות מד\"א הוזעק למקום ואיתר את השניים מחוסרי הכרה, ללא דופק וללא נשימה. מותם נקבע במקום. הרקע למקרה עוד לא ברור",
+      "link": "https://www.ynet.co.il/news/article/b10chxbexx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-05T06:19:37.000Z"
+    },
     {
       "id": "walla:https://www.walla.co.il/news/world/383964591",
       "title": "איראן מבקשת מבריטניה לסייע בחידוש המגעים עם ארה\"ב",
@@ -255,6 +273,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-04T23:57:29.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/21998608",
+      "title": "דיווח: איראן יירטה מטוס F-16 אמריקני במצר הורמוז - הטייס חולץ",
+      "summary": "מטוס F-16 התרסק והטייס חולץ באמצעות כלי שיט בלתי מאויש • לפי דיווח בבוושינגטון פוסט, הסימנים הראשוניים מצביעים על כך שהמטוס הופל • האירוע מתרחש בזמן שמטוסים אמריקניים מלווים ספינות ותוקפים מטרות איראניות באזור",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21998608",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-04T23:52:58.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/21998608",
@@ -30090,105 +30117,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-11-30T06:30:55.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383963727",
-      "title": "בלי לפחד מהמשטרה: עקרו מצלמות אבטחה לאחר המרדף",
-      "summary": "שמונה שעות לאחר מעצרם של שני צעירים מהדרום בתום מרדף משטרתי, הגיעו קרוביהם לתחנת הדלק שבה נעצרו, חתכו כבלי רשת ועקרו את מערכת ההקלטה של מצלמות האבטחה. הנזק לתחנה נאמד ביותר מ-21 אלף שקלים",
-      "link": "https://www.walla.co.il/news/israel/383963727",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-30T06:30:10.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/masters-one-day-week-teachers-scholarship-eligibil",
-      "title": "תואר שני ביום בשבוע: אילו עובדי הוראה זכאים למלגה?",
-      "summary": "תעודת הוראה כבר יש לך? במכללה ירושלים מציעים תואר שני ביום לימודים אחד בשבוע, לצד לימודי תעודה נוספים. מי זכאית למלגה של עד 9,000 שקל, ואיזה מסלול יכול להתאים לך?",
-      "link": "https://www.kikar.co.il/haredim-news/masters-one-day-week-teachers-scholarship-eligibil",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-30T06:29:31.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/police/traffic-police-enforcement-operation-2",
-      "title": "עשרות אופנוענים של אגף התנועה במבצע אכיפה נרחב | כל הפרטים",
-      "summary": "עשרות אופנוענים של סיירת האופנועים הארצית, לצד ניידות ואמצעי אכיפה גלויים וסמויים, נפרסו הבוקר בכבישים הבינעירוניים בדרום הארץ במטרה למנוע תאונות דרכים • ראש אגף התנועה: \"ריכזנו כוחות רבים כדי למנוע את התאונה הבאה\" (משטרה)",
-      "link": "https://www.kikar.co.il/police/traffic-police-enforcement-operation-2",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-30T06:25:50.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/21961207",
-      "title": "זה אולי לא הוליווד, אבל גם \"קטנטנות\" זה משהו: נועה קירל מצאה את עצמה",
-      "summary": "אחרי שניסתה לכבוש את הוליווד ואת אירופה, קירל נוחתת בבואנוס איירס • התוצאה? אולי זה התפקיד שהכי מתאים לה",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/21961207",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T06:25:32.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/trump-spain-election-sanchez-defeat",
-      "title": "התגובה הנשכנית של טראמפ לתבוסה של שונא ישראל",
-      "summary": "נשיא ארצות הברית לא הסתיר את שביעות רצונו מהתוצאה בספרד, וכשנשאל על הפסדו של פדרו סאנצ'ס, השיב במילים חדות במיוחד (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/trump-spain-election-sanchez-defeat",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-30T06:23:34.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/trump-spain-election-sanchez-defeat",
-      "title": "\"עשה עבודה איומה, מגיע לו\": טראמפ חגג את תבוסת ראש ממשלת ספרד",
-      "summary": "נשיא ארצות הברית לא הסתיר את שביעות רצונו מהתוצאה בספרד, וכשנשאל על הפסדו של פדרו סאנצ'ס, השיב במילים חדות במיוחד (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/trump-spain-election-sanchez-defeat",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-30T06:23:34.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1393655",
-      "title": "החשש בימין: המכתב שנועד להשפיע על הקמת הממשלה",
-      "summary": "מנכ\"ל רגבים שיגר מכתב לחברי הכנסת, בדגש על המתנדנדים, והזהיר מפני השלכות ההישענות על המפלגות הערביות בנגב, ביהודה ושומרון ובירושלים. במקביל, ארגוני ימין נערכים לעצרת חירום מול הכנסת",
-      "link": "https://www.maariv.co.il/news/politics/article-1393655",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-30T06:22:53.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1393655",
-      "title": "החשש במערכת הימין: המכתב שנועד להשפיע על הקמת הממשלה",
-      "summary": "מנכ\"ל רגבים שיגר מכתב לחברי הכנסת, בדגש על המתנדנדים, והזהיר מפני השלכות ההישענות על המפלגות הערביות בנגב, ביהודה ושומרון ובירושלים. במקביל, ארגוני ימין נערכים לעצרת חירום מול הכנסת",
-      "link": "https://www.maariv.co.il/news/politics/article-1393655",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-30T06:22:53.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/21961257",
-      "title": "פשיטה לילית ביו\"ש: מפעילי קבוצת הווטסאפ של נערי הגבעות נעצרו",
-      "summary": "כוחות משטרה, מג\"ב ושב\"כ עצרו לפנות בוקר שמונה חשודים, בני 18–32, המפעילים את הקבוצה \"חדשות הגבעות\" המפורסמת ביותר במאחזים • על פי החשד, הם פרסמו דברי שבח ואהדה למעשי אלימות קיצונית ופגיעה ברכוש בפני עשרות אלפי עוקבים • בקבוצה נהגו לכתוב לאחר אירועי \"תג מחיר\" כי \" מדובר ביהודים שמחים\"",
-      "link": "https://www.israelhayom.co.il/news/crime/article/21961257",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T06:19:37.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/21961197",
-      "title": "\"דני אבדיה הוא השחקן שהכי קשה להחליף בקבוצה הזו, אלו חדשות רעות\"",
-      "summary": "קייסי הולדל, מגיש פודקאסט \"The Rip City Wrap-Up\", התייחס לפציעה של האולסטאר הישראלי ב-109:112 על ניו אורלינס: \"אין בקבוצה אף אחד שיכול לשחזר את מה שדני נותן לה, במיוחד מבחינת התפקיד שלו על הפרקט\"",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/21961197",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T06:16:55.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/21961179",
-      "title": "השעון המדיני מול השעון הצבאי: רגע ההכרעה באיראן מתקרב",
-      "summary": "חלון הזמן של טראמפ לחידוש המערכה מול איראן הולך ומצטמצם, במקביל למרוץ להקמת ממשלה חדשה בישראל • התנגשות בין לוחות הזמנים עלולה להציב את ישראל בפני דילמה אסטרטגית • ומה יקרה אם דווקא איראן תקדים את כולם?",
-      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21961179",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T06:16:19.000Z"
     }
   ]
 }
