@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T08:30:56.511Z",
+  "updatedAt": "2026-12-05T08:45:54.883Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "walla:https://www.walla.co.il/news/donotmiss/383964611",
+      "title": "טיגריס הרג את בנה - עכשיו היא זועמת על מי שצילם את מותו",
+      "summary": "הסרטון מפארק החיות ביורקשייר הגיע לעשרות מיליוני צפיות. עכשיו אמו של ויליאם צ'פמן מספרת על האישה שניסתה לעצור אותו ועל השיחה האחרונה ביניהם. אביו מפנה טענה קשה לשירותי בריאות הנפש בבריטניה",
+      "link": "https://www.walla.co.il/news/donotmiss/383964611",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-05T08:35:12.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383964610",
+      "title": "גרסאות סותרות באיראן להתרסקות המטוס האמריקני בהורמוז",
+      "summary": "הפיקוד האיראני טוען כי ה-F-16 נפגע מאש אמריקנית, ומשמרות המהפכה מייחסים את ההתרסקות לתקלה טכנית. במקביל, הודיעו כי לכדו כלי שיט אמריקני לא מאויש באזור המצר. בוושינגטון מעריכים שהמטוס הופל בטיל איראני",
+      "link": "https://www.walla.co.il/news/world/383964610",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-05T08:32:57.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1395493",
       "title": "בנט ניסה לפרק את גוש השינוי - אבל אז הגיע האינסטלטור מפליי דובאי",
       "summary": "דוד מידן כתב על פרישתם של שישה מחברי הכנסת של מפלגת \"ביחד\" בעקבות הצהרתו של נפתלי בנט: \"השישה קפצו איתו וניטרלו טייס בוגדני. ישראל ניצלה. זה הסיפור שלנו בשבוע האחרון\"",
@@ -48,6 +66,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-05T08:06:12.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/weather/article-1395491",
+      "title": "מזג אוויר: לפני מערכת הגשם הגדולה - בירת המשקעים של ישראל מגיעה מיישוב מפתיע",
+      "summary": "אחרי יממה גשומה במיוחד, עם עשרות מילימטרים של משקעים ברחבי הארץ, הטמפרטורות ממשיכות לצנוח. בשבת יהיה קר מהרגיל, ומחר צפויה התחזקות נוספת של הגשמים מהצפון ועד צפון הנגב.",
+      "link": "https://www.maariv.co.il/news/weather/article-1395491",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-05T07:44:45.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/weather/article-1395491",
@@ -29280,141 +29307,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-11-30T08:46:59.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/northern-district-police-chase-armed-suspect",
-      "title": "תיעוד סוער: בלש משטרתי במרדף אחרי חשוד ברחוב, ירי בין הבתים | צפו",
-      "summary": "בלשי המחוז הצפוני פתחו במרדף לילי דרמטי בעקבות דיווח על ירי לעבר בית מגורים, זיהו חשוד חמוש באקדח וביצעו ירי לעברו | החשוד נפצע, אקדח שהושלך לחצר בית נתפס, ובתום החקירה הוגש נגדו כתב אישום לבית המשפט המחוזי בחיפה לצד בקשה למעצר עד תום ההליכים | צפו בתיעוד הסוער (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/northern-district-police-chase-armed-suspect",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-30T08:44:58.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/northern-district-police-chase-armed-suspect",
-      "title": "תיעוד סוער: בלש משטרתי במרדף אחרי חשוד ברחוב, ירה בו בין הבתים",
-      "summary": "בלשי המחוז הצפוני פתחו במרדף לילי דרמטי בעקבות דיווח על ירי לעבר בית מגורים, זיהו חשוד חמוש באקדח וביצעו ירי לעברו | החשוד נפצע, אקדח שהושלך לחצר בית נתפס, ובתום החקירה הוגש נגדו כתב אישום לבית המשפט המחוזי בחיפה לצד בקשה למעצר עד תום ההליכים | צפו בתיעוד הסוער (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/northern-district-police-chase-armed-suspect",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-30T08:44:58.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/northern-district-police-chase-armed-suspect",
-      "title": "רץ עם אקדח שלוף ברחוב, השליך אותו לחצר | מרדף סוער עם ירי ביישוב",
-      "summary": "בלשי המחוז הצפוני פתחו במרדף לילי דרמטי בעקבות דיווח על ירי לעבר בית מגורים, זיהו חשוד חמוש באקדח וביצעו ירי לעברו | החשוד נפצע, אקדח שהושלך לחצר בית נתפס, ובתום החקירה הוגש נגדו כתב אישום לבית המשפט המחוזי בחיפה לצד בקשה למעצר עד תום ההליכים | צפו בתיעוד הסוער (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/northern-district-police-chase-armed-suspect",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-30T08:44:58.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/21962062",
-      "title": "קרן פלס: \"הפרידה ארוכה, אין אותי בכלל\"",
-      "summary": "הזמרת והיוצרת שהיא גם האקסית של נועם טור שוב נמצאת בתקופה שעליה להתנתק מביתה ומאהוביה. \"כל הכבוד לילדים שלי שגדלים ומתפתחים בצורה נורמלית כשזאת המציאות\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/21962062",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T08:44:53.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1393713",
-      "title": "חוק היועמ\"ש אושר בקריאה ראשונה: \"ההסדר שנחקק בכנסת הקודמת מסוכן\"",
-      "summary": "הוועדה המיוחדת, בראשות אפרת רייטן, אישרה היום את הצעת החוק לביטול היועמ\"ש. ח\"כ שרון שרעבי: \"נחקוק חוק חדש שכל אזרח יוכל לסמוך עליו\"",
-      "link": "https://www.maariv.co.il/news/politics/article-1393713",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-30T08:44:46.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1393718",
-      "title": "שב\"ס יידרש לתקן את הנהלים: החלטת העליון על רימוני ההלם",
-      "summary": "אשר בנימין וייס, הנאשם בריגול לטובת איראן, דרש לאסור שימוש ברימוני הלם בבתי הכלא. העליון דחה את בקשתו, אך קבע כי מדובר באמצעי קיצוני המחייב זהירות רבה ואישר את הדרישה משב\"ס לתקן את נהליו",
-      "link": "https://www.maariv.co.il/news/law/article-1393718",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-30T08:44:34.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/21962273",
-      "title": "שחקן הפועל תל אביב פרש מהנבחרת - וכבר נמצא לו יורש",
-      "summary": "תומאש סטורנסקי סיים את דרכו בנבחרת צ'כיה אחרי 17 שנים עם תשע נקודות, 11 אסיסטים ושישה ריבאונדים בניצחון על בלגיה, וזכה לטקס פרידה מרגש • באותו משחק ערך את הופעת הבכורה שלו מארק האוסקה בן ה-17, שנחשב לכישרון מבטיח בכדורסל האירופי",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/21962273",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T08:43:51.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21962254",
-      "title": "בנט לפעילים: \"אי אפשר לסמוך על נתניהו - אבל היה שווה לנסות\"",
-      "summary": "בהודעה שנשלחה לחברי מטה בנט בירושלים מוסברת אסטרטגיית המשא ומתן במקביל בכמה ערוצים, על רקע התוצאות המאכזבות של גוש השינוי ושל \"ביחד\" • במטה מגדירים ממשלת אחדות בראשות איזנקוט כ\"אופציה הגרועה פחות\", ומדגישים כי בנט נלחם על ועדת הכספים \"כדי שתהיה בידינו ולא בידי החרדים\" • עוד הובהר כי בנט ויש עתיד ימשיכו כסיעה משותפת, אך בנפרד ברמת השטח",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21962254",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T08:43:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/real-estate/article/21962248",
-      "title": "בדרך לביצוע: שני מגדלים בלב הוד השרון - עם גשרים למתחם גג משותף",
-      "summary": "הוועדה המקומית אישרה בתנאים את הבקשות להיתרים בפרויקט ההתחדשות העירונית \"רמתיים Square\" של אב-גד • חמישה בניינים ישנים ייהרסו ובמקומם יוקמו 186 דירות בשני מגדלים בני 26 ו-21 קומות, לצד שטחי מסחר ותעסוקה",
-      "link": "https://www.israelhayom.co.il/business/real-estate/article/21962248",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T08:41:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/vacuum-with-water-jet-studio-test",
-      "title": "השואב עם סילון המים במבחן באולפן: תראו מה קרה לקטשופ",
-      "summary": "קטשופ, תבלינים ורצפה שחורה שלא מסתירה דבר: משה מנס וליאור העמידו את השואב השוטף החדש של יוניב למבחן מול המצלמות. איך פועל סילון המים החמים, מה עושים עם הכתמים העקשניים ומה אמר מנס בסיום? צפו (טכנולוגיה)",
-      "link": "https://www.kikar.co.il/haredim-news/vacuum-with-water-jet-studio-test",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-30T08:39:14.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/teufa/tunisian-crew-member-flight-israel-investigation",
-      "title": "זיהו חריגה ביטחונית אחרי ההמראה: מטוס בדרך לישראל הוחזר באמצע הטיסה",
-      "summary": "איש צוות תוניסאי עלה על טיסה מאזרבייג'ן לישראל • משרד התחבורה הורה להחזיר את המטוס באוויר | חקירה: כיצד עבר הבידוק הביטחוני? (תעופה)",
-      "link": "https://www.kikar.co.il/teufa/tunisian-crew-member-flight-israel-investigation",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-30T08:38:09.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1393710",
-      "title": "התייר ננעל מחוץ למלון בעירום - ומה שקרה אחר כך הפתיע גם אותו",
-      "summary": "תייר שהתארח במלון בגרמניה יצא מחדרו ללא בגדים ושכח לקחת את כרטיס הכניסה. כשגילה שאינו יכול לחזור פנימה, נאלץ לצעוד בקור המקפיא כשהוא עטוף בשקית קניות קרועה. השוטרים מצאו לו פתרון מקורי",
-      "link": "https://www.maariv.co.il/news/viral/article-1393710",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-30T08:33:58.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1393714",
-      "title": "הבריחו 45 ק\"ג חשיש בטנדר לבן ממצרים - ואז התגלתה השיטה",
-      "summary": "שני תושבי הארץ נעצרו במעבר טאבה לאחר שבטנדר שבו נסעו התגלו 45 קילוגרם חשיש. השניים הכחישו כל קשר לסמים, אך במשטרה חשפו מדוע מבריחים נוהגים להשתמש באנשים ללא עבר פלילי",
-      "link": "https://www.maariv.co.il/news/law/article-1393714",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-30T08:32:37.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1393714",
-      "title": "45 ק\"ג חשיש בטנדר לבן: שיטת ההברחה שהתגלתה בגבול מצרים",
-      "summary": "שני תושבי הארץ נעצרו במעבר טאבה לאחר שבטנדר שבו נסעו התגלו 45 קילוגרם חשיש. השניים הכחישו כל קשר לסמים, אך במשטרה חשפו מדוע מבריחים נוהגים להשתמש באנשים ללא עבר פלילי",
-      "link": "https://www.maariv.co.il/news/law/article-1393714",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-30T08:32:37.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383963717",
-      "title": "חשד שאנסו והפיצו: גילויים חדשים מהאונס הקבוצתי בחולון",
-      "summary": "הקטינה נאלצה לעבור ביה\"ס ורק לאחר מכן חשפה בפני היועצת את הסיוט שעברה. לפי תלונתה, המעשים החלו כשהייתה בת 13. 11 נעצרו ויובאו להארכת מעצר",
-      "link": "https://www.walla.co.il/news/israel/383963717",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-30T08:32:00.000Z"
     }
   ]
 }
