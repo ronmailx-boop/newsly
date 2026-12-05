@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T11:15:46.840Z",
+  "updatedAt": "2026-12-05T11:31:00.276Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,15 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1395513",
+      "title": "טס לשחרר את קובה - ולקח איתו את הכלב",
+      "summary": "טייס קנדי המריא מפלורידה, חמק ממערכות המכ\"ם והשליך כרוזים ומזון מעל הוואנה כשכלבו לצדו. אחרי נחיתת אונס בשובו לארה\"ב, נשיא קובה הגיב בזעם, אך הטייס לא נעצר",
+      "link": "https://www.maariv.co.il/news/world/article-1395513",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-05T11:17:14.000Z"
+    },
+    {
       "id": "walla:https://www.walla.co.il/news/israel/383964623",
       "title": "מבול של גשם: מאות מילימטרים הצטברו ברחבי הארץ - וזה לא הסוף",
       "summary": "ניצן מובילה את טבלת המשקעים עם 175 מ\"מ מאז יום רביעי, כשבתל אביב נמדדו 108 מ\"מ. אחרי מערכת הגשם החריגה, השירות המטאורולוגי מזהיר מפני מערכת משמעותית נוספת שתיכנס ביום ראשון ותימשך עד שלישי",
@@ -48,6 +57,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-05T11:00:30.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/21999406",
+      "title": "דיווחים בסוריה: צה\"ל פועל באיזור בו חוסלה החולייה החמושה בסמוך לגבול",
+      "summary": "לפי הדיווחים, את כוחות צה\"ל באזור מלווים מסוקים • בתזמון לא מקרי, מנגנון ביטחון הפנים בדמשק חשף היום מבצע נגד דעאש שנערך בחודש שעבר, בו נהרג ראש חוליית דעאש במחוז דרעא",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21999406",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-05T10:55:00.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/21999406",
@@ -28398,114 +28416,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-11-30T11:31:41.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/law-and-courts/tel-aviv-restaurant-burglary-house-arrest-violatio",
-      "title": "מזומן, אופניים חשמליים וכלי עבודה: הפורץ נתפס",
-      "summary": "יחידת תביעות תל אביב הגישה כתב אישום ובקשה למעצר עד תום ההליכים נגד תושב יפו בשנות ה-30 לחייו, החשוד כי פרץ למסעדה ברחוב הרברט סמואל • ממצלמות האבטחה עלה כי נכנס דרך החלון וגנב מזומן, אופניים חשמליים, שעון וכלי עבודה – תוך שהוא מפר מעצר בית (בארץ)",
-      "link": "https://www.kikar.co.il/law-and-courts/tel-aviv-restaurant-burglary-house-arrest-violatio",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-30T11:30:46.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/law-and-order/tel-aviv-restaurant-burglary-house-arrest-violatio",
-      "title": "הפר מעצר בית, פרץ למסעדה בתל אביב ונתפס ברחוב – כתב אישום",
-      "summary": "יחידת תביעות תל אביב הגישה כתב אישום ובקשה למעצר עד תום ההליכים נגד תושב יפו בשנות ה-30 לחייו, החשוד כי פרץ למסעדה ברחוב הרברט סמואל • ממצלמות האבטחה עלה כי נכנס דרך החלון וגנב מזומן, אופניים חשמליים, שעון וכלי עבודה – תוך שהוא מפר מעצר בית (בארץ)",
-      "link": "https://www.kikar.co.il/law-and-order/tel-aviv-restaurant-burglary-house-arrest-violatio",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-30T11:30:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/21963337",
-      "title": "יעקב שחר הגיע לאימון מכבי חיפה - והעביר מסר חד וברור",
-      "summary": "הבעלים הירוקים הגיע ביחד עם סגנו, עוזי מור, לכפר גלים ופגש את הצוות המקצועי • לשחקנים אמר: \"עליכם לעמוד בסטנדרטים ולהוכיח שאתם ראויים להיות כאן\" • במועדון מקווים כי ההגעה של ההנהלה הבכירה תוביל אף היא לזעזוע הנדרש גם על הדשא",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21963337",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T11:29:16.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1393789",
-      "title": "חיל הים זיהה תנועה חשודה - ואז החלו להיפלט עשרות חבילות לחוף: \"עשרות אלפי שקלים\"",
-      "summary": "יממה לאחר שעשרות חבילות של סיגריות נפלטו לחופי עכו ונהריה, נעצרו שמונה אזרחים זרים בחשד למעורבות בהברחה. על פי החשד, הסיגריות, ששווין מוערך בעשרות אלפי שקלים, נועדו למכירה בשטחי הרשות הפלסטינית",
-      "link": "https://www.maariv.co.il/news/law/article-1393789",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-30T11:25:38.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/21963799",
-      "title": "לא רק יום הולדת: איתמר דגן השיק סוכנות טאלנטים",
-      "summary": "מייסד \"סטארלט\" חגג 30 והציג את הסוכנות החדשה באירוע במלון • בין האורחים בלטו מיכל הקטנה, מעיין אשכנזי וגל גברעם",
-      "link": "https://www.israelhayom.co.il/news/local/article/21963799",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T11:25:18.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/ontheagenda/383963785",
-      "title": "הוליווד פינת קפלן: שמישהו יחסום את המיני-דרמה של מרדכי דוד",
-      "summary": "בין קפה שחור למאצ'ה, נדמה שליוצרי המיני דרמה של החוסם המפורסם יש רעיון מאוד ברור לגבי שמאלנות. אפילו ב\"ילדים יוצרים סרטים\" הגיעו לתוצאה משכנעת יותר",
-      "link": "https://www.walla.co.il/entertainment/ontheagenda/383963785",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-30T11:23:00.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/ontheagenda/383963785",
-      "title": "מפגן גזעני נגד השמאלנים: הסדרה החדשה של מרדכי דוד",
-      "summary": "בין קפה שחור למאצ'ה, נדמה שליוצרי המיני דרמה של החוסם המפורסם יש רעיון מאוד ברור לגבי שמאלנות. אפילו ב\"ילדים יוצרים סרטים\" הגיעו לתוצאה משכנעת יותר",
-      "link": "https://www.walla.co.il/entertainment/ontheagenda/383963785",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-30T11:23:00.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1393786",
-      "title": "המפלה בבחירות גבתה מחיר: סאנצ'ס מתפטר מהנהגת המפלגה",
-      "summary": "פחות מיממה לאחר תבוסתו בבחירות, פדרו סאנצ'ס הודיע על התפטרותו מהנהגת המפלגה הסוציאליסטית ועל ויתור על מושבו בפרלמנט. ועדה זמנית תנהל את המפלגה, והוא ימשיך בינתיים לכהן כראש ממשלת מעבר",
-      "link": "https://www.maariv.co.il/news/world/article-1393786",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-30T11:20:20.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/hasidism/premishlan-vizhnitz-wedding-celebration",
-      "title": "חגיגה בהיכל הטישים | שמחת שבע הברכות לנכדת האדמו\"רים מפרמישלאן וויז'ניץ",
-      "summary": "בהיכל הטישים הגדול במרכז חסידות פרמישלאן בבני ברק נחגגה אמש (ראשון) שמחת שבע הברכות לרגל נישואי הכלה נכדת האדמו\"רים מפרמישלאן וויז'ניץ, בת להרה\"צ רבי דוד רוזנבוים, עב\"ג החתן, נכד הגה\"צ רבי אליעזר ארנסטר, אב\"ד קריית 'מאור החיים' בצפת, והרה\"צ רבי שלמה למברגר, רב ביהמ\"ד מאקאווא באשדוד (חסידים)",
-      "link": "https://www.kikar.co.il/hasidism/premishlan-vizhnitz-wedding-celebration",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-30T11:17:56.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1393780",
-      "title": "שילמה הון תועפות כדי לגבוה 5 ס\"מ - ועכשיו מתחרטת: \"לא שווה אפילו מילימטר\"",
-      "summary": "קאט ליו מסין חלמה להגיע לגובה של 170 ס\"מ ועברה ניתוח בגרמניה. יותר משלוש שנים לאחר ההליך היא סובלת מכאבים, מתקשה ללכת כרגיל ונאלצת להתמודד עם הוצאות רפואיות נוספות ופגיעה קשה בפרנסתה",
-      "link": "https://www.maariv.co.il/news/viral/article-1393780",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-30T11:17:55.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1393784",
-      "title": "זה לא כדורסל: התפקיד מציל החיים של הכדורים הכתומים על חוטי החשמל",
-      "summary": "אם אי פעם תהיתם מדוע הכדורים הכתומים נתלים על חוטי חשמל, יש להם מטרה בטיחותית חשובה במיוחד. עבודת ההתקנה שלהם נעשית בגובה - וישירות על קווי חשמל חיים",
-      "link": "https://www.maariv.co.il/news/viral/article-1393784",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-30T11:17:19.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/article/21963610",
-      "title": "לא רק סופרמרקט: היעד החדש של רמי לוי",
-      "summary": "קבוצת שיווק השקמה חשפה את תוכנית הצמיחה השאפתנית שלה עד סוף השנה הבאה בתחומי המזון, הפארם, הסטוק והאשראי",
-      "link": "https://www.israelhayom.co.il/lifestyle/article/21963610",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T11:16:31.000Z"
     }
   ]
 }
