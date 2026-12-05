@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T06:00:55.787Z",
+  "updatedAt": "2026-12-05T06:15:44.873Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383964591",
+      "title": "איראן מבקשת מבריטניה לסייע בחידוש המגעים עם ארה\"ב",
+      "summary": "לפי דיווח ב\"טלגרף\", טהרן פנתה ליועץ לביטחון לאומי של בריטניה בבקשה שיסייע להעביר את עמדתה לוושינגטון. גורמים איראנים הביעו תסכול מערוצי התיווך הקיימים, בעוד שבלונדון הכחישו כי התקבלה פנייה כזו",
+      "link": "https://www.walla.co.il/news/world/383964591",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-05T06:03:00.000Z"
+    },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1395478",
       "title": "טראמפ מינה את השגריר הבכיר להיות דובר הבית הלבן: \"אחד התפקידים היוקרתיים\"",
@@ -255,6 +264,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-04T23:52:58.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383964590",
+      "title": "מטוס קרב אמריקני התרסק בהורמוז: ההערכה - הופל בידי איראן",
+      "summary": "בפנטגון מעריכים כי ייתכן שכוחות איראניים הפילו את המטוס, כך לפי גורם אמריקני ששוחח עם הוושינגטון פוסט. התקרית אירעה ביום שבו פקיסטן חידשה את ההזמנה לוושינגטון ולטהרן לשוב לשיחות",
+      "link": "https://www.walla.co.il/news/world/383964590",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-04T23:23:49.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/world/383964590",
@@ -30171,87 +30189,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-11-30T06:16:19.000Z"
-    },
-    {
-      "id": "walla:https://finance.walla.co.il/item/3878039",
-      "title": "העסקה הגדולה בהיסטוריה מתקרבת - טסלה עם חברת ענק",
-      "summary": "על פי דיווח ב\"וול סטריט ג'ורנל\", שתי החברות של אילון מאסק עשויות לחתום על הסכם למיזוג בעסקת מניות בלבד כבר עד סוף השנה",
-      "link": "https://finance.walla.co.il/item/3878039",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-30T06:15:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/police/eight-suspects-arrested-incitement-social-media",
-      "title": "שמונה חשודים נעצרו על פעילות הסתה ברשתות החברתיות",
-      "summary": "חקירה סמויה של מחוז ש\"י ושב\"כ הבשילה למעצרים ברחבי הארץ • החשודים פרסמו הסתה ושבח לאלימות בערוץ ציבורי ברשתות שלו עשרות אלפי עוקבים (משטרה)",
-      "link": "https://www.kikar.co.il/police/eight-suspects-arrested-incitement-social-media",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-30T06:11:07.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/h1r6ef91xx",
-      "title": "בלון הרחיפה שנחת כנראה בטעות בבסיס רמון - וממחיש את האתגר של צה\"ל",
-      "summary": "בשנים האחרונות הפכו הגבולות עם ירדן ומצרים למוקד פעולה של רשתות הברחה מאורגנות המנסות להכניס לישראל נשק, תחמושת, סמים וציוד נוסף - באמצעות רחפנים ואף בלונים. את הבלונים קשה לזהות, ולמרות שבצבא מבינים שרוב אירועי ההברחה הם פליליים, קיים חשש שהאמצעים המוברחים ישמשו גם לפעולות טרור",
-      "link": "https://www.ynet.co.il/news/article/h1r6ef91xx",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-30T06:10:49.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1393650",
-      "title": "הנערה נאלצה לעבור בית ספר: פרשת מין חמורה נחשפה בחולון, 11 נערים נעצרו",
-      "summary": "11 נערים בני 14–17 נעצרו בחשד שביצעו עבירות מין קשות בנערה בת 14 במשך כשנה. לפי החשד, המעשים התרחשו במקלטים ובגינות ציבוריות, והנערה אף נאלצה לעבור בית ספר. במשטרה נערכים למעצרים נוספים",
-      "link": "https://www.maariv.co.il/news/law/article-1393650",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-30T06:04:28.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1393650",
-      "title": "הנערה נאלצה לעבור בית ספר: פרשת מין חמורה נחשפה בחולון, תשעה נערים נעצרו",
-      "summary": "תשעה נערים בני 14–17 נעצרו בחשד שביצעו עבירות מין קשות בנערה בת 14 במשך כשנה. לפי החשד, המעשים התרחשו במקלטים ובגינות ציבוריות, והנערה אף נאלצה לעבור בית ספר. במשטרה נערכים למעצרים נוספים",
-      "link": "https://www.maariv.co.il/news/law/article-1393650",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-30T06:04:28.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1393650",
-      "title": "הנערה נאלצה לעבור בית ספר: פרשת מין חמורה נחשפה בחולון, שישה נערים נעצרו",
-      "summary": "שישה נערים בני 14–17 נעצרו בחשד שביצעו עבירות מין קשות בנערה בת 14 במשך כשנה. לפי החשד, המעשים התרחשו במקלטים ובגינות ציבוריות, והנערה אף נאלצה לעבור בית ספר. במשטרה נערכים למעצרים נוספים",
-      "link": "https://www.maariv.co.il/news/law/article-1393650",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-30T06:04:28.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/maariv-lanoar/teen-magazine/article/21961195",
-      "title": "היישר מהארכיון: רותם סלע כפי שלא ראיתם",
-      "summary": "הרבה לפני שהפכה לכוכבת, רותם סלע התמודדה בתחרות ״נערת השנה״ שלנו ולא הגיעה לגמר. אחרי שסיפרה זאת ב״כוכב הבא לאירוויזיון״, נברנו בארכיון שלנו ותראו מה מצאנו!",
-      "link": "https://www.israelhayom.co.il/maariv-lanoar/teen-magazine/article/21961195",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T06:02:56.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/two-pedestrians-critically-injured-petah-tikva",
-      "title": "קשיש כבן 80 נפגע מרכב בפתח תקווה, מצבו קשה",
-      "summary": "קשיש כבן 80 נפגע מרכב בכביש 40 סמוך למחלף שעריה בפתח תקווה | הוא פונה לבית החולים עם חבלת ראש קשה ושהוא מחוסר הכרה (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/two-pedestrians-critically-injured-petah-tikva",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-30T06:02:47.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1393649",
-      "title": "מרד במאגה: בעלי הברית של טראמפ יוצאים נגדו בגלל איראן",
-      "summary": "המלחמה באיראן הפכה למוקד המאבק על עתיד המפלגה הרפובליקנית. ואנס מנסה להתרחק ממדיניות הנשיא, רוביו מגן על הקו הניצי וטראמפ ניצב מול ביקורת גוברת מצד נאמניו לשעבר",
-      "link": "https://www.maariv.co.il/news/world/article-1393649",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-30T06:02:15.000Z"
     }
   ]
 }
