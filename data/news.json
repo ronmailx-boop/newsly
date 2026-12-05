@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T09:01:11.139Z",
+  "updatedAt": "2026-12-05T09:16:05.662Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,60 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/israel/article-1395500",
+      "title": "האישה הלכה לעולמה בגלל מחלה סופנית - ובעלה לא יכל להמשיך בלעדיה",
+      "summary": "בני זוג בשנות ה-70 לחייהם אותרו בדירתם באשקלון כשהם ללא רוח חיים. ההערכה היא כי האישה הלכה לעולמה במהלך הלילה בגלל מחלה סופנית, ובעלה החליט לשים קץ לחייו. המשטרה שללה חשד לפלילים",
+      "link": "https://www.maariv.co.il/news/israel/article-1395500",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-05T09:13:19.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383964616",
+      "title": "26 הרוגים בשריפת משאית במנהרה בסין - הנהג נמלט מהמקום",
+      "summary": "משאית שעלתה באש במנהרה בדרום-מזרח סין גרמה לאסון כבד. נהג המשאית ניתק את תא הנהיגה מהנגרר הבוער ונמלט מהמקום, בעוד עשן סמיך לכד את כלי הרכב שמאחוריו. מרבית ההרוגים היו נוסעי אוטובוס",
+      "link": "https://www.walla.co.il/news/world/383964616",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-05T09:12:57.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/21999143",
+      "title": "ראש הביון הבריטי: \"איראן עלולה להצית מחדש את המלחמה\"",
+      "summary": "בלייז מטרוולי, ראשת ה-MI6, הזהירה ב\"פורום דוחא\" כי הסדר דיפלומטי הוא הדרך היחידה לסיום העימות בין טהרן לארה\"ב • \"אך המשטר האיראני נותר ממוקד בהחזקת מצר הורמוז כבן ערובה\" הבהירה",
+      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/21999143",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-05T09:05:10.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/military/383964524",
+      "title": "צה\"ל מעלה הילוך נגד הפורעים היהודים ביו\"ש",
+      "summary": "על רקע החשש הגובר מאובדן שליטה באזור, האלוף בלוט יקבל כלים משפטיים חדשים להרחקת פורעים. במקביל, כוחות הביטחון יפעלו לפגיעה בכיסם",
+      "link": "https://www.walla.co.il/news/military/383964524",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-05T09:00:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21999135",
+      "title": "אילנית לוי על בנה ליאם: \"מגיע עם תיקים של אמא ואבא\"",
+      "summary": "חודש לאחר שנחשף כעגבנייה ב\"הזמר במסכה\", אילנית משתפת בשיחה האישית עם בנה ובמשמעות שהייתה לתוכנית עבורו",
+      "link": "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21999135",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-05T08:58:44.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1395498",
+      "title": "איראן טוענת: האמריקאים הפילו בעצמם את מטוס ה-F-16 בהורמוז",
+      "summary": "טייס F-16 אמריקאי חולץ בשלום לאחר שמטוסו התרסק סמוך למצר הורמוז. בעוד בפנטגון בוחנים חשד לפגיעה איראנית, בטהרן מציגים גרסאות סותרות, וטראמפ אינו שולל תקלה טכנית.",
+      "link": "https://www.maariv.co.il/news/world/article-1395498",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-05T08:54:50.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1395498",
       "title": "איראן טוענת: האמריקאים הפילו בעצמם את מטוס ה-F-16",
       "summary": "טייס F-16 אמריקאי חולץ בשלום לאחר שמטוסו התרסק סמוך למצר הורמוז. בעוד בפנטגון בוחנים חשד לפגיעה איראנית, בטהרן מציגים גרסאות סותרות, וטראמפ אינו שולל תקלה טכנית.",
@@ -42,12 +96,48 @@
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/rjubnszgml",
+      "title": "175 מ\"מ גשם בניצן, 125 מ\"מ באשקלון: סיכום ביניים - המכ\"ם והמערכת שבדרך",
+      "summary": "השירות המטאורולוגי פרסם נתונים בנוגע למערכת הגשם שפוקדת את ישראל: במישור החוף הדרומי ובשפלה הדרומית נמדדו כמויות גבוהות במיוחד. מערכת גשם נוספת בדרך לישראל | כל שיאניות הגשם",
+      "link": "https://www.ynet.co.il/news/article/rjubnszgml",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-05T08:45:13.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/rjubnszgml",
       "title": "175 מ\"מ גשם בניצן, 125 מ\"מ באשקלון: סיכום ביניים - המכ\"ם והמערכה שבדרך",
       "summary": "השירות המטאורולוגי פרסם נתונים בנוגע למערכת הגשם שפוקדת את ישראל: במישור החוף הדרומי ובשפלה הדרומית נמדדו כמויות גבוהות במיוחד. מערכת גשם נוספת בדרך לישראל | כל שיאניות הגשם",
       "link": "https://www.ynet.co.il/news/article/rjubnszgml",
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-05T08:45:13.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/tech/tech-news/article/21999039",
+      "title": "\"אם זה חוקי, נעשה זאת\": החקירת של מנכ\"ל אנבידיה - והגיבוי מטראמפ",
+      "summary": "פרוטוקול החקירה הסגורה של ג'נסן הואנג בבית הנבחרים נחשף - והמספרים מביכים • 138 פעמים \"איני זוכר\", 122 פעמים \"איני יודע\" ושאלה אחת ישירה אם הוא סובל מהפרעת זיכרון • במקביל, טראמפ מזהיר שאנבידיה תיעלם בלעדי המייסד ויוצא להגנתו: \"לא כל סינית יפה היא מרגלת\"",
+      "link": "https://www.israelhayom.co.il/tech/tech-news/article/21999039",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-05T08:40:19.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/21999070",
+      "title": "אופירה אסייג פותחת משקעי עבר מול צופית גרנט: \"מה עשיתי לך?\"",
+      "summary": "המגישה ניצלה את המפגש כדי לשאול על היחס שקיבלה בעבר • גרנט הודתה שהייתה נוהגת אחרת, אך הבהירה: \"זה ביני לבינך\"",
+      "link": "https://www.israelhayom.co.il/culture/tv/article/21999070",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-05T08:37:42.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/21999077",
+      "title": "צעק \"אללה אכבר\" וירה בחיילים: מחבל ממוצא פלסטיני יוצא היום להורג בארה\"ב",
+      "summary": "בית המשפט העליון בארה\"ב דחה את הערעור של נידאל חסן שרצח 13 בני אדם ב-2009 • עורכי דינו הגישו בקשת חירום של הרגע האחרון בטענה להתערבות של טראמפ והגסת' • אחד הפצועים מהפיגוע: \"בעיני כולנו זה שחור ולבן שהוא טרוריסט\"",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21999077",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-05T08:36:28.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/donotmiss/383964611",
@@ -29055,132 +29145,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-11-30T09:17:05.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/travel/news-travel/383963763",
-      "title": "אל על משיקה את הטיסה הארוכה ביותר בתולדות החברה",
-      "summary": "לאחר חודשים של היערכות, טיסת הבכורה LY041 המריאה אמש מתל אביב לארגנטינה ותימשך כ-16 שעות • מדובר בחזרתה של אל על לדרום אמריקה לראשונה מאז 2011, במהלך שצפוי לחזק את הקשרים עם הקהילה היהודית ביבשת",
-      "link": "https://www.walla.co.il/travel/news-travel/383963763",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-30T09:14:34.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/tech/privacy-and-security/383963733",
-      "title": "מחשבונות הבנק ועד סודות מדינה: התרחיש שמסעיר את עולם ה-AI",
-      "summary": "שמועות על פיצוח מנגנון ההצפנה RSA-2048 באמצעות בינה מלאכותית מסעירות את הקהילה המדעית. מהו מנגנון ההצפנה הזה, מדוע הוא חשוב כל כך ומה עלול לקרות אם ייפרץ?",
-      "link": "https://www.walla.co.il/tech/privacy-and-security/383963733",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-30T09:13:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/21962466",
-      "title": "אחרי 4 שנות זוגיות: החולצה של עדן חסון גנבה את ההצגה",
-      "summary": "ימים ספורים אחרי שסיים זוגיות של ארבע שנים, הזמר עלה לבמת \"היסטריה\" בלוק שעורר עניין • רק יום קודם חברו לבמה כבר התבדח על אותו נושא",
-      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/21962466",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T09:12:30.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/trending-online/article/21961970",
-      "title": "דילג על התור לגולש: המפגש המפתיע של בני גנץ בבודפשט",
-      "summary": "אחרי שלקח פסק זמן מהפוליטיקה לראשונה מאז 2019, הרמטכ\"ל ושר הביטחון לשעבר נצפה מבלה בבירת הונגריה • שלוש ישראליות שתפסו שולחן במסעדה מפורסמת הבחינו בו מבחוץ - וזכו לטעימה משותפת ותיעוד משעשע",
-      "link": "https://www.israelhayom.co.il/news/trending-online/article/21961970",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T09:11:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/21962475",
-      "title": "פרשת האונס הקבוצתי בבת ה-14: כך חשפה היועצת את המעשים",
-      "summary": "הנערה מחולון נפגעה על פי החשד במשך תקופה ממושכת, בין היתר בידי נערים שלמדו בבית ספרה הקודם • בתום חקירה סמויה שנמשכה כשבועיים נעצרו 11 נערים בני 14 עד 17 • המשטרה תבדוק אם החשודים תיעדו את המעשים והפיצו את התיעוד",
-      "link": "https://www.israelhayom.co.il/news/local/article/21962475",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T09:10:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/21962475",
-      "title": "פרשת הפגיעות המיניות בבת ה-14: כך חשפה היועצת את המעשים",
-      "summary": "הנערה מחולון נפגעה על פי החשד במשך תקופה ממושכת, בין היתר בידי נערים שלמדו בבית ספרה הקודם • בתום חקירה סמויה שנמשכה כשבועיים נעצרו 11 נערים בני 14 עד 17 • המשטרה תבדוק אם החשודים תיעדו את המעשים והפיצו את התיעוד",
-      "link": "https://www.israelhayom.co.il/news/local/article/21962475",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T09:10:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/design/article/21962259",
-      "title": "הצצה מבפנים: המקומות הכי מסקרנים של העיצוב האיטלקי",
-      "summary": "בתי מלאכה שבהם אבן, זכוכית ועץ הופכים ליצירות אמנות, ארמונות רנסנסיים שהוסבו למוזיאונים פרטיים ויקבים משפחתיים שפועלים כבר מאות שנים: מאחורי הקלעים של תעשיית העיצוב האיטלקית מסתתר עולם שלם שלא תמיד נחשף בפני המבקרים",
-      "link": "https://www.israelhayom.co.il/lifestyle/design/article/21962259",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T09:09:26.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383963697",
-      "title": "\"חיסול ישראל\"? זה מה שחושבים רוב הקנדים על האמירה הזו",
-      "summary": "דוח שהוזמן על ידי ממשלת קנדה מצא כי 55% מהנשאלים אינם מזהים את הטענה שליהודים השפעה מופרזת על הכלכלה כאנטישמית, ו-39% אינם רואים בהכחשת השואה ביטוי לאנטישמיות. ארגונים יהודיים קוראים לפעולה",
-      "link": "https://www.walla.co.il/news/world/383963697",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-30T09:09:00.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383963697",
-      "title": "\"חיסול ישראל\"? לא מדובר באמירה אנטישמית",
-      "summary": "דוח שהוזמן על ידי ממשלת קנדה מצא כי 55% מהנשאלים אינם מזהים את הטענה שליהודים השפעה מופרזת על הכלכלה כאנטישמית, ו-39% אינם רואים בהכחשת השואה ביטוי לאנטישמיות. ארגונים יהודיים קוראים לפעולה",
-      "link": "https://www.walla.co.il/news/world/383963697",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-30T09:09:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/21961976",
-      "title": "נזק של כמיליארד שקל, פיצוי של 110 מיליון בלבד - היועמ\"שית נגד הפשרה בקרטל המשאיות",
-      "summary": "היועצת המשפטית לממשלה הגישה התנגדות להסדר הפשרה מול שש יצרניות המשאיות האירופיות, בהן רנו, וולוו ודיימלר • כ-33 אלף משאיות נרכשו בישראל בתקופת הקרטל, אך בהסדר הפשרה נקבע פיצוי של 1,000 דולר בלבד לכל משאית • \"לא מוצג הסבר מספק מדוע הסדר הפשרה הנטען הוא ראוי, הוגן וסביר\", כתבה",
-      "link": "https://www.israelhayom.co.il/news/local/article/21961976",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T09:08:51.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/icon-of-the-seas-cruise-ship",
-      "title": "מפלצת האוקיינוס: הספינה שגדולה פי חמישה מהטיטאניק",
-      "summary": "היא נראית כמו גורד שחקים שהחליט לצאת להפלגה, אבל המספרים שמאחורי כלי השיט הזה מדהימים אפילו יותר מהמראה שלו (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/icon-of-the-seas-cruise-ship",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-30T09:08:21.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1393726",
-      "title": "עדיין לא נתפס: הכריז מלחמה על המוניות האוטונומיות של גוגל - והשיטה שלו מפתיעה",
-      "summary": "גבר מסתורי בדנבר הצליח לשתק שוב ושוב את כלי הרכב האוטונומיים של חברת Waymo באמצעות שיטה פשוטה במיוחד. החברה תיעדה כ-30 תקריות, אחד הנוסעים סיפר על החוויה החריגה - והרשויות עדיין מתלבטות כיצד לעצור",
-      "link": "https://www.maariv.co.il/news/opinions/article-1393726",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-30T09:03:31.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/21962460",
-      "title": "אחרי הפציעה: התיעוד המדאיג של דני אבדיה נחשף",
-      "summary": "הכוכב הישראלי ניסה לשוב לפרקט במהלך הפסקת המחצית ולבחון את מצבו, אך ניכר היה כי הוא עדיין סובל מכאבים • כתב המסקר את פורטלנד סיפר: \"הוא ניסה לרוץ מעט, עדיין נראה היה שהוא סובל מכאבים ניכרים וחזר לחדר ההלבשה\"",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/21962460",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T09:03:27.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/21962390",
-      "title": "מקס היידגר מבוקש בליגת העל, זו עמדת הפועל תל אביב",
-      "summary": "הרכז המתאזרח, שחתם בקיץ אצל האדומים אחרי מאבק בוררות עם בני הרצליה, איבד את מקומו בסגל בעקבות חזרתו של תמיר בלאט • מספר קבוצות ישראליות פנו לסגנית האלופה לגביו, שהגיבה בשלילה",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21962390",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T09:01:31.000Z"
     }
   ]
 }
