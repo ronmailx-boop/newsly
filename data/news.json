@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:46:01.338Z",
+  "updatedAt": "2026-12-05T19:01:14.088Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/israel-news/netanyahu-pressures-sends-letter-gur-rebbe",
+      "title": "נתניהו מפעיל לחץ: המכתב הדרמטי לאדמו\"ר מגור",
+      "summary": "בצל המגעים המתקדמים מול איזנקוט, הערב פורסם כי ראש הממשלה נתניהו שלח אתמול מכתב לאדמו\"ר מגור, והפציר בו שלא לחבור לממשלת השינוי (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/netanyahu-pressures-sends-letter-gur-rebbe",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-05T18:51:13.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3878621",
+      "title": "לוחם בן 38 מת בקרב אגרוף ללא כפפות",
+      "summary": "קשה לצפייה: יאנוש מגדון התמוטט במהלך קרב והחל לפרפר, וצוותים רפואיים טיפלו בו בזירה. הערכה: סיבת המוות היא מכות לגוף, ולא לראש. מארגני האירוע הודיעו על מותו: \"טרגדיה עצומה\"",
+      "link": "https://sports.walla.co.il/item/3878621",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-05T18:50:13.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/israel-news/tzanz-rebbe-opposes-government-with-arabs",
       "title": "האדמו\"ר מצאנז מזהיר: \"לא על הערבים יש לנו להישען\"",
       "summary": "במהלך שיחה שנשא האדמו\"ר מצאנז הוא הביע ביקורת על ממשלה שתשען על המפלגות הערביות | \"לא על הערבים יש לנו להישען, זה פחד רק לחשוב על כך\" (חרדים)",
@@ -39,6 +57,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-05T18:43:16.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/military/383964586",
+      "title": "זמיר בלם פעולה באיראן? גורמים בצה\"ל: \"מעולם לא התנגד\"",
+      "summary": "במערכת הביטחון דוחים בתוקף את הטענות שלפיהן רא\"ל אייל זמיר בולם פעולה צבאית נגד איראן, ומבהירים כי הדיון המקצועי מתמקד בשיתוף הפעולה עם ארה\"ב ובהשלכות של יציאה למערכה עצמאית ממושכת",
+      "link": "https://www.walla.co.il/news/military/383964586",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-05T18:41:37.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/israel-news/tzanz-rebbe-opposes-government-with-arabs",
@@ -132,6 +159,15 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1395596",
+      "title": "הישיבה החשאית בחצר של הווילה: נפתלי בנט מודה לראשונה - \"שגיתי\"",
+      "summary": "לאחר נטישת ששת חברי סיעתו, בנט טוען שנתניהו הסכים לוותר על הבכורה ברוטציה ומאשים את איזנקוט בהכשלת האחדות. הוא מודה בטעויות במגעים, תוקף את מתווה הגיוס ומבהיר שאינו מתכוון לפרוש מהפוליטיקה",
+      "link": "https://www.maariv.co.il/news/politics/article-1395596",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-05T18:09:33.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1395596",
       "title": "נפתלי בנט חושף מה הוביל לפגישות עם נתניהו ומודה: \"שגיאה טקטית קשה\"",
       "summary": "לאחר נטישת ששת חברי סיעתו, בנט טוען שנתניהו הסכים לוותר על הבכורה ברוטציה ומאשים את איזנקוט בהכשלת האחדות. הוא מודה בטעויות במגעים, תוקף את מתווה הגיוס ומבהיר שאינו מתכוון לפרוש מהפוליטיקה",
       "link": "https://www.maariv.co.il/news/politics/article-1395596",
@@ -165,6 +201,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-05T17:56:26.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1395597",
+      "title": "מתווה הגיוס מתעכב - אבל המכשול הגדול אינו אצל הרבנים",
+      "summary": "הפטור ללומדי תורה לא יוגבל במספר, יעדי הגיוס המחייבים יוחלפו במדדים, וועדה מקצועית תקבע מי זכאי לפטור. במקביל, הרבנים ממתינים להבהרות משפטיות ובישר! מתמודדים עם התנגדות מבית",
+      "link": "https://www.maariv.co.il/news/politics/article-1395597",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-05T17:56:01.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1395597",
@@ -698,21 +743,21 @@
       "pubDate": "2026-12-05T16:01:11.000Z"
     },
     {
-      "id": "walla:https://sports.walla.co.il/item/3878590",
-      "title": "עצמי וכדור בין הרגליים - דניאל פרץ סובל במשחק הצמרת",
-      "summary": "עצמי וכדור בין הרגליים - דניאל פרץ סובל במשחק הצמרת",
-      "link": "https://sports.walla.co.il/item/3878590",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-05T16:00:00.000Z"
-    },
-    {
       "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/21991651",
       "title": "40 שנה אחרי: היין הישראלי שעשה היסטוריה",
       "summary": "הוא אינו היין היקר ביותר של יקבי רמת הגולן, אבל לדברי היינן הראשי שלו, הוא זה שפתח את שוק הייצוא לתעשיית היין הישראלית כולה • לרגל חגיגות ה-40 להשקתו, חזרנו אל סיפורו וטעמנו שלושה בצירים",
       "link": "https://www.israelhayom.co.il/food/food-news/article/21991651",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
+      "pubDate": "2026-12-05T16:00:00.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3878590",
+      "title": "עצמי וכדור בין הרגליים - דניאל פרץ סובל במשחק הצמרת",
+      "summary": "עצמי וכדור בין הרגליים - דניאל פרץ סובל במשחק הצמרת",
+      "link": "https://sports.walla.co.il/item/3878590",
+      "source": "וואלה",
+      "sourceKey": "walla",
       "pubDate": "2026-12-05T16:00:00.000Z"
     },
     {
@@ -27282,78 +27327,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-11-30T19:08:13.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/21967703",
-      "title": "יחזור לליגת העל? דיווח דרמטי: עופרי ארד יעזוב בינואר",
-      "summary": "הקשר בן ה-28 צפוי לעזוב את סטיאווה בוקרשט בחלון ההעברות, על רקע תקרית במשחק האחרון • המאמן הסביר: \"שוחחתי איתו ואני מקווה שהוא הבין\", שוער העבר יצא להגנת הישראלי: \"אתה עלול לגמור אותו\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21967703",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T18:57:31.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/21967781",
-      "title": "מאמן נבחרת ישראל לשעבר הפתיע: \"תחתימו את רוברט לבנדובסקי\"",
-      "summary": "שחקן באיירן מינכן לשעבר, אנדי הרצוג, הציע לבווארים להחתים את הפולני במקום הארי קיין הפצוע • החלוץ יצא לפגרה בעקבות הדחה מפלייאוף ה-MLS • האוסטרי תמך גם בהחתמה של בן ארצו: \"כשיש לך שחקן בגובה שני מטר, הוא באופן טבעי יכבוש הרבה בבאיירן\"",
-      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/21967781",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T18:56:36.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/hkmaghskxe",
-      "title": "האם ילדינו יוכלו לשאת בתוצאות ההחלטות שלנו?",
-      "summary": "חובתנו לפעול באהבה, בסבלנות ובכבוד, אבל גם בנחישות ובדרך ברורה. להציב יעדים, לדרוש שינוי אמיתי ולעודד יציאה לעבודה, הכשרה, השתלבות ונשיאה באחריות משותפת",
-      "link": "https://www.ynet.co.il/news/article/hkmaghskxe",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-11-30T18:52:02.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/political-news/haredi-official-coalition-demands-draft-law",
-      "title": "גורם חרדי בכיר ל'כיכר': \"הימנעות שלנו - כהצבעה בעד הקמת ממשלה\"",
-      "summary": "גורם חרדי בכיר מבהיר: לא נאפשר הקמת ממשלת שינוי ועזיבת גוש הימין • דורשים חוק גיוס והסדרת מעמד תלמידי הישיבות | המגעים הפוליטיים מתחממים (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/political-news/haredi-official-coalition-demands-draft-law",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-30T18:51:27.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/21967766",
-      "title": "כמעט שנתיים לפני הזמן: אחיו של טל מורד השתחרר מהכלא",
-      "summary": "טום, אחיו הצעיר של טל מורד, שנידון למאסר ארוך בכלא הצבאי בפרשת הוצאת נשק מלבנון, כבר בחוץ ושומר מאז על פרופיל נמוך • מתי בדיוק יצא לחופשי, במה הורשע הלוחם לשעבר, ומה אמר טל כשהפרשה נחשפה לראשונה",
-      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/21967766",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T18:48:36.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1393960",
-      "title": "\"פורשים כנפיים\": המהלך ההיסטורי של מערך ההגנה האווירית",
-      "summary": "במסגרת מהלך \"פורשים כנפיים\" הוקמו בחיל האוויר כנפות 167 ו-168, שיפקדו על גדודי ההגנה האווירית בצפון, בדרום וברמה הארצית. המהלך נועד לשפר את השליטה והפיקוד בעקבות לקחי המלחמה",
-      "link": "https://www.maariv.co.il/news/military/article-1393960",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-30T18:47:35.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1393960",
-      "title": "\"פורסים כנפיים\": המהלך ההיסטורי של מערך ההגנה האווירית",
-      "summary": "במסגרת מהלך \"פורסים כנפיים\" הוקמו בחיל האוויר כנפות 167 ו-168, שיפקדו על גדודי ההגנה האווירית בצפון, בדרום וברמה הארצית. המהלך נועד לשפר את השליטה והפיקוד בעקבות לקחי המלחמה",
-      "link": "https://www.maariv.co.il/news/military/article-1393960",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-30T18:47:35.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1393959",
-      "title": "סכנת קיום אמיתית: ערוצי הטלוויזיה במהלך נגד שלמה קרעי",
-      "summary": "ערוץ 9, ערוץ 24 והערוץ בערבית הלא TV, שלושת ערוצי הטלוויזיה הייעודיים הזעירים פנו לשר התקשורת, בטענה כי פרסום התקנות החדשות עלול לסכן אותם. מטעמו של קרעי דחו את הטענות",
-      "link": "https://www.maariv.co.il/news/politics/article-1393959",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-30T18:46:55.000Z"
     }
   ]
 }
