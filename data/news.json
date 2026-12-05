@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:30:58.307Z",
+  "updatedAt": "2026-12-05T07:45:50.212Z",
   "sources": [
     {
       "key": "ynet",
@@ -38,6 +38,15 @@
       "link": "https://www.maariv.co.il/news/military/article-1395487",
       "source": "מעריב",
       "sourceKey": "maariv",
+      "pubDate": "2026-12-05T07:21:02.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/21998858",
+      "title": "\"זיהוי שגוי של סנטקום\": איראן מכחישה את הפלת ה-F16 האמריקני בהורמוז",
+      "summary": "מפקדת החירום של צבא איראן הודיעה כי מטוס קרב אמריקני אחר פגע במטוס שהתרסק • במקביל, בסוכונת הידיעות האיראנית מהר דווח כי המטוס יורט באמצעות מערכת ההגנה האווירית",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21998858",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
       "pubDate": "2026-12-05T07:21:02.000Z"
     },
     {
@@ -186,6 +195,15 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1395478",
+      "title": "אחרי המבוכה עם קייטי זכריה: טראמפ מינה את השגריר הבכיר לדובר הבית הלבן",
+      "summary": "טראמפ מינה את שגריר ארה\"ב באו\"ם לתפקיד דובר הבית הלבן, לאחר פיטוריה של קייטי זכריה - שהייתה רק שבוע בתפקיד: \"הפגין מצוינות בכל שלב, ואין לי ספק שהוא יהיה דובר נהדר ממש\"",
+      "link": "https://www.maariv.co.il/news/world/article-1395478",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-05T05:58:04.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1395478",
       "title": "טראמפ מינה את השגריר הבכיר להיות דובר הבית הלבן: \"אחד התפקידים היוקרתיים\"",
       "summary": "טראמפ מינה את שגריר ארה\"ב באו\"ם לתפקיד דובר הבית הלבן, לאחר פיטוריה של קייטי זכריה - שהייתה רק שבוע בתפקיד: \"הפגין מצוינות בכל שלב, ואין לי ספק שהוא יהיה דובר נהדר ממש\"",
       "link": "https://www.maariv.co.il/news/world/article-1395478",
@@ -228,6 +246,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-05T05:11:23.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/s1iumfzlme",
+      "title": "טראמפ מינה את השגריר באו\"ם לדובר הבית הלבן: \"אין ספק שיהיה מצוין\"",
+      "summary": "נשיא ארצות הברית הודיע על מינויו של מייק וולץ במקום קייטי זכריה שהייתה הדוברת במשך ימים ספורים עד שהתפטרה. טראמפ: \"וולץ מקבל את אחד התפקידים היוקרתיים בעולם\"",
+      "link": "https://www.ynet.co.il/news/article/s1iumfzlme",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-05T04:39:51.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/s1iumfzlme",
@@ -403,7 +430,7 @@
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/21998608",
       "title": "דיווח: איראן יירטה מטוס F-16 אמריקני במצר הורמוז - הטייס חולץ",
-      "summary": "לפי ה\"וושינגטון פוסט\", בפנטגון מעריכים שמדובר ביירוט מכוון סמוך לחופי עומאן • טראמפ: \"אם יורים מספיק, מדי פעם פוגעים במשהו\" • כלי שיט בלתי מאויש אסף את איש הצוות מהמים, ובטהרן שומרים על שתיקה ביחס לאירוע",
+      "summary": "בפנטגון מעריכים שמדובר ביירוט מכוון סמוך לחופי עומאן • טראמפ: \"אם יורים מספיק, מדי פעם פוגעים במשהו\" • כלי שיט בלתי מאויש אסף את איש הצוות מהמים, ובטהרן כבר ממהרים לעקוץ את הנשיא האמריקני",
       "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21998608",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
@@ -29667,132 +29694,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-11-30T07:47:17.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/grand-torah-hall-chechnov-institutions-unveiled",
-      "title": "מכונת אספרסו, ו-700 סוגי ספרים | הצצה להיכל התורה החדש בירושלים",
-      "summary": "לאחר ציפייה ממושכת, בכ\"א בכסלו ייחנך היכל התורה המפואר של מוסדות טשכנוב בשכונת רמת שלמה בירושלים במעמד חנוכת הבית שיימשך שלושה ימים ושלושה לילות ברציפות • כל הפרטים ותיעודים מההיכל החדש (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/grand-torah-hall-chechnov-institutions-unveiled",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-30T07:45:46.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383963735",
-      "title": "חצי שנה אחרי שנפל בלבנון: הבשורה המרגשת שקיבלה אלמנת הקצין",
-      "summary": "לפני שנהרג בקרב, ביקש איתמר מאשתו רואי להרחיב את המשפחה, גם אם לא יהיה בחיים. כעת, בית המשפט אישר לאלמנתו להשתמש בזרעו, לאחר שקבע כי רצונו להביא ילדים נוספים הוכח כנדרש",
-      "link": "https://www.walla.co.il/news/israel/383963735",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-30T07:45:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/21961630",
-      "title": "עולם המוזיקה עוד לא ראה דבר כזה - והכל בגלל GTA",
-      "summary": "פסקול \"GTA VI\" כבש את המקום הראשון בבילבורד עם 165 אלף עותקים בשבוע • זו הפעם הראשונה שפסקול של משחק מחשב מגיע להישג כזה",
-      "link": "https://www.israelhayom.co.il/culture/music/article/21961630",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T07:42:49.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/21961630",
-      "title": "לא צפוי: עולם המוזיקה עוד לא ראה דבר כזה",
-      "summary": "פסקול \"GTA VI\" כבש את המקום הראשון בבילבורד עם 165 אלף עותקים בשבוע • זו הפעם הראשונה שפסקול של משחק מחשב מגיע להישג כזה",
-      "link": "https://www.israelhayom.co.il/culture/music/article/21961630",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T07:42:49.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21961728",
-      "title": "הח\"כים היוצאים נפגשו: \"להמשיך לקדם את יוזמות המחנה הלאומי\"",
-      "summary": "מרכז יכין למחקרי מדיניות ערך כינוס הוקרה לשבעה חברי כנסת שליווה במהלך ארבע השנים האחרונות • המשתתפים דנו בדרכים להמשיך לקדם יוזמות בתחומי החינוך, ההתיישבות והזהות היהודית גם לאחר סיום כהונתם",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21961728",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T07:41:39.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/article/21961709",
-      "title": "כ-5,000 דירות בהנחה: נחשפו שש הערים שצפויות להיכלל בהגרלה",
-      "summary": "מנכ\"ל משרד הבינוי והשיכון חשף את רשימת הערים המיועדות להגרלה שתפורסם בסוף דצמבר, שכמחצית מהדירות בה יוקצו למשרתי מילואים • הוא התייחס גם למגמה בשוק הנדל\"ן והעריך: \"לא תהיה עליית מחירים בשנה הקרובה\"",
-      "link": "https://www.israelhayom.co.il/business/article/21961709",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T07:41:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/article/21961722",
-      "title": "מה לקנות בסייבר מאנדיי - ומה לא",
-      "summary": "אחרי שופינג IL, יום הרווקים הסיני ובלאק פריידיי, מגיע היום (שני) סייבר מאנדיי, שמסכם את חודש הקניות העמוס של השנה • אז האם נשארו עוד מציאות ששווה לחפש, על אילו מוצרים כדאי להתנפל, ומתי דווקא עדיף לחכות לסוף העונה? מדריך לקניות חכמות",
-      "link": "https://www.israelhayom.co.il/lifestyle/article/21961722",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T07:38:07.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1393610",
-      "title": "המפלגה שנפרדה מגוש הימין חיה בסרט: \"רשת הביטחון עבה ויציבה\"",
-      "summary": "המגעים בין יהדות התורה למפלגת ישר בנושא חוק הגיוס טרם הניבו פריצת דרך. רז נזרי הבהיר כי המתווים שהוצגו אינם ישימים משפטית, ובמפלגה החרדית חוששים מאובדן כוח המיקוח ודורשים ערבויות עוד בטרם הקמת הממשלה",
-      "link": "https://www.maariv.co.il/news/politics/article-1393610",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-30T07:37:49.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/21961603",
-      "title": "זהו שותפו הסודי של ג'ייסון לוין במכבי תל אביב",
-      "summary": "קורי שילר, איש עסקים ישראלי-אמריקני שמשמש כמנכ\"ל שותף בחברת Power Home Remodeling Group, הוא המנוע הכלכלי שעומד מאחורי לוין • הנוכחות שלו במועדון הצהוב אוזכרה לראשונה על ידי שי רקנאטי בפודקאסט \"על הבאזר\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21961603",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-11-30T07:35:59.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/dayan-haamet/belz-rabbi-shimshon-weingarten-funeral-jerusalem",
-      "title": "ארונו בא | הלוויית הרב שמשון וויינגרטן ז\"ל, מחסידי בעלזא בלונדון - היום בירושלים",
-      "summary": "בלונדון הלך לעולמו בליל שבת קודש הרה\"ח ר' שמשון וויינגרטן ז\"ל, מחשובי ומזקני חסידי בעלזא בעיר, והוא בן 80 בפטירתו • הותיר אחריו דור ישרים מבורך • הבוקר תצא הלווייתו בירושלים מבית ההלוויות שמגר דרך ביהמ\"ד הגדול בקריית בעלזא (דיין האמת)",
-      "link": "https://www.kikar.co.il/dayan-haamet/belz-rabbi-shimshon-weingarten-funeral-jerusalem",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-30T07:34:23.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1393668",
-      "title": "מומחה לגרעין האיראני מעריך כי לא צפויה תקיפה בקרוב: \"הדבר היחיד שעל הפרק - הקמת הממשלה\"",
-      "summary": "אבנר וילן מעריך בשיחה עם גדעון אוקו ועמיחי אתאלי, כי אין שיקול מבצעי לתקוף בעת הזו, ומסביר למה המתיחות לא תירגע",
-      "link": "https://www.maariv.co.il/news/politics/article-1393668",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-11-30T07:33:29.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/right-defeats-left-spain-elections-sanchez-ousted",
-      "title": "הימין ריסק את השמאל בבחירות בספרד - כך יודח פרדו סנצ'ס שלב אחר שלב",
-      "summary": "הימין בספרד ניצח את הבחירות והשיג את הרוב הנדרש להקמת ממשלה, מה שמבטיח את עזיבתו של ראש הממשלה סנצ'ס | לאחר הניצחון הגדול של הימין, המלך יזמן את ראשי המפלגות ל\"התייעצויות\", והימין יקבל את המנדט להרכיב ממשלה - בדיוק כמו בישראל | כך זה יקרה, שלב אחר שלב (חדשות, בעולם)",
-      "link": "https://www.kikar.co.il/world-news/right-defeats-left-spain-elections-sanchez-ousted",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-30T07:33:22.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/worlds-scariest-carousel-luggage-journey-to-plane",
-      "title": "הקרוסלה המפחידה בעולם: מה המזוודה שלכם עוברת בדרך למטוס?",
-      "summary": "נוסע שהביט מבעד לחלון בשדה תעופה בצרפת תיעד מחזה חריג: מזוודות גולשות במהירות במורד מתקן מתכת, מתעופפות ומתנגשות זו בזו (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/worlds-scariest-carousel-luggage-journey-to-plane",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-11-30T07:32:21.000Z"
-    },
-    {
-      "id": "walla:https://food.walla.co.il/item/3878055",
-      "title": "מרגש! כך הפך בית קפה קטן בירוחם למקור של גאווה ותקווה מקומית",
-      "summary": "מרגש! כך הפך בית קפה קטן בירוחם למקור של גאווה ותקווה מקומית",
-      "link": "https://food.walla.co.il/item/3878055",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-11-30T07:32:00.000Z"
     }
   ]
 }
