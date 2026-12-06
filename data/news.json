@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T08:01:04.007Z",
+  "updatedAt": "2026-12-06T08:15:56.723Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,42 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/viral/article-1395747",
+      "title": "תיעוד מפחיד: שלושה עוברי אורח נבלעו באדמה - ושרדו בנס",
+      "summary": "שתי נשים וגבר צעדו ברחוב בטורקיה, כשלפתע נפער מתחתיהם בור בעומק חמישה מטרים. מצלמות האבטחה תיעדו את רגעי האימה, וצוותי החילוץ שהוזעקו למקום הצליחו להוציא את השלושה בחיים",
+      "link": "https://www.maariv.co.il/news/viral/article-1395747",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-06T08:11:43.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/le-pen-courts-meloni-european-right-alliance",
+      "title": "לקראת 2027: לה פן תפגש עם מלוני כדי לבסס ברית ימין אירופית",
+      "summary": "אחרי שנים של מחלוקות בין השתיים, מנהיגת הימין הצרפתי מגיעה לפגישה עם ראש ממשלת איטליה בניסיון לגבש חזית משותפת מול הממסד האירופי (חדשות בעולם)",
+      "link": "https://www.kikar.co.il/world-news/le-pen-courts-meloni-european-right-alliance",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-06T08:09:52.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1395734",
+      "title": "\"לא נוכל לחכות לנאט\"ו\": המלחמה באוקראינה זולגת לפולין",
+      "summary": "טילים וכטב\"מים רוסיים חודרים לשטח פולין, וורשה מחמירה את נהלי ההגנה האווירית ונערכת לתגובה עצמאית במקרה של מתקפה. בקרמלין מזהירים מפני השלכות, ובנאט\"ו חוששים מהסלמה",
+      "link": "https://www.maariv.co.il/news/world/article-1395734",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-06T08:02:36.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/what-happens-smokers-after-six-hours",
+      "title": "\"אני פשוט לא רוצה לעשן\": מה קרה למעשנים אחרי 6 שעות?",
+      "summary": "הם ניסו להתאפק, הבטיחו לעצמם ש\"אחרי החגים מפסיקים\", וסבלו מההרגל היומיומי בין הסדרים ובליל שישי. אברהם, דניאל ואושרי חושפים איך מפגש אחד בשיטת אלן קאר הפך את הגמילה ממשימה בלתי אפשרית לשחרור אמיתי - בלי ייסורים ובלי כוח רצון (חרדים)",
+      "link": "https://www.kikar.co.il/haredim-news/what-happens-smokers-after-six-hours",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-06T08:01:32.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1395743",
       "title": "עמוס לביא הקטן חזר למעצר - והיורה עדיין מסתובב חופשי",
       "summary": "עמוס לביא הקטן וחשוד נוסף שנפצעו בירי מחוץ למועדון בתל אביב יובאו שוב להארכת מעצרם. המשטרה ממשיכה במצוד אחר החשוד בירי, בנו של בכיר בארגון פשיעה לשעבר",
@@ -50,6 +86,15 @@
       "pubDate": "2026-12-06T07:56:38.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/faith-and-tradition/article/22004220",
+      "title": "איזה נר היום? זמני הדלקת החנוכייה בחנוכה 2026",
+      "summary": "חופשת חנוכה מתחילה היום (ראשון), יומיים אחרי הדלקת הנר הראשון של החג • מתי מדליקים בכל אחד מערבי החג, מה משתנה בשישי ובמוצאי שבת ומתי חוזרים התלמידים לכיתות",
+      "link": "https://www.israelhayom.co.il/lifestyle/faith-and-tradition/article/22004220",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-06T07:55:40.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/security-news/idf-shin-bet-eliminate-hamas-military-chief-sabih",
       "title": "החמישי בתור: ראש הזרוע הצבאית של חמאס חוסל הלילה ברצועה",
       "summary": "נאפיד' צביח חוסל הלילה לאחר שירש את התפקיד בעקבות חיסולם של בכירים קודמים | בצה\"ל ובשב\"כ מציינים כי תחת פיקודו קידם הארגון התעצמות וסיכל את פירוז הרצועה (צבא)",
@@ -57,6 +102,24 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-06T07:55:10.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/other/article/22004052",
+      "title": "מסוקים וכוחות מיוחדים: אוסטרליה עצרה חשוד בניסיון לפגוע בעצרת בחוף בונדי",
+      "summary": "גבר בן 32 נתפס על ידי המשטרה בפשיטה ייעודית לאחר שהתקבל מידע מודיעיני על כוונה לפגוע באירוע הזיכרון לטבח • יותר מ-15,000 בני אדם צפויים להשתתף באירוע",
+      "link": "https://www.israelhayom.co.il/news/world-news/other/article/22004052",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-06T07:54:37.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22004204",
+      "title": "דניאל עמית מגיבה: \"אני לא בהריון אבל תודה לדואגים\"",
+      "summary": "שאלה אחת של עוקבת קיבלה מדניאל עמית תשובה מפתיעה, ובאופן די אופייני גם אמילי דמארי מצאה את עצמה איכשהו בתוך הסיפור",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22004204",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-06T07:51:58.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/tech/tech-news/383964719",
@@ -95,6 +158,33 @@
       "pubDate": "2026-12-06T07:42:22.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/films/article/22003988",
+      "title": "אחרי \"משחקי הכס\" ו\"האחרונים מבינינו\": כוכב הענק משנה כיוון",
+      "summary": "אחרי שנים של תפקידים בסדרות אקשן ובשוברי קופות, פדרו פסקל מגיע לתפקיד הקולנועי הכי חשוף שלו עד כה, כנגן צ'לו שרמנטי ב\"עצום!\" • \"התאמנתי ארבע שעות ביום במשך שלושה חודשים כדי לעשות 'ליפסינק' בצורה משכנעת\", הוא מגלה",
+      "link": "https://www.israelhayom.co.il/culture/films/article/22003988",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-06T07:41:17.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22004164",
+      "title": "הרוחות התלהטו: העימות בין דני אבדיה לדמיאן לילארד",
+      "summary": "במהלך ההפסד של פורטלנד 102:88 לממפיס, הישראלי והכוכב הוותיק נצפו בחילופי דברים סוערים על ספסל הקבוצה • אבדיה התקשה מקו העונשין, ומייקה נורי לא הסתיר את התסכול בסיום: \"נתנו לעצמנו כל הזדמנות אפשרית, פשוט לא קלענו מספיק\"",
+      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22004164",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-06T07:40:54.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/political-news/eisenkot-coalition-deal-bennett-defectors",
+      "title": "הבגידה משתלמת? תפקיד לכל אחד מששת חברי הכנסת שפרשו: זה מה שיקבלו הח\"כים שנטשו את בנט",
+      "summary": "בזמן שגדי איזנקוט מתקרב להכרזה על הרכבת הממשלה כבר היום, מתבררים פרטי ההסכם מול ששת הפורשים מסיעתו של נפתלי בנט שחברו לסיעתו של גדי איזנקוט | מאחורי המהלך עומד ניר נובק, מקורבו של בנט לשעבר שנטל חלק בהקמת המפלגה, ניהל את המיונים בה והוביל את המשא ומתן מול אנשי איזנקוט (פוליטי)",
+      "link": "https://www.kikar.co.il/political-news/eisenkot-coalition-deal-bennett-defectors",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-06T07:39:32.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/political-news/eisenkot-coalition-deal-bennett-defectors",
       "title": "תפקיד לכל ח\"כ: זה מה שיקבלו הח\"כים שנטשו את בנט",
       "summary": "בזמן שגדי איזנקוט מתקרב להכרזה על הרכבת הממשלה, מתבררים פרטי ההסכם מול ששת הפורשים מסיעת נפתלי בנט | זה מה שהם צפויים לקבל (פוליטי)",
@@ -111,6 +201,24 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-06T07:37:27.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383964717",
+      "title": "לראשונה בתולדות הכנסת: רוב נשי בסיעה הגדולה במשכן",
+      "summary": "בעקבות המיזוג בין ששת פורשי סיעת ביחד לישר! יכהנו בסיעתו של איזנקוט 15 נשים ו-12 גברים. ישר! מונה כעת אותו מניין חברי כנסת כמו של הליכוד - 27",
+      "link": "https://www.walla.co.il/news/politics/383964717",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-06T07:34:51.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22004001",
+      "title": "משי קלינשטיין נשברת: \"יושבת במונית ובוכה\"",
+      "summary": "הזמרת והשחקנית פספסה רגע משפחתי של בנה יהונתן בגלל חזרות להצגה • את התיעוד ראתה רק בדיעבד, מהמושב של מונית, ושיתפה בתגובה כנה",
+      "link": "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22004001",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-06T07:33:52.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/israel-news/kinneret-water-level-rise",
@@ -295,11 +403,20 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/ryyplyflmg",
       "title": "תפקיד לכל פורש: חלוקת השלל לחברי הכנסת שעזבו את בנט",
-      "summary": "איתן גינזבורג, קרן טרנר ולירן אבישר בן חורין יכהנו כשרי הבריאות, התחבורה והאוצר בהתאמה. שתי הנשים גם יקבלו מושב בקבינט. יונתן שלו יהיה סגן שר לענייני צעירים במשרד רה\"מ. מיכל נגרי וברוריה נעים ארמן יכהנו כיושבות ראש ועדה בכנסת. אלה התפקידים ששמורים ליהדות התורה",
+      "summary": "לירן אבישר בן חורין, איתן גינזבורג וקרן טרנר יכהנו כשרי האוצר, הבריאות והתחבורה בהתאמה. שתי הנשים גם יקבלו מושב בקבינט המדיני-ביטחוני. יונתן שלו יהיה סגן שר לענייני צעירים במשרד רה\"מ. מיכל נגרי וברוריה נעים ארמן יכהנו כיושבות ראש ועדה בכנסת. אלה התפקידים ששמורים ליהדות התורה",
       "link": "https://www.ynet.co.il/news/article/ryyplyflmg",
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-06T07:05:28.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1395720",
+      "title": "תשע דקות מול כיתת יורים: הרגעים האחרונים של נידאל חסן",
+      "summary": "שני העיתונאים שהורשו לצפות בהוצאה להורג של נידאל חסן בבסיס פורט הוד שבטקסס תיארו הליך שנמשך תשע דקות בלבד, שבמהלכו שמר מבצע הטבח מ-2009 על שתיקה מוחלטת עד לירי של 14 חיילים",
+      "link": "https://www.maariv.co.il/news/world/article-1395720",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-06T07:04:13.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1395720",
@@ -592,7 +709,7 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/sjshn8geqe",
       "title": "המפקד הבכיר שנשאר בצללים: חוסל ראש הזרוע הצבאית של חמאס",
-      "summary": "מבכירי הארגון שנותרו בעזה: צה\"ל ושב\"כ תקפו דירה שבה שהה נאפז סביח, החמישי שמילא את התפקיד במלחמה, ומונה אחרי חיסול יחיא סינוואר ומחליפיו. לפי גורמי ביטחון זהותו הוסתרה, ומודיעינית הוא נתפס \"חלש\" מקודמיו, אך ניצי: \"היווה מכשול לפירוק הארגון\". בתקיפה נהרגו בכיר חמאס נוסף וילד בן 6",
+      "summary": "מבכירי הארגון שנותרו בעזה: צה\"ל ושב\"כ תקפו מהאוויר דירה שבה שהה נאפז סביח, החמישי שמילא את התפקיד במלחמה, ומונה אחרי חיסול סינוואר ומחליפיו. לפי גורמי ביטחון זהותו הוסתרה, ומודיעינית הוא נתפס \"חלש\" מקודמיו, אך ניצי: \"היווה מכשול לפירוק הארגון\". בתקיפה נהרגו בכיר חמאס נוסף וילד בן 6",
       "link": "https://www.ynet.co.il/news/article/sjshn8geqe",
       "source": "ynet",
       "sourceKey": "ynet",
@@ -1065,6 +1182,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-06T04:24:15.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22003470",
+      "title": "צה\"ל מאשר: ראש הזרוע הצבאית של חמאס חוסל | אלו המועמדים להחליפו",
+      "summary": "דובר צה\"ל אישר רשמית כי נפאז סביח חוסל במבצע משולב עם השב\"כ • למרות שהוא לא היה מוכר בציבור, ישראל ידעה על המינוי וחיכתה לפגוע • מקורות דיווחו כי מאלכ שביר, מפקד מערך הצנזורה בארגון הטרור חוסל גם הוא • חמישה מועמדים לרשת את מקומו של סביח",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22003470",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-06T04:21:21.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22003470",
@@ -27210,159 +27336,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-01T08:19:18.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/military/383963939",
-      "title": "מרוקו על המפה בעזה: הכוח הבינלאומי שיציב אתגר חדש לצה\"ל",
-      "summary": "בזמן שחמאס מאתגר את כוחות צה״ל לאורך קו הצהוב, משקם מנהרות ומייצר רקטות, מתגבשת פריסת מאות חיילים ממרוקו ומאפריקה ברפיח. בפיקוד הדרום מזהירים מהכאוס שבדרך",
-      "link": "https://www.walla.co.il/news/military/383963939",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-01T08:15:24.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/21970406",
-      "title": "בתוך פחות משעה: הכרטיסים להופעות של יהודית רביץ אזלו",
-      "summary": "הביקוש הגבוה מצד הקהל, שהתגעגע לזמרת שהודיעה על פרישה מהופעות לפני עשור, הורגש היטב באתר המכירות • למרות זמני המתנה ארוכים ותקלות - ההופעות בהיכל התרבות סולד אאוט",
-      "link": "https://www.israelhayom.co.il/culture/music/article/21970406",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-01T08:15:13.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/21970406",
-      "title": "האתר למכירת הכרטיסים להופעה של יהודית רביץ קרס",
-      "summary": "הביקוש הגבוה מצד הקהל, שהתגעגע לזמרת שהודיעה על פרישה מהופעות לפני עשור, מורגש היטב באתר המכירות • רוכשים רבים נתקלו בעמוד שגיאה ובזמני המתנה ארוכים מהרגיל",
-      "link": "https://www.israelhayom.co.il/culture/music/article/21970406",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-01T08:15:13.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/security-news/katz-condemns-church-arson-west-bank",
-      "title": "שר הביטחון כ\"ץ על הצתת הכנסיות ביו\"ש: \"חציית קו אדום שאסור להשלים עימו\"",
-      "summary": "שר הביטחון גינה בחריפות את הצתת הכנסיות בכפרים טייבה ועאבוד • קרא למשטרה ולשב\"כ לאתר את העבריינים ולמצות עימם את הדין | הדרישה המלאה (צבא וביטחון)",
-      "link": "https://www.kikar.co.il/security-news/katz-condemns-church-arson-west-bank",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-01T08:14:36.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/21970333",
-      "title": "אחרי הצתת הכנסייה: ארה\"ב דרשה לעצור פורעים יהודים, צה\"ל יאבטח פלסטינים",
-      "summary": "בעקבות שורת אירועי הפשיעה הלאומנית נשמעו גינויים חריפים למעשים • השגריר האמריקני מייק האקבי: \"מבייש את ישראל\" • ראש הממשלה נתניהו: \"מזועזע, הנחיתי לבצע מעצרים\" • הנשיא הרצוג: \"כתם מוסרי על פנינו\" • בתוך כך, צה\"ל חשף כשלים בהעברת המידע בכפר ג'אלוד והחליט על כוח צבאי קבוע במרחב",
-      "link": "https://www.israelhayom.co.il/news/defense/article/21970333",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-01T08:13:31.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/21970333",
-      "title": "התחקיר חשף: הכלי ההנדסי שזוהה בלילה לא דווח למפקדים – הבית הפלסטיני נהרס",
-      "summary": "תחקיר צה\"ל על הרס הבית בכפר ג'אלוד חשף כשלים בהעברת מידע ובמענה המבצעי: חשודים יצאו מיישוב ישראלי סמוך עם כלי הנדסי ופגעו בבית ובתשתית של מבנה נוסף √ חייל זיהה את הכלי ודיווח בקבוצת הביטחון היישובית, אך המידע לא הועבר למפקדים √ הרמטכ\"ל הורה להציב כוח צבאי קבוע באזור",
-      "link": "https://www.israelhayom.co.il/news/defense/article/21970333",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-01T08:13:31.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/sanchez-mariachi-band-protest",
-      "title": "נגנו על העצבים: להקה הגיעה לשיר לראש ממשלת ספרד האנטי-ישראלי",
-      "summary": "ארבעה נגנים, חליפות מסורתיות ושירים מקסיקניים מוכרים. מול מטה המפלגה במדריד נערך מופע יוצא דופן, שהפך את הרגע הפוליטי למפגן של לעג (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/sanchez-mariachi-band-protest",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-01T08:11:17.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/health/article-1394105",
-      "title": "29 ביקורים אצל רופאים: המחלה השכיחה שהתגלתה רק אחרי מותה",
-      "summary": "במשך שמונה חודשים הידרדר מצבה של אישה בבריטניה, אך הרופאים ייחסו את תסמיניה לאנורקסיה. רק לאחר מותה התגלתה המחלה, שלפי משרד הבריאות פוגעת גם בעשרות אלפי ישראלים",
-      "link": "https://www.maariv.co.il/news/health/article-1394105",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-01T08:10:53.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/law/383963913",
-      "title": "שגריר ארה\"ב האקבי על הצתת הכנסיות: חרפה, אמריקנים מתפללים שם",
-      "summary": "שגריר ארה\"ב האקבי על הצתת הכנסיות: חרפה, אמריקנים מתפללים שם",
-      "link": "https://www.walla.co.il/news/law/383963913",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-01T08:10:36.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/protection-money-compensation-pilot-extended",
-      "title": "בעקבות פער מטריד בנתונים: המדינה מאריכה פיצויים ל'נפגעי דמי חסות'",
-      "summary": "האוצר ורשות המסים מאריכים בחודשיים את פיילוט הפיצויים לעסקים שנפגעו מסחיטת דמי חסות • כ-380 תיקי חקירה נפתחו במשטרה אך תביעות בודדות הוגשו לקרן | כל התנאים להגשה (כלכלה)",
-      "link": "https://www.kikar.co.il/israel-news/protection-money-compensation-pilot-extended",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-01T08:10:08.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/security-news/hamas-naval-commander-eliminated-2",
-      "title": "פשט לניר יצחק ומבטחים: ראש חולייה מהמערך הימי של חמאס חוסל",
-      "summary": "המחבל נאפד נאגי גאזי מצראן, ראש חולייה במערך הימי בזרוע הצבאית של ארגון הטרור חמאס, שפשט לישראל בטבח שבעה באוקטובר, חוסל בתקיפה במרחב רפיח (צבא)",
-      "link": "https://www.kikar.co.il/security-news/hamas-naval-commander-eliminated-2",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-01T08:09:41.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/cinema/383963840",
-      "title": "הסרט המדובר של השנה ינחת בישראל",
-      "summary": "תפתחו יומנים, ותשריינו לכם את ערב הבכורה של אחד הסרטים שעשו הכי הרבה רעש השנה. בין סכסוך מתוקשר עם האיש שעליו הסרט מבוסס לבין במאי יהודי אחד שהפך לאחד השמות החזקים בהוליווד: יש למה לצפות",
-      "link": "https://www.walla.co.il/entertainment/cinema/383963840",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-01T08:09:20.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1394093",
-      "title": "יושב ראש הכנסת לשעבר על בנימין נתניהו: \"ברח מהפגישות והגיש מסמך דרישות הזוי\"",
-      "summary": "מיקי לוי התראיין ב-103fm אחרי גיורא לוי והסכים עם דבריו שלא תהיה ממשלת אחדות ועל האפשרות לפיצול של ביחד. בריאיון התייחס גם לסערות שחלו בוועדות הכנסת בימים האחרונים",
-      "link": "https://www.maariv.co.il/news/politics/article-1394093",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-01T08:09:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/21970327",
-      "title": "אופירה אסייג חשפה: יאיר שרקי נפרד - וזה היה בן זוגו",
-      "summary": "הם כמעט לא סיפקו הצצות לחייהם האישיים, אבל אחרי כמה שנות זוגיות מתחת לרדאר הגיעה הפרידה • יאיר שרקי ונאור יחיא, מי שהיה דוברו של בנימין נתניהו, סיימו את הקשר",
-      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/21970327",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-01T08:06:38.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/hasidism/vizhnitz",
-      "title": "ריקודי קודש על פי סוד | אלפי ילדי ויז'ניץ הרעידו את ההיכל בשמחתו של האדמו\"ר",
-      "summary": "מעמד מרומם נערך אתמול (שני) לאלפי ילדי חסידות ויז'ניץ, לרגל שמחת שבע ברכות לנינת האדמו\"ר מויז'ניץ • בשיא המעמד פצחו הילדים בריקודי הקודש המיוחסים כפי שמנחיל הרבי במשך השנים • צפו בתיעוד (חסידים)",
-      "link": "https://www.kikar.co.il/hasidism/vizhnitz",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-01T08:05:27.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1394104",
-      "title": "ממשלת השתמטות\": אנשי המילואים תוקפים את איזנקוט",
-      "summary": "מי שהובילו את המאבק להרחבת הגיוס תוקפים כעת את המגעים להקמת הממשלה החדשה. הנדל מאשים ב\"פרוטקשן פוליטי\", ומתן יפה דורש ממשלה ציונית רחבה במקום הישענות על מפלגות חרדיות וערביות",
-      "link": "https://www.maariv.co.il/news/politics/article-1394104",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-01T08:05:18.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/21970127",
-      "title": "\"אני עדיין בקשר קבוע עם אנשי מכבי תל אביב\"",
-      "summary": "מאמן מכבי תל אביב לשעבר מתייחס לראשונה לשמועות סביבו בחודשים האחרונים, לקשר עם מכבי חיפה (\"יש הרבה שקרים\"), לאפשרות שיאמן את נבחרת ישראל ולחיבור לכדורגל המקומי (\"חלק מהחיים שלי\") • וגם: מה דעתו על הסגל של הצהובים?",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21970127",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-01T08:03:55.000Z"
     }
   ]
 }
