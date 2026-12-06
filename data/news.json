@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T20:15:55.166Z",
+  "updatedAt": "2026-12-06T20:31:04.469Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/eisenkot-statement-sparks-political-storm",
+      "title": "ליברמן: \"מצפה שנתבשר מחר על הצטרפות יהדות התורה לקואליציית השינוי\"",
+      "summary": "סערה במערכת הפוליטית לאחר הודעתו של יו\"ר ישר גדי איזנקוט כי עלה בידו להרכיב את הממשלה ה-38 | \"צעד נוסף בדהירה של גוש השמאל לממשלת אסון\" (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/eisenkot-statement-sparks-political-storm",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-06T20:22:51.000Z"
+    },
     {
       "id": "walla:https://cars.walla.co.il/item/3878707",
       "title": "קרוסאובר היברידי ל-7 נוסעים ועוד שני להיטים פוטנציאליים מסין",
@@ -105,6 +114,15 @@
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/h1exsnxlqe",
+      "title": "הברכות אחרי הכרזת איזנקוט, והזעם: \"הישר הפך עקום\"",
+      "summary": "בגוש השינוי בירכו על הכרזת \"עלה בידי\" של איזנקוט, ולפיד התחייב לסייע לו להקים ממשלה. ליברמן: \"מצפה שמחר יהדות התורה תצטרף לקואליציה\". בממשלה היוצאת תקפו בחריפות, ובליכוד המשיכו במסע הלחצים: \"מי שייתן יד לממשלת האסון הזאת ייזכר לדיראון עולם״. הנשיא בירך את יו\"ר ישר: \"מקווה שתוסיף לפעול להרחבת השורות\"",
+      "link": "https://www.ynet.co.il/news/article/h1exsnxlqe",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-06T19:51:38.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/h1exsnxlqe",
       "title": "\"הישר הפך עקום\": התגובות אחרי הכרזת איזנקוט",
       "summary": "בגוש השינוי בירכו על הכרזת \"עלה בידי\" של איזנקוט, ולפיד התחייב לסייע לו להקים ממשלה. בממשלה היוצאת תקפו בחריפות, ובליכוד המשיכו במסע הלחצים: \"מי שייתן יד לממשלת האסון הזאת ייזכר לדיראון עולם״. הנציג הרצוג בירך את יו\"ר ישר: \"מקווה שתוסיף לפעול להרחבת השורות\"",
       "link": "https://www.ynet.co.il/news/article/h1exsnxlqe",
@@ -132,6 +150,15 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1395988",
+      "title": "לקראת הקמת הממשלה: גדי איזנקוט הודיע על כמה מהלכים שיבצע לאחר מכן",
+      "summary": "אחרי שהודיע לנשיא המדינה הרצוג על הצלחתו להוביל להקמת ממשלה חדשה, גדי איזנקוט ניסה לספק הסברים בהצהרה מיוחדת, טען כי ינסה להרחיב את הקואליציה ושלח מסר לנתניהו",
+      "link": "https://www.maariv.co.il/news/politics/article-1395988",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-06T19:45:14.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1395988",
       "title": "גדי איזנקוט בהצהרה מיוחדת לקראת הקמת הממשלה - ודאג גם לעקוץ את נתניהו",
       "summary": "אחרי שהודיע לנשיא המדינה הרצוג על הצלחתו להוביל להקמת ממשלה חדשה, גדי איזנקוט ניסה לספק הסברים בהצהרה מיוחדת, טען כי ינסה להרחיב את הקואליציה ושלח מסר לנתניהו",
       "link": "https://www.maariv.co.il/news/politics/article-1395988",
@@ -156,6 +183,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-06T19:44:00.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1395989",
+      "title": "\"זאת התאבדות בשידור חי\": נפתלי בנט תוקף את הממשלה שבדרך",
+      "summary": "יו\"ר ביחד, שנותר לבדו בכנסת, הכחיש שהליכוד הציע לו שריון, הודה בפגישה חשאית עם סמוטריץ' ותקף את הממשלה שבדרך: \"מדינה שלמה תלויה ביהדות התורה, בשני רבנים בגיל מאוד מבוגר\"",
+      "link": "https://www.maariv.co.il/news/politics/article-1395989",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-06T19:42:25.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1395989",
@@ -534,6 +570,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-06T18:18:09.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22009721",
+      "title": "חי מליגת העל: בית\"ר ירושלים - הפועל באר שבע 2:0",
+      "summary": "מחזור 13: האלופה בהופעה נהדרת בדרך לקטוע את התקופה הרעה • זאהי אחמד כבש את שער היתרון בדקה ה-50, ג'בון איסט הכפיל בדקה ה-82",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22009721",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-06T18:15:51.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22009721",
@@ -27129,33 +27174,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-01T20:36:13.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/ramla-daycare-manager-removed",
-      "title": "סערת הפעוטות שברחו מהמעון: המנהלת הורחקה, הורים יקבלו פיצוי",
-      "summary": "התפתחות בפרשת המחדל הבטיחותי החמור במעון ברמלה, שבו יצאו חמישה פעוטות כבני שלוש משטח הגן דרך שער חירום פתוח: בהודעה משותפת שפרסמו הערב ראש העיר ויו\"ר הנהלת רשת המתנ\"סים נמסר כי מנהלת המעון הורחקה מתפקידה, וכי הוחלט לפתוח מחדש את המעון כבר מחר בבוקר - למעט הכיתה שבה אירע המחדל, שתיוותר סגורה להמשך בדיקה | ההודעה המלאה (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/ramla-daycare-manager-removed",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-01T20:30:26.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383964048",
-      "title": "רוביו על הצתת הכנסיות ביו\"ש: כך טראמפ הגיב",
-      "summary": "בעקבות אירועי ההצתה בשומרון, שבהם עלה חשד להצתה, גרימת נזק וריסוס כתובות גרפיטי במקומות קדושים לנצרות, שר החוץ של ארה\"ב אמר כי וושינגטון אינה מעוניינת בהחרפת חוסר היציבות בגדה המערבית",
-      "link": "https://www.walla.co.il/news/israel/383964048",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-01T20:22:37.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1394401",
-      "title": "לבנון עולה בלהבות: תומכי חיזבאללה נוהרים לרחובות, חייל לבנוני נדרס למוות",
-      "summary": "במהלך עימותים של תומכי חיזבאללה עם צבא לבנון במספר מוקדים במדינה, חייל לבנוני נדרס למוות וישנם מספר פצועים, כמו גם עצורים. ראש ממשלת לבנון התייחס לאירועים",
-      "link": "https://www.maariv.co.il/news/world/article-1394401",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-01T20:16:45.000Z"
     }
   ]
 }
