@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T09:01:16.512Z",
+  "updatedAt": "2026-12-06T09:16:04.201Z",
   "sources": [
     {
       "key": "ynet",
@@ -102,6 +102,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-06T08:48:05.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/celebs/local-news/383964729",
+      "title": "10 חודשים אחרי הגירושים: רינת בר בזוגיות טרייה | פרסום ראשון",
+      "summary": "קרוב לשנה אחרי שהתגרשה, הזמרת רינת בר נמצאת בזוגיות חדשה ומסקרנת שנשמרה עד כה מתחת לרדאר | כל הפרטים",
+      "link": "https://www.walla.co.il/celebs/local-news/383964729",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-06T08:47:35.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/israel/article-1395767",
@@ -552,6 +561,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-06T07:51:58.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/tech/tech-news/383964719",
+      "title": "אחרי אזהרות הסייבר בעולם: ישראל מגבשת תוכנית חירום",
+      "summary": "בעקבות החשש שה-AI יערער את מערכות ההצפנה, ישראל מגבשת תוכנית פעולה מיידית. בתשובה לפניית וואלה, מערך הסייבר מעריך כי שלב מיפוי מערכות ההצפנה לבדו עשוי להימשך חודשים",
+      "link": "https://www.walla.co.il/tech/tech-news/383964719",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-06T07:47:25.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/tech/tech-news/383964719",
@@ -27309,141 +27327,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-01T09:16:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/real-estate/article/21967118",
-      "title": "אחרי יותר מעשור: 260 דירות ייבנו ב\"קיבוץ של תל אביב\"",
-      "summary": "עבודות ההריסה בפרויקט הפינוי־בינוי \"אביב במעוז אביב\" יצאו לדרך: שלושה בנייני רכבת ובהם 96 דירות יפנו את מקומם לארבעה בניינים בני 8 עד 10 קומות • מחירי הדירות שנותרו למכירה: החל מ־2.85 מיליון שקל",
-      "link": "https://www.israelhayom.co.il/business/real-estate/article/21967118",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-01T09:14:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/15_minutes/article/21970867",
-      "title": "כוכב גולסטאר: \"ערן זהבי יכול להיות המשרת של דני אבדיה\"",
-      "summary": "מה שהתחיל כשיחה על כדורגל וכדורסל הפך מהר מאוד לדיון הרבה יותר אישי, עם כמה שמות גדולים באמצע וטונים שעלו בהתאם",
-      "link": "https://www.israelhayom.co.il/forreal/15_minutes/article/21970867",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-01T09:13:58.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/21971108",
-      "title": "צה\"ל חיסל ברפיח מחבל מהמערך הימי שפשט לניר יצחק ומבטחים ב-7 באוקטובר",
-      "summary": "צה\"ל ושב\"כ תקפו מהאוויר במרחב רפיח וחיסלו את נאפד נאגי גאזי מצראן, ראש חוליה במערך הימי של חמאס שפשט לקיבוץ ניר יצחק ולמושב מבטחים בטבח 7 באוקטובר • במקביל, שר הביטחון ישראל כ\"ץ עדכן כי צה\"ל חיסל בסיוע שב\"כ את סגן ראש המערך האווירי של חמאס בעזה, מוחמד סטרי, שגם הוא השתתף בטבח 7 באוקטובר",
-      "link": "https://www.israelhayom.co.il/news/defense/article/21971108",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-01T09:13:48.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/21971108",
-      "title": "צה\"ל חיסל ברפיח מחבל מהמערך הימי שפשט לניר יצחק ומבטחים",
-      "summary": "צה\"ל ושב\"כ תקפו מהאוויר במרחב רפיח וחיסלו את נאפד נאגי גאזי מצראן, ראש חוליה במערך הימי של חמאס שפשט לקיבוץ ניר יצחק ולמושב מבטחים בטבח 7 באוקטובר • במקביל, שר הביטחון ישראל כ\"ץ עדכן כי צה\"ל חיסל בסיוע שב\"כ את סגן ראש המערך האווירי של חמאס בעזה, מוחמד סטרי, שגם הוא השתתף בטבח 7 באוקטובר",
-      "link": "https://www.israelhayom.co.il/news/defense/article/21971108",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-01T09:13:48.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/prestigious-leadership-program-haredim-opens-regis",
-      "title": "התוכנית היוקרתית למנהיגות לחרדים פותחת הרשמה: מי יכול להתקבל?",
-      "summary": "מכון מנדל למנהיגות מזמין אותך לקחת את העשייה שלך צעד משמעותי קדימה, להעמיק את ההשפעה ולהוביל תהליכי עומק מתוך חיבור אמיתי לערכים, לאחריות ולשותפות. זוהי ההזדמנות שלך לרכוש כלים ברמה הגבוהה ביותר ולתרגם חזון לעשייה ממוקדת (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/prestigious-leadership-program-haredim-opens-regis",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-01T09:10:02.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383963865",
-      "title": "המסמכים שחושפים את הסודות של הממשלה הראשונה",
-      "summary": "77 שנים אחרי, פרוטוקולים היסטוריים חושפים את המגעים הקואליציוניים שניהל בן-גוריון: מהמנדט שקיבל בשיחת טלפון ועד למאבקים על חלוקת התיקים, החוקה והשבת",
-      "link": "https://www.walla.co.il/news/israel/383963865",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-01T09:09:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21970773",
-      "title": "האזינו: אריה גולן בעימות בשידור עם ח\"כ רוטמן - \"שתוק!\"",
-      "summary": "חילופי דברים קשים נרשמו הבוקר בין מגיש כאן רשת ב' לחבר הכנסת מהציונות הדתית • השניים האשימו זה את זה בהפצת שקרים ובקטיעת משפטים, עד שגולן קטע את חבר הכנסת במילים \"שתוק רגע!\" • האזינו",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21970773",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-01T09:09:17.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/21970667",
-      "title": "האו\"ם מאשים: ישראל ביצעה פשעי מלחמה בדרום לבנון",
-      "summary": "\"מתקפה נרחבת ושיטתית, המבוססת על מדיניות ישראלית ומכוונת נגד אוכלוסייה אזרחית\" • בין היתר מצביעים החוקרים על תקיפות כטב\"מים שבהן נהרגו אנשי צוותי הצלה • לפי הדוח: כ־200 אלף בני אדם נותרו עקורים מבתיהם בדרום לבנון • שגריר ישראל באו\"ם דחה את הממצאים: \"לא יותר מאשר שיר הלל לחיזבאללה\"",
-      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/21970667",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-01T09:09:09.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/law/383963913",
-      "title": "נתניהו: הצתת הכנסיות פוגעת בביטחון המדינה; כ\"ץ ואיזנקוט גינו",
-      "summary": "המשטרה טרם איתרה חשודים בהשחתת הכנסיות סמוך לרמאללה. שגריר ארה\"ב בישראל תקף בחריפות: \"חרפה, אמריקנים מתפללים שם\"",
-      "link": "https://www.walla.co.il/news/law/383963913",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-01T09:07:18.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/sheva/south-news/383963949",
-      "title": "בושה: הקימו מצפה לזכר בנם שנפל וכעת נדרשים לשלם אלפי שקלים",
-      "summary": "משפחת אסולין ששכלה את בנה יאיר נווה ז״ל, השקיעה כ־90 אלף שקל בהקמת המצפה לזכר בנה, וכעת קיבלה דרישת תשלום \"במועצה יודעים רק לבוא להצטלם\" המועצה בתגובה: ״החיוב בהתאם להסכמות עם המשפחה״",
-      "link": "https://www.walla.co.il/sheva/south-news/383963949",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-01T09:06:25.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/21971015",
-      "title": "אחרי TO-GO: שתי רשתות אופנה ותיקות יסגרו בינואר",
-      "summary": "רשתות האופנה עונות וג'אמפ יפסיקו את פעילותן, לאחר שלא נמצא להן רוכש • בית המשפט אישר את פירוק החברות, והחנויות צפויות להיסגר בהדרגה עד אמצע ינואר 2027 • כ-85 עובדים יאבדו את מקום עבודתם",
-      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/21971015",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-01T09:06:15.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/skyz00z21xe",
-      "title": "מה אנחנו כחברה מוכנים לעשות כדי למנוע את האונס הבא?",
-      "summary": "הייתי רוצה לראות את אותה נחישות ציבורית שמופנית היום לדרישה לענישה מופנית גם לדרישה מהממשלה להשקיע במניעה. ובמקביל, הייתי רוצה שנדרוש מעצמנו, המבוגרים, לזהות כוחנות ולהתערב גם כשהיא עדיין אינה מעוררת בנו זעזוע",
-      "link": "https://www.ynet.co.il/news/article/skyz00z21xe",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-01T09:05:39.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/travel/news-travel/383963947",
-      "title": "מאז מרץ היא לא נחתה כאן: חברת התעופה שסוף-סוף חוזרת לישראל",
-      "summary": "לאחר הפסקה מאז מרץ, חברת התעופה הקנדית מחדשת את הטיסות הישירות בין טורונטו לנתב\"ג, באמצעות מטוסי דרימליינר ובשלוש מחלקות שירות",
-      "link": "https://www.walla.co.il/travel/news-travel/383963947",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-01T09:03:27.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/21970997",
-      "title": "אלי אוחנה טוען: מתח בין כוכב בית\"ר ירושלים למאמן",
-      "summary": "סמל הקבוצה התייחס למערכת היחסים בין ירדן שועה לאלמוג כהן ומתח ביקורת חריפה על התנהלותו של הכוכב: \"אתה צריך לקבל את הסמכות ואת המרות שלו, ואצל שועה זה קצת קשה\" • בנוסף, חשף כיצד ארווין קומאן דרש בעבר להרחיק את השחקן מאימוני הקבוצה",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21970997",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-01T09:02:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/21970889",
-      "title": "רונה לי שמעון בבקשה לנטפליקס: \"תעזרו לי\"",
-      "summary": "אחרי שסיימה בחו\"ל לצפות באחת הסדרות האהובות עליה, רונה לי שמעון חזרה לארץ, נתקלה בבעיה ופנתה ישירות לנטפליקס: \"יואו תעזרו לי\"",
-      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/21970889",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-01T09:01:42.000Z"
     }
   ]
 }
