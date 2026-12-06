@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T04:30:56.459Z",
+  "updatedAt": "2026-12-06T04:45:49.557Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/security-news/rare-strike-targets-senior-hamas-militant",
+      "title": "על רקע שורת חיסולים: תקיפה חריגה לעבר מחבל בכיר בחמאס",
+      "summary": "דיווחים פלסטיניים מצביעים על הרוג כתוצאה מתקיפה חריגה שביצעו צה\"ל ושב\"כ ברצועת עזה, זמן קצר לאחר הודעה ראשונית של מערכת הביטחון (חדשות)",
+      "link": "https://www.kikar.co.il/security-news/rare-strike-targets-senior-hamas-militant",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-06T04:44:37.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/rynt4emeql",
+      "title": "אחרי שלוש שנות מלחמה: כך מנסה צה\"ל לעצור את שחיקת אנשי הקבע",
+      "summary": "לצד תוכנית הטבות בהיקף 3.25 מיליארד שקל, בצה\"ל כבר מקדמים שורת מהלכים חדשים במטרה לשמר את אנשי הקבע: חופשות מתוכננות בין תפקידים, מסלולי קריירה גמישים, לימודים אקדמיים, תוכניות ייעודיות לסא\"לים ולנגדים וטיפול במשפחות שנשחקו במהלך המלחמה. בכיר באכ\"א \"חייבים לנצח את האתגר הזה\"",
+      "link": "https://www.ynet.co.il/news/article/rynt4emeql",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-06T04:39:36.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/yokra14979847",
       "title": "גדלה בבית שמאלני, מובילה קו לאומני: הכוכבת החדשה של הימין בספרד",
       "summary": "קייטנה אלברז דה טולדו שובצה במקום השני מטעם מפלגת השלטון החדשה: היא מחזיקה בתואר אצולה, מובילה את הקו הלאומני במפלגתה וצפויה להפוך לאחת הפוליטיקאיות המשפיעות באירופה - תחת ר\"מ ספרד הבא אלברטו נונייס פייחו",
@@ -39,6 +57,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-06T04:24:15.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22003470",
+      "title": "צה\"ל ושב\"כ תקפו בכיר בחמאס ברצועת עזה",
+      "summary": "צה\"ל ושב\"כ הודיעו על תקיפת מחבל בכיר ברצועה • במקביל, מקור בבית החולים אל-שיפאא דיווח על הרוג ומספר פצועים בפגיעה בדירת מגורים בעיר עזה",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22003470",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-06T04:21:21.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383964692",
@@ -69,7 +96,7 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/opinions/article-1395664",
-      "title": "הפוך, גוטה: מי שביצע את הפוטש הם לא המורדים של \"ביחד\" - אלא בנט עצמו | בן כספית",
+      "title": "מאחורי הקלעים התחוללה סערה - ואת הנזק בנט יצטרך לתקן לבדו | בן כספית",
       "summary": "בזמן שנתניהו הציע לאיזנקוט רוטציה וניסה להרוויח זמן, בנט פעל מאחורי גבם של שותפיו. חברי סיעתו בחרו בדרך אחרת, ואיזנקוט התקרב להכרזה \"עלה בידי\"",
       "link": "https://www.maariv.co.il/news/opinions/article-1395664",
       "source": "מעריב",
@@ -90,6 +117,15 @@
       "title": "אחרי שלוש שנות לחימה: צה\"ל פותח את שבוע ההוקרה לקבע",
       "summary": "צה\"ל פתח את שבוע ההוקרה למשרתי ומשרתות הקבע ולבני משפחותיהם לאחר שלוש שנות לחימה בכל הזירות, והדגיש את תרומתם בשגרה ובחירום ואת המחויבות המתמשכת כלפיהם",
       "link": "https://www.maariv.co.il/news/military/article-1395643",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-06T04:00:41.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1395664",
+      "title": "הפוך, גוטה: מי שביצע את הפוטש הם לא המורדים של \"ביחד\" - אלא בנט עצמו | בן כספית",
+      "summary": "בזמן שנתניהו הציע לאיזנקוט רוטציה וניסה להרוויח זמן, בנט פעל מאחורי גבם של שותפיו. חברי סיעתו בחרו בדרך אחרת, ואיזנקוט התקרב להכרזה \"עלה בידי\"",
+      "link": "https://www.maariv.co.il/news/opinions/article-1395664",
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-06T04:00:41.000Z"
@@ -27417,33 +27453,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-01T04:50:37.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3878142",
-      "title": "לפרשנים הבכירים ב-NBA אין ספק: ההישג הגדול שמחכה לדני אבדיה",
-      "summary": "באחד הפודקאסטים הפופולריים בארה\"ב הרעיפו מחמאות על הישראלי (\"שחקן טופ 15, כוכב לא אנוכי\") ולא שכחו לעקוץ את הוויזארדס",
-      "link": "https://sports.walla.co.il/item/3878142",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-01T04:45:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/winter-storm-rain-flooding-forecast-israel",
-      "title": "קור, גשם כבד וסופות רעמים: המערכת החורפית כבר פה",
-      "summary": "היום תהיה ירידה ניכרת בטמפרטורות וגשם מקומי בצפון • מחר שיא הסערה עם סופות רעמים וחשש כבד להצפות | התחזית המלאה (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/winter-storm-rain-flooding-forecast-israel",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-01T04:44:56.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21969203",
-      "title": "טיבי לא אישר שיתמוך באיזנקוט אם ייצא למלחמה נגד חמאס: \"כל מקרה לגופו\"",
-      "summary": "ח\"כ מהרשימה המשותפת התייחס בראיון לערוץ הסעודי \"אל-ערביה\" למגעים להרכבת הממשלה: \"היא תהיה פחות גרועה מממשלת נתניהו-בן גביר\" • וטען כי בנט מעכב את הקמתה ובוחן אפשרות לממשלת אחדות",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21969203",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-01T04:42:54.000Z"
     }
   ]
 }
