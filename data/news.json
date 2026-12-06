@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T05:30:52.546Z",
+  "updatedAt": "2026-12-06T05:45:50.360Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/security-news/rare-strike-targets-senior-hamas-militant",
+      "title": "המחליף של יחיא סינוואר | זה הבכיר בחמאס שצה\"ל תקף הלילה ברצועה",
+      "summary": "צה\"ל ושב\"כ תקפו את את נאפז סביח, ראש הזרוע הצבאית של ארגון הטרור חמאס ברצועת עזה | הפלסטינים מדווחים על שלושה הרוגים | נתניהו וכ\"ץ שיבחו את מערכת הביטחון (חדשות)",
+      "link": "https://www.kikar.co.il/security-news/rare-strike-targets-senior-hamas-militant",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-06T05:33:36.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1395692",
+      "title": "המורים הבחינו בסימני חבלה על הילדים - אביהם נעצר בנתיבות",
+      "summary": "צוות בית הספר הבחין בשינוי בהתנהגותם של שני הילדים ובסימני חבלה, ודיווח לרווחה. האב בן ה-34 מכחיש שהפעיל כלפיהם אלימות, אך בית המשפט האריך את מעצרו בשלושה ימים",
+      "link": "https://www.maariv.co.il/news/law/article-1395692",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-06T05:31:44.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3878638",
+      "title": "אחרי ערב התקפי אומלל: דני אבדיה ופורטלנד הודחו מגביע ה-NBA",
+      "summary": "הבלייזרס סיימו עם 36 אחוז מהשדה ומהעונשין והפסידו 102:88 לממפיס ברבע הגמר. הישראלי סיפק 23 נקודות (1 מ-6 מהקו), 9 ריבאונדים ו-5 אסיסטים אבל זה לא הספיק ללא לילארד והנדרסון. מוראנט הוביל עם 26, ספנס",
+      "link": "https://sports.walla.co.il/item/3878638",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-06T05:29:56.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1395685",
       "title": "האימפריה מכה שנית: סין עולה שלב במירוץ החימוש בחלל",
       "summary": "ניסוי חשאי בבייג'ינג חושף נשק המסוגל ליירט טילים מהחלל, ובוושינגטון חוששים כי העליונות האמריקאית נמצאת בסכנה. כעת המרוץ בין המעצמות מקבל תפנית דרמטית",
@@ -50,6 +77,15 @@
       "pubDate": "2026-12-06T05:24:57.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22003556",
+      "title": "שעות לפקיעת המנדט: \"מורדי בנט\" הצטרפו - הרבנים יכריעו היום",
+      "summary": "יו\"ר \"ישר!\" גדי איזנקוט מתכונן להכריז \"עלה בידי\" בקרוב • ששת הח\"כים של \"ביחד\" הצטרפו למפלגה, אבישר בן חורין - שרת האוצר המיועדת",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22003556",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-06T05:24:29.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1395688",
       "title": "חיסול בצמרת חמאס: ראש הזרוע הצבאית הותקף בבניין בעזה",
       "summary": "ראש הממשלה ושר הביטחון הודיעו כי צה\"ל והשב\"כ חיסלו את נאפז סביח, ראש הזרוע הצבאית של חמאס, בתקיפה בבניין רב קומות בעיר עזה. לפי דיווחים מהרצועה, ארבעה בני אדם נהרגו בתקיפה",
@@ -57,6 +93,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-06T05:21:41.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22003510",
+      "title": "אכזבה לדני אבדיה: פורטלנד הודחה מגביע ה-NBA ברבע הגמר",
+      "summary": "הטרייל בלייזרס התקשו ללא דמיאן לילארד וג'רו הולידיי, והפסידו 102:88 בבית לממפיס • 23 נקודות לישראלי, שרשם משחק רע מקו העונשין",
+      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22003510",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-06T05:21:11.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/israel-news/stormy-cold-heavy-rains-floods-snow-north",
@@ -210,6 +255,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-06T04:24:15.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22003470",
+      "title": "צה\"ל ושב\"כ תקפו את ראש הזרוע הצבאית של חמאס ברצועת עזה",
+      "summary": "נאפז סביח הותקף במבצע משולב של צה\"ל ושב\"כ • ראש הממשלה, נתניהו ושר הביטחון כ\"ץ הודיעו כי הוא היה מעורב בשורת פיגועים נגד ישראלים ולוחמי צה\"ל: \"איש מראשי חמאס לא יהיה חסין\"",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22003470",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-06T04:21:21.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22003470",
@@ -27345,24 +27399,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-01T05:46:03.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/military/383963916",
-      "title": "פחות לוחמים בגבול, יותר אימונים: ההימור של הרמטכ\"ל זמיר",
-      "summary": "58 ימי מילואים בלבד, צמצום כוחות בגזרות הרגישות והעברת העומס לחיל האוויר: התוכנית שמסמנת שינוי דרמטי בסדרי העדיפויות של צה\"ל לקראת",
-      "link": "https://www.walla.co.il/news/military/383963916",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-01T05:43:43.000Z"
-    },
-    {
-      "id": "walla:https://finance.walla.co.il/item/3878151",
-      "title": "בזמן שארקיע קורסת ונמכרת: ישראייר של רמי לוי בתוצאות שיא",
-      "summary": "שיא של 928 אלף נוסעים, רווח נקי של 36.6 מיליון דולר ותזרים מזומנים שזינק פי 15 בישראייר, שחזרה לרווח אחרי מחצית ראשונה פחות מוצלחת",
-      "link": "https://finance.walla.co.il/item/3878151",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-01T05:32:20.000Z"
     }
   ]
 }
