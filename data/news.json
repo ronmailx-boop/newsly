@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:01:14.020Z",
+  "updatedAt": "2026-12-07T11:15:59.882Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,42 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/israel/article-1396197",
+      "title": "שוב הוקפא המכרז: מי שומר על שערי המדינה, ומה עומד מאחורי שיטת המינויים ברשות המיסים?",
+      "summary": "ההקפאה מגיעה על רקע טענות שהועלו בחודשים האחרונים בנוגע לאופן קביעת תנאי הסף במכרזים לתפקידים בכירים ברשות המיסים, ובפרט בהליך בחירת ראש מינהל המכס",
+      "link": "https://www.maariv.co.il/news/israel/article-1396197",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-07T11:10:32.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1396202",
+      "title": "8 חודשים מתחת לרדאר: המדינה שינתה את התנאים להפרטת נמל חיפה - ולא פרסמה",
+      "summary": "התנועה לאיכות השלטון עתרה נגד החלטת המדינה להקל במגבלות על חלוקת דיבידנדים בנמל חיפה, שנמכר ב-2022. לטענתה, שינוי תנאי ההפרטה בדיעבד מעניק לרוכשים הטבה כלכלית שעלולה לבוא על חשבון הציבור",
+      "link": "https://www.maariv.co.il/news/law/article-1396202",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-07T11:10:22.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1396200",
+      "title": "אחרי כישלון מאמצי התיווך: המנהיג שעשוי למנוע מלחמה נוספת בין איראן לארה\"ב | פרופ' רונן יצחק",
+      "summary": "לאחר כישלון מאמצי התיווך בין ארה\"ב לאיראן, מוצע מסלול דיפלומטי חדש: מינוי מלך ירדן עבדאללה למתווך המרכזי, בזכות מעמדו הבינלאומי, קשריו עם המערב וניסיונו בניהול משברים אזוריים",
+      "link": "https://www.maariv.co.il/news/opinions/article-1396200",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-07T11:08:06.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383964923",
+      "title": "\"ירק בפרצוף של הבן שלי\": בן גביר תוקף את איזנקוט",
+      "summary": "בריאיון ל-103FM טען השר לביטחון לאומי כי הבהיר לרה\"מ שהוא מוכן להישאר מחוץ לממשלת אחדות, שלדעתו הייתה מובילה לשיתוק. עוד קרא לבחירות נוספות: \"אני מאמין שעם ישראל יצביע בגדול לימין\"",
+      "link": "https://www.walla.co.il/news/israel/383964923",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-07T11:07:04.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/world-news/germany-pickpocket-skill-demonstration",
       "title": "מהירות ידיים ושיחה חברית: כך פועל כייס מקצועי ברחוב",
       "summary": "הסרטון מראה שימוש בהסחת דעת ובהסתרת תנועות כדי לקחת חפצים בלי להתגלות (חדשות בעולם)",
@@ -39,6 +75,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-07T10:56:04.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/22013160",
+      "title": "יעקב בוזגלו במסר לגדי איזנקוט: ״הקמת ממשלה - קשה מניהול המדינה״",
+      "summary": "כדורגלן העבר וכוכב ״הבוזגלוס״ התייחס להכרזת ״עלה בידי״ של איזנקוט, החמיא לו והעלה תהיות בנוגע לפסילת המפלגות הערביות לעומת המפלגות החרדיות • ״הגיע הזמן להפסיק לפסול ציבורים שלמים״",
+      "link": "https://www.israelhayom.co.il/sport/offside/article/22013160",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T10:55:36.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1396194",
@@ -61,7 +106,7 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/skcc0zngqg",
       "title": "אליסף פרץ דורש התחייבות: בחירות אחרי ההשבעה - או שאתנגד; החינוך לטרופר ממתין להכרעה",
-      "summary": "",
+      "summary": "חבר הכנסת ממפלגתו של איזנקוט מסרב לתמוך בממשלת מיעוט ארוכת טווח, ודורש מהיו\"ר להכריז על בחירות לאחר ההשבעה. חילי טרופר, שמיועד לקבל את משרד החינוך, עדיין לא החליט מה לעשות - אבל אם לא יסכים עם ההרכב - לא יצביע נגדו אלא מתכנן להתפטר",
       "link": "https://www.ynet.co.il/news/article/skcc0zngqg",
       "source": "ynet",
       "sourceKey": "ynet",
@@ -87,12 +132,39 @@
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383964918",
+      "title": "\"נרדוף אותך עד הקבר\": חברת הכנסת שעזבה את בנט תחת איומים",
+      "summary": "הח\"כית שעזבה את \"ביחד\" של בנט לטובת מפלגתו של איזנקוט, הודיעה כי קיבלה הודעות איום שכללו שימוש בתמונת בנה שנפל בקרב בבארי ודברי נאצה כלפיו וכלפיה. \"האיומים האלה לא ירתיעו אותי\"",
+      "link": "https://www.walla.co.il/news/israel/383964918",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-07T10:44:55.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383964918",
       "title": "\"נרדוף אותך עד הקבר\": ח\"כ נגרי הגישה תלונה בשל איומי מוות",
       "summary": "הח\"כית שעזבה את \"ביחד\" של בנט לטובת מפלגתו של איזנקוט, הודיעה כי קיבלה הודעות איום שכללו שימוש בתמונת בנה שנפל בקרב בבארי ודברי נאצה כלפיו וכלפיה. \"האיומים האלה לא ירתיעו אותי\"",
       "link": "https://www.walla.co.il/news/israel/383964918",
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-07T10:44:55.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22013289",
+      "title": "מינוי אבישר בן חורין לאוצר: שטראוס ומזרחי שוקלים לעזוב את משרד בעלה",
+      "summary": "על רקע החששות לניגוד עניינים, בנק מזרחי טפחות הודיע כי יבחן את המשך ההתקשרות עם חברת יחסי הציבור בן חורין אלכסנדרוביץ' לאחר כניסתה של חברת הכנסת לתפקיד • ל\"היום\" נודע כי גם קבוצת שטראוס בוחנת את צעדיה • איתי בן חורין, בעלה של השרה המיועדת, הוא מבעלי המשרד המייצג חברות מרכזיות במשק",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22013289",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T10:41:04.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1396187",
+      "title": "הרב לנדו מכין את הקרקע לרעידת אדמה פוליטית: \"גזרות רבות ורעות\"",
+      "summary": "בעיצומו של המו\"מ עם איזנקוט, הרב דב לנדו טען כי עולם הישיבות נתון תחת גזרות ורדיפה. דבריו עשויים להכשיר את הקרקע בציבור החרדי לשבירת הברית עם נתניהו ולהצטרפות יהדות התורה לממשלה החדשה",
+      "link": "https://www.maariv.co.il/news/politics/article-1396187",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-07T10:39:40.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1396187",
@@ -102,6 +174,24 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-07T10:39:40.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/recipes/article/22013070",
+      "title": "לא רק לחנוכה: הלביבות הבריאות שתרצו להכין כל השנה",
+      "summary": "בלי תפוחי אדמה ובלי טיגון, אבל עם שלוש גבינות, שפע של ירקות, קמח כוסמין מלא וזרעי צ'יה • הלביבות האפויות האלה הן פתרון מצוין גם לארוחה קלה באמצע השבוע",
+      "link": "https://www.israelhayom.co.il/food/recipes/article/22013070",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T10:38:23.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22013108",
+      "title": "שבוע אחרי שסיפרה על הבעיה של בנה: רונה לי שמעון מתרגשת",
+      "summary": "אחרי סיפרה על בעיה בריאותית שממנה סובל בנה הבכור אולי יהונתן, רונה לי שמעון פרסמה לפני זמן קצר פוסט שהקדישה במיוחד עבור יורש העצר. \"רגעים שהיו ועדיין הינם\"",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22013108",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T10:37:53.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/news/maryland-synagogue-gun-ban-injunction",
@@ -131,6 +221,24 @@
       "pubDate": "2026-12-07T10:33:33.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22013110",
+      "title": "\"הבן שלך צורח מלמעלה ויורק עלייך\": הודעות נאצה נגד ח\"כית ואם שכולה",
+      "summary": "ח\"כ מיכל נגרי ממפלגת ביחד חשפה כי קיבלה הבוקר הודעות איום, שכללו שימוש בתמונת בנה שנפל בקרב בבארי ודברי נאצה כלפיו וכלפיה • נגרי הגישה תלונה במשטרה והבהירה: \"האיומים האלה לא ירתיעו אותי ולא יסיטו אותי מדרכי\"",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22013110",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T10:31:09.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22013137",
+      "title": "3 ילדים, 20 שנות נישואים והחלטה אחת כואבת",
+      "summary": "אחרי יותר מ-20 שנות נישואים ושלושה ילדים, איתן ותהל הגיעו לטיפול זוגי כשהם מרגישים כמו שני זרים שחולקים את אותו הבית. שחיקה של שנים, היעדר אינטימיות וקשר מיני מחוץ לנישואים הובילו אותם לבסוף להחלטה כואבת: להיפרד • הצצה לחדר הטיפולים",
+      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22013137",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T10:30:20.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1396179",
       "title": "איתמר בן גביר: \"עדיף שתוקם אחדות בלעדיי מאשר ממשלה עם תומכי טרור\"",
       "summary": "בראיון ל-103fm השר לביטחון לאומי איתמר בן גביר מסביר למה הוא מכוון לבחירות, על הטענה שבגללו האזרחים הערבים הצביעו בהמוניהם ועל גיוס חרדים",
@@ -138,6 +246,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-07T10:30:10.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22013043",
+      "title": "ההערכה והחשש בגוש השינוי: זה הזמן הקצוב שממשלת איזנקוט תחזיק",
+      "summary": "יממה לאחר הכרזת יו\"ר מפלגת ישר!, בגוש מעריכים כי הממשלה המיועדת עלולה לשרוד שמונה חודשים בלבד • הקואליציה צפויה למנות 47 ח\"כים ולהישען על תמיכת המפלגות הערביות מבחוץ • הרשימה המשותפת מציבה דרישות בתחומי הביטחון האישי, התקציבים והדיור • המגעים עם יהדות התורה נמשכים, ואליסף פרץ עדיין לא החליט כיצד יצביע",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22013043",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T10:28:53.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22013043",
@@ -151,7 +268,7 @@
     {
       "id": "maariv:https://www.maariv.co.il/news/health/article-1396181",
       "title": "רחוק מהצנתור, קרוב לסכנה: בפריפריה מתים יותר ממחלות לב",
-      "summary": "התמותה המוקדמת ממחלות לב ירדה ב-51% בתוך כ-20 שנה, אבל לא בכל מקום: מחקר חדש מגלה שבפריפריה המרחק מהמרכז עדיין גובה מחיר כבד, והחוקרים מציעים מודל שיאתר את היישובים שבסיכון",
+      "summary": "התמותה המוקדמת ממחלות לב ירדה ב-51% בתוך כ-20 שנה, אבל לא בכל מקום: מחקר חדש שנערך בשיתוף בית החולים ברזילי מגלה שבפריפריה המרחק מהמרכז גובה מחיר כבד, והחוקרים מציעים מודל שיאתר את היישובים שבסיכון",
       "link": "https://www.maariv.co.il/news/health/article-1396181",
       "source": "מעריב",
       "sourceKey": "maariv",
@@ -165,6 +282,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-07T10:26:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/celebs/worldwide/383964911",
+      "title": "שותקת בכוונה ומטריפה את הרשת: טיילור סוויפט חוצה גבול",
+      "summary": "אחרי שבשבוע שעבר החלו לצוץ ספקולציות כי הזמרת מצפה לילד ראשון מבעלה, טראוויס קלסי, הופעתה הפומבית אמש הצליחה להצית מחדש את השמועות",
+      "link": "https://www.walla.co.il/celebs/worldwide/383964911",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-07T10:23:40.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/celebs/worldwide/383964911",
@@ -2759,51 +2885,6 @@
       "pubDate": "2026-12-06T21:35:25.000Z"
     },
     {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aries/article/21992017",
-      "title": "מזל טלה, תחזית הורוסקופ יומית 07.12.2026",
-      "summary": "אתם מתנהגים, משום מה, בצורה לא עקבית, שגורמת לאחרים להיות מבולבלים במיוחד. כל הנוגעים בדבר מרגישים מתוסכלים ולא ממש יודעים איך לאכול אתכם",
-      "link": "https://www.israelhayom.co.il/horoscopes/aries/article/21992017",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T21:30:14.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/taurus/article/21992019",
-      "title": "מזל שור, תחזית הורוסקופ יומית 07.12.2026",
-      "summary": "למרות שרק אתחיל השבוע אתם צפויים ליום נפלא שמתאים לנסיעות, בילויים, ומפגשים חברתיים. קשר חדש ולא מחייב מתפתח לאיטו",
-      "link": "https://www.israelhayom.co.il/horoscopes/taurus/article/21992019",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T21:30:14.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/gemini/article/21992021",
-      "title": "מזל תאומים, תחזית הורוסקופ יומית 07.12.2026",
-      "summary": "יום מלא וגדוש, בו אתם מוצאים את עצמכם מתרוצצים ללא הרף ממקום אחד אל משנהו. אתם מעורבים מאוד מבחינה חברתית ויש הרבה הצעות על הפרק",
-      "link": "https://www.israelhayom.co.il/horoscopes/gemini/article/21992021",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T21:30:14.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/cancer/article/21992023",
-      "title": "מזל סרטן, תחזית הורוסקופ יומית 07.12.2026",
-      "summary": "הכוכבים צופי לכם יום נעים! לשם שינוי אתם משתחררים ומאפשרים לעצמכם להפסיק לחשוב יותר מידי ולחוות את ההווה במלואו. עם כל הכבוד ליכולת האינטלקטואלית שבה אתם מתפארים כל כך, זה מעייף להיות כל הזמן \"חכם בלילה\"",
-      "link": "https://www.israelhayom.co.il/horoscopes/cancer/article/21992023",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T21:30:14.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/leo/article/21992026",
-      "title": "מזל אריה, תחזית הורוסקופ יומית 07.12.2026",
-      "summary": "הכוכבים צופי לכם יום נעים! לשם שינוי אתם משתחררים ומאפשרים לעצמכם להפסיק לחשוב יותר מידי ולחוות את ההווה במלואו. עם כל הכבוד ליכולת האינטלקטואלית שבה אתם מתפארים כל כך, זה מעייף להיות כל הזמן \"חכם בלילה\"",
-      "link": "https://www.israelhayom.co.il/horoscopes/leo/article/21992026",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T21:30:14.000Z"
-    },
-    {
       "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/virgo/article/21992028",
       "title": "מזל בתולה, תחזית הורוסקופ יומית 07.12.2026",
       "summary": "מצב הרוח שלכם מהורהר ואתם מתעסקים בעניינים בלתי סגורים מהעבר ואפילו מנסים לעשות מעין חשבון נפש. שיחות בירור ארוכות אולי יקלו על ההרגשה המעיקה אולם לא ממש יועילו, זאת מכיוון שאתם מכוונים לכתובת הלא נכונה",
@@ -2862,6 +2943,51 @@
       "title": "מזל דגים, תחזית הורוסקופ יומית 07.12.2026",
       "summary": "הקדישו חלק מהיום לתכנונים וארגון ואת החצי השני- לחגיגה. אתם זקוקים לצחוקים והומור לאחר השקעה פיסית אינטנסיבית",
       "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/21992037",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-06T21:30:14.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aries/article/21992017",
+      "title": "מזל טלה, תחזית הורוסקופ יומית 07.12.2026",
+      "summary": "אתם מתנהגים, משום מה, בצורה לא עקבית, שגורמת לאחרים להיות מבולבלים במיוחד. כל הנוגעים בדבר מרגישים מתוסכלים ולא ממש יודעים איך לאכול אתכם",
+      "link": "https://www.israelhayom.co.il/horoscopes/aries/article/21992017",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-06T21:30:14.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/taurus/article/21992019",
+      "title": "מזל שור, תחזית הורוסקופ יומית 07.12.2026",
+      "summary": "למרות שרק אתחיל השבוע אתם צפויים ליום נפלא שמתאים לנסיעות, בילויים, ומפגשים חברתיים. קשר חדש ולא מחייב מתפתח לאיטו",
+      "link": "https://www.israelhayom.co.il/horoscopes/taurus/article/21992019",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-06T21:30:14.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/gemini/article/21992021",
+      "title": "מזל תאומים, תחזית הורוסקופ יומית 07.12.2026",
+      "summary": "יום מלא וגדוש, בו אתם מוצאים את עצמכם מתרוצצים ללא הרף ממקום אחד אל משנהו. אתם מעורבים מאוד מבחינה חברתית ויש הרבה הצעות על הפרק",
+      "link": "https://www.israelhayom.co.il/horoscopes/gemini/article/21992021",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-06T21:30:14.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/cancer/article/21992023",
+      "title": "מזל סרטן, תחזית הורוסקופ יומית 07.12.2026",
+      "summary": "הכוכבים צופי לכם יום נעים! לשם שינוי אתם משתחררים ומאפשרים לעצמכם להפסיק לחשוב יותר מידי ולחוות את ההווה במלואו. עם כל הכבוד ליכולת האינטלקטואלית שבה אתם מתפארים כל כך, זה מעייף להיות כל הזמן \"חכם בלילה\"",
+      "link": "https://www.israelhayom.co.il/horoscopes/cancer/article/21992023",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-06T21:30:14.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/leo/article/21992026",
+      "title": "מזל אריה, תחזית הורוסקופ יומית 07.12.2026",
+      "summary": "הכוכבים צופי לכם יום נעים! לשם שינוי אתם משתחררים ומאפשרים לעצמכם להפסיק לחשוב יותר מידי ולחוות את ההווה במלואו. עם כל הכבוד ליכולת האינטלקטואלית שבה אתם מתפארים כל כך, זה מעייף להיות כל הזמן \"חכם בלילה\"",
+      "link": "https://www.israelhayom.co.il/horoscopes/leo/article/21992026",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-06T21:30:14.000Z"
@@ -26886,123 +27012,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-02T11:18:03.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/21980306",
-      "title": "\"אולי נחטוף מכות\": יוצרי הסרט נגד צה\"ל רוצים לחזור לארץ",
-      "summary": "3 חודשים לאחר הקרנת הסרט האנטי-ישראלי \"נז\"א\" בפסטיבל ונציה, יובל אברהם ורחל שור מעוניינם לשוב לארץ, אך עדיין שוהים בלונדון מחשש שיספגו התנכלויות • \"אנחנו לא האנשים הכי אהודים כרגע בארץ, בלשון המעטה\", אמר אברהם בריאיון ל\"הארץ\" • בחודשים האחרונים פורסמו נתונים רבים שהפריכו את טענות הסרט",
-      "link": "https://www.israelhayom.co.il/news/local/article/21980306",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T11:14:58.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/jerusalem-bagel-recognized-unesco-palestinian",
-      "title": "מרתיח: הבייגל הירושלמי הוכר באונסקו כנכס תרבות... של הפלסטינים",
-      "summary": "הארגון הבינלאומי הכניס לרשימת המורשת התרבותית הבלתי מוחשית של האנושות את הקאעק אל-קודס, לחם השומשום המזוהה עם רחובות העיר העתיקה בירושלים | ההחלטה התקבלה בעקבות בקשה פלסטינית, ועוררה חגיגות בקרב האופים המקומיים (חדשות)",
-      "link": "https://www.kikar.co.il/news/jerusalem-bagel-recognized-unesco-palestinian",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-02T11:14:06.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/jerusalem-bagel-recognized-unesco-palestinian",
-      "title": "הזיה: הבייגל הירושלמי הוכר באונסקו כנכס תרבות... של הפלסטינים",
-      "summary": "הארגון הבינלאומי הכניס לרשימת המורשת התרבותית הבלתי מוחשית של האנושות את הקאעק אל-קודס, לחם השומשום המזוהה עם רחובות העיר העתיקה בירושלים | ההחלטה התקבלה בעקבות בקשה פלסטינית, ועוררה חגיגות בקרב האופים המקומיים (חדשות)",
-      "link": "https://www.kikar.co.il/news/jerusalem-bagel-recognized-unesco-palestinian",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-02T11:14:06.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21981132",
-      "title": "33 שנה אחרי מותו: מה קרה לילדים של פבלו אסקובר?",
-      "summary": "אחרי מותו של מלך הקוקאין ב-1993, אשתו ושני ילדיו נעלמו מקולומביה, החליפו את שמותיהם והתחילו חיים חדשים ואנונימיים בצד השני של היבשת • הבת בחרה להיעלם לגמרי מהעין הציבורית • והבן? הוא בחר בדרך שאף אחד לא ציפה לה",
-      "link": "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21981132",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T11:11:08.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/syhwcb617g",
-      "title": "לישראל יש מבקר מדינה אחרי חודשים: השופט בדימוס אלרון נבחר ב-106 קולות",
-      "summary": "בתום 4 חודשים בלי אף אחד בתפקיד, ובצל פארסת צילומי ההצבעות, הצביעו חברי הכנסת החדשה על מינויו של מבקר המדינה. היו\"ר הקודם אוחנה סירב לכנס הצבעה חוזרת למרות פסיקת בג\"ץ, בדרך פרש עו\"ד מיכאל ראבילו מהתמודדות - ואלרון נותר לבדו במרוץ. 106 תמכו במינויו, 6 התנגדו",
-      "link": "https://www.ynet.co.il/news/article/syhwcb617g",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-02T11:11:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/21981339",
-      "title": "מאיה קיי מבקשת עזרה: \"לא נרדמת\"",
-      "summary": "הדוגמנית שיתפה את העוקבים ברגעי לילה מתסכלים, תהתה מה קורה סביבה בשעות הקטנות וחתמה בשאלה כואבת: \"מה לעשות ברצינות\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/21981339",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T11:10:06.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/films/article/21981198",
-      "title": "אחרי שכבש את בתי הקולנוע: \"קופה ראשית: הסרט\" מגיע לנטפליקס",
-      "summary": "הלהיט הקולנועי המבוסס על הקומדיה המצליחה של כאן 11 יהיה זמין לצפייה ביתית החל מיום שישי הקרוב • באותו ערב ישודר הסרט לראשונה גם בכאן 11, במסגרת שידורי חנוכה של התאגיד • הסרט משך יותר מרבע מיליון צופים בארבעת ימיו הראשונים בקולנוע בלבד",
-      "link": "https://www.israelhayom.co.il/culture/films/article/21981198",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T11:08:08.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383964110",
-      "title": "נתניהו בירך: יוסף אלרון הוא מבקר המדינה החדש",
-      "summary": "כשהוא עומד לבחירות ללא מתחרים - מועמד גוש השינוי, יוסף אלרון, נבחר היום לתפקיד מבקר המדינה ברוב גדול ובהסכמה רחבה",
-      "link": "https://www.walla.co.il/news/politics/383964110",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-02T11:04:15.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383964110",
-      "title": "סוף לסחבת של חצי שנה: זה מבקר המדינה החדש של ישראל",
-      "summary": "כשהוא עומד לבחירות ללא מתחרים - מועמד גוש השינוי, יוסף אלרון, נבחר היום לתפקיד מבקר המדינה ברוב גדול ובהסכמה רחבה",
-      "link": "https://www.walla.co.il/news/politics/383964110",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-02T11:04:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/other/article/21981149",
-      "title": "אונסק\"ו הכיר בבייגלה הירושלמי כמורשת תרבות פלסטינית",
-      "summary": "הוועדה למורשת תרבותית בלתי מוחשית אישרה ללא התנגדות את הבקשה הפלסטינית, שבה הואשמה ישראל בניכוס תרבותי ובפגיעה במאפיות בעיר העתיקה • ההכרה אינה מעניקה בלעדיות על המאפה אך עשויה לסייע בגיוס מימון בינלאומי",
-      "link": "https://www.israelhayom.co.il/news/world-news/other/article/21981149",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T11:03:53.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/b1iw5ppyqx",
-      "title": "כך תיראה מהפכת \"הקילומטר האחרון\" בתחבורה: \"להחזיר את הרחוב לאנשים\"",
-      "summary": "ממרכזי תחבורה ועד החלפת משאיות חלוקה באופני משא: בכירים בענף התחבורה והתכנון ציינו בוועידת התחבורה, התשתיות והאנרגיה של ynet ו\"ידיעות אחרונות\" את הדרכים שיגרמו לישראלים לוותר על הרכב הפרטי. אייל, מתכנן אסטרטגי ויועץ לפרויקטים עירוניים: \"האתגר - לגרום לישראלים לא להיכנס לרכב מלכתחילה\"",
-      "link": "https://www.ynet.co.il/news/article/b1iw5ppyqx",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-02T11:03:19.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/elron-elected-state-comptroller",
-      "title": "מהגנה על דרעי למבקר המדינה העשירי: השופט אלרון נבחר ברוב של 106 קולות",
-      "summary": "מליאת הכנסת בחרה ברוב גדול בשופט העליון בדימוס יוסף אלרון למבקר המדינה • ראבילו נציג גוש נתניהו הסיר את מועמדותו לפני כחודש | מחיפה לעליון - הקריירה והעמדות השמרניות (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/israel-news/elron-elected-state-comptroller",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-02T11:02:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/law/article/21980967",
-      "title": "נדרשתם להשלים כסף למוסך אחרי תאונה? ייתכן שמגיע לכם החזר",
-      "summary": "דניאל חדד תיקן את רכבו במוסך שמלווה אותו 20 שנה, אך חברת הביטוח חתכה 8,666 שקלים מהפיצוי בגלל מחירי החלפים • המבוטח תבע - וזכה במלוא הסכום • השופט קבע כי חברות הביטוח הפכו את המבוטחים ל\"קרדום לחפור בו - וחייב אותם לפרט על תשלומים מראש • לכל הפרטים",
-      "link": "https://www.israelhayom.co.il/news/law/article/21980967",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T11:01:34.000Z"
     }
   ]
 }
