@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T18:16:07.833Z",
+  "updatedAt": "2026-12-07T18:31:03.973Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,42 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1396376",
+      "title": "בן 63 חשוד במעשה מגונה בחיילת - ונפל בפח שטמנה לו המשטרה",
+      "summary": "גבר חשוד בביצוע מעשה מגונה בחיילת במהלך נסיעה ברכבת. לאחר שניסיונות המשטרה לאתרו כשלו, הוחלט לבצע תרגיל חקירה באמצעות שוטרת שהתחזתה לקטינה",
+      "link": "https://www.maariv.co.il/news/law/article-1396376",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-07T18:26:51.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/kyiv-hanukkah-menorah-drone-attack",
+      "title": "דרמה בהדלקת החנוכיה הגדולה: השגרירים נמלטו למקלט בגלל אזעקות",
+      "summary": "דרמה בטקס הדלקת החנוכייה הגדולה בכיכר מידאן: שגרירים ונציגים דיפלומטיים מעשרות מדינות, בהם נציג ארה\"ב, נאלצו למהר למקלט סמוך בעקבות מתקפת רחפנים שדחתה את האירוע בשעה ועשרים - אך לבסוף נערכה ההדלקה בקור של מינוס שתי מעלות (בעולם)",
+      "link": "https://www.kikar.co.il/world-news/kyiv-hanukkah-menorah-drone-attack",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-07T18:24:49.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383964984",
+      "title": "אחרי הרמיזות לפרישה: איזנוקט נפגש עם אליסף פרץ",
+      "summary": "במקביל - האדמו\"ר מגור מסמן שינוי כיוון. ביהדות התורה מעריכים כי הסכם יושג עד סופ\"ש",
+      "link": "https://www.walla.co.il/news/politics/383964984",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-07T18:18:00.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/sjdq8uve7x",
+      "title": "אם יהיו שוב בחירות: 6 הפורשים מביחד ישוריינו ברשימת איזנקוט | אלו המיקומים",
+      "summary": "פרסום ראשון: אם ישראל תלך שוב לבחירות, טרנר, אבישר בן חורין, גינזבורג, נגרי, שלו ונעים ארמן ישוריינו ב-27 המקומות הראשונים של ישר - שניים בכל עשירייה",
+      "link": "https://www.ynet.co.il/news/article/sjdq8uve7x",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-07T18:17:13.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/news/eisenkot-peretz-meeting-vote-threat",
       "title": "אחרי פגישת החירום עם איזנקוט: פרץ מסר כי עדיין לא החליט איך יצביע",
       "summary": "גדי איזנקוט נפגש עם ח\"כ אליסף פרץ בניסיון למנוע הצבעת נגד • פרץ מתנה תמיכתו ביציאה מיידית לבחירות | הדרמה בדרך להשבעת הממשלה (פוליטי מדיני)",
@@ -41,6 +77,33 @@
       "pubDate": "2026-12-07T18:12:47.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22016837",
+      "title": "ביקורת מבית: בן דודו של נתניהו דוחף להקמת ממשלת השינוי",
+      "summary": "פרופ' נתן נתניהו פנה לחילי טרופר ואליסף פרץ בקריאה לאזור אומץ ציבורי ולהקים את ממשלת השינוי • הוא דחה את הטענות על הישענות על \"תומכי טרור\" והזהיר: \"טהרנותכם רק תעכב את השיקום והתיקון\" • הסיבה שבגללה התנגדותם עלולה להשיג תוצאה הפוכה",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22016837",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T18:12:06.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/travel/israelisabroad/article/22016881",
+      "title": "חמישה ילדים ישראלים נפצעו בתאונת דרכים בהודו",
+      "summary": "הילדים, בני שתי משפחות ישראליות המתגוררות בהודו, נפצעו בדרגות פציעה שונות ופונו לבית החולים • חברת כלל ביטוח ופיננסים תשלח מחר פרמדיק לגואה כדי לעקוב מקרוב אחר הטיפול בפצועים",
+      "link": "https://www.israelhayom.co.il/travel/israelisabroad/article/22016881",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T18:05:03.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22016783",
+      "title": "16 שנה למספרת של ערן זהבי בליון: \"ידענו שכל אירופה תראה\"",
+      "summary": "ב-7 בדצמבר 2010 הבקיע זהבי, אז בהפועל תל אביב, את השער המדהים ב-2:2 בליגת האלופות • חברו לקבוצה ההיא, גילי ורמוט, נזכר בשיחה עם \"היום\": \"דוגמה לכל שהוא יכול להבקיע מכל מצב\" • ומה הוא חושב על הקבוצה הנוכחית? \"אנחנו היינו יותר אטרקטיביים, אבל זה לא ישנה אם הם יזכו באליפות\"",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22016783",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T18:02:49.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/haredim-news/drone-hanukkah-soldiers-ukraine",
       "title": "כזה עוד לא ראיתם: רחפן הטיל מהאוויר חנוכיות לחיילים יהודיים באוקראינה",
       "summary": "במבצע אווירי נועז בלב אזור הקרבות שבמחוז דונייצק, מופעל רחפן משא כבד להצנחת חנוכיות, נרות ומתנות לכמאה חיילים יהודים הנלחמים בקו האש | תחת הפגזות כבדות ועוצר ממושך, ואף לאחר ניסיון תקיפה של רחפן רוסי שיורט, הושלמו שמונה גיחות אספקה מיוחדות | כך זה נראה (בעולם)",
@@ -48,6 +111,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-07T18:02:04.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22016857",
+      "title": "פרסום ראשון: החרדים דורשים החתמת נציגים בעיריות על ההסכמות כדי לחסום את הדמוקרטים",
+      "summary": "דרישת יהדות התורה לזכות וטו על הסטטוס קוו, שנחשפה ב\"היום\", מעוררת תסיסה גדולה בקרב הנציגים המקומיים של הדמוקרטים, בעיקר בערים הליברליות • הדמוקרטים בתגובה מתכננים לפעול בשדה המוניציפלי, לכאורה במנותק מהמפלגה, אבל בהכוונה מלאה של חברי הכנסת שלה, בנושאים כמו תחבורה ציבורית חינמית בשבת ופתיחת עסקים • בתגובה, החרדים דורשים להחתים על ההסכם הקואליציוני גם את הנציגים המקומיים",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22016857",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T18:00:10.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/bjle4iexxe",
@@ -120,6 +192,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-07T17:37:54.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383964987",
+      "title": "5 ילדים ישראלים נפצעו בתאונה בגואה, חלקם במצב קשה",
+      "summary": "לפי דיווחים מקומיים מדובר בהתנגשות בין ריקשה לג’יפ. הילדים הועברו לטיפול בבית חולים פרטי, חלקם במצב קשה. המשטרה בקנקונה חוקרת את נסיבות התאונה",
+      "link": "https://www.walla.co.il/news/world/383964987",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-07T17:36:56.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/haredim-news/rabbi-landau-hirsch-call-save-torah-world",
@@ -2237,19 +2318,19 @@
       "pubDate": "2026-12-07T11:22:44.000Z"
     },
     {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22013602",
-      "title": "שלי ועומר מ\"האח הגדול\" כבר סגרו: \"נחתום על הסכם ממון\"",
-      "summary": "שלי סרבריאניקוב ועומר ציפורי עוד לא מאורסים, אבל על הכסף הם כבר דיברו • בראיון זוגי ל\"היום\" הם מסבירים מה יקרה לפני החתונה, למה הצעת הנישואים הפכה ל\"משימה בלתי אפשרית\" ומה היא גילתה עליו מחוץ לבית האח הגדול",
-      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/22013602",
+      "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/22013372",
+      "title": "פעם אטמו איתו ספינות – היום הוא מככב במטבח",
+      "summary": "במשך מאות שנים שימש החומר יוצא הדופן הזה את תעשיית הספנות וגם את הרפואה העממית • כיום הפינים מוסיפים אותו לגלידות, לשוקולד, לבירה ואפילו למנות גורמה במסעדות שף",
+      "link": "https://www.israelhayom.co.il/food/food-news/article/22013372",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-07T11:18:32.000Z"
     },
     {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/22013372",
-      "title": "פעם אטמו איתו ספינות – היום הוא מככב במטבח",
-      "summary": "במשך מאות שנים שימש החומר יוצא הדופן הזה את תעשיית הספנות וגם את הרפואה העממית • כיום הפינים מוסיפים אותו לגלידות, לשוקולד, לבירה ואפילו למנות גורמה במסעדות שף",
-      "link": "https://www.israelhayom.co.il/food/food-news/article/22013372",
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22013602",
+      "title": "שלי ועומר מ\"האח הגדול\" כבר סגרו: \"נחתום על הסכם ממון\"",
+      "summary": "שלי סרבריאניקוב ועומר ציפורי עוד לא מאורסים, אבל על הכסף הם כבר דיברו • בראיון זוגי ל\"היום\" הם מסבירים מה יקרה לפני החתונה, למה הצעת הנישואים הפכה ל\"משימה בלתי אפשרית\" ומה היא גילתה עליו מחוץ לבית האח הגדול",
+      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/22013602",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-07T11:18:32.000Z"
@@ -26814,159 +26895,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-02T18:31:50.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3878296",
-      "title": "מומנטום ירוק: חיפה השוותה מול בית\"ר והרגיעה את בן שמעון",
-      "summary": "המשחק המרכזי של המחזור ה-12 מפגיש בין שתי קבוצות שקיוו להיות במקום גבוה יותר. הירוקים רוצים להימנע מהשוואת שיא שלילי. אלמוג כהן הציב את וורקו במרכז המגרש ואת יוספי בכנף",
-      "link": "https://sports.walla.co.il/item/3878296",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-02T18:30:00.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3878296",
-      "title": "חיפה מתעוררת, אבל עדיין בפיגור: בית\"ר מובילה בסמי עופר",
-      "summary": "המשחק המרכזי של המחזור ה-12 מפגיש בין שתי קבוצות שקיוו להיות במקום גבוה יותר. הירוקים רוצים להימנע מהשוואת שיא שלילי. אלמוג כהן הציב את וורקו במרכז המגרש ואת יוספי בכנף",
-      "link": "https://sports.walla.co.il/item/3878296",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-02T18:30:00.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3878296",
-      "title": "בית\"ר מובילה, בן שמעון ממשיך להתרסק עם מכבי חיפה",
-      "summary": "המשחק המרכזי של המחזור ה-12 מפגיש בין שתי קבוצות שקיוו להיות במקום גבוה יותר. הירוקים רוצים להימנע מהשוואת שיא שלילי. אלמוג כהן הציב את וורקו במרכז המגרש ואת יוספי בכנף",
-      "link": "https://sports.walla.co.il/item/3878296",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-02T18:30:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/extreme-storm-peak-ahead-weekend-forecast",
-      "title": "שיא הסופה החריגה עוד לפנינו: זה מה שצפוי מחר - ובימי סוף השבוע",
-      "summary": "מחר צפויה התקררות ניכרת וגשמים מדי פעם בצפון ובמרכז שיתחזקו בלילה, לצד צפי לשלג ראשון לעונה בחרמון ואזהרת שיטפונות חמורה בנחלי מדבר יהודה, ים המלח והבקעה | האירוע מגיע בהמשך לימי הגשם והשיטפונות שכבר פקדו את הארץ, ומהווה חוליה נוספת ברצף חורפי ממושך הצפוי ללוות אותנו גם בהמשך השבוע (מזג אוויר)",
-      "link": "https://www.kikar.co.il/israel-news/extreme-storm-peak-ahead-weekend-forecast",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-02T18:26:33.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/21984717",
-      "title": "בזכות גיבור מפתיע: מכבי חיפה סחטה 2:2 מבית\"ר ירושלים",
-      "summary": "צונאמי המושמץ כבש פעמיים בסמי עופר, החזיר את הירוקים מפיגור, והשיג נקודה ראשונה בעידן רן בן שמעון • יוג'ין אנסה ואורי עזו כבשו לאורחת • לוקה גדראני נפצע והוחלף",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21984717",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T18:25:30.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/21984717",
-      "title": "חי מליגת העל: מכבי חיפה - בית\"ר ירושלים 2:1",
-      "summary": "ליגת העל, מחזור 12: צונאמי המושמץ כבש בנגיחה את השער הראשון של הירוקים תחת רן בן שמעון ואיזן • טעות קשה של יילה בטאיי אפשרה ליוג'ין אנסה להעלות את האורחת ליתרון קליל (4) • לוקה גדראני נפצע והוחלף במחצית הראשונה",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21984717",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T18:25:30.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/21984717",
-      "title": "חי מליגת העל: מכבי חיפה - בית\"ר ירושלים 1:0",
-      "summary": "ליגת העל, מחזור 12: טעות עצומה של יילה בטאי, שמעד כשחקן אחרון, אפשר ליוג'ין אנסה להעלות את האורחת ליתרון קליל (4) • לוקה גדראני נפצע והוחלף במחצית הראשונה • הירוקים ירשמו הפסד חמישי ברציפות?",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21984717",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T18:25:30.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/21984717",
-      "title": "חי מליגת העל: מכבי חיפה - בית\"ר ירושלים 0:0",
-      "summary": "ליגת העל, מחזור 12: אחרי ההפסד הרביעי ברציפות והראשון של רן בן שמעון, הירוקים שבים למגרש הביתי במטרה להוציא נקודה ראשונה מול אחת הגדולות • האורחת, ללא הקפטן ירדן שועה, תנסה לעלות זמנית למקום השלישי בטבלה",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21984717",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T18:25:30.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/trending-online/article/21985244",
-      "title": "לא יתקשר אליו יותר? כך עקץ גולדקנופף את מגיש ערוץ 14",
-      "summary": "מגיש ערוץ 14 תקף בשידור את ההנהגה החרדית בעקבות המגעים עם גוש השינוי • \"אם הם בוחרים ללכת עם שונאי ישראל שלא יצפו ממני להילחם עבורם\", זעם • חבר הכנסת מיהדות התורה מיהר להבהיר מה הייתה הסיבה היחידה שיזם אליו שיחה",
-      "link": "https://www.israelhayom.co.il/news/trending-online/article/21985244",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T18:25:00.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/sheva/south-news/383964163",
-      "title": "עם כיסוי ראש וסכום כסף גדול: התחזתה למתנחלת כדי להסיע שב\"חים",
-      "summary": "החשודה עטתה כיסוי ראש והתחזתה לדתייה מיהודה ושומרון כדי להסוות את פעילותה. בלשי תחנת חברון עצרו אותה ואיתרו ברכבה שישה פלסטינים ללא אישורי שהייה, לצד סכום כסף גדול",
-      "link": "https://www.walla.co.il/sheva/south-news/383964163",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-02T18:25:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/trending-online/article/21985244",
-      "title": "לא יתקשר אליו יותר? כך עקץ גולדקנופף את נגיש ערוץ 14",
-      "summary": "מגיש ערוץ 14 תקף בשידור את ההנהגה החרדית בעקבות המגעים עם גוש השינוי • \"אם הם בוחרים ללכת עם שונאי ישראל שלא יצפו ממני להילחם עבורם\", זעם • חבר הכנסת מיהדות התורה מיהר להבהיר מה הייתה הסיבה היחידה שיזם אליו שיחה",
-      "link": "https://www.israelhayom.co.il/news/trending-online/article/21985244",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T18:25:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/21984135",
-      "title": "טבק במעילי ילדים ומטבעות זהב: נחשפה רשת הברחות לעזה",
-      "summary": "פשיטה משותפת של המשטרה ורשות המסים במושב יכיני חשפה מתחם ענק שפעל בשטח שיועד לרפת • שלושה תושבי רהט נעצרו בחשד שגלגלו מיליוני שקלים לרכישת נדל\"ן ורכבי יוקרה • כך הוסלקו המשלוחים האסורים באריזות מגבונים",
-      "link": "https://www.israelhayom.co.il/news/crime/article/21984135",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T18:23:35.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/hasidism/pnei-menachem-haifa-community-grows-to-50",
-      "title": "מ-6 חברים ל-50: קהילת 'פני מנחם' בחיפה חוגגת צמיחה",
-      "summary": "במעמד רב רושם הוכנס אל היכל ביהמ\"ד של קהילת 'פני מנחם' בחיפה, ספר תורה לעילוי נשמת הרה\"ג ר' יהודה מנדלסון זצ\"ל, ראש ישיבת 'נר ישראל' לצעירים של חסידות גור בירושלים • הגר\"ש אלתר עמד בדבריו על התפתחות הקהילה בחיפה, המונה כיום למעלה מחמישים חברים (חסידים)",
-      "link": "https://www.kikar.co.il/hasidism/pnei-menachem-haifa-community-grows-to-50",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-02T18:23:22.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1394743",
-      "title": "12 שעות של פיליבסטר לא עזרו: רפורמת השידורים בדרך לביטול",
-      "summary": "השר קרעי נאם 12 שעות ברציפות כדי לעכב את ביטול הרפורמה שלו, הוצא מהדיון אחרי שלוש קריאות לסדר, וגם זה לא עזר: הצעת החוק אושרה בוועדה ברוב של שישה, בלי מתנגדים, והיא בדרך למליאה",
-      "link": "https://www.maariv.co.il/news/politics/article-1394743",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-02T18:20:30.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/opinions/article/21985117",
-      "title": "ימין או פלסטין: גרסת המציאות",
-      "summary": "אחרי שערוריית חוק ועדת חקירה ממלכתית, הוגשה עתירה לביטול עונש המוות למחבל שרצח את נתנאל שוקרון לעיני בנו • את המחירים בנגב ובגליל נשלם בהמשך",
-      "link": "https://www.israelhayom.co.il/opinions/article/21985117",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T18:19:53.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/eisenkot-reveals-meeting-with-netanyahu",
-      "title": "איזנקוט חשף שנפגש אתמול עם נתניהו | אלו הפרטים שפורסמו על הפגישה",
-      "summary": "יו\"ר ישר חשף הערב כי אתמול נפגש עם ראש הממשלה בנימין נתניהו: \"נתניהו סירב לדון על סוגיות קונקרטיות, ולא הצליח לדבר מעבר לסיסמאות שטחיות על אחדות\" | את הפגישה יזם נתניהו כתדרוך ביטחוני. באמצעה המזכיר הצבאי עזב את החדר | הפרטים שפורסמו על הפגישה (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/eisenkot-reveals-meeting-with-netanyahu",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-02T18:19:36.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/21984297",
-      "title": "אימה בניו ג'רזי: חמוש רצח שני אחים ושוטר, ונהרג בקרב יריות",
-      "summary": "החמוש, בן 40, פתח באש בבית בעיירת חוף ופצע עוד שני מבוגרים • בזמן שנמלט ירה למוות בשוטר שניסה לעצור אותו, ונהרג בסוף מרדף שבו נפצעו ארבעה שוטרים • המניע והקשר שלו לקורבנות עדיין לא ידועים",
-      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21984297",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T18:17:10.000Z"
     }
   ]
 }
