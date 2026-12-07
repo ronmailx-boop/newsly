@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T15:45:58.100Z",
+  "updatedAt": "2026-12-07T16:01:06.684Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,78 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1396325",
+      "title": "איום ממשי לבריאות האזור: השפכים המסוכנים הוזרמו באופן נרחב",
+      "summary": "שבעה חשודים עוכבו בחשד כי לקחו חלק בביצוע עבירות סביבתיות חמורות באזור השרון. החקירה התנהלה תחילה באופן חשאי, והבוקר עברה לזה הגלוי",
+      "link": "https://www.maariv.co.il/news/law/article-1396325",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-07T15:59:36.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/news/finance-ministry-excellence-bonus-local",
+      "title": "לראשונה אי פעם: מנהלים בכירים ברשויות המקומיות יזכו במענק מצוינות, אם יעשו את הדבר הבא",
+      "summary": "אגף השכר באוצר, משרד הפנים ומרכז השלטון המקומי משיקים מודל חדש • מנהלים מצטיינים ברשויות יוכלו לזכות במענק דיפרנציאלי חד-פעמי | כך יפעל המודל (בארץ)",
+      "link": "https://www.kikar.co.il/news/finance-ministry-excellence-bonus-local",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-07T15:55:10.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1396331",
+      "title": "לוחם צה\"ל שרד כנגד כל הסיכויים - ועכשיו הוא מבקש דבר אחד",
+      "summary": "ראם וזאנה, לוחם צה\"ל בן 21 שנפצע אנושות בעזה ואיבד חלק מפניו ואת הראייה בעינו הימנית, צפוי לעבור ניתוח שחזור מורכב בניו יורק. אחרי כ-24 ניתוחים הוא מספר על התקווה לבנות את חייו מחדש",
+      "link": "https://www.maariv.co.il/news/military/article-1396331",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-07T15:52:02.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/father-idan-shatvi-hunger-strike-eisenkot",
+      "title": "מול ביתו של איזנקוט: אבי החטוף שובת רעב עד שירד לדבר איתו | צפו בדבריו",
+      "summary": "אלי שתיוי הקים אוהל מחאה מול ביתו של ח\"כ איזנקוט • קורא להקמת ממשלת אחדות ולא ממשלת מיעוט | \"לא ניתן יד לתומכי טרור\" (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/father-idan-shatvi-hunger-strike-eisenkot",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-07T15:47:49.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22015777",
+      "title": "מיכל הקטנה מבקשת לצנן: \"אין צורך לקנא בי\"",
+      "summary": "בזמן שכוכבת הילדים עסוקה בימים אלה במופעי חנוכה, העוקבים מיהרו להתעכב על שאלה אחת הקשורה לילדיה, ומיכל ניסתה להסביר למה אין סיבה לקנאה",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22015777",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T15:42:30.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/recipes/article/21974354",
+      "title": "במקום עוד לביבות: כדורי תפוחי אדמה עם הפתעה בפנים",
+      "summary": "במקום לגרר תפוחי אדמה, הפעם מועכים אותם לפירה, מעצבים כדורים ומצפים בפירורי פנקו • ההפתעה האמיתית מחכה בפנים ומתגלה כבר בביס הראשון",
+      "link": "https://www.israelhayom.co.il/food/recipes/article/21974354",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T15:41:50.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22015939",
+      "title": "שיחק בסרט ומכוון לפוליטיקה: 5 דברים שלא ידעתם על עופר ינאי",
+      "summary": "מימן תואר בזכות זכייה בשעשועון • מגדל את בתו לבד מאז שזוגתו נפטרה ממחלת הסרטן • שוקל \"מהלך על כל הקופה\" אם ייכנס לפוליטיקה • ואחיה של שגרירה • הפרטים המפתיעים על הבעלים של הפועל תל אביב בכדורסל",
+      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22015939",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T15:41:17.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/22016115",
+      "title": "האקבי ל\"היום\": איזנקוט יוזמן לבית הלבן מיד אחרי ההשבעה",
+      "summary": "התגובה הראשונה של הממשל האמריקני להודעת איזנקוט על הקמת הממשלה • השגריר מייק האקבי אומר שהשיתוף והתיאום ההדוק בין המדינות יימשכו בלי קשר לזהות ראש הממשלה • לדבריו, בממשל מעריכים את ניסיונו הצבאי של איזנקוט ובטוחים שבהמשך המלחמה באיראן הוא \"יהיה איתנו\"",
+      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22016115",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T15:40:25.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/haredim-news/ganon-multi-retail-shabbat-closure",
       "title": "מהפכה בעולם הקמעונאות: הרשתות הגדולות והמוכרות יסגרו בשבת - ויפתחו במוצ\"ש עד חצות",
       "summary": "הבעלים החדשים של מולטי ריטייל מכריזים על סגירת סניפי ACE, אוטודיפו, ביתילי ואורבן בשבת • נבחן מיזוג עם רשת 'זול סטוק' ליצירת קבוצת ענק | מבצעים מיוחדים במוצ\"ש (צרכנות)",
@@ -41,9 +113,27 @@
       "pubDate": "2026-12-07T15:39:39.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22015472",
+      "title": "גדי, אל תשכח את יהודה המקבי: עדיין אפשר לתקן",
+      "summary": "מי שהתריעו מפני \"סוף המדינה\" מכשירים עכשיו כל ויתור, ובלבד שנתניהו יסולק מהבמה • גדי, \"אל תשיב ריקם את ידו המושטת של נתניהו לממשלת אחדות. כשהיהודים רבים, הברברים באים\"",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22015472",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T15:34:31.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22016022",
+      "title": "פרץ לביתה של שרת החוץ השבדית - והיא נאלצה לגרש אותו בעצמה",
+      "summary": "השרה אב בוש, שהתה בבית עם שני ילדיה כשהפורץ נכנס, לאחר שמאבטחיה עזבו את המקום בניגוד להנחיות • היא הפעילה את אזעקת החירום, התעמתה עם האיש והצליחה להבריחו • בשבדיה גוברת הביקורת על שירות הביטחון: \"מחדל אבטחתי חמור\"",
+      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22016022",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T15:34:29.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/syoulueeml",
       "title": "בגוש השינוי מכוונים להשבעה ביום חמישי: ההתייעצויות הקדחתניות והחשש מהסופ\"ש",
-      "summary": "",
+      "summary": "לא רוצים לחכות ליום ראשון, מחשש מלחצים גדולים מבית על המתנדנדים: גוש איזנקוט נערך להשבעה השבוע, ולכן חילי טרופר צפוי להתפטר מחר בבוקר. האב השכול ניר חג'בי ייכנס במקומו. זה האגוז הקשה ביותר לפיצוח מבחינת ישר",
       "link": "https://www.ynet.co.il/news/article/syoulueeml",
       "source": "ynet",
       "sourceKey": "ynet",
@@ -93,6 +183,24 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-07T15:23:11.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22016059",
+      "title": "SB Soft Brush מרחיבה פעילות בישראל ומציעה מוצרי היגיינת פה במחירים נמוכים",
+      "summary": "על רקע יוקר המחיה והחיפוש אחר מוצרים איכותיים במחירים נגישים וחברתיים, מותג היגיינת הפה הישראלי SB Soft Brush מרחיב את פעילותו. ומבקש להציע לצרכנים חלופה למותגים הוותיקים ולהגדיל את מגוון המוצרים האיכותיים שאפשר לקנות במחיר נמוך",
+      "link": "https://www.israelhayom.co.il/mumlazim/article/22016059",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T15:22:12.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1396322",
+      "title": "נתניהו מבקש לסלק את התביעה של רונן בר - ויש לו נימוק מפתיע",
+      "summary": "נתניהו מבקש לסלק על הסף את תביעת הדיבה בסך 3 מיליון שקלים שהגיש נגדו ראש השב\"כ לשעבר רונן בר, בטענה לחסינות מהותית ולחיסיון ביטחוני. במקביל, הוא מבקש לעכב את הגשת כתב ההגנה מטעמו",
+      "link": "https://www.maariv.co.il/news/law/article-1396322",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-07T15:21:02.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1396322",
@@ -147,6 +255,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-07T15:13:22.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1396317",
+      "title": "\"המדינה נקרעה אתמול בערב\": ברק סרי על הכרזת גדי איזנקוט",
+      "summary": "\"המדינה נקרעה אתמול בערב\": בטור אישי ברדיו 103FM ברק סרי מדבר על הכרזת ה\"עלה בידי\" של יו\"ר ישר! גדי איזנקוט, הדרך העקלקלה עד להשבעת הממשלה בראשותו - ומעריך כי 6 ח\"כים בגוש השינוי \"יהיו תחת לחץ אדיר\"",
+      "link": "https://www.maariv.co.il/news/politics/article-1396317",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-07T15:08:07.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1396317",
@@ -1762,7 +1879,7 @@
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22013289",
       "title": "מינוי אבישר בן חורין לאוצר: בנק מזרחי שוקל לעזוב את משרד בעלה",
-      "summary": "על רקע החששות לניגוד עניינים, בנק מזרחי טפחות הודיע כי יבחן את המשך ההתקשרות עם חברת יחסי הציבור בן חורין אלכסנדרוביץ' לאחר כניסתה של חברת הכנסת לתפקיד • איתי בן חורין, בעלה של השרה המיועדת, הוא מבעלי המשרד המייצג חברות מרכזיות במשק",
+      "summary": "על רקע החששות לניגוד עניינים, בנק מזרחי טפחות הודיע כי יבחן את המשך ההתקשרות עם חברת יחסי הציבור בן חורין אלכסנדרוביץ' לאחר כניסתה של חברת הכנסת לתפקיד • איתי בן חורין, בעלה של השרה המיועדת, הוא מבעלי המשרד המייצג חברות מרכזיות במשק • בבן חורין אלכסנדרוביץ' מדגישים כי הכל יעשה בשיתוף פעולה בין כלל הגורמים הרלוונטיים",
       "link": "https://www.israelhayom.co.il/news/politics/article/22013289",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
@@ -26958,60 +27075,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-02T16:03:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/21984123",
-      "title": "אייל ברקוביץ' עוזב את חדשות 13 - ועובר למתחרים",
-      "summary": "ברקוביץ' נפרד מ\"מוריה וברקו\" וחתם היום בערוץ מתחרה • בפתח התוכנית אמר שההחלטה התקבלה בימים האחרונים, \"בעקבות הרבה דברים שקרו בחודש האחרון\" • מנהל הערוץ שאליו הצטרף: \"חד, סוחף ויגיד תמיד את מה שהוא חושב\"",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/21984123",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T16:00:11.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383964279",
-      "title": "המלחמה שעלולה להתרחב: התקיפה החריגה ליד היעד הגרמני",
-      "summary": "ארבעה בני אדם נהרגו ולפחות 27 נפצעו במתקפה על הבירה האוקראינית. למבנה השגרירות נגרם נזק, אך איש מאנשי הצוות לא נפגע. אתמול ניזוק מעונו של שגריר בריטניה בעיר",
-      "link": "https://www.walla.co.il/news/world/383964279",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-02T16:00:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/yeshiva-world/daily-newsletter-6000-readers-every-morning",
-      "title": "האחריות שמאחורי ההודעה היומית: 6,000 קוראים מחכים כל בוקר",
-      "summary": "כותב ההלכה היומית מספר איך הוא שומר על רעננות ודיוק כשההתחייבות היא יומיומית וללא הפסקה",
-      "link": "https://www.kikar.co.il/yeshiva-world/daily-newsletter-6000-readers-every-morning",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-02T15:57:49.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/21984034",
-      "title": "פער של 16 שנה: האקסית של גל אדם התארסה",
-      "summary": "נועם בוהדנה בת ה-24 ועידו ברינקר בן ה-40 מאורסים. היא ניהלה בעבר זוגיות ארוכה עם גל אדם, הוא כבר היה בדרך לחופה עם עומר נודלמן, ועכשיו שני קווי העלילה של מדורי הסלבס נפגשים בטבעת אחת",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/21984034",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T15:57:06.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/article/21983857",
-      "title": "מעצמת AI או ספקית חשמל זול: המלכוד בהשקעת אנבידיה בישראל",
-      "summary": "הקמת תשתיות ב-20 מיליארד דולר מעוררת חשש שהרווחים יישארו בחו\"ל • בכיר אינטל לשעבר דדי פרלמוטר בריאיון ל\"היום\": \"אם 90% מהמשתמשים יהיו מעבר לים, אז אתה צודק\" • העומס השקול ליותר מחצי מתחנת חדרה, ומה יקרה כשיגיע המחשוב הקוונטי",
-      "link": "https://www.israelhayom.co.il/business/article/21983857",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T15:49:42.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/political-news/moshe-shapira-shira-eisenkot-loyalty",
-      "title": "בעלה של שירה שפירא הגיב לאפשרות שתצביע בניגוד לעמדת איזנקוט",
-      "summary": "משה שפירא הבהיר בריאיון רדיו: \"שירה לא תחרוג מעמדת איזנקוט, הוא קבע כללים למפלגה\" | עיתונאים שלפו קטע ארכיון מתקופת הבחירות שבו איזנקוט מבהיר כי מצפה מחברי הכנסת במפלגתו \"לנקוט עמדה, נאמנות היא למדינת ישראל\" (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/political-news/moshe-shapira-shira-eisenkot-loyalty",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-02T15:47:28.000Z"
     }
   ]
 }
