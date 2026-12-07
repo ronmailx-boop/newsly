@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:31:10.616Z",
+  "updatedAt": "2026-12-07T11:45:56.226Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/syk4ffnx7l",
+      "title": "המורה למוזיקה שחשוד בפגיעה מינית מסתבך: נעצר בגלל תלונות חדשות",
+      "summary": "בעקבות פרסום שמו של מיכאל ויינגרטן מראש העין, שנעצר בחודש שעבר בחשד למעשה מגונה בילדה בת 7, הגיעו למשטרה שלוש תלונות חדשות. לפי החשד, הוא הראה לתלמידים מתחת לגיל 14 תכנים מיניים וביצע בהם מעשים מגונים. אתמול הוא נעצר שוב, והיום שוחרר למעצר בית",
+      "link": "https://www.ynet.co.il/news/article/syk4ffnx7l",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-07T11:42:34.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1396209",
+      "title": "אייל ברקוביץ' מודה לראשונה: \"אני מעריך אותו - אבל עבדו עליי\"",
+      "summary": "אראל סג\"ל תקף ב-103FM את גדי איזנקוט על רקע המגעים להקמת הממשלה: \"בזמן קצר הוא עקף את בנט\". אייל ברקוביץ' הצטרף לביקורת, השווה את הממשלה המסתמנת לאליפות עם כוכבית והודה: \"עבדו עליי\"",
+      "link": "https://www.maariv.co.il/news/politics/article-1396209",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-07T11:31:56.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/haredim-news/course-site-hanukkah-sale-half-price",
       "title": "אתר הקורסים מפציץ במבצעי חנוכה: ההזדמנות שלכם ללמוד בחצי מחיר",
       "summary": "מה תמיד רציתם ללמוד אבל דחיתם בגלל המחיר? בחנוכה הזה כבר אין לכם תירוצים. אתר הקורסים סקולו יוצא במבצע יוצא דופן של 50% הנחה על כל הקורסים. עכשיו רק נשאר לכם לבחור מה בא לכם ללמוד",
@@ -39,6 +57,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-07T11:29:24.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/news/joint-list-bill-repeal-nation-state-law",
+      "title": "11 חתימות נגד חוק הלאום: הרשימה המשותפת חוזרת לתקוף",
+      "summary": "11 חברי כנסת מהרשימה המשותפת הניחו על שולחן הכנסת הצעה לביטול מלא של חוק הלאום • המהלך מגיע ימים ספורים לפני הצבעת האמון בממשלת איזנקוט | כל הפרטים (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/news/joint-list-bill-repeal-nation-state-law",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-07T11:29:23.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/news/joint-list-bill-repeal-nation-state-law",
@@ -50,13 +77,49 @@
       "pubDate": "2026-12-07T11:29:23.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/article/22013307",
+      "title": "הקונספירציה מתגשמת? ברוסיה טוענים: הפכנו יונים ל\"ביורחפנים\"",
+      "summary": "חברת הנוירוטכנולוגיה הרוסית Neiry טוענת כי הצליחה להשתיל אלקטרודות במוחן של יונים ולשלוט בהן מרחוק למרחק של יותר מ-100 קילומטרים • מומחים הביעו ספק באמינות המוצר • החברה טוענת כי הפיתוח החדש מיועד לשימוש אזרחי בלבד, אך מומחים מזהירים כי החברה המקורבת לקרמלין תציע גם שירותיים צבאיים",
+      "link": "https://www.israelhayom.co.il/news/world-news/article/22013307",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T11:24:15.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1396205",
       "title": "אחרי בנט: איזנקוט בדרך לעשות \"כיפה חומה\" גם בצמרת הביטחונית",
-      "summary": "מקורות המעורים בפרטים מסרו aאיזנקוט נחוש להחליף את ראש השב\"כ דוד זיני וראש המוסד רומן גופמן בשבועות הקרובים. ניצן אלון מיועד לראש המל\"ל, וגם - שגריר חדש בוושינגטון",
+      "summary": "מקורות המעורים בפרטים מסרו שאיזנקוט נחוש להחליף את ראש השב\"כ דוד זיני וראש המוסד רומן גופמן בשבועות הקרובים. ניצן אלון מיועד לראש המל\"ל, וגם - שגריר חדש בוושינגטון",
       "link": "https://www.maariv.co.il/news/politics/article-1396205",
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-07T11:22:44.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22013602",
+      "title": "שלי ועומר מ\"האח הגדול\" כבר סגרו: \"נחתום על הסכם ממון\"",
+      "summary": "שלי סרבריאניקוב ועומר ציפורי עוד לא מאורסים, אבל על הכסף הם כבר דיברו • בראיון זוגי ל\"היום\" הם מסבירים מה יקרה לפני החתונה, למה הצעת הנישואים הפכה ל\"משימה בלתי אפשרית\" ומה היא גילתה עליו מחוץ לבית האח הגדול",
+      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/22013602",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T11:18:32.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/22013372",
+      "title": "פעם אטמו איתו ספינות – היום הוא מככב במטבח",
+      "summary": "במשך מאות שנים שימש החומר יוצא הדופן הזה את תעשיית הספנות וגם את הרפואה העממית • כיום הפינים מוסיפים אותו לגלידות, לשוקולד, לבירה ואפילו למנות גורמה במסעדות שף",
+      "link": "https://www.israelhayom.co.il/food/food-news/article/22013372",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T11:18:32.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/health/article/22013287",
+      "title": "במקום זריקה בכל יום: הבשורה לחולי הסוכרת בישראל",
+      "summary": "כללית תהיה הראשונה בישראל להציע למבוטחיה אינסולין ארוך טווח הניתן בזריקה אחת בשבוע, במקום הזרקה יומית • הטיפול מיועד לבני 18 ומעלה עם סוכרת מסוג 2, בהתאם להחלטת הרופא, ויינתן ללא צורך באישור מקדים • התרופה צפויה להגיע לבתי המרקחת בקרוב, ומבוטחי כללית ישלמו השתתפות עצמית של 15%",
+      "link": "https://www.israelhayom.co.il/health/article/22013287",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T11:17:29.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/haredim-news/eisenkot-haredi-coalition-talks",
@@ -111,6 +174,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-07T11:08:06.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383964923",
+      "title": "\"ירק בפרצוף של הבן שלי\": המסר המפתיע של בן גביר לנתניהו",
+      "summary": "בריאיון ל-103FM טען השר לביטחון לאומי כי הבהיר לרה\"מ שהוא מוכן להישאר מחוץ לממשלת אחדות, שלדעתו הייתה מובילה לשיתוק. עוד קרא לבחירות נוספות: \"אני מאמין שעם ישראל יצביע בגדול לימין\"",
+      "link": "https://www.walla.co.il/news/israel/383964923",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-07T11:07:04.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383964923",
@@ -435,6 +507,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-07T10:19:42.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/opinions/383964909",
+      "title": "בדיוק כמו נתניהו - אבל הפוך: הכוח של איזנקוט כבר נכתב בתנ\"ך",
+      "summary": "ביום השנה השלישי לנפילת בנו גל, הבחירה של ראש הממשלה המיועד שלא להפוך את השכול ואת מוצאו לכלים פוליטיים - מקבלת משמעות נוספת לאור הפסוק מספר משלי: \"טוב ארך אפיים מגיבור, ומושל ברוחו מלוכד עיר\"",
+      "link": "https://www.walla.co.il/news/opinions/383964909",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-07T10:18:50.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/hk00chlvlxl",
@@ -1020,6 +1101,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-07T08:56:11.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/news/ramat-aviv-illegal-prescription-drugs-arrest",
+      "title": "נתפס עם 40 חפיסות ריטלין: נעצר חשוד בסחר ברמת אביב",
+      "summary": "בלשי תחנת תל אביב צפון עצרו תושב ראשון לציון בשכונת רמת אביב • ברכבו נתפסו עשרות חפיסות ריטלין, קונצרטה וקלונקס לצד 5,500 שקל במזומן | החשוד יובא היום להארכת מעצר (משטרה)",
+      "link": "https://www.kikar.co.il/news/ramat-aviv-illegal-prescription-drugs-arrest",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-07T08:55:14.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/news/ramat-aviv-illegal-prescription-drugs-arrest",
@@ -26868,141 +26958,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-02T11:48:39.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1394606",
-      "title": "איומים, סכין ותקיפה: שלושה נעצרו בפרשת סחיטה במתחם ביל\"ו",
-      "summary": "בעלי מכון שטיפה שסירבו להתפנות בתום חוזה השכירות חשודים באיומים על שוכרים פוטנציאליים. המשטרה הפעילה שוטרים סמויים, ובית המשפט דחה את הטענה שמדובר בסכסוך אזרחי בלבד",
-      "link": "https://www.maariv.co.il/news/law/article-1394606",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-02T11:45:49.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383964188",
-      "title": "גם שמות נאסרו: ההגבלה החדשה של הטליבאן נגד נשים",
-      "summary": "לפי תחקיר של הגרדיאן ושל אתר החדשות האפגני Zan Times, גורמי טליבאן במחוז שבצפון המדינה הורו לבתי חולים ולמרפאות לרשום מטופלות בכינוי הכללי ״ביבי״ במקום בשמן. הטליבאן מכחיש את הדיווחים",
-      "link": "https://www.walla.co.il/news/world/383964188",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-02T11:45:06.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/blue-jet-phenomenon-spotted-above-clouds",
-      "title": "מחזה חריג: סילון אימתני זינק מהעננים מול הטייסים",
-      "summary": "טייסים היו בעיצומה של טיסה שגרתית מעל דרום אמריקה, כשלפתע נגלה לעיניהם מחזה חריג בשמיים - אחד מהם הספיק לתעד את הרגע הנדיר במצלמה (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/blue-jet-phenomenon-spotted-above-clouds",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-02T11:42:11.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/blue-jet-phenomenon-spotted-above-clouds",
-      "title": "מחזה נדיר בשחקים: סילון כחול זינק מהעננים מול עיני הטייסים",
-      "summary": "טייסים היו בעיצומה של טיסה שגרתית מעל דרום אמריקה, כשלפתע נגלה לעיניהם מחזה חריג בשמיים - אחד מהם הספיק לתעד את הרגע הנדיר במצלמה (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/blue-jet-phenomenon-spotted-above-clouds",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-02T11:42:11.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/real-estate/article/21979054",
-      "title": "מאסק מכר בית ב־29 מיליון דולר - עכשיו הקונה מבקש עליו כמעט 50 מיליון",
-      "summary": "ספרייה בגובה שתי קומות, מרתף לאלף בקבוקי יין, בריכה ומגרש טניס פרטי: האחוזה שבה התגורר מיליארדר הטכנולוגיה אילון מאסק חזרה לשוק שש שנים אחרי שנמכרה ב־29 מיליון דולר • כעת המחיר המבוקש הוא כמעט 50 מיליון • הצצה אל הבית שמאחורי תג המחיר",
-      "link": "https://www.israelhayom.co.il/business/real-estate/article/21979054",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T11:41:37.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/ontheagenda/383964151",
-      "title": "כשפייגלין שואב השראה מהיטלר ובערוץ 14 לא מתביישים",
-      "summary": "בערוץ 14 החליטו שאיזנקוט לא חושב שחמאס הוא ארגון טרור, ינון מגל שוכח לעבור על הפרומפט והבכיר בדגל התורה קורא לשלזינגר לבוא לבני ברק \"אם הוא גבר\". המביכים של השבוע",
-      "link": "https://www.walla.co.il/entertainment/ontheagenda/383964151",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-02T11:39:54.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/ontheagenda/383964151",
-      "title": "ינון מגל מתנסה ב-AI ומשה פייגלין שואב השראה מהיטלר",
-      "summary": "בערוץ 14 החליטו שאיזנקוט לא חושב שחמאס הוא ארגון טרור, ינון מגל שוכח לעבור על הפרומפט והבכיר בדגל התורה קורא לשלזינגר לבוא לבני ברק \"אם הוא גבר\". המביכים של השבוע",
-      "link": "https://www.walla.co.il/entertainment/ontheagenda/383964151",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-02T11:39:54.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/ontheagenda/383964151",
-      "title": "שלזינגר רק שאל שאלה ונענה: \"בוא לבני ברק אם אתה גבר\"",
-      "summary": "בערוץ 14 החליטו שאיזנקוט לא חושב שחמאס הוא ארגון טרור, ינון מגל שוכח לעבור על הפרומפט והבכיר בדגל התורה קורא לשלזינגר לבוא לבני ברק \"אם הוא גבר\". המביכים של השבוע",
-      "link": "https://www.walla.co.il/entertainment/ontheagenda/383964151",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-02T11:39:54.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/21981665",
-      "title": "אליניב ברדה על לויזוס לויזו: \"אני בקשר איתו\"",
-      "summary": "על רקע מעמדו המעורער של הקפריסאי, והעובדה שהוא לא פוסל אפשרות לחזור לישראל, מאמן הפועל תל אביב התייחס: \"לא יודע אם הוא רוצה\" • הכוכב האדום בלגרד צפויה לדרוש תמורתו 2.5 מיליון יורו",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21981665",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T11:37:06.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/netanyahu-warns-right-wing-mks-raam-government",
-      "title": "רה\"מ נתניהו לא מתייאש ומשדר אופטימיות: \"יש עדיין אפשרות לאחדות\" | צפו",
-      "summary": "ראש הממשלה השיב בקצרה לכתב 'סרוגים' במדרגות הכנסת • סירב לפרט מהי \"אפשרות האחדות\" שעליה דיבר | על רקע מגעים קדחתניים להקמת הממשלה הבאה (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/news/netanyahu-warns-right-wing-mks-raam-government",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-02T11:35:20.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/21981344",
-      "title": "איראן על סף קריסה כלכלית: כך המצור האמריקני והמשבר מבית מטלטלים את המשטר",
-      "summary": "יצוא הנפט נפגע, האינפלציה מזנקת והמחאות מתרחבות • חיילים מוכרים את מדי הצבא, אירועים של המשטר מאבדים קהל והמאבק בצמרת מחריף • בטהרן מחפשים דרך לפרוץ את המצור, בעוד הלחץ הכלכלי והצבאי הולך וגובר",
-      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21981344",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T11:34:53.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/bennett-smotrich-meeting-report-coalition",
-      "title": "דיווח: בנט נפגש עם סמוטריץ' מיד אחרי ההסכם עם איזנקוט - שניהם מכחישים",
-      "summary": "דיווח על פגישה חשאית בין בנט לסמוטריץ' מרגיז את גוש השינוי • שני הצדדים מכחישים בתוקף | ההסכם עם איזנקוט כבר נחתם (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/news/bennett-smotrich-meeting-report-coalition",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-02T11:34:42.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/legendary-boxer-accused-attacking-orthodox",
-      "title": "מעקבים, קללות אנטישמיות ו-175 מיליון דולר: כך התפוצץ הקשר בין פלויד מייוות'ר למקורבו החרדי",
-      "summary": "איש העסקים יונה רכניץ טוען כי כוכב האגרוף ארגן את תקיפתו האלימה לעיני בנו בן ה-17 וניסה להרתיע אותו משיתוף פעולה עם ה-FBI. מייוות'ר משיב מלחמה בתביעת ענק בטענה להונאה וגניבת נכסים (חדשות, בעולם)",
-      "link": "https://www.kikar.co.il/world-news/legendary-boxer-accused-attacking-orthodox",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-02T11:31:22.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/legendary-boxer-accused-attacking-orthodox",
-      "title": "הקרב שמסעיר את ארה\"ב: מתאגרף אגדי מואשם בשליחת תוקפים נגד איש עסקים חרדי",
-      "summary": "יונה רכניץ, שהיה מקורב לפלויד מייוות'ר, טוען כי המתאגרף ארגן תקיפה אלימה שלו לעיני בנו בן ה-17, איים על ילדיו והפעיל מעקב אחר אשתו | מנגד, מייוות'ר תובע ממנו לפחות 175 מיליון דולר בטענה להונאה ולגניבת נכסים וכספים | כל הפרטים על הפרשה שמסעירה את הקהילה היהודית בארה\"ב (חדשות, בעולם)",
-      "link": "https://www.kikar.co.il/world-news/legendary-boxer-accused-attacking-orthodox",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-02T11:31:22.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/hasidism/satmar",
-      "title": "ניצל ממוות לחיים ובא להודות; הרגע המרגש במעמד רבבות חסידי סאטמר | צפו",
-      "summary": "רבבות חסידי סאטמר התכנסו השבוע בארה\"ב למעמד יום ההצלה בראשות האדמו\"ר | במהלך הערב הונחה אבן הפינה לבניין 'בית רחל' בוויליאמסבורג, אך הרגע המטלטל של הלילה נרשם בשולי במת המזרח: הרב יחיאל ישראל דסקל פגש את המתנדב אלטר ביסטמאן שהחיה אותו בדיוק לפני שנה - ובירך בהתרגשות \"שעשה לי נס במקום הזה\" | צפו בתיעודים (חסידים)",
-      "link": "https://www.kikar.co.il/hasidism/satmar",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-02T11:31:11.000Z"
     }
   ]
 }
