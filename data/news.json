@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T19:35:04.866Z",
+  "updatedAt": "2026-12-07T19:45:47.508Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/rjp3tdvxxx",
+      "title": "התמונות המדהימות מהחרמון - והקור שרק מתגבר: התחזית המלאה, וכל נתוני הגשם",
+      "summary": "שלג יורד הערב גם בפסגות הגבוהות בגולן, בירושלים ירדו מתחילת המערכת כבר 185 מ\"מ גשם. 9 ימי גשם רצופים: הנתונים החריגים - וכמה נמדד ליד הבית שלכם?",
+      "link": "https://www.ynet.co.il/news/article/rjp3tdvxxx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-07T19:37:53.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/yeshiva-students-arrested-eilat-during-haredi",
+      "title": "בזמן שאיזנקוט במו\"מ עם החרדים: גל מעצרים של בחורי ישיבות באילת",
+      "summary": "בזמן שאיזנקוט מקדם את המגעים להקמת ממשלה בתמיכת המפלגות החרדיות, באילת נמשכים מעצרי תלמידי הישיבות והאברכים | בארבעת הימים האחרונים נעצרו בעיר ארבעה חרדים, בהם שלושה אברכים ותלמיד ישיבה (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/yeshiva-students-arrested-eilat-during-haredi",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-07T19:35:49.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383964984",
+      "title": "עוד צעד בדרך לממשלה: ביהדות התורה מעריכים - זה המועד לחתימה",
+      "summary": "רגעי הכרעה: האדמו\"ר אישר להתקדם בסוגיית הגיוס בלבד. במקביל - אינזנקוט נפגש עם אליסף פרץ לאחר הרמיזות לפרישה",
+      "link": "https://www.walla.co.il/news/politics/383964984",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-07T19:31:00.000Z"
+    },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/s1j9pfexxg",
       "title": "תאונה קטלנית ליד נהריה: גבר נהרג, בנו נפצע קשה",
@@ -2073,6 +2100,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-07T12:40:24.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/travel/travelsinworld/383964677",
+      "title": "עליתי על אוניית תענוגות באירופה, והרגשתי במזרח הרחוק",
+      "summary": "דרקון ענק, מגלשה בגובה 12 סיפונים, נדנדה מעל הים, עשרות מסעדות וברים ואפילו בירה שמיוצרת ממי ים מותפלים: הצצה לאוניית הדגל החדשה של MSC, שמנסה להפוך את ההפלגה לחופשה שלא צריך לרדת ממנה לחוף",
+      "link": "https://www.walla.co.il/travel/travelsinworld/383964677",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-07T12:39:59.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/business/real-estate/article/22014159",
@@ -26787,24 +26823,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-02T19:46:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/bennett-rules-out-joint-list-coalition",
-      "title": "בגוש השינוי מיואשים מבנט: \"הוא יד אחת עם נתניהו\"",
-      "summary": "יו\"ר מפלגת 'ביחד' נפתלי בנט מסר הערב (רביעי) הצהרה לתקשורת בכנסת, במהלכה הוא הביע התנגדות לממשלת מיעוט שתשען על הרשימה המשותפת | \"לא נלך עם שונאי ישראל ולא נפקיר את החיילים שלנו\" (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/bennett-rules-out-joint-list-coalition",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-02T19:45:42.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/golan-calls-bennett-party-mks-join-change-parties",
-      "title": "גולן קורא לחברי הכנסת ממפלגתו של בנט לפרוש: \"תחברו למפלגות השינוי\"",
-      "summary": "גולן הגיב לאחר הצהרתו בנט כי לא יצטרף לממשלה שתשען על הרשימה המשותפת, וקרא לח\"כים של בנט \"לחבור לאחת ממפלגות השינוי\" (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/golan-calls-bennett-party-mks-join-change-parties",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-02T19:43:08.000Z"
     }
   ]
 }
