@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T06:30:55.874Z",
+  "updatedAt": "2026-12-07T06:46:09.838Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,15 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/political-news/eisenkot-governments-fate-to-gedolei-israel",
+      "title": "אחרי שהצהיר \"עלה בידי\": ההכרעה על עתיד ממשלת איזנקוט עוברת לשולחנם של גדולי ישראל",
+      "summary": "שעות לאחר שהודיע לנשיא \"עלה בידי\", גדי איזנקוט מרכז מאמץ להחתים את 'יהדות התורה' עוד לפני ההשבעה ברביעי כדי להימנע מהישענות על המפלגות הערביות • הרבנים מתלבטים באשר למתווה הגיוס מחשש לפסילת בג\"ץ, ובמפלגות החרדיות מזהים הזדמנות למקסם הישגים • וגם: מה יקרה אם ההצבעה במליאה תיפול? (פוליטי)",
+      "link": "https://www.kikar.co.il/political-news/eisenkot-governments-fate-to-gedolei-israel",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-07T06:32:52.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1396078",
       "title": "חבר הכנסת לשעבר מעריך: \"זה יהיה רגע המפנה בתוך הליכוד\"",
       "summary": "חבר הכנסת לשעבר איתן כבל והיועץ האסטרטגי נבו כהן דיברו ברדיו 103fm על הכרזתו של גדי איזנקוט על הקמת ממשלה ועל כל המכשולים בדרך אליה: \"השאלה היא מתי האסימון ייפול לחברי הליכוד\"",
@@ -39,6 +48,33 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-07T06:29:04.000Z"
+    },
+    {
+      "id": "walla:https://finance.walla.co.il/item/3878754",
+      "title": "סוף עידן הקריפטו? המהלומה שריסקה את הביטקוין",
+      "summary": "חשש מפריצת ארנקים דיגיטליים באמצעות בינה מלאכותית שלח את המטבע המוביל לצניחה של 46% מתחילת השנה. בנק סטנדרט צ'רטרד חתך את תחזית המחיר בחצי, ובארה\"ב שוקלים להטיל הגבלות גורפות על חברות ה-AI",
+      "link": "https://finance.walla.co.il/item/3878754",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-07T06:27:04.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22011362",
+      "title": "השלג הגיע לחרמון - וזה המחיר שתשלמו על הבילוי",
+      "summary": "פתיתי השלג הראשונים כבר צבעו את המפלס העליון בלבן, חנוכיית החרמון דולקת ובאתר נערכים לפתיחת עונת החורף • הבשורה המשמחת: מחירי הכניסה לא התייקרו • וגם: כמה תשלמו על יום גלישה משפחתי",
+      "link": "https://www.israelhayom.co.il/news/local/article/22011362",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T06:25:43.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22011334",
+      "title": "רטיבות, הצפות ועצים שקרסו: מי יפצה אתכם על נזקי הסופה?",
+      "summary": "כ-150 דירות הוצפו, נזקי האיטום נאמדים בכ-80 מיליון שקלים וכ-20% מדירות הגג והפנטהאוזים סבלו מנזילות או מעובש • מומחי ביטוח ונזיקין מסבירים אילו נזקים מכוסים בפוליסה, מתי אפשר לתבוע את הרשות המקומית ומה חשוב לעשות כדי לא לאבד את הזכאות לפיצוי",
+      "link": "https://www.israelhayom.co.il/news/local/article/22011334",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T06:24:34.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/politics/383964867",
@@ -50,6 +86,15 @@
       "pubDate": "2026-12-07T06:22:50.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22011438",
+      "title": "נתינה משנה את כללי המשחק: גיוס כספים ופתיחת עצומות ללא עמלות פלטפורמה",
+      "summary": "בעולם שבו כל אחד יכול להוביל שינוי, להגשים חלום או להעניק תקווה לאחרים, הגיע הזמן להסיר את החסמים ולהפוך את כוח הנתינה לנגיש לכולם",
+      "link": "https://www.israelhayom.co.il/mumlazim/article/22011438",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T06:20:47.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1396073",
       "title": "\"אנחנו לא המדינה ה-51\": הנשיאה שמנסה להתמודד עם טראמפ",
       "summary": "דלסי רודריגס מנסה להתמקד בהשגת יציבות כלכלית, בעוד דונלד טראמפ משתעשע ומכריז כי \"65 מיליארד חביות נפט שייכות לארצות הברית, כי השתלטנו על ונצואלה\"",
@@ -57,6 +102,24 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-07T06:18:45.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383964866",
+      "title": "מאירופה ועד אוסטרליה: ההכרזה של איזנקוט בכותרות",
+      "summary": "מארה\"ב ואירופה ועד הודו ואוסטרליה, הכרזתו של יו\"ר ישר זוכה לסיקור נרחב בתקשורת העולמית. לצד העיסוק בחילופי השלטון, בעולם מנתחים את דמותו של הרמטכ\"ל לשעבר ואת האתגרים הצפויים לממשלת המיעוט",
+      "link": "https://www.walla.co.il/news/israel/383964866",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-07T06:18:01.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22002757",
+      "title": "סוכנו כבר בישראל: ההצעה שקני מילר יקבל ממכבי תל אביב",
+      "summary": "הקבוצה מעוניינת להאריך את חוזהו של המאמן ולשדרג את שכרו לאור היכולת המרשימה בליגת העל, מתוך רצון להבטיח את המשך דרכו במועדון גם לעונה הבאה",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22002757",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T06:17:00.000Z"
     },
     {
       "id": "walla:https://finance.walla.co.il/item/3878751",
@@ -2840,21 +2903,21 @@
       "pubDate": "2026-12-06T14:42:00.000Z"
     },
     {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22007807",
-      "title": "מסעדן ישראלי הוכה באגרוף במהלך ויכוח ברחוב בבריטניה - ומת מפצעיו",
-      "summary": "ארי (אריה) רחמים, בשנות ה־70 לחייו, היה בעל מסעדת \"אריאל\" בעיירה רדלט שמצפון ללונדון • לפי דיווחים בתקשורת הבריטית, הוא איבד את הכרתו לאחר שהותקף במהלך ויכוח ברחוב הראשי • גבר בן 38 נעצר בחשד לגרימת חבלה חמורה ושוחרר בערבות • עובדי המסעדה ספדו לו: \"הוא היה כמו אבא עבורנו\"",
-      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22007807",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T14:40:41.000Z"
-    },
-    {
       "id": "kikar:https://www.kikar.co.il/israel-news/fire-residential-building-beit-dagan-three-rescued",
       "title": "אישה ושני ילדים חולצו מבניין בוער במרכז הארץ; להבות אש אדירות מהחלון",
       "summary": "שריפת ענק פרצה בבניין מגורים בן ארבע קומות בבית דגן, כשלהבות גדולות פורצות מהקומות העליונות ונראות בכל המרחב | לוחמי האש חילצו שמונה נפגעים, בהם ילדים| צפו (בארץ)",
       "link": "https://www.kikar.co.il/israel-news/fire-residential-building-beit-dagan-three-rescued",
       "source": "כיכר השבת",
       "sourceKey": "kikar",
+      "pubDate": "2026-12-06T14:40:41.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22007807",
+      "title": "מסעדן ישראלי הוכה באגרוף במהלך ויכוח ברחוב בבריטניה - ומת מפצעיו",
+      "summary": "ארי (אריה) רחמים, בשנות ה־70 לחייו, היה בעל מסעדת \"אריאל\" בעיירה רדלט שמצפון ללונדון • לפי דיווחים בתקשורת הבריטית, הוא איבד את הכרתו לאחר שהותקף במהלך ויכוח ברחוב הראשי • גבר בן 38 נעצר בחשד לגרימת חבלה חמורה ושוחרר בערבות • עובדי המסעדה ספדו לו: \"הוא היה כמו אבא עבורנו\"",
+      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22007807",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
       "pubDate": "2026-12-06T14:40:41.000Z"
     },
     {
@@ -27138,114 +27201,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-02T06:47:27.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/teufa/israir-arkia-airlines-profit-gap",
-      "title": "הפער בענף התעופה: ישראייר שוברת שיאים - ארקיע בדרך להפסדי ענק",
-      "summary": "ישראייר שבשליטת רמי לוי מדווחת על הכנסות של 294.8 מיליון דולר ורווח נקי של 36.6 מיליון דולר ברבעון השלישי, לצד עלייה במספר הנוסעים | מנגד, ארקיע מתמודדת עם הפסדים שעשויים להגיע ל-60 מיליון דולר (תעופה)",
-      "link": "https://www.kikar.co.il/teufa/israir-arkia-airlines-profit-gap",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-02T06:45:34.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3878261",
-      "title": "מספרים אדירים ומסירה של מג'יק ג'ונסון: ערב מרשים וקשה לאבדיה",
-      "summary": "הבלייזרס נכנעו אחרי ארבעה ניצחונות רצופים, 113:104 בבית למינסוטה, כשהישראלי רושם מספרים נהדרים ושיא עונתי (כולל 7 אסיסטים), אבל סובל מערב קליעה בינוני",
-      "link": "https://sports.walla.co.il/item/3878261",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-02T06:41:37.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3878261",
-      "title": "אבדיה חזר מפציעה ובערב ״בינוני״ סיפק שיא אישי עונתי",
-      "summary": "הבלייזרס נכנעו אחרי ארבעה ניצחונות רצופים, 113:104 בבית למינסוטה, כשהישראלי רושם מספרים נהדרים ושיא עונתי (כולל 7 אסיסטים), אבל סובל מערב קליעה בינוני",
-      "link": "https://sports.walla.co.il/item/3878261",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-02T06:41:37.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383964105",
-      "title": "המצור מטפטף: כך איראן ממשיכה למכור נפט מתחת לאף של האמריקנים",
-      "summary": "לפי הוול סטריט ג׳ורנל, יותר מ-180 מטענים של מוצרי נפט איראניים עקפו את המצור הימי האמריקני, ויותר משליש מהם נפרקו באיחוד האמירויות. בטהרן מתגאים ב\"טקטיקות שאנחנו לא חושפים\"",
-      "link": "https://www.walla.co.il/news/world/383964105",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-02T06:38:47.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1394468",
-      "title": "השר וח\"כ לשעבר: \"מציע לאיזנקוט להגיד 'עלה בידי'\"",
-      "summary": "בראיון ל-103fm אלי אבידר מביע ביקורת על השיטה של יו\"ר ישראל ביתנו, אביגדור ליברמן, ומסביר למה חשוב שאיזנקוט יכריז על הקמת ממשלה בדחיפות",
-      "link": "https://www.maariv.co.il/news/politics/article-1394468",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-02T06:38:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21978254",
-      "title": "כמו אבא: הבת של אייל גולן ודניאל גרינברג מפגינה יכולות",
-      "summary": "דניאל גרינברג שיתפה אחר צהריים בלי מסכים עם הילדים, עם פאזלים וחוברות על שולחן הסלון כשהטלוויזיה כבויה • אבל מיאל בת ה-6 לא הסתפקה בהרכבת חלקים ופצחה בהופעה מאולתרת • וכשמקשיבים לה, קשה מאוד שלא לחשוב על אבא שלה",
-      "link": "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/21978254",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T06:34:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/21978033",
-      "title": "דני אבדיה רשם דאבל דאבל ושיא עונתי, אבל פורטלנד הפסידה",
-      "summary": "הכוכב הישראלי רשם 20 נקודות, 15 ריבאונדים ו-7 אסיסטים בהפסד של הטרייל בלייזרס 113:104 למינסוטה • הוא סבל מיום קליעה חלש (5/14), איבד חמישה כדורים, היה מתוסכל מאוד והרבה להתעמת עם השופטים",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/21978033",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T06:34:53.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/21978301",
-      "title": "חנן פלד הלך לעולמו: תסריטאי \"זהו זה\" ו\"קופיקו\" היה בן 75",
-      "summary": "חנן פלד היה התסריטאי הראשי של \"זהו זה\" במשך 19 שנה וחתום על כמה מהפרקים הזכורים ביותר שלה • במשך כשני עשורים כתב את \"קופיקו\", ובין היתר היה שותף לכתיבת הסרטים \"לא שם זין\" ו\"טיפת מזל\" • את סרטו הראשון כבמאי יצר בעקבות סוד משפחתי שחשף בפניו אביו, ניצול השואה",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/21978301",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T06:34:18.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rkf9a94t1mx",
-      "title": "חלוקת התפקידים של לפיד: תיבון מיועד לשר, בן ברק סגן שר; מירב כהן מחוץ לממשלה",
-      "summary": "ככל שתקום ממשלה, סוכמה חלוקת התיקים של יש עתיד: תיבון יהיה השר להגנת הסביבה, רם בן ברק ימונה לסגן שר החוץ. מירב כהן ויתרה על מינוי לסגניתו של לפיד והסבירה: \"שנים הייתי פעילה חברתית, זו השליחות שלי בחיים\"",
-      "link": "https://www.ynet.co.il/news/article/rkf9a94t1mx",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-02T06:33:14.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rkf9a94t1mx",
-      "title": "לפיד מחלק תפקידים: נעם תיבון מיועד לשר, רם בן ברק סגן שר",
-      "summary": "ככל שתקום ממשלה, סוכמה חלוקת התיקים של יש עתיד: תיבון יהיה השר להגנת הסביבה, רם בן ברק ימונה לסגן שר החוץ. מירב כהן ויתרה על מינוי לסגניתו של לפיד",
-      "link": "https://www.ynet.co.il/news/article/rkf9a94t1mx",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-02T06:33:14.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/21978270",
-      "title": "אם אהבנו את הסדרה הזו בשנות ה-90 - זה אומר עלינו הרבה",
-      "summary": "\"משמר המפרץ\" נחשבה לטראש טלוויזיוני והצלחה עולמית • גם 35 שנה אחרי, אף סדרה לא הצליחה לשחזר הצלחה דומה",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/21978270",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T06:32:03.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/21978315",
-      "title": "לראשונה בישראל: מותג האופנה הבינלאומי פותח פופ-אפ יוצא דופן",
-      "summary": "שמונה ניחוחות, מארזי התנסות ופופ-אפ שיחזיק מעמד שבעה ימים בלבד • COS מגיע לעולם הבישום בישראל עם השקה מיוחדת בקניון עופר רמת אביב",
-      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/21978315",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-02T06:31:02.000Z"
     }
   ]
 }
