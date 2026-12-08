@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T09:15:58.639Z",
+  "updatedAt": "2026-12-08T09:31:09.442Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,60 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1396540",
+      "title": "28 שנות מאסר: רצח את בן הזוג של אחותו בגלל ריח של תרסיס",
+      "summary": "מאיר ישראל נידון ל-28 שנות מאסר לאחר שרצח את גילי לוגסי, בן זוגה של אחותו, בעקבות ויכוח על ריח של תרסיס מצעים. האחות ניסתה להגן בגופה על בן זוגה, אך אחיה דקר אותו שבע פעמים",
+      "link": "https://www.maariv.co.il/news/law/article-1396540",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-08T09:27:16.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1396536",
+      "title": "7500 מ\"ר של שטחי צמחייה: נמל תל אביב משנה את פניו בהשקעת ענק",
+      "summary": "עיריית תל אביב ונמל תל אביב יוצאים בפרויקט התחדשות בהשקעה של 25 מיליון שקל, שיכלול 7,500 מ\"ר של צמחייה, שלוש מצללות חדשות ושדרוג דרכי הגישה. העבודות צפויות להסתיים ביולי 2028",
+      "link": "https://www.maariv.co.il/news/world/article-1396536",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-08T09:23:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/sheva/south-news/383965059",
+      "title": "הנס של סרן א׳: נפצע אנוש בעזה, והפתיע את הצוות שהציל את חייו",
+      "summary": "בחנוכה 2023 פונה סרן א' במסוק לבית החולים אסותא אשדוד כשהוא פצוע אנוש. שלוש שנים לאחר הניתוח שהציל את חייו, ולאחר שחזר לשירות קרבי, שב להדליק נרות עם הצוותים שטיפלו בו",
+      "link": "https://www.walla.co.il/sheva/south-news/383965059",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-08T09:21:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/tech/tech-news/383965079",
+      "title": "וואטסאפ תזהיר אתכם לפני שתיפלו בפח: כך יעבוד הכלי החדש",
+      "summary": "אפליקציית המסרים משיקה כלי מבוסס בינה מלאכותית שיזהה ניסיונות הונאה ויתריע בפני המשתמשים, מבלי לפגוע בהצפנת השיחות. אלא שיש לו גם מגבלה משמעותית",
+      "link": "https://www.walla.co.il/tech/tech-news/383965079",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-08T09:20:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/kinneret-water-level-red-line",
+      "title": "למרות הגשמים הרבים: לכינרת חסרים כמעט חמישה מטרים",
+      "summary": "למפלס הכינרת עדיין חסרים 4.86 מטרים לקו האדום העליון - כך עולה מנתוני רשות המים ומעדכון של איגוד ערים כינרת. במקביל, באיגוד מציינים כי מזג האוויר הנוכחי מאפשר טיולים (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/kinneret-water-level-red-line",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-08T09:19:34.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22018955",
+      "title": "בלי להוציא מילה: גלגול עיניים נולד בכלל להביע רגש אחר",
+      "summary": "מה הקשר בין המחווה המוכרת לבין תורת האבולוציה, ומה היא הביעה לפני שהפכה להבעת זלזול או מורת רוח?",
+      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22018955",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T09:12:33.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/haredim-news/hirsch-steps-aside-landau-decision-coalition",
       "title": "הסיבות להחלטת הגרמ\"ה הירש: חשש שהחוק לא יעבור וההשלכות של ההליכה עם השמאל והערבים",
       "summary": "ראש הישיבה הגרמ\"ה הירש סילק עצמו מההכרעה על הצטרפות לממשלת השינוי, כך שראש הישיבה הגר\"ד לנדו יכריע לבדו בסוגיה | מאחורי ההחלטה הדרמטית של הגרמ\"ה הירש עומדות שורת חששות כבדים לאחר בירור ממושך שערך - הן מכך שסיכויי החוק לעבור - נמוכים מאוד, והן בשל ההשלכות מההליכה של החרדים עם השמאל והערבים | כל הפרטים מאחורי הקלעים (חרדים)",
@@ -39,6 +93,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-08T09:11:08.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/beauty/article/22019052",
+      "title": "מי מבין בטיפוח: הסערה שמטלטלת את משפיעני הביוטי בישראל",
+      "summary": "אחרי שהכריז מלחמה על משפיעניות הביוטי והאשים אותן בקידום מוצרים תמורת כסף, גלעד שבתאי מגלה שהביקורת עובדת גם בכיוון ההפוך • אריאל, ממייסדי K Beauty, אחת מקהילות הטיפוח הקוריאני הגדולות ברשת, החליט לפרק את הטענות שלו אחת אחת, להצביע על סתירות בהמלצותיו ולהטיל ספק גם בהכשרה המקצועית שהוא מציג • שבתאי לא נשאר חייב והחזיר במתקפה משלו",
+      "link": "https://www.israelhayom.co.il/lifestyle/beauty/article/22019052",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T09:09:15.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/haredim-news/hanukkah-falls-on-shabbat-kohanim-bless",
@@ -59,6 +122,15 @@
       "pubDate": "2026-12-08T09:08:19.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22019032",
+      "title": "לפני \"ווארט\": הקשר המפתיע בין אסתר קנוחן לשולי רנד",
+      "summary": "כוכבת העונה הקודמת של ריאליטי השידוכים הלכה לצפות בסרטו החדש של השחקן וחשפה בפני העוקבים כיצד הצטלבו דרכיהם עוד לפני שפרצה למסך ושינו את חייה: \"תראו איך הגלגל מסתובב, זה מדהים\"",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22019032",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T09:07:14.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/israel/article-1396532",
       "title": "הרכבת הקלה שתחבר בין חמש ערים בצפון - וההחלטה החדשה",
       "summary": "משרד התחבורה אישר את התוכניות להקמת תחנות לאורך כביש 79, כחלק מפרויקט הרכבת הקלה \"נופית\" שיחבר בין חיפה לנצרת. בסמוך לתחנות יוקמו חניונים ומסופים, והגישה אליהן תהיה תת-קרקעית",
@@ -66,6 +138,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-08T09:07:05.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22019043",
+      "title": "שנה אחרי הלידה: ליאל אלי בהיריון שני",
+      "summary": "יוצרת התוכן ובעלה הכריזו הבוקר (ג') כי הם מצפים לבייבי בפעם השנייה",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22019043",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T09:05:37.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1396528",
@@ -93,6 +174,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-08T09:01:46.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22018779",
+      "title": "תחת אש בקייב: שגרירים וחיילים מהחזית חגגו יחד חנוכה",
+      "summary": "למרות ההפגזות הרוסיות, הקהילה היהודית בבירת אוקראינה ציינה את החג באירוע מרגש בהשתתפות דיפלומטים ולוחמים שיצאו מהקרבות • לפני החג: רחפנים הצניחו חנוכיות לחיילים תחת אש במזרח המדינה, למרות מתקפת כטב\"מים רוסית",
+      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22018779",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T09:00:37.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/police/haifa-daycare-abuse-seven-arrested",
@@ -205,7 +295,7 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/hykejssgqx",
       "title": "עוד פרשת התעללות: חשד לתקיפת פעוטות בגן בחיפה, שבע נעצרו",
-      "summary": "שבע החשודות מצוות הגן בשכונת נווה שאנן נעצרו בתום חקירה, שבוע לאחר שניתן צו סגירה למוסד. שלוש שוחררו בתנאים מגבילים",
+      "summary": "שבע החשודות מצוות הגן בשכונת נווה שאנן נעצרו בתום חקירה, שבוע לאחר שניתן צו סגירה למוסד. שתי הגננות שוחררו בתנאים מגבילים",
       "link": "https://www.ynet.co.il/news/article/hykejssgqx",
       "source": "ynet",
       "sourceKey": "ynet",
@@ -435,6 +525,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-08T07:49:04.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1396494",
+      "title": "גם בסביבה עוינת: הטכנולוגיה שמאחורי עסקת הענק של אלביט",
+      "summary": "אלביט מערכות דיווחה על חוזים בהיקף של כ-150 מיליון דולר עם לקוח בין לאומי, לאספקת מערכות תקשורת צבאיות מתקדמות. המערכות יפעלו גם בסביבות מבצעיות עוינות, והחוזים יתפרסו על פני חמש שנים",
+      "link": "https://www.maariv.co.il/news/military/article-1396494",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-08T07:48:45.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1396494",
@@ -1353,6 +1452,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-08T04:55:09.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22017976",
+      "title": "הרב לנדו הורה להתקדם במו\"מ עם איזנקוט: ייפגשו היום לקדם הסכם",
+      "summary": "יו\"ר יהדות התורה נפגש הלילה עם הרב לנדו והוא קיבל אישור להתקדם • צוותי המו״מ ייפגשו בהמשך היום",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22017976",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T04:37:37.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22017976",
@@ -26310,96 +26418,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-03T09:32:19.000Z"
-    },
-    {
-      "id": "walla:https://food.walla.co.il/item/3878416",
-      "title": "יהודה שלזינגר טעם סופגניית מטיאס ומיד הפתיע את כולם בתגובתו",
-      "summary": "בננה לוטי, מטיאס בסומק וקבנוס סלמון הם רק חלק מהמילויים שנכנסו השנה לתוך סופגניות | יהודה שלזינגר ויעל רייף טועמים את הסופגניות שחצו כל גבול, וממליצים על אלה שהכי טעימות להביא להדלקת נרות",
-      "link": "https://food.walla.co.il/item/3878416",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-03T09:30:00.000Z"
-    },
-    {
-      "id": "walla:https://food.walla.co.il/item/3878416",
-      "title": "מטיאס, קוויאר וקבנוס: מבחן טעימה לסופגניות הכי מיוחדות",
-      "summary": "בננה לוטי, מטיאס בסומק וקבנוס סלמון הם רק חלק מהמילויים שנכנסו השנה לתוך סופגניות | יהודה שלזינגר ויעל רייף טועמים את הסופגניות שחצו כל גבול, וממליצים על אלה שהכי טעימות להביא להדלקת נרות",
-      "link": "https://food.walla.co.il/item/3878416",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-03T09:30:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/political-news/bennett-coup-secret-operative-karen-turner-role",
-      "title": "הפוטש בבנט: איש הסוד שהוביל את הדרמה והתפקיד הצפוי לקרן טרנר",
-      "summary": "ניר נובק, איש סודו הקרוב של נפתלי בנט, הוביל מאחורי הקלעים את מהלך הפוטש בסיעה | ב-Ynet דווח כי ב\"יש עתיד\" שוקלים לשמר את מתווה הסיכומים הקיים גם ללא בנט בראש הסיעה, קרן טרנר צפויה לקבל לידיה את תיק האוצר הבכיר במקום בנט (פוליטי)",
-      "link": "https://www.kikar.co.il/political-news/bennett-coup-secret-operative-karen-turner-role",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-03T09:28:35.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1394946",
-      "title": "שרדה שריפה והוריקן: אחרי 75 שנה המסעדה המיתולוגית נסגרת",
-      "summary": "מסעדת Shorty's במיאמי, שנפתחה ב-1951 והפכה למוקד משיכה לדורות של משפחות, תסגור את הסניף המקורי בסוף דצמבר. אחרי ששרדה שריפה והוריקן, היא תפנה את מקומה לפרויקט נדל\"ן",
-      "link": "https://www.maariv.co.il/news/viral/article-1394946",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-03T09:28:23.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1394940",
-      "title": "חבר הכנסת לשעבר ותושב בארי: \"מבין אנשים שאומרים שרה\"מ לא לקח אחריות על 7 באוקטובר\"",
-      "summary": "חיים ילין, ח\"כ לשעבר במפלגת יש עתיד, התראיין ב-103fm על התנהלות הליכוד ומה שלדעתו צריך לקרות כדי למגר את תופעת האנטישמיות בעולם",
-      "link": "https://www.maariv.co.il/news/politics/article-1394940",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-03T09:24:22.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1394936",
-      "title": "בהמשך לפרשת קורות החיים: פרקליטות מחוז חיפה הגישה תובענה משמעתית נגד רואי כחלון",
-      "summary": "ראש המטה לטיפול באלימות בחברה הערבית מואשם במסגרת הליך משמעתי במסירת מידע כוזב, לרבות בתצהיר, בשלושה מקרים במסגרת מועמדותו לתפקידים בכירים בשירות המדינה",
-      "link": "https://www.maariv.co.il/news/law/article-1394936",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-03T09:23:16.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/21988125",
-      "title": "\"ערן זהבי לא פחות גדול מאלי אוחנה\"",
-      "summary": "על רקע הסערה סביב ההשוואה בין ערן זהבי לדני אבדיה ב\"גולסטאר\", התפתח ברדיו חיפה דיון סוער סביב מעמדו של זהבי בין הגדולים בכל הזמנים • טל בן חיים יצא להגנת חברו לשעבר לקבוצה: \"להגיד שאי אפשר להשוות זה בזיוני\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21988125",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T09:19:46.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/man-finds-dentures-in-unexpected-place",
-      "title": "חיפש את השיניים התותבות ומצא אותם במקום הכי לא צפוי",
-      "summary": "שיניים נעלמו באופן מסתורי, ובעליהן לא העלה בדעתו מי אחראי להיעלמות. כשהתבררה התשובה, התברר שגם לגנב הקטן יש טעם משלו (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/man-finds-dentures-in-unexpected-place",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-03T09:19:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/magazine/shishabat/article/21987022",
-      "title": "500 ק\"מ פרוצים, ונשק חדש ומסוכן נגד ישראל: \"כמעט נחשפנו\"",
-      "summary": "ההברחות בגבולות עם ירדן ומצרים שפכו אור על איום גובר, שנועד להחדיר לישראל אמל\"ח וסמים • הרחפנים שלמדנו לנצח מוחלפים בבלונים המדויקים פחות, אבל קשים יותר לסיכול • האמצעי ה\"פרימיטיבי\" שמעמיד את מערכת הביטחון על הרגליים",
-      "link": "https://www.israelhayom.co.il/magazine/shishabat/article/21987022",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T09:16:53.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/21988410",
-      "title": "כוכבת \"האח הגדול\" ובן זוגה נפרדו",
-      "summary": "הם עברו לגור יחד וגידלו חתול משותף, אבל לפי מקורבים ששוחחו עם ForReal, בימים האחרונים החליטו השניים לסיים את הקשר",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/21988410",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T09:16:52.000Z"
     }
   ]
 }
