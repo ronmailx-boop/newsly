@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:30:59.976Z",
+  "updatedAt": "2026-12-08T18:45:48.567Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/news/el-al-protect-service-settlement-class-action",
+      "title": "פשרה יקרה: 525 אלף דולר בתביעה על שירות ביטול הטיסה – לא לכיס הנוסעים",
+      "summary": "אל על הגיעה להסדר פשרה של כ-525 אלף דולר בתביעה ייצוגית על אי-השבת דמי שירות; הפיצוי יינתן כהטבת שירות חינם לרוכשים באתר ולא בכסף מזומן, בכפוף לאישור בית המשפט (בית המשפט)",
+      "link": "https://www.kikar.co.il/news/el-al-protect-service-settlement-class-action",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-08T18:39:12.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim/sick-children-join-hanukkah-event",
+      "title": "מאירים את הלבבות הקטנים: הילדים החולים השתתפו באירוע חנוכה מרגש",
+      "summary": "בהשתתפות הגאון הרב שמואל רבינוביץ, רב הכותל והמקומות הקדושים, מנכ\"ל 'דרכי מרים' אהרן (ארהל'ה) וינגרטן, ומנכ\"ל הארגון שימי גשייד – התכנסו מאות המתמודדים עם המחלה ובני משפחותיהם לערב של אמונה, שמחה וניצחון בסימן בימים ההם בזמן הזה | תמונות מרגשות (חנוכה)",
+      "link": "https://www.kikar.co.il/haredim/sick-children-join-hanukkah-event",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-08T18:32:09.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383965182",
+      "title": "על רקע המחלוקות: חילי טרופר התפטר מהכנסת",
+      "summary": "חבר הכנסת ממפלגת ישר פרש מהכנסת בשל התנגדות להקמת הממשלה. יו\"ר המפלגה הביע צער, אך ציין כי טרופר פעל בהתאם לסיכומים המוקדמים",
+      "link": "https://www.walla.co.il/news/politics/383965182",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-08T18:29:55.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/scoop-news/94017",
       "title": "חבר הכנסת חילי טרופר התפטר מהכנסת",
       "summary": "",
@@ -39,6 +66,42 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-08T18:29:15.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/bjtf9tbgxx",
+      "title": "לקראת השבעת הממשלה: חילי טרופר התפטר מהכנסת",
+      "summary": "חבר הכנסת מישר התפטר מהכנסת, אחרי שאמר: \"מי שלא מתאים לו, צריך להחזיר את המנדט\". איזנקוט הביע צער על החלטתו של טרופר, אך הדגיש כי פעל באופן ראוי וכפי שסוכם מראש עם מי שלא יקבל את החלטות הסיעה",
+      "link": "https://www.ynet.co.il/news/article/bjtf9tbgxx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-08T18:26:58.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22023922",
+      "title": "סקר נדיר חושף: האמון במשטר באיראן בשפל של כל הזמנים",
+      "summary": "משאל של מכון \"גלופ\" חושף ירידה אדירה בתמיכה במשטר ובאופטימיות של הציבור ברפובליקה האסלאמית לגבי עתידו • יותר משליש מתושבי המדינה סבורים שהם \"חיים בסבל\" • הפגנה נדירה באוניברסיטה בטהרן: \"לא נשכח את הדם שנשפך\"",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22023922",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T18:21:56.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22024142",
+      "title": "\"חוק יסוד ריסוק צה\"ל\": הסערה בעקבות חשיפת מתווה הפטור מגיוס | כך הגיב איזנקוט",
+      "summary": "התנועה לאיכות השלטון מאיימת לעתור, ובנט קורא לחברי הכנסת \"להשמיע את קולם, עכשיו\" • יולי אדלשטיין: \"אני לא רואה שום סיכוי שדבר כזה יעבור בג\"ץ\" • איזנקוט: \"יש הרבה מאוד דיסאינפורמציה. אני הבן אדם האחרון שייתן יד להחלשת צה\"ל\"",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22024142",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T18:18:48.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1396727",
+      "title": "בעיצומו של המאבק בטרור היהודי: עזיבה דרמטית בשב\"כ",
+      "summary": "ראש היחידה לסיכול טרור יהודי בשב\"כ צפוי לסיים את תפקידו ולצאת ללימודים, בעיצומה של פעילות משותפת עם צה\"ל והמשטרה באיו\"ש. במערכת הביטחון הופתעו: \"אני כבר לא יודע מה קורה כאן\"",
+      "link": "https://www.maariv.co.il/news/military/article-1396727",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-08T18:16:56.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1396727",
@@ -102,6 +165,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-08T17:55:47.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/entertainment/cinema/383965176",
+      "title": "האיש שהמציא את באטמן האפל: פרנק מילר הלך לעולמו",
+      "summary": "מדפי הקומיקס ועד לסרטיהם של כריסטופר נולאן וזאק סניידר: פרנק מילר, שהלך לעולמו בגיל 69, היה מהיוצרים שעיצבו מחדש את דמויותיהם של באטמן ודרדוויל והשפיעו על האופן שבו הוצגו גיבורי-העל גם על המסך הגדול",
+      "link": "https://www.walla.co.il/entertainment/cinema/383965176",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-08T17:54:49.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/entertainment/cinema/383965176",
@@ -1272,6 +1344,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-08T14:23:04.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1396647",
+      "title": "הדדליין חלף: טרופר התפטר מהכנסת, פרץ נשאר - ואז הגיעה ההפתעה מכיוונו של ניר ברקת",
+      "summary": "מלבד טרופר,הח\"כים המתלבטים בישר! טרם התפטרו, ואם הממשלה תושבע בחמישי בצהריים, זכות ההצבעה תישאר בידיהם",
+      "link": "https://www.maariv.co.il/news/politics/article-1396647",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-08T14:22:11.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1396647",
@@ -25725,42 +25806,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-03T18:46:46.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/mayriv/unprecedented-struggle-shapira-magal-landau",
-      "title": "מאבק חסר תקדים בין דוד שפירא לינון מגל וההחלטה השקטה של הגר\"ד לנדו | מעייריב",
-      "summary": "התרסקותו הפוליטית של נפתלי בנט - חבר הכנסת השנוא במדינה | אחרי שהודבקו מודעות על ביתו - הדיין הגר\"י נדל הודיע על פרישה | כל הפרטים על ההתכתשות בין ינון מגל לדוד שפירא | \"חוק יסוד המשרתים\" וכאב הבטן של פרוש: סיקור מהמו\"מ של יהדות התורה | נאום הפיליבסטר של קרעי - והקונטרס התורני (מעייריב)",
-      "link": "https://www.kikar.co.il/mayriv/unprecedented-struggle-shapira-magal-landau",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-03T18:43:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/21994200",
-      "title": "אחרי שבקשת הפועל תל אביב נדחתה: הצעד של עופר ינאי",
-      "summary": "למרות הסיכום בין המועדון לארגון השחקנים, דירקטוריון מנהלת הליגה דחה שינוי של מספר הזרים שניתן לרשום בו זמנית • הבעלים פנה על מנת לשקול בשנית את ההחלטה כדי שהעלאה תאושר לעונה הנוכחית",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21994200",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T18:33:05.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/21994221",
-      "title": "רוסלנה רודינה על דני אבדיה: ''לא יוצאת עם צעירים ממני''",
-      "summary": "רוסלנה רודינה התארחה ב\"כמעט סוף שבוע\", והמנחה אבי כאכון ניסה לשדך לה את כוכב ה-NBA דני אבדיה • היא לא חסכה ממנו מחמאות, אבל התשובה שלה הייתה חד-משמעית • ומה התנאי שכל גבר שרוצה לצאת איתה חייב לעמוד בו",
-      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/21994221",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T18:32:03.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/skqdqmkl7g",
-      "title": "כוננות הצפות: היישובים שחצו 100 מ\"מ גשם, ומה מצפה בסופ\"ש | צפו במכ\"ם",
-      "summary": "הממטרים שירדו ביומיים האחרונים השוו את הממוצע השנתי של כמויות הגשם למועד זה של העונה בחלקים נרחבים בארץ. השיא: במישור החוף הדרומי. הגשמים ימשיכו לרדת גם בסופ\"ש, חשש מהצפות בערים - ומשיטפונות בנחלי המזרח. שלג יירד בחרמון - שיהיה סגור למבקרים",
-      "link": "https://www.ynet.co.il/news/article/skqdqmkl7g",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-03T18:31:10.000Z"
     }
   ]
 }
