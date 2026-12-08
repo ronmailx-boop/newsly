@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:31:09.343Z",
+  "updatedAt": "2026-12-08T14:45:54.682Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,60 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1396656",
+      "title": "ללא מכסות ועם סנקציות לא מוגדרות: מתווה הפטור מגיוס נחשף",
+      "summary": "מתווה הגיוס שנדון בין איזנקוט לחרדים כולל עיגון הפטור ללומדי תורה בחוק יסוד והקמת רשות פיקוח תחת משרד הביטחון. המסמך אינו מפרט יעדי גיוס מספריים, את גיל הפטור או את הסנקציות שיוטלו בפועל",
+      "link": "https://www.maariv.co.il/news/politics/article-1396656",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-08T14:40:43.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/israel/article-1396645",
+      "title": "נער הוכה באכזריות על ידי אחיו ואביו: \"הקטין לא טיפל בגמלים\"",
+      "summary": "נער בן 14.5 התלונן השבוע בתחנת המשטרה בערד כי אחיו ואביו היכו אותו, סימני חבלות על גופו. הנער קיבל טיפול רפואי",
+      "link": "https://www.maariv.co.il/news/israel/article-1396645",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-08T14:33:29.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/byvviyheml",
+      "title": "עד שתצטרף גם ש\"ס: המשא ומתן על המשרד שתקבל יהדות התורה",
+      "summary": "בישר חשבו לשמור את המשרד לשירותי דת ללא מינוי קבוע של שר עד שתצטרף אולי גם ש\"ס לממשלה שיקימו, אך כעת נבחנת במו\"מ עם יהדות התורה האפשרות שנציג שלה יכהן בתפקיד עד אז. וגם: הוועדה שעשויה לקבל המפלגה מגוש השינוי",
+      "link": "https://www.ynet.co.il/news/article/byvviyheml",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-08T14:32:18.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22021380",
+      "title": "אחרי 25 שנה: מריה קארי חוזרת לבמת הסופרבול",
+      "summary": "הזמרת תבצע את ההמנון האמריקני בטקס הפתיחה של הסופרבול ה-61 • ג'יי זי יוביל את מופע המחצית, וגם ג'ון לג'נד ולייני ווילסון ישתתפו באירוע",
+      "link": "https://www.israelhayom.co.il/culture/music/article/22021380",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T14:29:14.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383965138",
+      "title": "\"פנימי, לא להפצה\": המתווה לפטור מגיוס של איזנקוט נחשף",
+      "summary": "גיוס כחובה ולא כזכות, מנגנון פיקוח וסנקציות כבדות - וגם לוח זמנים לחקיקה. מתווה הגיוס של איזנקוט נחשף",
+      "link": "https://www.walla.co.il/news/politics/383965138",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-08T14:28:46.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/hks0011qrg7l",
+      "title": "מתווה הפטור מגיוס: מי שלימוד תורה הוא מרכז חייו - לא יתגייס",
+      "summary": "במתווה נכתב כי ועדה ציבורית-ממשלתית תגבש בתוך חודשיים, על יסוד נתוני צה\"ל, מתווה לתיקון חוק שירות ביטחון. הצעת החוק תובא לקריאה ראשונה בתוך 120 ימים מהשבעת הממשלה, וחקיקת חוק-היסוד תושלם בתוך 90 ימים",
+      "link": "https://www.ynet.co.il/news/article/hks0011qrg7l",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-08T14:26:08.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/health/article-1396649",
       "title": "במקום 365 זריקות בשנה - רק 52: הבשורה לחולי הסוכרת",
       "summary": "שירותי בריאות כללית תציע למבוטחים עם סוכרת מסוג 2 אינסולין חדש הניתן פעם בשבוע במקום מדי יום. הטיפול מיועד לבני 18 ומעלה הזקוקים לאינסולין בזאלי, ויינתן ללא אישור מקדים ובהחלטת הרופא המטפל",
@@ -57,6 +111,33 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-08T14:22:11.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22021713",
+      "title": "הדסה בן ארי: \"פתאום מישהו מגיע ומזכיר לך שאת משהו\"",
+      "summary": "בראיון עם מפקד הטנק אביגדור, המתמודד עם פוסט-טראומה מעזה, מסבירה הדסה בן ארי למה דווקא ביטויים שחוקים מחזיקים אותנו ברגעי משבר: \"הקלישאות הן אמת מזוקקת שמרימה אותנו\"",
+      "link": "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22021713",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T14:21:56.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22021882",
+      "title": "ימים אחרי שהלך לעולמו: נחשפה סיבת המוות של סולן הביץ' בויז",
+      "summary": "מסמך רשמי שופך אור על חודשיו האחרונים של מייק לאב, ממייסדי הביץ' בויז, שהלך לעולמו בגיל 85 • לצד הסיבה המיידית למוות נרשמו בו שתי מחלות, ורק חבר אחד מההרכב המקורי נותר כדי להיפרד ממנו, בדרך שהוא הכיר הכי טוב",
+      "link": "https://www.israelhayom.co.il/culture/music/article/22021882",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T14:19:19.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22021930",
+      "title": "נחשף: מתווה הפטור מגיוס של ממשלת איזנקוט",
+      "summary": "המסמך שמגבשים ישר! ויהדות התורה מעביר את ההכרעה מהציבור החרדי כולו לכל תלמיד בנפרד • אם לא יעמדו באבני הדרך, ההסדר כולו עלול לפקוע • לפי המתווה, מי שאינו לומד \"חייב בשירות ככל חייב גיוס\"",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22021930",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T14:17:59.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/hyn1tkhgml",
@@ -102,6 +183,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-08T14:11:02.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22021692",
+      "title": "\"הבאתם עלינו ממשלה עם הומואים\": כשינון מגל פגש את מוטי בבצ'יק",
+      "summary": "איש התקשורת פגש את עסקן יהדות התורה, בברית מילה והתעמת איתו על המגעים להקמת ממשלה עם גוש השינוי • בבצ'יק השיב בעקיצות על אמיר אוחנה ועל חבר הכנסת עמיחי שיקלי • מגל: \"אמרתי לכם לא לעשות את זה, ועשיתם את זה\"",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22021692",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T14:07:16.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22021692",
@@ -25824,123 +25914,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-03T14:53:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/21992425",
-      "title": "הסדרה הפרובוקטיבית של נטפליקס זוכה לחיזוק מפתיע",
-      "summary": "\"נשות הציד\" שחודשה לעונה שלישית ממשיכה בליהוקים שיצטרפו לקאסט הקיים • כעת מדובר בכוכבת \"עקרות בית נואשות\" - וכבר יש ספקולציות לגבי התפקיד",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/21992425",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T14:44:37.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/21992248",
-      "title": "\"נמאס לי לחיות בפחד\": כתב אישום בעקבות תשע שנים של הטרדות ומעקבים",
-      "summary": "תושב חדרה בן 38 נאשם כי הטריד במשך תשע שנים אישה שמעולם לא היה עמה בקשר רומנטי, שלח לה מאות הודעות, עקב אחריה ואף הגיע לאזכרת אביה • בפרקליטות מבקשים להאריך את מעצרו עד תום ההליכים ומזהירים מפני חשש ממשי לפגיעה במתלוננת",
-      "link": "https://www.israelhayom.co.il/news/crime/article/21992248",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T14:43:58.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/israel/article-1395106",
-      "title": "שורדי הנובה מגיעים לשוק פתח תקווה: האירוע המיוחד שיתקיים לקראת החג",
-      "summary": "אירוע מיוחד לקראת חג החנוכה יתקיים בשוק פתח תקווה ביום שני, 7 בדצמבר: \"שוק של אור\", שייתן במה לשורדי ושורדות מסיבת הנובה ולבני ובנות משפחות שכולות, שיציגו את יצירותיהם ומוצריהם לקהל הרחב.",
-      "link": "https://www.maariv.co.il/news/israel/article-1395106",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-03T14:43:32.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/rabbi-choteh-jealousy-hatred",
-      "title": "העצה המפתיעה של הרב בנימין חותה: \"מי שמקנא בך - אל תגיד לו אפילו שלום\"",
-      "summary": "בשיעורו השבועי הרחיב פוסק ההלכה הגאון רבי בנימין חותה על ההבדל שבין שנאה רגילה לשנאה מתוך קנאה - והסביר מדוע ניסיונות פיוס ו\"שבת שלום\" רק שופכים שמן על המדורה • וגם: האזהרה הבריאותית החריפה לאלו ש\"אוכלים את הלב\" (פרשת השבוע)",
-      "link": "https://www.kikar.co.il/haredim-news/rabbi-choteh-jealousy-hatred",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-03T14:43:09.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/tech/space/article/21992417",
-      "title": "תסתכלו על השמיים: החללית של נאס\"א תחלוף הערב סמוך אלינו",
-      "summary": "במרחק של כ-3,140 ק\"מ בלבד מעל האוקיינוס האטלנטי, החללית Europa Clipper תבצע בשעה 22:14 תמרון מקלעת כבידתית בדרך לצדק • כל הפרטים",
-      "link": "https://www.israelhayom.co.il/tech/space/article/21992417",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T14:42:03.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/21992179",
-      "title": "רון נשר חושף את המחיר האישי: \"מחפשים רק את הרפש\"",
-      "summary": "כוכב \"גולסטאר\" חשף כי חווה התקף חרדה, לדבריו לאחר כ-15 שנה • בסרטון חדש הסביר מדוע הוא מתקשה להיענות לפניות התקשורת",
-      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/21992179",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T14:41:23.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/health/article/21991258",
-      "title": "מזיעים? תגידו תודה – בלי הזיעה הייתם מתים",
-      "summary": "זיעה נחשבת למטרד – אבל היא מערכת הקירור של הגוף • אצל אנשים עם אנהידרוזיס היא פשוט לא עובדת, וכל יום חם הופך לסכנת חיים",
-      "link": "https://www.israelhayom.co.il/health/article/21991258",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T14:40:49.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383964420",
-      "title": "גולדקנופף: \"תמה הפגישה, ההכרעה - לא היום\"",
-      "summary": "לאחר ששתי גרסאות נפסלו, הועבר מתווה גיוס מתוקן. הרב נדל הודיע על פרישתו מהמגעים, והרב לנדו זעם על \"לחץ ההצקות מימין - מסע שפל ושקרי\"",
-      "link": "https://www.walla.co.il/news/israel/383964420",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-03T14:40:00.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383964420",
-      "title": "הסתיימה פגישת ראשי יהדות התורה - שמחכים לרבנים",
-      "summary": "לאחר ששתי גרסאות נפסלו, הועבר מתווה גיוס מתוקן. הרב נדל הודיע על פרישתו מהמגעים, והרב לנדו זעם על \"לחץ ההצקות מימין - מסע שפל ושקרי\"",
-      "link": "https://www.walla.co.il/news/israel/383964420",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-03T14:40:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim/haredi-draft-law-basic-law-servants-asher-porush",
-      "title": "פרוש: \"יש כאבי בטן\", גולדקנופף: \"לא יקרה היום\" | חוק הגיוס עומד לקבל שם חדש לגמרי",
-      "summary": "פגישת יהדות התורה עם צוותו של יו\"ר ישר הסתיימה: יעקב אשר נותר בחדרי המו\"מ מול צוות 'ישר', ח\"כ פרוש שיצא מוקדם אמר: \"כל אחד מאיתנו הולך לדבר עם הרבנים\" | חוק הגיוס ייקרא \"חוק יסוד המשרתים\" (חרדים)",
-      "link": "https://www.kikar.co.il/haredim/haredi-draft-law-basic-law-servants-asher-porush",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-03T14:38:03.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21992323",
-      "title": "עוד לא אמר את המילה האחרונה: המהלך של בנט שיכול לטלטל את גוש השינוי",
-      "summary": "גורמים המכירים את בנט מתארים דפוס חוזר של התנהלות פוליטית, בעוד שב\"יש עתיד\" בירכו את חברי הסיעה על המשך דרכם המשותפת • כעת, לאחר שדחה דיווחים על פרישה, בוחן בנט את צעדיו הבאים בכנסת, ובהם אפשרות לפעול כאופוזיציונר מימין לממשלה המתגבשת",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21992323",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T14:36:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/tech/space/article/21992287",
-      "title": "ההפך מדז'ה-וו: התופעה המשונה שכנראה גם אתם חוויתם",
-      "summary": "זה יכול לקרות כשאנחנו כותבים מילה פשוטה, מסתכלים על חפץ מוכר או חוזרים על פעולה מוכרת: לרגע אחד, משהו שאנחנו מכירים היטב הופך לזר לחלוטין • למה המוח שלנו עושה לנו את זה?",
-      "link": "https://www.israelhayom.co.il/tech/space/article/21992287",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T14:35:09.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/meat-black-slaughter-seized-iron-butcher",
-      "title": "מאות ק\"ג של בשר ועופות הושמדו באיטליז בצפון | הסיבה והתיעוד מהמקרר",
-      "summary": "בעל אטליז עוכב לחקירה לאחר שנחשד במכירת בשר משחיטה שחורה • שוהה בלתי חוקי תושב שכם שהועסק במקום נעצר גם הוא | הבשר כולו הועבר להשמדה מיידית (משטרה)",
-      "link": "https://www.kikar.co.il/israel-news/meat-black-slaughter-seized-iron-butcher",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-03T14:34:30.000Z"
     }
   ]
 }
