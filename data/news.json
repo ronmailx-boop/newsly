@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:31:05.183Z",
+  "updatedAt": "2026-12-08T11:46:02.424Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/news/nahal-sorek-dual-rescue-quad-jeep",
+      "title": "דרמה בנחל ליד בית שמש: משפחה שנסעה על טרקטורון - התהפכה וחולצה",
+      "summary": "מזג האוויר הסוער וגשמי הברכה: משפחה שלמה שיצאה לטיול סמוך לבית שמש, חולצה מג'יפ שהתהפך בנחל ליד יקב טפרברג | חמשת המחולצים טופלו בשטח (בארץ)",
+      "link": "https://www.kikar.co.il/news/nahal-sorek-dual-rescue-quad-jeep",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-08T11:42:03.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/tech/privacy-and-security/383965106",
+      "title": "משתמשים בטלגרם? הקוד הזדוני שמתפשט באפליקציה",
+      "summary": "בלי ללחוץ על קישור חשוד ובלי להתקין תוכנה: חוקר סייבר חשף כיצד האזנה להודעה קולית בטלגרם עלולה לאפשר לתוקפים להריץ קוד זדוני במכשיר. האם המשתמשים עדיין בסיכון?",
+      "link": "https://www.walla.co.il/tech/privacy-and-security/383965106",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-08T11:41:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim/united-torah-judaism-torato-omanuto-call",
+      "title": "פרסום ראשון: זו הקריאה הצפויה של גדולי ישראל על דיחוי \"תורתו אומנותו\"",
+      "summary": "ההנהגה הרוחנית תצא בקריאה כי ההיתר מיועד ללומדים בפועל בלבד • לא תישמע קריאה מפורשת להתגייס | הפרטים המלאים (חרדים)",
+      "link": "https://www.kikar.co.il/haredim/united-torah-judaism-torato-omanuto-call",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-08T11:39:13.000Z"
+    },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383965098",
       "title": "פעוט שיחק בוילון עם אחיו, ונחנק למוות",
@@ -183,6 +210,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-08T11:07:22.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22020251",
+      "title": "אחרי המאבק המשפטי מול העירייה: הקניון הגדול במרכז צפוי להיפתח בשבת",
+      "summary": "הקניון הגדול בפתח תקווה נערך לפתיחת בתי העסק בשבתות בעקבות ביקוש מצד המבקרים ובעלי החנויות, לדברי החברה • לאחר פגישה בין נציגי מליסרון לראש העיר וקבלת התחייבות בכתב בנוגע למדיניות האכיפה, ביקשה החברה למחוק את העתירה שהגישה נגד העירייה",
+      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/22020251",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T11:06:58.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22020251",
@@ -1218,6 +1254,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-08T08:37:20.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1396516",
+      "title": "מערכות ההגנה של רפאל בדרך לשותפה הגדולה במזרח: \"שוק אסטרטגי\"",
+      "summary": "רפאל וחברת סנטום אלקטרוניקס ההודית הודיעו על הקמת מיזם משותף לפיתוח וייצור מערכות הגנה מתקדמות בהודו. השותפות תאפשר להרחיב את הייצור המקומי, להעביר טכנולוגיות ישראליות ולפתח הזדמנויות יצוא",
+      "link": "https://www.maariv.co.il/news/military/article-1396516",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-08T08:34:52.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1396516",
@@ -26202,132 +26247,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-03T11:46:52.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383964430",
-      "title": "\"מדינה של חמאס\": לה פן מבטיחה לבטל את ההכרה במדינה פלסטינית",
-      "summary": "מועמדת הימין הקיצוני במדינה לנשיאות הדגישה בשיחה עם כתבים, \"אשמח לתמוך בשתי מדינות, ישראל ופלסטין, בתנאי שלא יהיה חמאס\". מועמדותה תלויה בהכרעת בית המשפט העליון בצרפת, בשבועות הקרובים",
-      "link": "https://www.walla.co.il/news/world/383964430",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-03T11:43:45.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383964430",
-      "title": "לה פן מצהירה: אבטל את ההכרה בפלסטין – אך יש תנאי בעייתי",
-      "summary": "מועמדת הימין הקיצוני במדינה לנשיאות הדגישה בשיחה עם כתבים, \"אשמח לתמוך בשתי מדינות, ישראל ופלסטין, בתנאי שלא יהיה חמאס\". מועמדותה תלויה בהכרעת בית המשפט העליון בצרפת, בשבועות הקרובים",
-      "link": "https://www.walla.co.il/news/world/383964430",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-03T11:43:45.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383964430",
-      "title": "\"מדינה של חמאס\": לה פן מבטיחה לבטל הכרה במדינה פלסטינית",
-      "summary": "מועמדת הימין הקיצוני במדינה לנשיאות הדגישה בשיחה עם כתבים, \"אשמח לתמוך בשתי מדינות, ישראל ופלסטין, בתנאי שלא יהיה חמאס\". מועמדותה תלויה בהכרעת בית המשפט העליון בצרפת, בשבועות הקרובים",
-      "link": "https://www.walla.co.il/news/world/383964430",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-03T11:43:45.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/bjbnvr0kml",
-      "title": "רק לא ביבי? רק לא זיני",
-      "summary": "הבהילות של גוש איזנקוט להשביע ממשלה תוך הפרת הבטחות סיטונית נובעת מסיבה פשוטה: אחרי שהשב\"כ והמשטרה התערבו פוליטית בבחירות וערערו את האמון בהן, זה עכשיו או לעולם לא",
-      "link": "https://www.ynet.co.il/news/article/bjbnvr0kml",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-03T11:41:47.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/transportation/article/21989891",
-      "title": "חיבור ישיר לדרום: המסלול המלא של קו הרכבת הקלה החדש בירושלים | צפו",
-      "summary": "שלושה חודשים לאחר השקת הקו למלחה, יצטרף מחר הקו השלישי לרשת הרכבות הקלות בבירה • הקו יפעל במקביל לקווים L1 ו-L3 ויאפשר מעבר רציף ביניהם בדרך למוקדי התעסוקה והתחבורה המרכזיים",
-      "link": "https://www.israelhayom.co.il/news/transportation/article/21989891",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T11:41:45.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/nvidia-alice-huang-job-request-congress-tatter",
-      "title": "המרגלת הסינית ביקשה עבודה אצל הואנג: הפרט שסתר את עדות מנכ\"ל אנבידיה",
-      "summary": "היועץ המשפטי של אנבידיה חשף בעדות בקונגרס פרט שסותר את גרסת המנכ\"ל | חברי הקונגרס מטילים ספק במערך הפיקוח של החברה על ייצוא שבבים לסין | הסערה בוושינגטון מחריפה (בעולם)",
-      "link": "https://www.kikar.co.il/world-news/nvidia-alice-huang-job-request-congress-tatter",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-03T11:37:09.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/hasidism/rebbe-nachman-dreidel-land-on-gimel",
-      "title": "על פי רבי נחמן: מה לעשות כדי שהסביבון יפול על האות 'ג'?",
-      "summary": "הסביבון עומד על קצה חד, אין לו משענת או בסיס, כך גם אתה, אין לך משענת מעצמך, רק בורא עולם מסובב את כל סיבות ותוצאות חייך, וגם כשאתה עושה 'סיבוב' מוצלח ומרוויח: אל תסתחרר מההצלחה | מאמר לחנוכה על פי רבי נחמן מברסלב זי\"ע (חסידים)",
-      "link": "https://www.kikar.co.il/hasidism/rebbe-nachman-dreidel-land-on-gimel",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-03T11:36:18.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/consumers/article/21989976",
-      "title": "החורף כבר כאן: המוצרים שיהפכו את העונה לחמה ונעימה",
-      "summary": "משמיכות מפנקות ופיג'מות רכות ועד מעילי פוך, מגפונים, רדיאטורים ואביזרים מחממים: קולקציות החורף החדשות של מותגי האופנה והלייף־סטייל, עם כל מה שצריך כדי להתכונן לימים הקרים • מדי שבוע נוחתים על המדפים בחנויות וברשתות מוצרים חדשים, ואנחנו בודקים אותם וחוזרים כדי לדווח • חדש על המדף",
-      "link": "https://www.israelhayom.co.il/business/consumers/article/21989976",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T11:36:02.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1395015",
-      "title": "בשווי מאות אלפי שקלים: המזוודה עברה בשיקוף - ואז התגלה אוצר",
-      "summary": "נוסע שנחת בהודו בטיסה מדובאי ניסה לעבור במסלול הירוק, אך נעצר לבדיקה בעקבות מידע מודיעיני. אנשי המכס גילו שש לוחיות זהב במשקל 775 גרם, בשווי כ-346 אלף שקל, שהוסתרו בתוך סוללה נטענת",
-      "link": "https://www.maariv.co.il/news/viral/article-1395015",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-03T11:36:02.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21990101",
-      "title": "ביהדות התורה מחכים לרבנים: \"לא נלחצים מרצון איזנקוט להכריז 'עלה בידי' היום\"",
-      "summary": "גורמים ביהדות התורה מגלים: \"כבר פעמיים כמעט חתמנו על הסכם, ובכל פעם הרבנים דחו או ביקשו תיקונים\" • בין הדרישות: ערבויות להעברת חוק הגיוס ותיקונים בנוסח שלו • היום ב-14:00 ייפגש צוות המו\"מ החרדי ונציגם עו\"ד בועז בן צור עם נציגי ישר",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21990101",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T11:35:30.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rkeifacyxx",
-      "title": "מי באמת מסכן יותר את עתידה של ישראל?",
-      "summary": "האם אלו הערבים שהכניסו את היד לכיסם והגדילו ב-30%, בתוך עשור אחד את חלקן של הוצאות החינוך בכלל הוצאותיהם, כדי לפצות מכיסם על רמתו הירודה של החינוך הציבורי שמספקת להם המדינה; או החרדים שהכניסו את ידם לכיסם של משלמי המסים כדי לממן בתי ספר המונעים במכוון מילדיהם את הידע הנחוץ להשתלבות במשק מודרני ולקיומו?",
-      "link": "https://www.ynet.co.il/news/article/rkeifacyxx",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-03T11:35:19.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/global/article/21989988",
-      "title": "הארי סטיילס וזואי קרביץ רק חיפשו משהו לאכול, ואז התחיל הבלגן",
-      "summary": "בין ההופעות במלבורן, הארי סטיילס וזואי קרביץ עצרו לרגע שגרתי למדי. לפחות עד שהצוות במקום הבין מי בדיוק נכנס בדלת",
-      "link": "https://www.israelhayom.co.il/forreal/global/article/21989988",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T11:33:43.000Z"
-    },
-    {
-      "id": "hakolhayehudi:https://www.hakolhayehudi.co.il/item/security/%D7%9C%D7%A7%D7%A8%D7%90%D7%AA_%D7%94%D7%A7%D7%9E%D7%AA_%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA_%D7%A9%D7%9E%D7%90%D7%9C__%D7%A4%D7%99%D7%A7%D7%95%D7%93_%D7%9E%D7%A8%D7%9B%D7%96_%D7%91%D7%A1%D7%93%D7%A8%D7%AA_%D7%92%D7%96%D7%99%D7%A8%D7%95%D7%AA_%D7%97%D7%93%D7%A9%D7%95%D7%AA",
-      "title": "לקראת הקמת ממשלת שמאל? פיקוד מרכז בסדרת גזירות חדשות",
-      "summary": "בפיקוד מרכז יצאו בסדרת גזירות חמורות נגד מתיישבים, כולל הקמה של כוח ייעודי במג\"ב שיעסוק רק בהתיישבות ולא בטרור ערבי. בהתיישבות מאשימים: מדובר בהכנה לממשלת שמאל שתחזיר אותנו לגבולות אוסלו",
-      "link": "https://www.hakolhayehudi.co.il/item/security/%D7%9C%D7%A7%D7%A8%D7%90%D7%AA_%D7%94%D7%A7%D7%9E%D7%AA_%D7%9E%D7%9E%D7%A9%D7%9C%D7%AA_%D7%A9%D7%9E%D7%90%D7%9C__%D7%A4%D7%99%D7%A7%D7%95%D7%93_%D7%9E%D7%A8%D7%9B%D7%96_%D7%91%D7%A1%D7%93%D7%A8%D7%AA_%D7%92%D7%96%D7%99%D7%A8%D7%95%D7%AA_%D7%97%D7%93%D7%A9%D7%95%D7%AA",
-      "source": "הקול היהודי",
-      "sourceKey": "hakolhayehudi",
-      "pubDate": "2026-12-03T11:32:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/21987926",
-      "title": "גאווה כחול-לבן: סרט ישראלי נבחר לפסטיבל היוקרתי",
-      "summary": "״הדרבי האחרון״ של דניאל גד, סרט הביכורים שלו בכאן 11 ובכאן BOX, נבחר לפסטיבל סרטי הספורט הוותיק בעולם בפלרמו",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/21987926",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T11:31:59.000Z"
     }
   ]
 }
