@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:16:00.745Z",
+  "updatedAt": "2026-12-08T10:31:09.760Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,60 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/israel-news/gaza-pool-water-level-nears-overflow",
+      "title": "מפלס המים בבריכה המרכזית בצפון עזה מזנק לקראת גלישה",
+      "summary": "המים הגיעו ל-5.1 מתוך 7 מטר עומק מרבי, ובעירייה חוששים מפגיעה נוספת במבנים הרעועים ממילא",
+      "link": "https://www.kikar.co.il/israel-news/gaza-pool-water-level-nears-overflow",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-08T10:28:43.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1396564",
+      "title": "\"ממשלה צרה וקצרה\": האזהרה לאיזנקוט רגע לפני ההשבעה",
+      "summary": "רגע לפני השבעת הממשלה, רונן צור מזהיר מפני שישה עד שבעה חברי כנסת מתנדנדים, ואביב בושינסקי טוען כי איזנקוט הגיע לנקודת האל-חזור: \"הוא מרט את רוב נוצותיו\"",
+      "link": "https://www.maariv.co.il/news/politics/article-1396564",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-08T10:27:09.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/entertainment/music/383964754",
+      "title": "עדן בן זקן מגיעה לסדום ויוצאת מזה בשלום. איכשהו",
+      "summary": "האלבום החדש של הכוכבת הוא משהו יעיל ונחמד. כלומר, אפשר לדלג על רובו, חוץ משיר שמחזיק על הכתפיים הצרות שלו את הכל כולל ה-כל",
+      "link": "https://www.walla.co.il/entertainment/music/383964754",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-08T10:27:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/jerusalem-toddler-curtain-cord-dies",
+      "title": "טרגדיה בירושלים: הפעוט שנחנק מחוט של וילון נפטר בבית החולים",
+      "summary": "פעוט כבן שנה אותר מחוסר הכרה בביתו בשכונת בית ישראל • לאחר שעות קשות בבית החולים הדסה הר הצופים נקבע מותו (בארץ)",
+      "link": "https://www.kikar.co.il/haredim-news/jerusalem-toddler-curtain-cord-dies",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-08T10:24:15.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/political-news/ben-gvir-netanyahu-opposition-unity-government",
+      "title": "בפגישה בבית רה\"מ: ההצעה של בן גביר לנתניהו והמתקפה",
+      "summary": "יו\"ר 'עוצמה יהודית' חושף כי הציע לנתניהו ערב שבת לפני שבועיים לפנות את כיסאו כדי לאפשר ממשלת אחדות ולמנוע תלות במפלגות הערביות • הוא תקף את האופוזיציה שלדבריו \"דוהרת ברכבת שתביא אסון על ישראל\" (פוליטי)",
+      "link": "https://www.kikar.co.il/political-news/ben-gvir-netanyahu-opposition-unity-government",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-08T10:16:35.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/business/consumers/article/22019640",
+      "title": "נזקי מזג האוויר: מהפגיעה בחקלאות ועד לעליית מחירי המזון",
+      "summary": "משקעים כבדים עלולים לגרום להתבקעות פירות וירקות, לפגיעה באיכותם ולהרס גידולים חקלאיים • הפגיעה ביבול והעיכובים בקטיף עשויים להוביל למחסור בתוצרת טרייה ולהתייקרות המחירים ברשתות השיווק - פגיעה בכיס של הצרכנים",
+      "link": "https://www.israelhayom.co.il/business/consumers/article/22019640",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T10:14:25.000Z"
+    },
+    {
       "id": "walla:https://www.walla.co.il/news/politics/383965068",
       "title": "אשר ימונה לשר הפנים, גולדקנופף לשיכון",
       "summary": "יומיים להשבעה, יהדות התורה מתקרבת להסכם על הצטרפות לגוש השינוי: המפלגה תקבל תפקידים גם בכנסת, בנוסף למתווה הגיוס. ש\"ס: נשארים עם נתניהו",
@@ -48,6 +102,24 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-08T10:12:17.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22019735",
+      "title": "שחקן מליגת העל הושעה - לאחר שנמצא חיובי בבדיקת סמים",
+      "summary": "עוז חולי מעירוני קריית אתא נמצא חיובי לקנאביס בבדיקת סימום שנערכה לו בחודש אוקטובר והושעה זמנית מכל פעילות ספורטיבית • לשחקן עומדת הזכות לשימוע ולבדיקה נוספת • בסוכנות הלאומית למניעת סימום בספורט הבהירו: \"אנו מגלים אפס סובלנות לשימוש בחומרים אסורים\"",
+      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22019735",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T10:11:43.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22019702",
+      "title": "5,000 שנות היסטוריה בשביל תמונת חתונה: המהלך שמסעיר את בריטניה",
+      "summary": "אחד האתרים הפרהיסטוריים המפורסמים בעולם יאפשר לראשונה לקיים בשטחו טקסי נישואין אזרחיים • ארבעה זוגות בלבד יוכלו להתחתן במקום בשנת 2027, תמורת כ-15 אלף ליש\"ט • המבקרים זועמים, אבל דווקא הארכיאולוגים מפתיעים בתגובתם",
+      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22019702",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T10:11:31.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/israel-news/bet-zayit-reservoir-fills-rain-aerial-view",
@@ -84,6 +156,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-08T10:03:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22018743",
+      "title": "יכול לעזוב בינואר: שחקן מכבי חיפה שמבוקש בליגת העל",
+      "summary": "קשר הקבוצה מעורר עניין בקרב מספר קבוצות לקראת חלון ההעברות של ינואר, כאשר בשלב זה מדובר על השאלה לחצי עונה • ליאור רפאלוב מתלבט",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22018743",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T10:01:23.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22019258",
@@ -123,6 +204,15 @@
     },
     {
       "id": "walla:https://finance.walla.co.il/item/3878861",
+      "title": "העירייה הסכימה, בתום מאבק: הקניון הגדול שיפתח בשבת",
+      "summary": "העירייה הסכימה, בתום מאבק: הקניון הגדול שיפתח בשבת",
+      "link": "https://finance.walla.co.il/item/3878861",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-08T09:58:00.000Z"
+    },
+    {
+      "id": "walla:https://finance.walla.co.il/item/3878861",
       "title": "העירייה הסכימה, בתום המאבק: הקניון הגדול שיפתח בשבת",
       "summary": "העירייה הסכימה, בתום המאבק: הקניון הגדול שיפתח בשבת",
       "link": "https://finance.walla.co.il/item/3878861",
@@ -147,6 +237,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-08T09:53:12.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/sjj6jlsxxx",
+      "title": "הלחץ המסיבי על טרופר: \"תישאר בכנסת\" | חלוקת התיקים המסתמנת של יהדות התורה",
+      "summary": "משפחות שכולות נגד נתניהו קוראות לחילי טרופר להישאר לצד איזנקוט: \"תצביע בעד - או שתימנע\". ל-ynet נודע ששרון שרעבי עדיין מסתייג, אך לא צפוי להתנגד בהשבעה. ההסכם עם יהדות התורה: גולדקנופף יחזור למשרד הבינוי והשיכון, אשר שר הפנים. מועצת חכמי ש\"ס תתכנס, מטרת דרעי: הצהרה נגד כניסה לממשלה",
+      "link": "https://www.ynet.co.il/news/article/sjj6jlsxxx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-08T09:49:55.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/sjj6jlsxxx",
@@ -1059,6 +1158,15 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1396487",
+      "title": "גאולה אבן קטעה את השידור: \"טראמפ דרש מאיזנקוט - תחכה שבועיים שלושה\"",
+      "summary": "שר התפוצות עמיחי שיקלי טען בריאיון ל-103FM כי טראמפ ביקש מאיזנקוט לדחות את השבעת הממשלה בשבוע או שבועיים כדי לאפשר מהלך צבאי משותף נגד איראן, אך למרות בקשת הנשיא, איזנקוט הכריז \"עלה בידי\"",
+      "link": "https://www.maariv.co.il/news/politics/article-1396487",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-08T07:30:10.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1396487",
       "title": "בליכוד טוענים - השיחה החריגה בין טראמפ לאיזנקוט: \"צריך שבועיים-שלוש\"",
       "summary": "שר התפוצות עמיחי שיקלי טען בריאיון ל-103FM כי טראמפ ביקש מאיזנקוט לדחות את השבעת הממשלה בשבוע או שבועיים כדי לאפשר מהלך צבאי משותף נגד איראן, אך למרות בקשת הנשיא, איזנקוט הכריז \"עלה בידי\"",
       "link": "https://www.maariv.co.il/news/politics/article-1396487",
@@ -1092,6 +1200,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-08T07:29:04.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/viral/article-1396485",
+      "title": "עשרות מכוניות ללא נהג מחוץ לביתה: האישה גילתה מי שלח אותן",
+      "summary": "תושבת פלורידה יצאה לעבודתה בשעת לילה מאוחרת וגילתה עשרות מכוניות אוטונומיות ונוסעים שהתאספו מחוץ לביתה. כשפנתה לאחד הנוסעים, גילתה מדוע דווקא כתובתה נבחרה",
+      "link": "https://www.maariv.co.il/news/viral/article-1396485",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-08T07:26:25.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/viral/article-1396485",
@@ -2327,19 +2444,19 @@
       "pubDate": "2026-12-07T22:03:00.000Z"
     },
     {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra14983076",
-      "title": "מה שקורה בימים האחרונים הוא גזענות נטו",
-      "summary": "מי היה מאמין שחבורה שאחראית לאסון הגדול בתולדות העם היהודי מאז השואה, מזהירה מאסון בגלל שהערבים יתמכו בממשלה",
-      "link": "https://www.ynet.co.il/news/article/yokra14983076",
+      "id": "ynet:https://www.ynet.co.il/news/article/yokra14983030",
+      "title": "האם השופטים אובייקטיביים?",
+      "summary": "הסדר הפטור מגיוס, המקודם על ידי הקואליציה העתידית בראשות איזנקוט, מבוסס על ספקנות של מרכיביה לגבי יושרם האינטלקטואלי של שופטי בית המשפט העליון",
+      "link": "https://www.ynet.co.il/news/article/yokra14983030",
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-07T22:03:00.000Z"
     },
     {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra14983030",
-      "title": "האם השופטים אובייקטיביים?",
-      "summary": "הסדר הפטור מגיוס, המקודם על ידי הקואליציה העתידית בראשות איזנקוט, מבוסס על ספקנות של מרכיביה לגבי יושרם האינטלקטואלי של שופטי בית המשפט העליון",
-      "link": "https://www.ynet.co.il/news/article/yokra14983030",
+      "id": "ynet:https://www.ynet.co.il/news/article/yokra14983076",
+      "title": "מה שקורה בימים האחרונים הוא גזענות נטו",
+      "summary": "מי היה מאמין שחבורה שאחראית לאסון הגדול בתולדות העם היהודי מאז השואה, מזהירה מאסון בגלל שהערבים יתמכו בממשלה",
+      "link": "https://www.ynet.co.il/news/article/yokra14983076",
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-07T22:03:00.000Z"
@@ -2991,6 +3108,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-07T19:22:19.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/mea-shearim-toddler-chokes-curtain-cord",
+      "title": "זוועה בבית ישראל: פעוט כבן שנה נחנק מחוט של וילון - מצבו אנוש",
+      "summary": "פעוט כבן שנה נחנק מחוט וילון בביתו בשכונת בית ישראל בירושלים ואיבד את הכרתו | החובשים ביצעו בו פעולות החייאה ממושכות והוא פונה לבית החולים הדסה הר הצופים כשמצבו אנוש (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/mea-shearim-toddler-chokes-curtain-cord",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-07T19:20:28.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/israel-news/mea-shearim-toddler-chokes-curtain-cord",
@@ -26337,105 +26463,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-03T10:31:34.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/flydubai-resumes-israel-flights",
-      "title": "טיסה נעימה? פליי דובאי חוזרת הבוקר לנתב\"ג",
-      "summary": "אחרי יותר מחודשיים של השעיית הטיסות בעקבות אירוע ביטחוני חריג במיוחד באוויר, חברת התעופה מאיחוד האמירויות מחדשת היום את הקו לנתב\"ג | מאחורי החזרה עומדים הסדרי אבטחה חדשים ואישור של גורמי הביטחון בישראל (חדשות בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/flydubai-resumes-israel-flights",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-03T10:31:09.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/flydubai-resumes-israel-flights",
-      "title": "אחרי הפיגוע שסוכל בתא הטייס: פליי דובאי חוזרת הבוקר לנתב\"ג",
-      "summary": "אחרי יותר מחודשיים של השעיית הטיסות בעקבות אירוע ביטחוני חריג במיוחד באוויר, חברת התעופה מאיחוד האמירויות מחדשת היום את הקו לנתב\"ג | מאחורי החזרה עומדים הסדרי אבטחה חדשים ואישור של גורמי הביטחון בישראל (חדשות בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/flydubai-resumes-israel-flights",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-03T10:31:09.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/flydubai-resumes-israel-flights",
-      "title": "לראשונה מאז ניסיון הפיגוע: פליי דובאי חוזרת היום לישראל",
-      "summary": "אחרי יותר מחודשיים של השעיית הטיסות בעקבות אירוע ביטחוני חריג במיוחד באוויר, חברת התעופה מאיחוד האמירויות מחדשת היום את הקו לנתב\"ג | מאחורי החזרה עומדים הסדרי אבטחה חדשים ואישור של גורמי הביטחון בישראל (חדשות בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/flydubai-resumes-israel-flights",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-03T10:31:09.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/21989330",
-      "title": "דיווח: הפועל תל אביב בדקה צירוף של שם ענק - והמהלך התקרר",
-      "summary": "לפי Backdoor Podcast, האדומים בחנו את האפשרות לצרף את גארד אולימפיאקוס, שמעדיף להישאר בפיראוס או לשקול מעבר לפאוק • באותו פרסום עסקו גם בעתידו של אלייז׳ה בראיינט ובחוזה שמקשה על פרידה מוקדמת",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21989330",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T10:31:00.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1394983",
-      "title": "מיד אחרי נאום האולטימטומים - ההודעה ששלח בנט למפקדו: \"חישוב מסלול מחדש\"",
-      "summary": "לאחר התפרקות מפלגתו, מפקדו לשעבר של נפתלי בנט חושף את ההודעה שקיבל ממנו, השיחות שניהלו בלילה והמגעים להקמת ממשלה חלופית. הוא גם מסביר מה עומד מאחורי המהלך הדרמטי ומדוע סירב לדבר על סמוטריץ'",
-      "link": "https://www.maariv.co.il/news/politics/article-1394983",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-03T10:29:42.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/rabbi-yechiel-nadel-quits-eisenkot-talks",
-      "title": "דרמה: נציג גדולי ישראל הדיין הרב נדל פורש מהמשך המגעים עם איזנקוט",
-      "summary": "הדיין הרב יחיאל נדל, שמונה על ידי גדולי ישראל לפקח על המגעים מטעם יהדות התורה, הודיע על פרישתו בעקבות טענתו כי המתווה המתגבש אינו ישים ואינו עומד במבחן המשפטי | גורם בדגל מגיב: \"יש גורמים במפלגה שחדורים מטרה להקים ממשלת שינוי ולהדיח את נתניהו מבלי קשר לתוצאות בחוק הגיוס\" (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/rabbi-yechiel-nadel-quits-eisenkot-talks",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-03T10:25:19.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/magazine/shishabat/article/21981517",
-      "title": "1,500 אוצרות קטנים, בבית של סבתא: \"כולם היו בניי\"",
-      "summary": "מרים וניאל בת ה-88 מחזיקה אלפי סביבונים, שלוקטו בקפדנות מ-56 מדינות: \"יש לי קטלוג מסודר\" • במשך עשורים היתה מזמינה את הציבור להתפעל מהם, ולא לראותם בלבד אלא גם לסובב • כעת היא מקווה לנס חנוכה: שיימצא לאוסף בית חדש",
-      "link": "https://www.israelhayom.co.il/magazine/shishabat/article/21981517",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T10:20:58.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/yahadut-hatorah-eisenkot-draft-conscription-law",
-      "title": "גורם בדגל תוקף: \"״גורמים במפלגה חדורי מטרה להקים ממשלת שינוי עם חוק שלא יעמוד בבג\"ץ\"",
-      "summary": "פרסום ראשון: יהדות התורה בדרך לממשלת איזנקוט? גורם בכיר המעורב במשא ומתן: ״מחכים לאישור הרבנים״ | הלילה ניסחו הצוותים המשפטיים של המפלגות עמדה מוסכמת בסוגיית חוק הגיוס והסדרת מעמד תלמידי הישיבות; מחכים לאישור (פוליטי)",
-      "link": "https://www.kikar.co.il/haredim-news/yahadut-hatorah-eisenkot-draft-conscription-law",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-03T10:20:43.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/nepal-flood-disaster-3915-missing-declared-dead",
-      "title": "אסון השיטפון בנפאל: 3,915 נעדרים הוכרזו כמתים",
-      "summary": "רשות ניהול האסונות בנפאל השלימה את ההליך המשפטי עבור 3,292 מקומיים ו-623 זרים מ-19 מדינות; הנזק מוערך בכ-4.77 מיליארד דולר (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/nepal-flood-disaster-3915-missing-declared-dead",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-03T10:20:24.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/tech/tech-news/article/21988783",
-      "title": "במקום גאדג'טים: הפריטים המפתיעים שכיכבו בנובמבר סייל 2026",
-      "summary": "נתוני מועדוני הצרכנות הגדולים בישראל חושפים שינוי בהרגלי הצריכה בנובמבר 2026: הצרכנים זנחו את הקניות האימפולסיביות בשעות הלילה לטובת הצטיידות מתוכננת בבוקר במוצרי צריכה בסיסיים ובריהוט לבית",
-      "link": "https://www.israelhayom.co.il/tech/tech-news/article/21988783",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T10:19:16.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/security-news/houthis-seize-israeli-radar-system-yemen",
-      "title": "חשש כבד: המכ\"ם הישראלי שנפל לחות'ים יגיע לאיראן",
-      "summary": "תחקיר בריטי: מכ\"ם חופי מתוצרת אלתא נפל לידי החות'ים בתימן • ישראל ואיחוד האמירויות נמנעו מהשמדתו | החשש מהעברה לאיראן (צבא וביטחון)",
-      "link": "https://www.kikar.co.il/security-news/houthis-seize-israeli-radar-system-yemen",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-03T10:17:34.000Z"
     }
   ]
 }
