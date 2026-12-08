@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:31:09.760Z",
+  "updatedAt": "2026-12-08T10:46:07.129Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,10 +32,73 @@
   ],
   "items": [
     {
-      "id": "kikar:https://www.kikar.co.il/israel-news/gaza-pool-water-level-nears-overflow",
+      "id": "kikar:https://www.kikar.co.il/haredim-news/asher-eisenkot-marathon-coalition-talks",
+      "title": "מרתון דיונים בין אשר לאיזנקוט לקראת חתימה על ההסכם הקואליציוני",
+      "summary": "יעקב אשר וגדי איזנקוט מקיימים מרתון דיונים • המטרה: חתימה הלילה על ההסכן הקואליציוני והנחתו מחר בכנסת לקראת השבעת הממשלה ביום חמישי | כל הפרטים (חרדים)",
+      "link": "https://www.kikar.co.il/haredim-news/asher-eisenkot-marathon-coalition-talks",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-08T10:44:08.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/melisron-mall-shabbat-petah-tikva",
+      "title": "פתח תקווה 2026: הקניון הגדול בדרך לפעול בשבת",
+      "summary": "בעקבות הבהרה בכתב מעיריית פתח תקווה על מדיניות האכיפה בקריית אריה, הודיעה חברת מליסרון כי היא נערכת לפתיחת הקניון הגדול בשבתות – ועתירתה נמחקה בבית המשפט; ברקע: התחרות המתקרבת מול מתחם \"ביג פאשן\" שצפוי להיפתח ב-2028 במרחק של כקילומטר בלבד (כיכר פתח תקווה)",
+      "link": "https://www.kikar.co.il/israel-news/melisron-mall-shabbat-petah-tikva",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-08T10:39:46.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/matityahu-tomb-archaeological-evidence",
+      "title": "שבעה קברים עתיקים ואבן חשמונאית עתיקה: הראיות לאמינות קבר מתתיהו",
+      "summary": "ברשתות החברתיות ובחלק מהציבור מרבים לזלזל בציון שביער בן שמן, אך הגיאוגרף זהר בר-עם שחוקר את המקום עשרות שנים מציג בשטח שורת הוכחות ארכיאולוגיות והיסטוריות חותכות • \"אין לי צל של ספק שכאן נקברו המכבים\" • כל הפרטים ודרכי ההגעה בחנוכה (היסטוריה)",
+      "link": "https://www.kikar.co.il/haredim-news/matityahu-tomb-archaeological-evidence",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-08T10:39:07.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/hasidism/skvira",
+      "title": "הנדיבים הופתעו לקבל מהאדמו\"ר העתק מהודר של החנוכייה ההיסטורית",
+      "summary": "לאדמו\"ר מסקווירא חנוכיית זהב וכסף מהודרת, המשחזרת את מנורת מייסד השושלת שהוטמנה באדמת רוסיה בשנת תשכ\"ה ועקבותיה אבדו • לקראת ימי החנוכה הופתעו תורמי קריית הישיבות לקבל מידי הרבי העתק מדויק ומרשים של החנוכייה ההיסטורית (חסידים)",
+      "link": "https://www.kikar.co.il/hasidism/skvira",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-08T10:36:09.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/healthy/myhealth/383964643",
+      "title": "מחקר ענק בדק: למי מתים יותר חולים - לרופאים או לרופאות?",
+      "summary": "מהתקף לב ועד דלקת ריאות, חוקרים בקנדה בחנו כמעט מיליון אשפוזים על פני 15 שנים. הפעם הם שאלו אם גם לזהות הרופא או הרופאה שמנהלים את הטיפול ישנו קשר לתוצאות. ומסתבר שיש",
+      "link": "https://www.walla.co.il/healthy/myhealth/383964643",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-08T10:35:00.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1396566",
+      "title": "הלחץ על אליסף פרץ מחריף: בעל הדירה שוקל לא לחדש לו את השכירות",
+      "summary": "ח\"כ אליסף פרץ מתלבט כיצד לפעול בהצבעה על ממשלת איזנקוט, על רקע התנגדותו להישענות על המפלגות הערביות. כעת נחשף כי גם בעל הדירה שלו שוקל שלא לחדש את השכירות למשפחתו, בעוד הלחצים מבית ומחוץ גוברים",
+      "link": "https://www.maariv.co.il/news/politics/article-1396566",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-08T10:31:59.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/weather/article/22019879",
+      "title": "תשעה ימים של גשם: השיאים החריגים - ומתי צפויה להגיע המערכת הבאה?",
+      "summary": "מערכת הגשמים שהחלה בסוף נובמבר מתקרבת לסיומה, לאחר שבחלק מהאזורים ירדו כמויות משקעים הגבוהות פי שלושה מהממוצע לתקופה • בניצן נמדדו כמעט 300 מ\"מ מתחילת דצמבר, ובאזור אשדוד ויבנה נרשמו כמויות חריגות במיוחד • שלג ירד בחרמון ובצפון הגולן, והצפות ושיטפונות נרשמו ברחבי הארץ • בסוף השבוע צפויה הפוגה, אך מערכת נוספת מסתמנת בשבוע הבא",
+      "link": "https://www.israelhayom.co.il/weather/article/22019879",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T10:29:45.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/gaza-flooding-sheikh-radwan-basin",
       "title": "מפלס המים בבריכה המרכזית בצפון עזה מזנק לקראת גלישה",
-      "summary": "המים הגיעו ל-5.1 מתוך 7 מטר עומק מרבי, ובעירייה חוששים מפגיעה נוספת במבנים הרעועים ממילא",
-      "link": "https://www.kikar.co.il/israel-news/gaza-pool-water-level-nears-overflow",
+      "summary": "המים הגיעו ל-5.1 מתוך 7 מטר עומק מרבי, ובעירייה חוששים מפגיעה נוספת במבנים הרעועים ממילא (חדשות בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/gaza-flooding-sheikh-radwan-basin",
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-08T10:28:43.000Z"
@@ -59,6 +122,15 @@
       "pubDate": "2026-12-08T10:27:00.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22019922",
+      "title": "פנים לאשר, שיכון לגולדקנופף: פגישת המו\"מ עם \"ישר\" יצאה לדרך",
+      "summary": "צוותי המשא ומתן של \"ישר\" ויהדות התורה, בהשתתפות ח\"כ יעקב אשר, החלו בפגישתם במלון דן אכדיה במטרה לסגור הסכם קואליציוני • המפגש יצא לדרך לאחר שהרב דב לנדו הורה אמש להתקדם במגעים כדי לפתור את מצוקת עולם התורה • ביהדות התורה מעריכים כי החתימה תתקיים הלילה או מחר בבוקר",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22019922",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T10:25:31.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/haredim-news/jerusalem-toddler-curtain-cord-dies",
       "title": "טרגדיה בירושלים: הפעוט שנחנק מחוט של וילון נפטר בבית החולים",
       "summary": "פעוט כבן שנה אותר מחוסר הכרה בביתו בשכונת בית ישראל • לאחר שעות קשות בבית החולים הדסה הר הצופים נקבע מותו (בארץ)",
@@ -68,6 +140,15 @@
       "pubDate": "2026-12-08T10:24:15.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22019509",
+      "title": "מחציבה באבן ועד תלת ממד: כך השתנתה החנוכייה לאורך הדורות",
+      "summary": "חנוכיות מגולפות מאבן מתימן, יצירה איטלקית שמזכירה את סמל המנורה וכזו שמתכלה בסוף השימוש • תערוכה מיוחדת במוזיאון ישראל פותחת דרך לסיור במנהרת הזמן של יצירת החנוכיות ממקומות שונים בעולם - וגם כאן בישראל",
+      "link": "https://www.israelhayom.co.il/news/local/article/22019509",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T10:21:03.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/political-news/ben-gvir-netanyahu-opposition-unity-government",
       "title": "בפגישה בבית רה\"מ: ההצעה של בן גביר לנתניהו והמתקפה",
       "summary": "יו\"ר 'עוצמה יהודית' חושף כי הציע לנתניהו ערב שבת לפני שבועיים לפנות את כיסאו כדי לאפשר ממשלת אחדות ולמנוע תלות במפלגות הערביות • הוא תקף את האופוזיציה שלדבריו \"דוהרת ברכבת שתביא אסון על ישראל\" (פוליטי)",
@@ -75,6 +156,24 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-08T10:16:35.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22019819",
+      "title": "צופית גרנט בווידוי כואב: ''לא הצלחתי להגשים את עצמי''",
+      "summary": "קריירה ענפה בטלוויזיה, סרט חדש בקולנוע עם בעלה שולי רנד ועשייה ציבורית, ובכל זאת צופית גרנט מרגישה שמשהו חסר • בריאיון בערוץ 16 היא חשפה את החלום שלא הגשימה, וגם: התגובה של שולי כשהציעו לו ללהק אותה לצידו",
+      "link": "https://www.israelhayom.co.il/culture/tv/article/22019819",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T10:16:33.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/business/consumers/article/22019640",
+      "title": "גשמי ברכה? כך שיאי המשקעים - דווקא פוגעים בחקלאות ובכיס של כולנו",
+      "summary": "משקעים כבדים עלולים לגרום להתבקעות פירות וירקות, לפגיעה באיכותם ולהרס גידולים חקלאיים • הפגיעה ביבול והעיכובים בקטיף עשויים להוביל למחסור בתוצרת טרייה ולהתייקרות המחירים ברשתות השיווק - פגיעה בכיס של הצרכנים",
+      "link": "https://www.israelhayom.co.il/business/consumers/article/22019640",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T10:14:25.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/business/consumers/article/22019640",
@@ -295,7 +394,7 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/hy8bjrhxml",
       "title": "בעבר לעג לביידן, עכשיו צוחקים עליו: פליטות הפה המביכות של טראמפ בן ה-80",
-      "summary": "הזמר פול אנקה תיקן אותו כששיבש את שם הלהיט שלו, לשאלה על ישראל הוא השיב בתיאור מצבו של הצבא האיראני - ואת פרס נובל לשלום הוא כינה \"פרס פוליצר\". שורת ההתבטאויות התמוהות של נשיא ארה\"ב מעוררת דיון מחודש בגילו, ומספקת חומר גלם לקומיקאים שגורפים מיליוני צפיות - בלי להמציא בדיחה אחת. בבית הלבן הודפים את הביקורת: \"מצבו הבריאותי של הנשיא מצוין\"",
+      "summary": "הזמר פול אנקה תיקן אותו כששיבש את שם הלהיט שלו, לשאלה על ישראל הוא השיב בתיאור מצבו של הצבא האיראני - ואת פרס נובל לשלום הוא כינה \"פרס פוליצר\". שורת ההתבטאויות התמוהות של נשיא ארה\"ב מעוררת דיון מחודש על הגיל שלו, ומספקת חומר גלם לקומיקאים שגורפים מיליוני צפיות - בלי להמציא בדיחה אחת. בבית הלבן הודפים את הביקורת: \"מצבו הבריאותי של הנשיא מצוין\"",
       "link": "https://www.ynet.co.il/news/article/hy8bjrhxml",
       "source": "ynet",
       "sourceKey": "ynet",
@@ -26328,141 +26427,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-03T10:46:14.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/magazine/hashavua/article/21988159",
-      "title": "למה לימין אין (וכנראה גם לא יהיה) קפלן משלהם?",
-      "summary": "שריר המחאה של הימין, שפעם ידע להניע הפגנות ענק, הלך ונחלש בשנות השלטון - ולא רק באשמתו • האם יצליח להתעורר מול הזעם והחשש מפני \"ממשלת תומכי הטרור\" המתגבשת, ולגייס את הרחוב למאבק כפי שעשה השמאל כשחסם כבישים ואיים בסרבנות?",
-      "link": "https://www.israelhayom.co.il/magazine/hashavua/article/21988159",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T10:45:31.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/s1rmlt0kmg",
-      "title": "עם כוחות מסתערבים ונשק מכוון לראש: נעצרו חשודים ברצח קוסאי בן ה-13 | תיעוד דרמטי",
-      "summary": "שבועיים לאחר שקוסאי אל-ג'ולאני בן ה-13 נורה למוות מחוץ לבית ספרו במחנה הפליטים שועפאט, עצרו שוטרים, לוחמי מג\"ב ואנשי יחידת הגדעונים חמישה חשודים במעורבות ברצח. צפו ברגע מעצרם: \"אל תזוז, אל תזוז\"",
-      "link": "https://www.ynet.co.il/news/article/s1rmlt0kmg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-03T10:45:01.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/s1rmlt0kmg",
-      "title": "עם כוחות מסתערבים ונשק מכוון לראש: נעצרו חשודים ברצח הילד קוסאי | תיעוד דרמטי",
-      "summary": "שבועיים לאחר שקוסאי ג'ולאני בן ה-10 נורה למוות מחוץ לבית ספרו במחנה הפליטים שועפאט, עצרו שוטרים, לוחמי מג\"ב ואנשי יחידת הגדעונים חמישה חשודים במעורבות ברצח. צפו ברגע מעצרם: \"אל תזוז, אל תזוז\"",
-      "link": "https://www.ynet.co.il/news/article/s1rmlt0kmg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-03T10:45:01.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/books/article/21980198",
-      "title": "ים של דמעות בגרסת הפיקצ'ר בוק",
-      "summary": "ספר הילדים של אבשלום פולק ועפרה עמית הוא יצירה שלמה על הכוח הטמון בהבעת חולשה",
-      "link": "https://www.israelhayom.co.il/culture/books/article/21980198",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T10:43:32.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/article/21989369",
-      "title": "תמורת חצי מיליארד שקל: אסף רפפורט הוא בעל הזיכיון החדש של מקדונלדס ישראל",
-      "summary": "העיסקה נחתמה סופית בשעות האחרונות • רפפורט יחזיק בזיכיון מקדונלדס ל-20 שנה • בקבוצה חברים גם ינון קוסטיקה, עמי לוטבק ורועי רזניק",
-      "link": "https://www.israelhayom.co.il/business/article/21989369",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T10:42:40.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1394988",
-      "title": "האיש שלא ידע לנצח | דן פרי",
-      "summary": "האם בנט אינו מבין את עקרון אי-האמון הקונסטרוקטיבי?",
-      "link": "https://www.maariv.co.il/news/opinions/article-1394988",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-03T10:40:23.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/magazine/hashavua/article/21989153",
-      "title": "בנט נזרק לכלבים, ונשאר עם לקח צורב אחד",
-      "summary": "כשקמה מפלגתו היא נקראה \"בנט 2026\", ואכן, ל-2027 היא כבר לא תגיע • בזמן שסילמן התייסרה במשך שנה, הח\"כים של \"ביחד\" הדיחו יו\"ר בפחות מפרק הזמן הדרוש ללגימת מקיאטו • וגם: השאלה ששואל נתניהו כשהוא מחפש עריקים",
-      "link": "https://www.israelhayom.co.il/magazine/hashavua/article/21989153",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T10:39:49.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/r1opetrk7e",
-      "title": "זוהי אזעקת אמת לשב\"כ",
-      "summary": "במהלך מערכת הבחירות עלו סימני שאלה מטרידים מאד על החלטותיו של דוד זיני בעניין אבטחת המועמדים של האופוזיציה ולא פחות מכך, על תפקודה של הוועדה המייעצת שמונתה לשם הערכת האיומים והמלצה לוועדת השרים לענייני שב\"כ על זהות האישים שיאובטחו על ידי השירות",
-      "link": "https://www.ynet.co.il/news/article/r1opetrk7e",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-03T10:39:38.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/israel/article-1394979",
-      "title": "עיריית אילת עוברת לשדה התעופה הישן: \"מקום בעל משמעות היסטורית לעיר\"",
-      "summary": "בית העירייה החדש של אילת, שאבן הפינה שלו הונחה היום, ייבנה על השטח שבו היה מסלול התעופה של שדה התעופה הישן שהוצא מהעיר. המקום עתיד לרכז בתוכו את כל השירותים שהעירייה נותנת",
-      "link": "https://www.maariv.co.il/news/israel/article-1394979",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-03T10:37:52.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/chilling-testimony-sydney-father-son-murdered",
-      "title": "\"רצתי לחוף וגיליתי שחתני נרצח\": העדות המצמררת של אב\"ד סידני במעמד הענק",
-      "summary": "מעמד ענק לציון מאה שנה להתוועדות ההיסטורית של אדמו\"ר הריי\"צ נערך בבירת רוסיה בראשות הרב הראשי הגר\"ב לאזאר • אב\"ד סידני הגר\"י אולמן ריגש את הקהל כשסיפר על הצמיחה האדירה מתוך הפיגוע הקשה באוסטרליה, ובסיום הערב נרשמה התרגשות שיא כששני יהודים בורכו על הבמה לאחר שעברו ברית מילה (בעולם)",
-      "link": "https://www.kikar.co.il/haredim-news/chilling-testimony-sydney-father-son-murdered",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-03T10:36:43.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/article/21989061",
-      "title": "לא רק בינה מלאכותית: אלו הכישורים שיעצבו את שוק העבודה העתידי",
-      "summary": "דוח הפורום הכלכלי העולמי חושף כי 44% ממיומנויות הליבה של העובדים בישראל צפויות להשתנות עד 2032, לעומת 40% בממוצע העולמי • לצד הביקוש הגובר למיומנויות בתחום הבינה המלאכותית, המעסיקים ממשיכים לייחס חשיבות רבה לכישורים אנושיים",
-      "link": "https://www.israelhayom.co.il/business/article/21989061",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T10:36:04.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/films/article/21988480",
-      "title": "בין מציאות לבדיה: האיש שמאחורי הסרט על אליזבת הולמס",
-      "summary": "ניית'ן פילדר הוא אחד האנשים המדוברים ביותר בעולם בשבועות האחרונים • מי שהתחיל את דרכו בחברת השקעות ועבר לטלוויזיה הקנדית, הפך ליוצר קולנוע שמשחק לצופים בראש ומקפיד על דיסקרטיות מלאה בחייו האישיים",
-      "link": "https://www.israelhayom.co.il/culture/films/article/21988480",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T10:34:17.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/tv/383964407",
-      "title": "שי גולדן: ״שנה וחצי הייתי ביביסט. נפגעתי מינון מגל״",
-      "summary": "המגיש, שהחליף ערוצים ודעות, מגיע לריאיון עם רוני קובן ומספר איך שינה כיוון, עד כמה הזדהה עם ערוץ 14 ולמה בחר להתאשפז בעקבות התקפי חרדה",
-      "link": "https://www.walla.co.il/entertainment/tv/383964407",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-03T10:32:11.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/21983190",
-      "title": "80 בורקסים ב-55 דקות: הישראלי שכבש את לוס אנג'לס",
-      "summary": "בגיל 16 עוזי ויזמן מחיפה שטף כלים, והיום הוא ואשתו גל בן גויה עומדים מאחורי Bo.Re.Kas, מותג בורקסים עם ארבעה סניפים בלוס אנג'לס • הכול התחיל בחלון שירות קטן ובסטורי אחד באינסטגרם",
-      "link": "https://www.israelhayom.co.il/food/food-news/article/21983190",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T10:31:48.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1394978",
-      "title": "ברק סרי קובר את נפתלי בנט: \"אתמול הוא גמר את עצמו במחנה השני\"",
-      "summary": "ברק סרי טען כי קנאתו של נפתלי בנט בגדי איזנקוט הובילה להצהרה שחיסלה את סיכוייו הפוליטיים. אלי אוחנה דווקא יצא להגנתו וקרא לו להמשיך בדרכו, ובין השניים התפתח עימות על בגידה ואמון",
-      "link": "https://www.maariv.co.il/news/politics/article-1394978",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-03T10:31:34.000Z"
     }
   ]
 }
