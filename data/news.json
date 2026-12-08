@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:15:58.886Z",
+  "updatedAt": "2026-12-08T17:31:01.810Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,13 +32,85 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1396703",
+      "title": "איראן טוענת שהטילים כבר נוסו - ומשגרת מסר ברור לאירופה: \"בטווח הפגיעה\"",
+      "summary": "חבר פרלמנט בטהרן טוען כי ארצו מחזיקה בטילים בעלי טווח חריג של יותר מ-4,500 קילומטרים ומאיים ישירות על אירופה. ההצהרה מגיעה על רקע דיווחים על סיוע רוסי, אך מומחים מטילים ספק ביכולות המבצעיות של איראן",
+      "link": "https://www.maariv.co.il/news/world/article-1396703",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-08T17:28:04.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/sytk63rxxx",
+      "title": "איזנקוט: \"המטרה שלי היא לחזק את צה״ל, ואני הבן אדם האחרון שייתן יד להחלשתו\"",
+      "summary": "",
+      "link": "https://www.ynet.co.il/news/article/sytk63rxxx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-08T17:27:13.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1396695",
+      "title": "נינו של הרב עובדיה יוסף במתקפה חריפה: \"ש\"ס איבדה את הדרך\"",
+      "summary": "הרב יאיר פארן מותח ביקורת חריפה על ההקצנה בש\"ס ועל התבטאויותיו של אריה דרעי, קורא לשינוי בגישת ההנהגה החרדית לגיוס ומזהיר מפני המשך הפטור הגורף משירות צבאי",
+      "link": "https://www.maariv.co.il/news/politics/article-1396695",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-08T17:25:07.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/security-news/elbit-150m-communications-contract-morocco",
+      "title": "בדרך לעוד שוק ענק: חוזה ב-150 מיליון דולר אחרי מרוקו",
+      "summary": "ענקית הביטחון הישראלית זכתה בחוזים לחמש שנים לאספקת מערכות תקשורת טקטית ללקוח בינלאומי • המהלך מגיע ימים ספורים אחרי הקמת חברה משותפת במרוקו | ההתרחבות הבינלאומית נמשכת (צבא וביטחון)",
+      "link": "https://www.kikar.co.il/security-news/elbit-150m-communications-contract-morocco",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-08T17:22:05.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/94009",
+      "title": "\"חוק יסוד ריסוק צה\"ל\"",
+      "summary": "",
+      "link": "https://www.kikar.co.il/scoop-news/94009",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-08T17:21:42.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/puma-stalks-israeli-girl-california",
+      "title": "אימה בקליפורניה: ילדה ישראלית חלפה במרחק נגיעה מפומה שארבה בשיחים",
+      "summary": "ילדה ישראלית בת 11 צעדה לבית הספר בקליפורניה כשפומה ארבה מאחורי השיחים | רק צפייה בהקלטות של מצלמות האבטחה חשפה את הסכנה | הפומה הגיעה בהמשך גם לחצר ביתה (בעולם)",
+      "link": "https://www.kikar.co.il/world-news/puma-stalks-israeli-girl-california",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-08T17:20:09.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/article/22023700",
+      "title": "שינו זוארץ נבחר לכהונה נוספת כיו\"ר ההתאחדות לכדורגל",
+      "summary": "יושב הראש המכהן נבחר לכהונה נוספת בתפקיד • לצידו נבחרה הנהלה חדשה",
+      "link": "https://www.israelhayom.co.il/sport/article/22023700",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T17:13:08.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1396708",
       "title": "ראש הממשלה בנימין נתניהו אישר בקולו: \"בכל מקרה - אני נשאר\"",
-      "summary": "ראש הממשלה קרא לתומכיו להפגין מול הכנסת, שיגר מסר לחברי מפלגת \"ישר!\" והבהיר כי גם תקום ממשלת איזנקוט - הוא יוביל את האופוזיציה",
+      "summary": "ראש הממשלה קרא לתומכיו להפגין מול הכנסת, שיגר מסר לחברי מפלגת \"ישר!\" והבהיר כי גם אם תקום ממשלת איזנקוט - הוא יוביל את האופוזיציה",
       "link": "https://www.maariv.co.il/news/politics/article-1396708",
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-08T17:12:45.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22023326",
+      "title": "נגד \"תסביך האשמה\" ונגד נשק לישראל: ניצחון הימין הקיצוני בגרמניה",
+      "summary": "לראשונה מאז מלחמת העולם השנייה, הימין הקיצוני בשלטון באחת המדינות בגרמניה • הקנצלר מרץ: \"נקודת מפנה עמוקה\", ובקהילה היהודית מודאגים • למה ישראל מחרימה את המפלגה, בניגוד לשאר הימין האירופי",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22023326",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T17:11:25.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/rjkr1nrlxe",
@@ -59,13 +131,49 @@
       "pubDate": "2026-12-08T17:06:27.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22022731",
+      "title": "חבר הקונגרס היהודי האשים ב\"רצח עם\" - וחזר בו בפחות מיממה",
+      "summary": "ג'רי נדלר, שנחשב במשך עשרות שנים לאחד מבעלי בריתה הבולטים של ישראל בקונגרס, ממשיך להאשים אותה בפשעי מלחמה ובפשעים נגד האנושות • בהבהרה שפרסם לא התייחס לקריאתו להפסיק את אספקת הנשק ההתקפי לישראל • דבריו עוררו ביקורת בקרב מחוקקים משתי המפלגות",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22022731",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T17:04:54.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/books/article/22023531",
+      "title": "בגיל 69: יוצר הקומיקס האגדי הלך לעולמו",
+      "summary": "אמן הקומיקס שעיצב מחדש את דרדוויל ואת האביר האפל הלך לעולמו לאחר אשפוז בניו יורק • משפחתו מסרה את סיבת המוות • רק לפני חודשים ספורים עוד הגיע לאירועים הגדולים של הוליווד",
+      "link": "https://www.israelhayom.co.il/culture/books/article/22023531",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T17:03:52.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22023624",
+      "title": "בעיצומה של חוסר הוודאות בשוק הנדל”ן הישראלי: הקבוצה שרכשה שני בניינים בבודפשט ב-57 מיליון ש”ח",
+      "summary": "בזמן שמשקיעים רבים בארץ יושבים על הגדר, מייסדי UNI פמילי אופיס - יהונתן וולשטיין, רן גריידי ורועי בן דור - השלימו בתוך 4 חודשים שתי עסקאות ענק בלב הרובע היהודי בבירת הונגריה",
+      "link": "https://www.israelhayom.co.il/mumlazim/article/22023624",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T16:59:18.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/ryui82hgqe",
       "title": "נתניהו לא מוותר, אבל מצהיר: \"אשאר גם באופוזיציה\"",
-      "summary": "ראש הממשלה קרא לתומכיו להתייצב \"עם מטריות ומעילים\" בהפגנה מול הכנסת שצפויה מחר. בנוגע להמשך דרכו אמר: \"אני אוביל כאן אופוזיציה נמרצת, אבל בוא נעשה הכל כדי שלא נצטרך לעשות את זה\"",
+      "summary": "ראש הממשלה קרא לתומכיו להתייצב \"עם מטריות ומעילים\" בהפגנה מול הכנסת שצפויה מחר. בנוגע להמשך דרכו אמר: \"אני אוביל כאן אופוזיציה נמרצת, אבל בוא נעשה הכל כדי שלא נצטרך לעשות את זה\". וגם: המסר של נתניהו ליהדות התורה",
       "link": "https://www.ynet.co.il/news/article/ryui82hgqe",
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-08T16:58:18.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22023424",
+      "title": "החשש מ\"אפקט השבת\" וסאגת המתלבטים: ההחלטה הגורלית של איזנקוט",
+      "summary": "ההסכם עם יהדות התורה צפוי להיחתם בשעות הקרובות, ולאיזנקוט נותרה רק שאלת המועד • לפי החוק, את הממשלה יש להביא לאישור הכנסת עד יום שני הקרוב • בגוש השינוי חוששים מ\"אפקט השבת\" על המתלבטים ומתקיפה אפשרית באיראן",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22023424",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T16:55:56.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22023424",
@@ -86,6 +194,24 @@
       "pubDate": "2026-12-08T16:55:15.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22023627",
+      "title": "כורסה אחת שמשנה את הסלון: איך בוחרים כורסה לפי גודל החלל, עומק הישיבה וסוג הבד",
+      "summary": "",
+      "link": "https://www.israelhayom.co.il/mumlazim/article/22023627",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T16:54:53.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383965166",
+      "title": "\"חוק יסוד ריסוק צה\"ל\": הסערה על מתווה הגיוס - והמתקפה של בנט",
+      "summary": "פוליטיקאים, אנשי מילואים וארגוני מחאה תקפו את ההסדר עם יהדות התורה, וטענו כי אינו כולל יעדי גיוס וסנקציות אפקטיביות. הנדל: \"המתווה הוא ביזיון\"",
+      "link": "https://www.walla.co.il/news/politics/383965166",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-08T16:54:50.000Z"
+    },
+    {
       "id": "walla:https://www.walla.co.il/news/politics/383965166",
       "title": "סערה בעקבות מתווה הגיוס של איזנקוט: \"חוק יסוד השתמטות\"",
       "summary": "פוליטיקאים, אנשי מילואים וארגוני מחאה תקפו את ההסדר עם יהדות התורה, וטענו כי אינו כולל יעדי גיוס וסנקציות אפקטיביות. הנדל: \"המתווה הוא ביזיון\"",
@@ -93,6 +219,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-08T16:54:50.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22023630",
+      "title": "לא רק הדירה: הדברים שבאמת משפיעים על החיים בדיור מוגן",
+      "summary": "בחירת בית דיור מוגן היא הרבה מעבר לבחירת דירה. הקהילה, השירותים, האווירה והדברים הקטנים שמרכיבים את שגרת היום הם אלה שקובעים איך ייראו החיים במקום. אז מה כדאי לבדוק לפני שמקבלים החלטה, ואיך אפשר לדעת מה באמת מחכה לכם מעבר לסיור הראשון?",
+      "link": "https://www.israelhayom.co.il/mumlazim/article/22023630",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T16:53:39.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/donotmiss/383965126",
@@ -435,6 +570,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-08T15:36:25.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3878915",
+      "title": "\"הייתי יוצא מהארון מוקדם יותר\": החשיפה של כוכב באיירן לשעבר",
+      "summary": "כריסטיאן לל, שזכה באליפויות ובגביעים עם הבווארים, סיפר על הדיכאון שחווה בקריירה ועל הזוגיות עם הזמר ביל קאוליץ: \"אני מאוהב\"",
+      "link": "https://sports.walla.co.il/item/3878915",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-08T15:36:00.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383965152",
@@ -25689,96 +25833,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-03T17:31:52.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/ryxwexjgmg",
-      "title": "\"בריונית\": מופע השיימינג של חברת הכנסת גוטליב למאבטחת ביהמ\"ש העליון",
-      "summary": "אחרי שהתפרצה לדיון בבג\"ץ חוק האזרחות והוצאה בהוראת נשיא העליון עמית, צילמה חברת הכנסת מעוצמה יהודית מאבטחת ממשמר בתי המשפט והטיחה בה: \"אל תחייכי. אין לך היתר לתקוף אותי ולחלל אותי כחברת כנסת\". הרשות השופטת: \"אין מקום להתבטאויות פוגעניות כלפי המשמר\"",
-      "link": "https://www.ynet.co.il/news/article/ryxwexjgmg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-03T17:29:57.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/maccabees-real-tomb-mystery",
-      "title": "הפירמידות שנעלמו ושם \"חשמנ\" שנחשף: המסע אל קברי המכבים האמיתיים",
-      "summary": "אחוזת קבר מפוארת ועליה שבע פירמידות שנראו עד הים, ואחרי יותר מאלפיים שנה איש אינו יודע היכן עמדה. יצחק הורוויץ יוצא לסיור עם ההיסטוריון ישראל שפירא: מהאתר הרשמי שאינו קשור למכבים, דרך מערת קבורה שהסעירה את הציבור החרדי, ועד לוח שיש מאולתר שהפך לאוהל וקלע כנראה אל המטרה (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/maccabees-real-tomb-mystery",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-03T17:27:30.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/healthy/nutritionanddiet/383964120",
-      "title": "נקודת העשן: הנתון שחייבים לדעת לפני שבוחרים לטגן בשמן",
-      "summary": "לא כל שמן מגיב באותה צורה לחום, וגם שמן שעדיין נראה נקי עשוי להשתנות במהלך הטיגון. כך משפיעים הזיכוך, הטמפרטורה ומשך החימום על הבחירה בשמן המתאים למאכל שאתם מכינים",
-      "link": "https://www.walla.co.il/healthy/nutritionanddiet/383964120",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-03T17:26:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/friday-night-studio/political-turmoil-yahadut-hatorah-talks-bennett",
-      "title": "טלטלה פוליטית | הדרמות במגעים עם יהדות התורה וההדחה של בנט • אולפן ליל שישי במשדר מיוחד",
-      "summary": "סוף שבוע של טלטלות בזירה הפוליטית: בצמרת 'יהדות התורה' נרשמת התקדמות משמעותית במגעים הקואליציוניים, אך מאחורי הקלעים מתנהל ויכוח סוער האם לחתום על חוק גיוס שעלול להיפסל בבג\"ץ; ובגזרתו של נפתלי בנט - הצהרתו נגד פשרות בגיוס ונגד הישענות על המפלגות הערביות הובילה למרד של ששת חבריו למפלגה ולהדחתו • באולפן 'ליל שישי', בהגשת ישי כהן, התכנסו אבי וידרמן, חנני ברייטקופף, עקיבא וייס ואבי גרינצייג לנתח את הדרמות של סוף השבוע האחרון | משדר מיוחד (אולפן ליל שישי)",
-      "link": "https://www.kikar.co.il/friday-night-studio/political-turmoil-yahadut-hatorah-talks-bennett",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-03T17:24:37.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/weather/article-1395168",
-      "title": "ישראל נכנסת לסוף שבוע סוער: הגשמים יתחזקו, והחשש מהצפות נמשך | תחזית מזג האוויר",
-      "summary": "המערכת החורפית נמשכת עם גשמים עזים, סופות רעמים ורוחות חזקות ברחבי הארץ | אזהרות מפני הצפות ושיטפונות בזק פורסמו באזורים נרחבים | גם בתחילת השבוע הבא הגשמים יימשכו והטמפרטורות יישארו נמוכות מהרגיל",
-      "link": "https://www.maariv.co.il/news/weather/article-1395168",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-03T17:23:02.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/weather/article-1395168",
-      "title": "החורף מעלה הילוך: אזהרות חריגות לקראת סוף השבוע | תחזית מזג האוויר",
-      "summary": "המערכת החורפית נמשכת עם גשמים עזים, סופות רעמים ורוחות חזקות ברחבי הארץ | אזהרות מפני הצפות ושיטפונות בזק פורסמו באזורים נרחבים | גם בתחילת השבוע הבא הגשמים יימשכו והטמפרטורות יישארו נמוכות מהרגיל",
-      "link": "https://www.maariv.co.il/news/weather/article-1395168",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-03T17:23:02.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/mossad-tailor-job-ad-riddle",
-      "title": "\"דרוש תופר\": המוסד פרסם מודעת דרושים מעניינת במיוחד - ואולי זאת בכלל חידה?",
-      "summary": "",
-      "link": "https://www.kikar.co.il/news/mossad-tailor-job-ad-riddle",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-03T17:21:17.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1395170",
-      "title": "יותר מ-20 אלף טילים מאז 2023: דו\"ח האו\"ם הוציא את דובר צה\"ל מכליו",
-      "summary": "בתגובה לדו\"ח האו\"ם על לבנון, טען דובר צה\"ל אפי דפרין כי רק 4% ממנו עוסקים בחיזבאללה. לדבריו, ישראל הציגה ראיות לשימוש בתשתיות אזרחיות, בעוד הארגון שיגר לעברה יותר מ-20 אלף טילים מאז אוקטובר 2023",
-      "link": "https://www.maariv.co.il/news/military/article-1395170",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-03T17:20:57.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1395170",
-      "title": "דובר צה\"ל תוקף את דו\"ח האו\"ם: \"רק 4% עוסקים בחיזבאללה\"",
-      "summary": "בתגובה לדו\"ח האו\"ם על לבנון, טען דובר צה\"ל אפי דפרין כי רק 4% ממנו עוסקים בחיזבאללה. לדבריו, ישראל הציגה ראיות לשימוש בתשתיות אזרחיות, בעוד הארגון שיגר לעברה יותר מ-20 אלף טילים מאז אוקטובר 2023",
-      "link": "https://www.maariv.co.il/news/military/article-1395170",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-03T17:20:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/tech/tech-news/article/21993784",
-      "title": "138 אלף דרכונים וכרטיסי אשראי: המידע שעלול לדלוף כבר מחר",
-      "summary": "מאות גיגה-בייט של מידע אישי מחמש ענקיות בינלאומיות, ובהן דלתא והילטון, עלולים להתפרסם כבר מחר אם לא יענו לאולטימטום • ברשימה גם פרטי דרכונים, כרטיסי אשראי ומידע רפואי • ומומחה מסביר למה עדיין מוקדם להיבהל",
-      "link": "https://www.israelhayom.co.il/tech/tech-news/article/21993784",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T17:17:56.000Z"
     }
   ]
 }
