@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T11:15:57.015Z",
+  "updatedAt": "2026-12-08T11:31:05.183Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,78 @@
   ],
   "items": [
     {
+      "id": "walla:https://www.walla.co.il/news/israel/383965098",
+      "title": "פעוט שיחק בוילון עם אחיו, ונחנק למוות",
+      "summary": "צוותי ההצלה מצאו אותו בביתו בשכונת בית ישראל כשחבל הווילון כרוך לצווארו, כנראה כחלק ממשחק עם אחיו. הוא פונה תחילה במצב אנוש, אך היום מת בבית החולים הדסה הר הצופים",
+      "link": "https://www.walla.co.il/news/israel/383965098",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-08T11:28:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/shas-decides-against-joining-government",
+      "title": "סוף השבוע הקריטי: ש\"ס עומדת להכריע נגד הצטרפות לממשלת השינוי",
+      "summary": "על רקע הדיווחים על התקדמות במגעים בין 'יהדות התורה' לגוש השינוי ומתווה הגיוס המתגבש, חברי מועצת חכמי התורה קיימו בימין האחרונים מספר שיחות • בש\"ס מעריכים: בסוף השבוע תפורסם החלטה פומבית נגד הצטרפות לממשלה • בכירים במפלגה ל'כיכר השבת': \"לא ניהלנו שום מו\"מ, כשהדברים יונחו על שולחן הכנסת - המועצת תכריע\" (חרדים)",
+      "link": "https://www.kikar.co.il/haredim-news/shas-decides-against-joining-government",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-08T11:26:22.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/news-interviews/yishai-0812",
+      "title": "הסכר נפרץ: יהדות התורה בדרך לממשלת שמאל – ו\"גט הכריתות\" מגוש הימין | פרשן 'כיכר' עושה סדר",
+      "summary": "אחרי ימים של התלבטויות, לחצים וחששות כבדים בהנהגה הרוחנית: החליט ראש הישיבה הגר\"ד לנדו להורות לח\"כ יעקב אשר להתקדם במו\"מ | במקביל, מאמר מערכת חריף ב'יתד נאמן' מסמן פרידה פומבית מגוש הימין, בעוד ביהדות התורה נותרו סימני שאלה סביב חוק הגיוס, תקציבי החינוך, הסטטוס-קוו ועמדת ח\"כ פרוש | צפו בפרשנות המלאה על הדרמה הפוליטית (חדשות בארץ)",
+      "link": "https://www.kikar.co.il/news-interviews/yishai-0812",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-08T11:25:59.000Z"
+    },
+    {
+      "id": "walla:https://finance.walla.co.il/item/3878860",
+      "title": "בטנטרום: הישראלים מנפצים שיאי שופינג - גם אחרי הבלאק פריידי",
+      "summary": "בטנטרום: הישראלים מנפצים שיאי שופינג - גם אחרי הבלאק פריידי",
+      "link": "https://finance.walla.co.il/item/3878860",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-08T11:23:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/carmiel-yeshiva-head-dances-with-students",
+      "title": "תיעוד מכרמיאל; ראש הישיבה פיזז עם תלמידיו סביב השולחן",
+      "summary": "בתיעוד מכרמיאל נצפו תלמידי ישיבת 'רנה של תורה' כשהם מצטופפים לחזות בהדלקת נרות החנוכה של ראש הישיבה, הגאון רבי אברהם סטוארט, שהדליק בדירתו הממוקמת בסמוך לישיבה | בתום המעמד מסר ראש הישיבה שיעור ופלפל בדרוש ובאגדה ברום מעלת החג, ולאחר מכן פצח בריקוד נלהב עם תלמידיו סביב השולחן (חרדים)",
+      "link": "https://www.kikar.co.il/haredim-news/carmiel-yeshiva-head-dances-with-students",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-08T11:21:12.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1396582",
+      "title": "\"הרב לנדו הוא הקטר\": מאחורי ההכרעה החרדית שסוללת את הדרך לאיזנקוט",
+      "summary": "הפרשן החרדי ישראל כהן התייחס להבדלים בין עמדותיהם של הרב לנדו והרב הירש, להחלטה להתקדם במגעים עם איזנקוט ולסימני השאלה סביב הצטרפותם של פרוש ושטארק לממשלה: \"אין ספק שנעשה פה מהלך דרמטי\"",
+      "link": "https://www.maariv.co.il/news/politics/article-1396582",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-08T11:19:16.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/syria-assad-anniversary-israel-threats",
+      "title": "סוריה חוגגת שנתיים עם מסר רצחני לישראל: \"נעשה נהרות מדמכם\"",
+      "summary": "בזמן שסוריה מציינת שנתיים לקריסת משטר אסד, תיעוד ממצעד כוחות הביטחון בדרום מציג תמונה מטרידה: סיסמאות תמיכה בעזה לצד אמירות מסיתות נגד ישראל (חדשות בעולם)",
+      "link": "https://www.kikar.co.il/world-news/syria-assad-anniversary-israel-threats",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-08T11:15:50.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/law/article/22019975",
+      "title": "הניצחון של הסמנכ\"לית שהוטרדה מינית - תפוצה בכמעט 100 אלף שקלים",
+      "summary": "סמנכ\"לית בחברה לארגון כנסים ושיווק התלוננה על הטרדה מינית מצד נותן שירותים חיצוני • במקביל לבירור תלונתה, עורכי דין מאותו משרד הכינו את הזימון לשימוע לפני פיטורים, ובית הדין הארצי לעבודה קבע כי החברה הפרה את חובותיה והתנכלה לה",
+      "link": "https://www.israelhayom.co.il/news/law/article/22019975",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T11:14:55.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/israel-news/tax-authority-november-2026-import-data",
       "title": "כמה רכבים הגיעו השנה לישראל? | נתוני הייבוא נחשפים במלואם",
       "summary": "יבוא כלי רכב פרטיים ירד ב-20.6% בנובמבר לעומת אשתקד • ערך היבוא הכולל זינק ב-49% ל-12.2 מיליארד דולר | כל הנתונים מרשות המסים (כלכלה בארץ)",
@@ -39,6 +111,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-08T11:14:26.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/22019726",
+      "title": "בעקבות טרגדיה משפחתית: המסעדה הפופולרית נסגרת זמנית",
+      "summary": "בית האוכל \"זורבה\", שהפך בשנים האחרונות לאחד המקומות המזוהים עם סצנת אוכל הרחוב בנתניה, הודיע על הפסקת פעילותו בעקבות פטירת אביו של המייסד אסף וינשטיין • טרם נמסר מועד החזרה לפעילות",
+      "link": "https://www.israelhayom.co.il/food/food-news/article/22019726",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T11:13:33.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/world-tourism/cbs-israelis-abroad-tourism-data-november-2026",
@@ -59,6 +140,24 @@
       "pubDate": "2026-12-08T11:10:13.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/other/article/22020411",
+      "title": "עד 75% תמותה: ההתפרצות שמדאיגה את הודו",
+      "summary": "לפחות שני בני אדם מתו מנגיף ללא חיסון או תרופה יעילה במדינת טלנגאנה שבדרום הודו, ושני מקרי מוות נוספים קשורים ככל הנראה אליו • החשד למקור: יין דקלים שזוהם על ידי עטלפי פירות • במקביל, באפריקה נמשכת מגפת האבולה: מאז מאי מתו בקונגו יותר מ-6,200 בני אדם",
+      "link": "https://www.israelhayom.co.il/news/world-news/other/article/22020411",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T11:09:55.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22019030",
+      "title": "לא שם ששמעתם: המהלך הענק שפורטלנד מתכננת",
+      "summary": "ההדחה מגביע ה-NBA הגבירה את הלחץ על ג'ו קרונין, שנלחם גם על החוזה הבא שלו במועדון • בשיחות מאחורי הקלעים מתקבלת תמונה שונה בנוגע לצירופו של אנתוני דייויס • וההיסטוריה של הג'נרל מנג'ר מלמדת שהמהלך הגדול עשוי להגיע דווקא מכיוון בלתי צפוי",
+      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22019030",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T11:08:39.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/viral/article-1396575",
       "title": "החזיקו ב-22 דירות וגרו בשכירות מסובסדת - עד שבית המשפט התערב",
       "summary": "במשך 25 שנה נהנו בני זוג מהולנד מתנאי מגורים מוזלים, בעוד הונם צמח לכ-3.5 מיליון אירו. גם במהלך ההליך המשפטי שהתנהל נגדם, הספיקו השניים לרכוש נכס נוסף ועוררו את זעם השכנים",
@@ -66,6 +165,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-08T11:08:36.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/opinions-sport/article/22019306",
+      "title": "הספורטיביות נותרה מאחור: הפועל תל אביב ובני סכנין \"טבעו\" בדוחא",
+      "summary": "יותר משנתיים לאחר שאושר שינוי בתקנון המאפשר לחדש משחקים מנקודת העצירה, נדמה שהוא כבר נשכח • הגשם הכבד הפך את כר הדשא לבלתי ראוי למשחק, אך במקום ליישם את הסעיף שנועד בדיוק למקרים כאלה, העדיפו לסמן \"וי\" על סיום ההתמודדות • באיגוד השופטים הגיבו: \"מכלול הנסיבות לא הצדיקו את הפסקת משחק\"",
+      "link": "https://www.israelhayom.co.il/sport/opinions-sport/article/22019306",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T11:07:55.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1396576",
@@ -77,6 +185,24 @@
       "pubDate": "2026-12-08T11:07:22.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22020251",
+      "title": "אחרי המאבק המשפטי: הקניון הגדול במרכז צפוי להיפתח בשבת",
+      "summary": "הקניון הגדול בפתח תקווה נערך לפתיחת בתי העסק בשבתות בעקבות ביקוש מצד המבקרים ובעלי החנויות, לדברי החברה • לאחר פגישה בין נציגי מליסרון לראש העיר וקבלת התחייבות בכתב בנוגע למדיניות האכיפה, ביקשה החברה למחוק את העתירה שהגישה נגד העירייה",
+      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/22020251",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T11:06:58.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22020230",
+      "title": "סוף לקרב מול העירייה: הקניון במרכז שייפתח לראשונה בשבת",
+      "summary": "לאחר פגישה עם ראש העיר ומענה רשמי בכתב שהבהיר כי לא תבוצע אכיפה באזור העסקים • המשמעות: בתי העסק במתחם הקניות הפופולרי נערכים כעת לפעילות מלאה גם בסופי שבוע",
+      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/22020230",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T11:06:42.000Z"
+    },
+    {
       "id": "walla:https://food.walla.co.il/item/3878850",
       "title": "יינות, מרקים ונוף לחומות העיר: טראק היין שמשגע את ירושלים",
       "summary": "יינות, מרקים ונוף לחומות העיר: טראק היין שמשגע את ירושלים",
@@ -84,6 +210,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-08T11:04:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22020170",
+      "title": "מוריה אסרף דרשה מכתב 13 לעזוב: \"מאבד את זה\"",
+      "summary": "מגישת החדשות והעיתונאית העלתה תיעוד חריג למדי לחשבונה הפרטי ברשת החברתית אינסטגרם בו דרשה מכתב הערוץ שבו היא עובדת לעזוב את המקום. \"אני צריכה שתצא\"",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22020170",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-08T11:03:03.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/celebs/reality/383965089",
@@ -705,6 +840,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-08T09:30:00.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1396540",
+      "title": "התחיל מתרסיס על מצעים - ונגמר ב-28 שנות מאסר: גזר הדין המצמרר נגד מאיר ישראל",
+      "summary": "מאיר ישראל נידון ל-28 שנות מאסר לאחר שרצח את גילי לוגסי, בן זוגה של אחותו, בעקבות ויכוח על ריח של תרסיס מצעים. האחות ניסתה להגן בגופה על בן זוגה, אך אחיה דקר אותו שבע פעמים",
+      "link": "https://www.maariv.co.il/news/law/article-1396540",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-08T09:27:16.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1396540",
@@ -2903,6 +3047,33 @@
       "pubDate": "2026-12-07T21:31:52.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/capricorn/article/21992013",
+      "title": "מזל גדי, תחזית הורוסקופ יומית 08.12.2026",
+      "summary": "כוכב פלוטו מפציר בכם להימנע מפעולות חד צדדיות. נראה כאילו נפתח אצלכם מעגל חדש",
+      "link": "https://www.israelhayom.co.il/horoscopes/capricorn/article/21992013",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T21:30:28.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aquarius/article/21992014",
+      "title": "מזל דלי, תחזית הורוסקופ יומית 08.12.2026",
+      "summary": "יום מוצלח. זמן מצוין לשיקום מערכות יחסים במיוחד כשמדובר על בני משפחה",
+      "link": "https://www.israelhayom.co.il/horoscopes/aquarius/article/21992014",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T21:30:28.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/pisces/article/21992015",
+      "title": "מזל דגים, תחזית הורוסקופ יומית 08.12.2026",
+      "summary": "כוכב פלוטו השולט בחושניות ובמסתורין, משגר קרניים מאתגרות אל גזרת מזל דגים. התופעה הקוסמית מבשרת על פרשיות סודיות שאתם נחשפים להן, לאו דווקא ביוזמתכם",
+      "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/21992015",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-07T21:30:28.000Z"
+    },
+    {
       "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/taurus/article/21992005",
       "title": "מזל שור, תחזית הורוסקופ יומית 08.12.2026",
       "summary": "מיקומו של כוכב אוראנוס מבשר על מערכות יחסים מרנינות שצפויות לכם עם ילידי מזל דלי.אתם מרגישים שקופים כאילו אף אחד לא מבחין בקיומכם",
@@ -2970,33 +3141,6 @@
       "title": "מזל קשת, תחזית הורוסקופ יומית 08.12.2026",
       "summary": "יסוד האש מעודד אתכם \"לקחת את עצמכם בידיים\" ולהסיר את הכפפות מול מתחריכם. אתם נהנים מיום פורה בחברה וגם בבית",
       "link": "https://www.israelhayom.co.il/horoscopes/sagittarius/article/21992012",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-07T21:30:28.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/capricorn/article/21992013",
-      "title": "מזל גדי, תחזית הורוסקופ יומית 08.12.2026",
-      "summary": "כוכב פלוטו מפציר בכם להימנע מפעולות חד צדדיות. נראה כאילו נפתח אצלכם מעגל חדש",
-      "link": "https://www.israelhayom.co.il/horoscopes/capricorn/article/21992013",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-07T21:30:28.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aquarius/article/21992014",
-      "title": "מזל דלי, תחזית הורוסקופ יומית 08.12.2026",
-      "summary": "יום מוצלח. זמן מצוין לשיקום מערכות יחסים במיוחד כשמדובר על בני משפחה",
-      "link": "https://www.israelhayom.co.il/horoscopes/aquarius/article/21992014",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-07T21:30:28.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/pisces/article/21992015",
-      "title": "מזל דגים, תחזית הורוסקופ יומית 08.12.2026",
-      "summary": "כוכב פלוטו השולט בחושניות ובמסתורין, משגר קרניים מאתגרות אל גזרת מזל דגים. התופעה הקוסמית מבשרת על פרשיות סודיות שאתם נחשפים להן, לאו דווקא ביוזמתכם",
-      "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/21992015",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-07T21:30:28.000Z"
@@ -26184,159 +26328,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-03T11:31:59.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/21990116",
-      "title": "פורטלנד שיתפה פעולה: המאמן של דני אבדיה קיבל משימה סודית",
-      "summary": "במשך כשבועיים, בתו של מייקה נורי העבירה דרך אנשי הדוברות של פורטלנד מילים שאביה היה צריך לשלב במסיבות העיתונאים • המאמן הציב תנאי אחד: המשחק ביניהם יתקיים רק אם הבלייזרס ינצחו • מול גולדן סטייט הוא קיבל מילה שגם הוא נאלץ לבדוק מה פירושה",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/21990116",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T11:30:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/21990083",
-      "title": "גם מפקד חיל הים של א-שרע: קצינים סורים נהרגו בתקיפה חות'ית בסעודיה",
-      "summary": "מוחמד א-סעוד, מקרובו של הנשיא א-שרע, נפגע יחד עם לוחמים סוריים אחרים בתאונה חריגה • דיווחים שונים טענו כי המשטר בדמשק שלח כוחות לסייע לריאד במלחמת האזרחים בתימן",
-      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21990083",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T11:28:33.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/21990083",
-      "title": "דיווח:מפקד חיל הים של סוריה נהרג בתאונת אימונים בסעודיה",
-      "summary": "מוחמד א-סעוד, מקרובו של הנשיא א-שרע, נפגע יחד עם לוחמים סוריים אחרים בתאונה חריגה • דיווחים שונים טענו כי המשטר בדמשק שלח כוחות לסייע לריאד במלחמת האזרחים בתימן",
-      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21990083",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T11:28:33.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/21990083",
-      "title": "דיווח בסעודיה: מפקד הכוח הימי של סוריה נהרג בתאונת אימונים",
-      "summary": "מוחמד א-סעוד, מקרובו של הנשיא א-שרע, נפגע יחד עם לוחמים סוריים אחרים בתאונה חריגה • דיווחים שונים טענו כי המשטר בדמשק שלח כוחות לסייע לריאד במלחמת האזרחים בתימן",
-      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21990083",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T11:28:33.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/21990023",
-      "title": "מעיין אדם מתייצבת לצד בנט: \"לא רוצה תומכי טרור בממשלה\"",
-      "summary": "לאחר שתמכה בו בבחירות, אשת התקשורת התייחסה להחלטה שלא להקים ממשלה בתמיכת הרשימה המשותפת • \"השינוי שייחלנו לו יבוא מהר, ובאותה מהירות הוא יגווע\"",
-      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/21990023",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T11:26:57.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/health/article-1395016",
-      "title": "בקולו האמיתי: רפי קרסו מזהיר מהמתחזים - אלפי שקלים נעלמים בתוך רבע שעה",
-      "summary": "פרופ' רפי קרסו מזהיר מפני סרטונים מזויפים שבהם נעשה שימוש בדמותו ובקולו כדי לשווק פתרונות רפואיים לכאורה. לדבריו, קורבנות מאבדים אלפי שקלים בתוך דקות, וגם כשהפרסומות מוסרות הן חוזרות לרשת",
-      "link": "https://www.maariv.co.il/news/health/article-1395016",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-03T11:26:48.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/health/article-1395016",
-      "title": "בקולו האמיתי: רפי קרסו מזהיר - אלפי שקלים נעלמים בתוך רבע שעה",
-      "summary": "פרופ' רפי קרסו מזהיר מפני סרטונים מזויפים שבהם נעשה שימוש בדמותו ובקולו כדי לשווק פתרונות רפואיים לכאורה. לדבריו, קורבנות מאבדים אלפי שקלים בתוך דקות, וגם כשהפרסומות מוסרות הן חוזרות לרשת",
-      "link": "https://www.maariv.co.il/news/health/article-1395016",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-03T11:26:48.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/berlin-celebrates-hasidic-redemption-holiday",
-      "title": "בהשתתפות מאות: כך חגגה בירת גרמניה את חג הגאולה החסידי",
-      "summary": "מחזה ייחודי בברלין: באווירה חגיגית ושמחה של מצווה, ציינו יהודי בירת גרמניה את יום הפדות והגאולה של בעל התניא והשו\"ע | המרא דאתרא הרב טייכטל קרא לקהל להמשיך את אור החסידות אל חיי היומיום ולהצטרף לשיעורי התורה הקבועים | צפו בתיעוד (בעולם)",
-      "link": "https://www.kikar.co.il/world-news/berlin-celebrates-hasidic-redemption-holiday",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-03T11:22:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/21990020",
-      "title": "\"מדינת טרור של חמאס\": לה פן הכריזה שתבטל את ההכרה בפלסטין",
-      "summary": "המועמדת המובילה לנשיאות צרפת הודיעה כי תתמוך בהכרה בשתי המדינות רק לאחר שהרשות תחדל לתמוך בטרור • מועמד ליברלי ופרו ישראלי מאיים להדיח את מנהיג השמאל הקיצוני מלנשון מהסיבוב השני בבחירות לנשיאות",
-      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/21990020",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T11:21:58.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/early-gemara-learning-dropout-prevention",
-      "title": "הסדרה שתחשוף את האמת: הסוד למניעת נשירה מסתתר כבר בגיל צעיר",
-      "summary": "סדרה חדשה ומרתקת בהגשת הרב משה יודלוב תציף את האמת החינוכית על הגורם הכי חשוב במניעת נשירה | \"רוב הנשירה היום היא בגלל שלילדים אין טעם בלימוד\", התבטא אחד מגדולי ראשי הישיבות • מדוע החוויה הראשונית של הילד מול דף הגמרא היא קריטית לעתידו הרוחני, ואיך עושים את זה נכון? (שותף לדף)",
-      "link": "https://www.kikar.co.il/haredim-news/early-gemara-learning-dropout-prevention",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-03T11:20:44.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1395000",
-      "title": "יו\"ר הכנסת לשעבר: \"אני מצדיע לששת הח\"כים\"",
-      "summary": "\"אי אפשר להאמין לנתניהו, תשאלו את מופז, איציק מרדכי, גנץ וגלנט\": בריאיון לסיון כהן ב-103FM מיקי לוי מספר על הרחש בחש במסדרונות הכנסת אחרי ההצהרה של בנט, ומזכיר לו שגם הוא ישב בממשלה עם מנסור עבאס",
-      "link": "https://www.maariv.co.il/news/politics/article-1395000",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-03T11:20:42.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rjm7xt0y7x",
-      "title": "הזעם של הקשישה לאחר המעצר המחודש: \"זעקתי שנים שהוא אנס אותי - ונתנו לו צ'אנס\"",
-      "summary": "חצי שנה אחרי שהעליון זיכה מחמת הספק את עאדל הייב, הקשישה (85) שניהלה נגדו מאבק אמרה ל-ynet כי מעצרו בגין אונס בת 50 לא הפתיע אותה: \"אמרתי שאסור לשחרר אותו, התחננתי, הזהרתי\". עורכת דינה: \"הכתובת הייתה על הקיר, מצפה שהשופטים יתנצלו בפניה\"",
-      "link": "https://www.ynet.co.il/news/article/rjm7xt0y7x",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-03T11:20:31.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1395011",
-      "title": "רונן צור מעריך: דרמה פוליטית מהכיוון של מתן כהנא בשעות הקרובות",
-      "summary": "היועץ האסטרטגי רונן צור מעריך כי הטלטלה בסיעתו של נפתלי בנט היא רק ההתחלה, ומזהיר מפני התפתחות נוספת שעלולה לסבך את המגעים להקמת ממשלת איזנקוט. לדבריו, הזמן פועל לרעתו",
-      "link": "https://www.maariv.co.il/news/politics/article-1395011",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-03T11:19:34.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1395011",
-      "title": "כמו גנץ, כמו בנט: רונן צור על הטעויות שפירקו את ביחד",
-      "summary": "רונן צור התייחס ב-103fm להתפרקות סיעת ביחד של נפתלי בנט, השווה בין טעויותיו לאלו של בני גנץ והסביר מדוע לדעתו שניהם נפלו לאותה מלכודת פוליטית",
-      "link": "https://www.maariv.co.il/news/politics/article-1395011",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-03T11:19:34.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1395009",
-      "title": "עץ עקום לא מתיישר: בנט הבטיח שלא יהיו סילמנים - בסוף התברר שהוא הסילמן | מיקי לוין",
-      "summary": "בנט הבטיח שהפעם לא יהיו סילמנים, ודווקא בהבטחה הזאת עמד: ששת חברי הכנסת שבחר נשארו נאמנים לבוחריהם. בניסיון לסכל את הקמת ממשלת איזנקוט, הוא עלול היה לסכל דווקא את עתידו הפוליטי",
-      "link": "https://www.maariv.co.il/news/opinions/article-1395009",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-03T11:17:19.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/21989624",
-      "title": "נטפליקס בהודעה מפתיעה: \"תודה לכל הגייז\"",
-      "summary": "ענקית הסטרימינג הודיעה באופן רשמי שהסדרה \"גוף ונשמה\" תחודש לעונה נוספת • הנערות הקתוליות הסוררות כבשו את לב הצופים - שהצביעו בבינג' והעניקו להן נתוני צפייה מרשימים",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/21989624",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T11:16:51.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/coup-attempt-against-bennett-who-is-behind-it",
-      "title": "הפוטש הדרמטי נגד בנט: זה מי שעומד מאחורי המהלך",
-      "summary": "ששת חברי מפלגתו של בנט עשו הבוקר את הלא-יאומן והודיעו על מרד בראש המפלגה לטובת חבירה לאייזנקוט בממשלת שמאל-ערבים | זה מי שעומד מאחורי המהלך, לטענתם (חדשות)",
-      "link": "https://www.kikar.co.il/news/coup-attempt-against-bennett-who-is-behind-it",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-03T11:16:10.000Z"
     }
   ]
 }
