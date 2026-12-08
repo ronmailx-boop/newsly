@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T20:45:51.132Z",
+  "updatedAt": "2026-12-08T21:01:14.248Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/israel-news/kiryat-malachi-mayor-murder-threat",
+      "title": "עם ציצית ומפתחות ברגים ביד: כך ניסה לרצוח את ראש העיר בביתו | תיעוד",
+      "summary": "מצלמות אבטחה תיעדו בשעות הלילה דמות כהה לבושה נעה סמוך לרכב חונה ולגדר בחצר או ברחבה ליד ביתו של ראש עיריית קריית מלאכי, אליהו זוהר, על רקע חקירת איומים לפגיעה ולרצח. בתום חקירת המשטרה הוגש כתב אישום נגד תושב העיר בן 26 בעל עבר פלילי הכולל הרשעות קודמות ומאסר על תנאי, בעוד החשוד טען בחקירתו כי אינו זוכר מה עשה במקום והאבטחה סביב ראש העיר תוגברה.",
+      "link": "https://www.kikar.co.il/israel-news/kiryat-malachi-mayor-murder-threat",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-08T20:56:46.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/news/eisenkot-miriam-peretz-meeting-ultimatum",
+      "title": "פגישת החירום עם האמא: המסר של גדי איזנקוט למרים פרץ",
+      "summary": "יו\"ר ישר נפגש הערב עם מרים פרץ בניסיון לגייס את השפעתה על בנה • המסר: אין כוונה להישען על הרשימה המשותפת | אם יסרב - אולטימטום להתפטרות (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/news/eisenkot-miriam-peretz-meeting-ultimatum",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-08T20:45:06.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/hasidism/rachmastrivka-rebbe-transcendent-candle-lighting",
       "title": "מופשט מעולם הגשמי: הדבקות העילאית של הרבי מרחמסטריווקא בהדלקת הנרות",
       "summary": "אלפי חסידי רחמסטריווקא נוהרים מדי ערב אל היכל בית המדרש הגדול של החסידות בירושלים, לחזות בנועם עבודתו של האדמו\"ר בהדלקת הנרות | החסידים ממתינים מספר שעות ולפעמים עד אור הבוקר כדי לחזות במעמד העילאי, כשהאדמו\"ר מדליק את הנרות כשהוא מופשט מעולם הגשמי (חסידים)",
@@ -39,6 +57,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-08T20:40:24.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3878958",
+      "title": "אחרי מה שעשו לישראל: היוונים השפילו את הטורקים ביציעים",
+      "summary": "אוהדי גלאטסראיי רגילים לשלטים בעד פלסטין ונגד ישראל, אבל הפעם חיכו להם אלפי דגלי יוון, תפאורה על איה סופיה ומסר מתריס של נשיא א.א.ק",
+      "link": "https://sports.walla.co.il/item/3878958",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-08T20:40:00.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/news/yonatan-shlo-gives-up-deputy-minister",
@@ -25959,51 +25986,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-03T21:13:36.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/21994970",
-      "title": "הסיבה שמעכבת את פיטורי איטודיס מהפועל תל אביב - והמועמד להחליפו",
-      "summary": "בעקבות רצף ההפסדים והיכולת המאכזבת, הקבוצה האדומה שוקלת פרידה ממאמן הקבוצה בשנתיים האחרונות • אם יוחלט על זעזוע, סרג'יו סקאריולו הוא המועמד המוביל להיכנס לנעליו",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21994970",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T20:59:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/21994970",
-      "title": "הפועל תל אביב שוקלת את המשך דרכו של איטודיס",
-      "summary": "בעקבות רצף ההפסדים והיכולת המאכזבת הפועל תל אביב שוקלת פרידה ממאמן הקבוצה בשנתיים האחרונות דימטריס איטודיס",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21994970",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T20:59:57.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3878484",
-      "title": "איטודיס בדרך לפיטורים, זה המועמד המוביל להחליפו",
-      "summary": "הזעזוע קרוב: אחרי ההפסד למילאנו וההידרדרות למאזן שלילי לראשונה ביורוליג, הפועל תל אביב עומדת בפני שינוי על הקווים, כשהבעלים עופר ינאי יצטרך להיות זה שיקבל את ההחלטה. האיטלקי שאימן את ריאל מדריד אשתקד",
-      "link": "https://sports.walla.co.il/item/3878484",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-03T20:58:00.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3878477",
-      "title": "בדרך לחוזה ענק: \"השכר שמגיע לאבדיה - בטופ 10 של ה-NBA\"",
-      "summary": "בארה\"ב העריכו שהישראלי יקבל חוזה עתק ב-2028, הסבירו מדוע הארכת חוזה בקיץ הקרוב לא ריאלית וקראו למועדון לנצל את חלון ההזדמנויות הנוכחי כדי להתמודד על אליפות: \"לא לעשות כלום זה מסוכן מאוד\"",
-      "link": "https://sports.walla.co.il/item/3878477",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-03T20:54:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/21994761",
-      "title": "הרבה יותר ממשבר: הפועל תל אביב הפסידה 83:74 למילאנו",
-      "summary": "הפסד שישי בשבעה משחקים לדימיטריס איטודיס ושחקניו, שירדו לראשונה מאז שהעפילו ליורוליג למאזן שלילי • וסיליה מיציץ', אלייז'ה בראיינט ודן אוטורו היחידים שבלטו אצל המארחת, שהתקשתה לקלוע מכל הטווחים",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21994761",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-03T20:53:01.000Z"
     }
   ]
 }
