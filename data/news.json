@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T18:46:05.967Z",
+  "updatedAt": "2026-12-09T19:01:06.701Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/news/eisenkot-yashar-ministers-portfolios",
+      "title": "הורכע סופית: זו תהיה שרת החינוך החדשה | חלוקת התיקים במפלגת ישר",
+      "summary": "עדי אלטשולר תמונה לשרת החינוך אחרי שטרופר התפטר מהכנסת • שטרן לחקלאות, איפרגן למדע ופרקש לאנרגיה | חלוקת התפקידים המלאה במפלגת \"ישר\" (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/news/eisenkot-yashar-ministers-portfolios",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-09T18:58:02.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/laws/ag-closes-probes-kariv-cohen-regev",
+      "title": "היועמ”שית סוגרת את תיקי החקירה נגד גלעד קריב, אלי כהן ומירי רגב",
+      "summary": "",
+      "link": "https://www.kikar.co.il/laws/ag-closes-probes-kariv-cohen-regev",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-09T18:50:37.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/bkjjwxpe7g",
+      "title": "היועמ\"שית: נסגרו תיקי החקירה נגד מירי רגב, אלי כהן וגלעד קריב",
+      "summary": "רגע לפני השבעת הממשלה, הודיעה היועמ\"שית על גניזת שני תיקים - ועל סיום החקירה נגד השרה רגב. התיק נגד אלי כהן בפרשת הדרכונים הדיפלומטיים נגנז: בגלל \"קשיים ראייתיים ונסיבות התיק\". סיבת סגירת התיק נגד קריב: \"קשיים ראייתיים ואופן איסוף הראיות\". ובפרשת \"היהלומים\": \"אין בתשתית שנאספה להצדיק את המשכה\"",
+      "link": "https://www.ynet.co.il/news/article/bkjjwxpe7g",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-09T18:50:15.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/israel/article-1397082",
       "title": "\"המכבים של דורנו\": נחנכה דירת לוחמי מג\"ב חרדים בירושלים",
       "summary": "הדירה תיקרא \"בית אליהו\" על שמו של שוטר הסיור אליהו מיכאל הרוש ז\"ל. רס\"ר הרוש היה מהראשונים להסתער מול המחבלים שפשטו על שדרות ב-7 באוקטובר, ונפל במהלך ההגנה על תחנת המשטרה בעיר",
@@ -41,10 +68,10 @@
       "pubDate": "2026-12-09T18:44:09.000Z"
     },
     {
-      "id": "kikar:https://www.kikar.co.il/haredim/rabbi-kirshenbaum-yahadut-hatorah-eisenkot",
+      "id": "kikar:https://www.kikar.co.il/yeshiva-world/rabbi-kirshenbaum-yahadut-hatorah-eisenkot",
       "title": "\"עם הגב לקיר\": זה המחיר שנשלם על הכניסה לממשלת איזנקוט",
-      "summary": "בשיחת ליל שבת ב'נחלת הלויים' בחיפה אמר הגרא\"מ קירשנבוים כי הציבור החרדי ניצב \"עם הגב אל הקיר\", ומנה את מה שחשוב לו קודם כל: \"הכספים, המעונות, הפסקת המעצרים\"",
-      "link": "https://www.kikar.co.il/haredim/rabbi-kirshenbaum-yahadut-hatorah-eisenkot",
+      "summary": "בשיחת ליל שבת ב'נחלת הלויים' בחיפה אמר הגרא\"מ קירשנבוים כי הציבור החרדי ניצב \"עם הגב אל הקיר\", ומנה את מה שחשוב לו קודם כל: \"הכספים, המעונות, הפסקת המעצרים\" (עולם הישיבות)",
+      "link": "https://www.kikar.co.il/yeshiva-world/rabbi-kirshenbaum-yahadut-hatorah-eisenkot",
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-09T18:43:05.000Z"
@@ -57,6 +84,24 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-09T18:34:26.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3879040",
+      "title": "\"רקוניאץ חשף את עצמו, תפס את איבר מינו ושפשף אותו\"",
+      "summary": "בריאיון ב-103FM השמיע המעסה א' תיאורים קשים לקריאה, הכחיש שדרש כסף מהחלוץ שעזב את ישראל ומתח ביקורת על המשטרה ועל מכבי פתח תקוה",
+      "link": "https://sports.walla.co.il/item/3879040",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-09T18:30:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383965367",
+      "title": "רוביו: ארה״ב מחויבת לקדם הסכמי שלום בין ישראל לסוריה וללבנון",
+      "summary": "במסיבת עיתונאים לסיכום 2026 גילה שר החוץ האמריקני ש\"ישראל וסוריה שיתפו פעולה מאחורי הקלעים\". הוא סירב להתייחס לממשלה החדשה שתושבע מחר בכנסת: \"אחרי ההשבעה נברר את עמדתה\"",
+      "link": "https://www.walla.co.il/news/world/383965367",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-09T18:26:55.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22032770",
@@ -327,6 +372,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-09T17:30:15.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1397054",
+      "title": "\"פגיעה אסטרטגית\": האזהרה של גלי בהרב מיארה והרמז לדוד זיני",
+      "summary": "היועמ\"שית נשאה נאום על גבולות הכוח השלטוני ושיגרה מסר שנראה מכוון לראש השב\"כ, בעוד השופט בדימוס עוזי פוגלמן התייחס לעצמאות מערכת המשפט ולרפורמות הנדרשות בה",
+      "link": "https://www.maariv.co.il/news/law/article-1397054",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-09T17:28:21.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1397054",
@@ -28740,69 +28794,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-04T19:01:47.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1395431",
-      "title": "אירופה נערכת מול פוטין: שותפה מפתיעה למהלך הגרעיני של מקרון",
-      "summary": "על רקע האיום הרוסי, מקרון ופרדריקסן סיכמו להעמיק את התיאום האסטרטגי והצבאי בתחום ההרתעה הגרעינית. דנמרק הבהירה כי לא יוצב בשטחה נשק גרעיני, וכי המהלך נועד להשלים את ההרתעה של נאט\"ו",
-      "link": "https://www.maariv.co.il/news/world/article-1395431",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-04T18:59:19.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1395431",
-      "title": "לא רק נאט\"ו: דנמרק מצטרפת לברית הגרעינית נגד פוטין",
-      "summary": "על רקע האיום הרוסי, מקרון ופרדריקסן סיכמו להעמיק את התיאום האסטרטגי והצבאי בתחום ההרתעה הגרעינית. דנמרק הבהירה כי לא יוצב בשטחה נשק גרעיני, וכי המהלך נועד להשלים את ההרתעה של נאט\"ו",
-      "link": "https://www.maariv.co.il/news/world/article-1395431",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-04T18:59:19.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383964580",
-      "title": "מסתבך: היועץ לביטחון לאומי לשעבר של טראמפ ירצה 6 חודשי מאסר",
-      "summary": "היועץ לביטחון לאומי לשעבר הודה במסגרת הסדר טיעון בהחזקה בלתי חוקית של מידע מסווג שכלל ברשימותיו האישיות ושלח לבני משפחתו, וישלם קנס של 2.25 מיליון דולר. טראמפ בירך: \"לא שירת את ארצנו כראוי״",
-      "link": "https://www.walla.co.il/news/world/383964580",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-04T18:57:01.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/21998222",
-      "title": "\"הוטמנה פצצה בכיתה\": תלמידי בית ספר יהודי במנהטן פונו",
-      "summary": "אלמוני התקשר למוסד החינוכי עם תחילת חג החנוכה ואיים כי הוטמן בו מטען • בתום סריקות המשטרה לא נמצא דבר • נשיא ארגון המורים היהודים בעיר פנה לראש העיר ממדאני: \"הגיע הזמן שתפעל מיד להגנה על ילדים יהודים\"",
-      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21998222",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-04T18:55:39.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/21998211",
-      "title": "\"כוכב על בפוטנציה\": אוריין גורן בדרך לבכורה בברצלונה",
-      "summary": "ב\"ספורט\" ניתחו את ההתקדמות המטאורית של הקשר הישראלי בן ה-17, שצפוי להיכלל בסגל מול סלטה ויגו • שלושה פרשנים הרעיפו עליו מחמאות: \"יש לו מגע קסם\", \"הוא שחקן עם 100 אחוז DNA של ברצלונה\", \"מזכיר את דני אולמו ופדרי\"",
-      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/21998211",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-04T18:54:15.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/skve00yggql",
-      "title": "בהנחיית נתניהו, בלעדיו: הביקור החשאי של איזנקוט בקריה",
-      "summary": "בפעם השנייה תוך שלושה ימים: יו\"ר ישר הגיע לקריה ונפגש עם ראשי מערכת הביטחון בנוכחות שר הביטחון. הוא קיבל סקירות עומק על האיום האיראני, בצל הטענות על הצורך בפעולה דחופה נגד טהרן - ועמדת צה\"ל כי ניתן להמתין איתה",
-      "link": "https://www.ynet.co.il/news/article/skve00yggql",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-04T18:52:21.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/skvn0ulx7g",
-      "title": "כוכב הפודקאסטים של אמריקה שוב תוקף את ישראל: \"ההיסטוריה לא תסלח\"",
-      "summary": "יום לפני שג'ו רוגן הוכתר שוב למגיש הפודקאסט הכי מושמע בספוטיפיי, תקף הקומיקאי האמריקני את ישראל על ההרס בעזה והאשים אותה בגרירת ארה\"ב למלחמה עם איראן. בעבר כבר השווה את המלחמה ברצועה לשואה - ואילו אנשים הוא מכנה כעת \"סוציופתים\"?",
-      "link": "https://www.ynet.co.il/news/article/skvn0ulx7g",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-04T18:46:55.000Z"
     }
   ]
 }
