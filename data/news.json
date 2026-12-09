@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T22:15:47.414Z",
+  "updatedAt": "2026-12-09T22:31:11.556Z",
   "sources": [
     {
       "key": "ynet",
@@ -41,6 +41,33 @@
       "pubDate": "2026-12-10T04:30:00.000Z"
     },
     {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1397128",
+      "title": "דריכות ביטחונית ברמת הגולן: צה\"ל תגבר מאסיבית את הכוחות בגבול סוריה",
+      "summary": "בעקבות אינדיקציית מודיעין, צה\"ל מבצע בשעה האחרונה פעילות במרחב החיץ במרכז רמת הגולן וכן הוקפצו כוחות גדולים להגביר את רמת ההגנה ביישובים בגולן מחשש לאירוע ביטחוני",
+      "link": "https://www.maariv.co.il/news/military/article-1397128",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-09T22:29:19.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383965386",
+      "title": "רגע לפני ההשבעה: שטארק יצביע נגד ממשלת איזנקוט, פרוש מתנדנד",
+      "summary": "נציג חסידות בלזא במפלגה קיבל הנחיה להצביע נגד הקמת הממשלה. ח״כ פרוש שמיועד לתפקיד שר, מוגדר כמתנדנד. ההתנגדות מבית מכרסמת במרווח הביטחון ומעוררת מחדש את הסוגיה הפוליטית הנפיצה ביותר: שאלת הרוב היהודי",
+      "link": "https://www.walla.co.il/news/politics/383965386",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-09T22:27:40.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22033918",
+      "title": "פיצול ביהדות התורה: ח\"כ שטארק יתנגד לממשלה - פרוש לא צפוי לתמוך",
+      "summary": "ח\"כ אליקים שטארק קיבל הוראה מהאדמו\"ר מבעלזא להתנגד לממשלת איזנקוט בדיון היום בצהריים • גם ח\"כ מאיר פרוש לא צפוי לתמוך אלא להתנגד או להימנע • זו תמונת המצב הנוכחית",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22033918",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-09T22:14:48.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/h17ypclexg",
       "title": "יהדות התורה מתפרקת: ח\"כ אחד יצביע נגד הממשלה, אחר בסימן שאלה",
       "summary": "5 ח\"כים מיהדות התורה אמורים להצביע בעד ממשלת איזנקוט, אך אליקים שטארק קיבל הוראה מהאדמו\"ר להתנגד. גם פרוש בסימן שאלה. במפלגה החרדית העריכו: \"הם לא ייכנסו לממשלה הנוראה הזאת\". אחיו של שטארק: \"מנהיגים מתחלפים - ההיבריס של אשר יפיל אותו. מנליס אכל לוקשים\"",
@@ -68,10 +95,10 @@
       "pubDate": "2026-12-09T21:51:14.000Z"
     },
     {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/belz-rebbe-orders-vote-against-government",
+      "id": "kikar:https://www.kikar.co.il/haredim-news/belz-rebbe-shtark-vote-against-government",
       "title": "דרמה באגודת ישראל: שטארק יצביע בהוראת האדמו\"ר מבעלזא נגד הממשלה | פרוש טרם החליט",
       "summary": "האדמו\"ר מבעלזא, מוותיקי חבר מועצת גדולי התורה של אגודת ישראל, הנחה את חבר הכנסת אליקים שטארק נציג החסידות להתנגד לממשלת איזנקוט בתמיכת הרשימות הערביות | עדיין לא ברור איך יצביע חבר הכנסת מאיר פרוש (אקטואליה, חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/belz-rebbe-orders-vote-against-government",
+      "link": "https://www.kikar.co.il/haredim-news/belz-rebbe-shtark-vote-against-government",
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-09T21:50:59.000Z"
@@ -336,6 +363,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-09T20:48:01.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/full-list-new-government-ministers-published",
+      "title": "25 שרים: פורסמה רשימת השרים המלאה של הממשלה החדשה",
+      "summary": "לקראת השבעתה של ממשלת ישראל ה-38, פורסמה רשימת השרים המלאה של הקואליציה החדשה, שתכלול לפי הפרסום עשרים ושניים שרים | ברשימה תפקידים גם לחברי הכנסת פרוש ושטארק מיהדות התורה, שעדיין מתנגדים להיכנס לממשלה ולא ברור כיצד יצביעו בפועל מחר | הרשימה המלאה (אקטואליה)",
+      "link": "https://www.kikar.co.il/israel-news/full-list-new-government-ministers-published",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-09T20:34:54.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/israel-news/full-list-new-government-ministers-published",
@@ -29451,24 +29487,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-04T23:13:54.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/21998573",
-      "title": "חסימת כבישים וירי זיקוקים: חיזבאללה מבעיר את לבנון",
-      "summary": "הצבא הלבנוני התעמת עם המתפרעים בניסיון לשמור על הסדר הציבורי • המהומות פרצו בעקבות החלטת הממשלה להעביר את תיק החקירה בעניין משאית חומרי הנפץ למועצה שיפוטית עליונה • בחיזבאללה מאיימים להמשיך במחאה עד לביטול ההחלטות נגד הארגון",
-      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21998573",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-04T22:29:35.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/21998573",
-      "title": "הלילה הרביעי ברציפות: חסימת כבישים וירי זיקוקים - חיזבאללה מבעיר את לבנון",
-      "summary": "הצבא הלבנוני התעמת עם המתפרעים בניסיון לשמור על הסדר הציבורי • המהומות פרצו בעקבות החלטת הממשלה להעביר את תיק החקירה בעניין משאית חומרי הנפץ למועצה שיפוטית עליונה • בחיזבאללה מאיימים להמשיך במחאה עד לביטול ההחלטות נגד הארגון",
-      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/21998573",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-04T22:29:35.000Z"
     }
   ]
 }
