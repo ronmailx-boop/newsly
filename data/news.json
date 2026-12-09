@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T21:46:12.218Z",
+  "updatedAt": "2026-12-09T22:01:16.785Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,42 @@
     }
   ],
   "items": [
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/h17ypclexg",
+      "title": "יהדות התורה מתפרקת: ח\"כ אחד יצביע נגד הממשלה, אחר יכריע מחר",
+      "summary": "5 ח\"כים מיהדות התורה אמורים להצביע בעד ממשלת איזנקוט, אך אליקים שטארק קיבל הוראה מהאדמו\"ר להתנגד. גם פרוש בסימן שאלה. במפלגה החרדית העריכו: \"הם לא ייכנסו לממשלה הנוראה הזאת\". אחיו של שטארק: \"מנהיגים מתחלפים - ההיבריס של אשר יפיל אותו. מנליס אכל לוקשים\"",
+      "link": "https://www.ynet.co.il/news/article/h17ypclexg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-09T21:57:55.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/news/eisenkot-bureau-key-appointments",
+      "title": "נחשף הצוות של איזנקוט: אלו האנשים שצפויים לנהל את לשכת ראש הממשלה",
+      "summary": "שני מועמדים למנכ\"ל, שניים למזכיר הממשלה, ושם אחד שמסתמן לראשות המל\"ל • רוב המיועדים באים מהמעגל הקרוב של ראש הממשלה המיועד (פוליטי)",
+      "link": "https://www.kikar.co.il/news/eisenkot-bureau-key-appointments",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-09T21:51:14.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/belz-rebbe-orders-vote-against-government",
+      "title": "דרמה באגודת ישראל: שטארק יצביע בהוראת האדמו\"ר מבעלזא נגד הממשלה | פרוש טרם החליט",
+      "summary": "האדמו\"ר מבעלזא, מוותיקי חבר מועצת גדולי התורה של אגודת ישראל, הנחה את חבר הכנסת אליקים שטארק נציג החסידות להתנגד לממשלת איזנקוט בתמיכת הרשימות הערביות | עדיין לא ברור איך יצביע חבר הכנסת מאיר פרוש (אקטואליה, חרדים)",
+      "link": "https://www.kikar.co.il/haredim-news/belz-rebbe-orders-vote-against-government",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-09T21:50:59.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/94150",
+      "title": "האדמו\"ר מבעלזא הורה לחבר הכנסת שטארק: תצביע נגד הממשלה החדשה",
+      "summary": "",
+      "link": "https://www.kikar.co.il/scoop-news/94150",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-09T21:46:15.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/haredim/asher-liberman-deal-attorney-general",
       "title": "ההבטחה הסגורה נחשפת: \"יש סיכום שגלי בהרב מיארה הולכת הביתה\"",
@@ -99,6 +135,51 @@
       "title": "מזל מאזניים, תחזית הורוסקופ יומית 10.12.2026",
       "summary": "מילת המפתח ליום זה היא: וויתור. הרצון שלכם לשלוט ולהביע דעה על כל מה שזז יכולה להאיץ תהליכים של הרס ופגיעה במערכות רגישות, במיוחד בתחום האישי",
       "link": "https://www.israelhayom.co.il/horoscopes/libra/article/21991981",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-09T21:30:12.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/scorpio/article/21991982",
+      "title": "מזל עקרב, תחזית הורוסקופ יומית 10.12.2026",
+      "summary": "אפילו למי שקרוב אליכם באמת, קשה לדעת מה מתחולל בנפשכם פנימה. למסתוריות שלכם יש קסם משלה",
+      "link": "https://www.israelhayom.co.il/horoscopes/scorpio/article/21991982",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-09T21:30:12.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/sagittarius/article/21991983",
+      "title": "מזל קשת, תחזית הורוסקופ יומית 10.12.2026",
+      "summary": "הימנעו מזעזועים בחיי המשפחה. למרות שישנם רגעים בהם נדמה לכם שהגעתם עד קצה היכולת, אתם עדיין לא בשלים לשנות את מה שדרוש כדי ליצור שיפור משמעותי",
+      "link": "https://www.israelhayom.co.il/horoscopes/sagittarius/article/21991983",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-09T21:30:12.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/capricorn/article/21991984",
+      "title": "מזל גדי, תחזית הורוסקופ יומית 10.12.2026",
+      "summary": "רגשות של התעלות ושמחה מציפים אתכם. אתם מרגישים שיפור בהרגשה הפיסית ומקדישים זמן לפעילות ספורטיבית יותר מתמיד",
+      "link": "https://www.israelhayom.co.il/horoscopes/capricorn/article/21991984",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-09T21:30:12.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aquarius/article/21991986",
+      "title": "מזל דלי, תחזית הורוסקופ יומית 10.12.2026",
+      "summary": "גלו ערנות מול אנשים בני מזלות אדמה. יום מתאים למפגשים על רקע חברתי במיוחד עם בני המין השני",
+      "link": "https://www.israelhayom.co.il/horoscopes/aquarius/article/21991986",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-09T21:30:12.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/pisces/article/21991988",
+      "title": "מזל דגים, תחזית הורוסקופ יומית 10.12.2026",
+      "summary": "התחזקות כוחותיכם הפנימיים, עקב שינוי מסוים בדפוסי המחשבה שהופכים אתכם לעיתים לקורבן, משפיעה עליכם לטובה. על מנת שתוכלו להמשיך בהתמודדות הקשה, יש לחזק את קו המחשבה החדש על ידי התנהגות מעשית תואמת",
+      "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/21991988",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-09T21:30:12.000Z"
@@ -267,6 +348,15 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1397114",
+      "title": "היועמ\"שית סוגרת שלושה תיקים - והתגובות לא איחרו להגיע",
+      "summary": "היועצת המשפטית לממשלה קיבלה החלטות בשלושה תיקי נבחרי ציבור, וסגרה את התיקים נגד ח\"כ גלעד קריב, ונגד השר אלי כהן, כמו כן היא סגרה את החקירה במשרד התחבורה שנפתחה בעקבות תחקיר \"המקור\"",
+      "link": "https://www.maariv.co.il/news/law/article-1397114",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-09T20:16:13.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1397114",
       "title": "היועמ\"שית סגרה שלושה תיקי חקירה ערב השבעת הממשלה",
       "summary": "היועצת המשפטית לממשלה קיבלה החלטות בשלושה תיקי נבחרי ציבור, וסגרה את התיקים נגד ח\"כ גלעד קריב, ונגד השר אלי כהן, כמו כן היא סגרה את החקירה במשרד התחבורה שנפתחה בעקבות תחקיר \"המקור\"",
       "link": "https://www.maariv.co.il/news/law/article-1397114",
@@ -304,7 +394,7 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/s1zg84veme",
       "title": "פורסמה רשימת השרים המלאה: כך תיראה ממשלת איזנקוט",
-      "summary": "היסטוריה נשית בתולדות ממשלות ישראל: 10 נשים יהיו שרות - המספר הגבוה ביותר מאז הקמת המדינה. ממלא מקום אחד יהיה לראש הממשלה איזנקוט, ושני סגנים. רוב התיקים הולכים לישר, הדמוקרטים יקבלו 4 - וגם יהדות התורה, אם הח\"כים המתנדנדים יסכימו. ישראל ביתנו תקבל 3 תיקים, אחד השרים - לא ח\"כ",
+      "summary": "היסטוריה נשית בתולדות ממשלות ישראל: 10 נשים יהיו שרות - המספר הגבוה ביותר מאז הקמת המדינה. ממלא מקום אחד יהיה לראש הממשלה איזנקוט, ושני סגנים. רוב התיקים הולכים לישר, הדמוקרטים יקבלו 4 - ויהדות התורה 3. שטארק יתנגד, פרוש בסימן שאלה. ישראל ביתנו תקבל 3 תיקים, אחד השרים - לא ח\"כ",
       "link": "https://www.ynet.co.il/news/article/s1zg84veme",
       "source": "ynet",
       "sourceKey": "ynet",
@@ -345,6 +435,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-09T20:00:35.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22033432",
+      "title": "אחרי מחצית בלתי נשכחת: 2:4 אדיר לריאל מדריד מול ארסנל",
+      "summary": "שתי הקבוצות שהגיעו במשבר סיפקו הצגה ב-45 הדקות הראשונות, כשקיליאן אמבפה כבש פעמיים, יאן דיומנדה וג'וד בלינגהאם הוסיפו, כשמנגד מרטין אודגור ו-ויקטור יוקרש צימקו • הבלאנקוס שמרו על היתרון בדרך לפסגת ליגת האלופות, המשבר של התותחנים העמיק",
+      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22033432",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-09T19:57:37.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22033432",
@@ -2145,6 +2244,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-09T14:30:00.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/viral/article-1397013",
+      "title": "מול המצלמות: השוטר גילה שבנו הפך את רכבו - והגיב בצורה מפתיעה",
+      "summary": "שוטר אמריקאי שהוזעק לטפל בתאונת דרכים במסגרת תוכנית טלוויזיה גילה כי הוא מכיר היטב את הרכב שהתהפך בצד הכביש. תגובתו לנהג הפכה את האירוע לרגע מרגש",
+      "link": "https://www.maariv.co.il/news/viral/article-1397013",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-09T14:29:48.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/viral/article-1397013",
