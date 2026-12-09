@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T05:01:02.304Z",
+  "updatedAt": "2026-12-09T05:15:46.260Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/weather-rain-hermon-snow-cold-wave",
+      "title": "מהצפון ועד צפון הנגב: גשם, שלג בחרמון וקור חריג | התחזית המלאה",
+      "summary": "יוסיף להיות קר מהרגיל במידה ניכרת, עם גשם לפרקים מהצפון עד צפון הנגב ושלג קל בחרמון |מחר ימשיך לרדת גשם מקומי בעיקר בצפון ובחוף, תחול עלייה קלה בטמפרטורות אך יישאר קר מהרגיל לעונה (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/weather-rain-hermon-snow-cold-wave",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-09T05:04:26.000Z"
+    },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1396791",
       "title": "החות'ים מכים בלב ריאד: 13 פצועים בפגיעה במגדל האייקוני של סעודיה",
@@ -84,6 +93,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-09T04:08:58.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/military/383965199",
+      "title": "גורמי ביטחון: חמאס מבסס מחדש את שלטונו בעזה עשוק קדימה",
+      "summary": "לפי הערכות במערכת הביטחון, ארגון הטרור מעמיק אחיזתו באוכלוסייה באמצעות השתלטות על הסיוע, המערכות האזרחיות ואגירת כמויות גדולות של סולר. למרות שהזרמת הכספים לרצועה נמשכת, חמאס נמצא במצוקה כלכלית",
+      "link": "https://www.walla.co.il/news/military/383965199",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-09T04:01:35.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/military/383965199",
@@ -462,6 +480,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-08T22:17:21.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/r1lkwtbe7e",
+      "title": "המשא ומתן נכנס לתוך הלילה - אך טרם הושג הסכם בין ישר ליהדות התורה",
+      "summary": "יו\"ר ישר מתכנן להשביע את ממשלתו במליאת הכנסת מחר בשעה 13:30: עד אז הוא צריך להספיק לסגור סופית עם יהדות התורה, לחתום על ההסכמים שגובשו עם שותפיו לגוש, להניח את ההסכמים החתומים על שולחן הכנסת עד הצהריים - ולוודא לאורך כל הדרך שלאיש מחברי הגוש שלו אין כוונה לערוק",
+      "link": "https://www.ynet.co.il/news/article/r1lkwtbe7e",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-08T22:07:15.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/opinions/article/22025082",
@@ -26031,24 +26058,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-04T05:20:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/restaurant-reviews/article/21992311",
-      "title": "תל אביב, מאחורייך: 6 מקומות חובה בבירת הקולינריה של ישראל",
-      "summary": "חיפה כבר מזמן לא מסתפקת בתואר בירת הקולינריה של הצפון • משיפודיות עם גריל פחמים ופיתות עמוסות בבשר ועד למטבח ערבי מסורתי ואוכל רחוב עם יד של שף • יצאנו לסיבוב קולינרי, ודווקא המקום שלא מתמחה בבשר סיפק לנו את הביס הטעים ביותר",
-      "link": "https://www.israelhayom.co.il/food/restaurant-reviews/article/21992311",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-04T05:05:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/21995295",
-      "title": "\"לא יכול להיות שמכבי תל אביב מרשה לעצמה לא לרדת להגנה\"",
-      "summary": "בפרק החדש בפודקאסט \"על הבאזר\" נדהמו מהקלות בה הצהובים הובסו 89:64 לקבוצה מהמקום האחרון בטבלת היורוליג: \"איזו סיבה יש לה לעשות את זה? בבאסקוניה יש שחקנים שלא עולים באימון של מכבי והיום קלעו עליה לייאפ\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21995295",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-04T05:04:18.000Z"
     }
   ]
 }
