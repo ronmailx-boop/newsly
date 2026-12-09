@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:31:10.735Z",
+  "updatedAt": "2026-12-09T03:45:51.816Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/h1rjc18xqg",
+      "title": "גדי, תהיה בן-גוריון",
+      "summary": "נתניהו עומד לאבד את שלטונו, אך הוא עדיין מנהיג של חצי עם. המשימה הגדולה של איזנקוט תהיה לבצע את חילופי השלטון בצורה הכי ממלכתית, אחרת הקרע יתעצם",
+      "link": "https://www.ynet.co.il/news/article/h1rjc18xqg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-09T03:41:00.000Z"
+    },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/bye11djuxqg",
       "title": "יש בו משהו. משהו שלא פגשנו 20 שנה לפחות",
@@ -26013,24 +26022,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-04T03:48:26.000Z"
-    },
-    {
-      "id": "walla:https://cars.walla.co.il/item/3878496",
-      "title": "צפו: דני קושמרו מצא קטנוע שגרם לו לקנא באמת",
-      "summary": "קימקו X-Tera מאובזר כמו כלי סיני, זול יותר ומגיע בכלל מיצרנית טייוואנית. וחשוב יותר: הוא לא מפחד מכביש 6 ומהעליות לירושלים",
-      "link": "https://cars.walla.co.il/item/3878496",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-04T03:43:37.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/21995459",
-      "title": "\"חנוכה שמח נקמה\": מתיישבים הציתו רכבים ותקפו בתים בחווארה",
-      "summary": "שלושת החשודים נעצרו במעשה על ידי המשטרה ושב\"כ • השלושה הגיעו במהלך הלילה לעיירה שבשומרון ונמלטו מהמקום • בתיעוד מהזירה נראים המשתתפים משחיתים מצלמות אבטחה באזור",
-      "link": "https://www.israelhayom.co.il/news/defense/article/21995459",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-04T03:40:28.000Z"
     }
   ]
 }
