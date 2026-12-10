@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T13:01:15.900Z",
+  "updatedAt": "2026-12-10T13:16:07.809Z",
   "sources": [
     {
       "key": "ynet",
@@ -140,10 +140,10 @@
       "pubDate": "2026-12-10T12:35:31.000Z"
     },
     {
-      "id": "kikar:https://www.kikar.co.il/general/vladimir-belyak",
+      "id": "kikar:https://www.kikar.co.il/political-news/vladimir-belyak",
       "title": "ולדימיר בליאק ל'כיכר': \"גם החרדים יודעים שלא כל מה שרשום בהסכם מתממש\"",
       "summary": "בריאיון לישי כהן היישר מהכנסת, מודה חה\"כ לשעבר מ'יש עתיד' כי הישיבה עם החרדים מורכבת עבורו, אך מבהיר: נמשיך להתנות תקציבים בלימודי ליב\"ה (פוליטי)",
-      "link": "https://www.kikar.co.il/general/vladimir-belyak",
+      "link": "https://www.kikar.co.il/political-news/vladimir-belyak",
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-10T12:31:38.000Z"
@@ -223,7 +223,7 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/b1tytzulql",
       "title": "אחרי הפרידה מ\"כנף ציון\": לאן יוכל בנימין נתניהו לטוס בצל צו המעצר מהאג?",
-      "summary": "מלבד ארה\"ב, אחרי הוצאת צו המעצר נגדו יעדי הטיסה של נתניהו הצטמצמו כמעט לחלוטין. אלא אם ייקבל ערבויות מיוחדות, גם כראש האופוזיציה לא יוכל נתניהו לנחות באף מדינה החברה באמנת רומא. כעת, הוא יהיה כמעט מקורקע לחלוטין, ומצבו אף עשוי להתדרדר - אם יקום ממשל דמוקרטי בוושינגטון",
+      "summary": "מלבד ארה\"ב, אחרי הוצאת צו המעצר נגדו יעדי הטיסה של נתניהו נמחקו כמעט לחלוטין. אלא אם ייקבל ערבויות מיוחדות, גם כראש האופוזיציה לא יוכל נתניהו לנחות באף מדינה החברה באמנת רומא. כעת, הוא יהיה מקורקע כמעט לחלוטין, ומצבו אף עשוי להידרדר - אם יקום ממשל דמוקרטי בוושינגטון",
       "link": "https://www.ynet.co.il/news/article/b1tytzulql",
       "source": "ynet",
       "sourceKey": "ynet",
@@ -340,7 +340,7 @@
     {
       "id": "walla:https://www.walla.co.il/news/politics/383965467",
       "title": "רגע האמת הגיע: הממשלה ה-38 יוצאת לדרך | משדר מיוחד",
-      "summary": "לקראת השבעת ממשלת איזנקוט הערב: כל הראיונות, ההתפתחויות ושידור ההשבעה במשדר משולב של וואלה ורדיו 103FM מהכנסת בשידור חי",
+      "summary": "לקראת השבעת ממשלת איזנקוט הערב: ח\"כ סעדה לאולפן וואלה ורדיו 103: \"ממשלת איזנקוט תקרוס לתוך עצמה\"",
       "link": "https://www.walla.co.il/news/politics/383965467",
       "source": "וואלה",
       "sourceKey": "walla",
@@ -606,6 +606,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-10T11:27:49.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/political-news/shaul-meridor-named-economy-minister",
+      "title": "שר הכלכלה שאול מרידור מודה: \"שילמנו מחירים כבדים כדי להקים ממשלה עם החרדים\"",
+      "summary": "ביום השבעת הממשלה בראשות גדי איזנקוט, שר הכלכלה הנכנס שאול מרידור מתייצב מול מצלמת \"כיכר השבת\" ומודה בפשרות שנעשו מול המפלגות החרדיות: \"הלכנו דרך לכיוון החרדים כדי להקים ממשלה יציבה ולתקן את כל שאר הדברים במדינה\" (פוליטי)",
+      "link": "https://www.kikar.co.il/political-news/shaul-meridor-named-economy-minister",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-10T11:26:28.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/general/shaul-meridor-named-economy-minister",
@@ -31440,33 +31449,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-05T13:19:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/21999565",
-      "title": "אחרי שהתעלף, השחקן מתריע על התופעה הרפואית: \"חשוב מאוד להכיר\"",
-      "summary": "לאחר שהובהל לבית החולים, השחקן ומגיש הגרלת הלוטו מאיר תמם מספר על הסיבה הרפואית שגרמה לו לצנוח בביתו ולהיפצע: \"קרה לי נס\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/21999565",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-05T13:13:30.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/21999779",
-      "title": "\"יש מצב שבהפועל תל אביב לא מוכנים לשחק בשביל איטודיס\"",
-      "summary": "פיני גרשון העלה ב\"על הבאזר\" את האפשרות ששחקנים פועלים נגד המאמן היווני, ומתח ביקורת חריפה על התנהלותו: \"אתה שם את כל החרא על השחקנים ואתה נקי\" • וגם: החשיפה על חלקו במינויו והביקורת על ריכוז הסמכויות במועדון",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/21999779",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-05T13:09:25.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/tech/tech-news/article/21999559",
-      "title": "מתחזים לרופאים ומשקרים לבני נוער: כך מטעים להט\"ב - דרך ה-AI",
-      "summary": "תחקיר חדש בהולנד חושף כי רשת של 79 אתרים המופעלים בידי גורם אחד עם כותבים פיקטיביים, עברה אופטימיזציה מיוחדת להטיית מנועי בינה מלאכותית • בבדיקת ארבעה צ'אטבוטים חינמיים נמצא כי האתרים צוטטו בכמעט 10% מהתשובות בנושאי מגדר וטרנסג'נדרים",
-      "link": "https://www.israelhayom.co.il/tech/tech-news/article/21999559",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-05T13:04:45.000Z"
     }
   ]
 }
