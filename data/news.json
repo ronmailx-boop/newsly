@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:01:16.672Z",
+  "updatedAt": "2026-12-10T11:16:06.440Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/news/former-knesset-member-admits-ending-jewish-state",
+      "title": "מדהים: חבר הכנסת לשעבר מודה בפה מלא - אנחנו פה כדי לסיים את המדינה היהודית",
+      "summary": "ח\"כ לשעבר ג'מאל זחאלקה באל-ג'זירה: \"הפכנו את האזרחות לכלי שמאתגר את הציונות ומביא לסוף המדינה היהודית\" | בריאיון לרשת אל-ג'זירה תיאר יו\"ר בל\"ד לשעבר את התפיסה הפוליטית של זרמו ביחס למעמדם של ערביי ישראל, והסביר כיצד הדרישה ל\"מדינת כל אזרחיה\" נועדה לסיים את קיומה של מדינת ישראל (חדשות)",
+      "link": "https://www.kikar.co.il/news/former-knesset-member-admits-ending-jewish-state",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-10T11:14:02.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1397288",
+      "title": "המשפט עוד לא החל, השופטים כבר מתחלפים: ההתפתחות בפרשת \"הבילד\"",
+      "summary": "הרכב שלושת השופטים במשפט הדלפת המסמך הסודי לעיתון הגרמני \"בילד\" צפוי להתחלף, לאחר שההליך טרם החל ושניים מהשופטים הגיעו לגיל פרישה. הדיון שהיה אמור להתקיים בשבוע הבא בוטל",
+      "link": "https://www.maariv.co.il/news/law/article-1397288",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-10T11:12:43.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/bashar-assad-screen-addict-medicine-student",
+      "title": "לה מונד חושף: כך נראים חייו הסודיים של בשאר אסד במוסקבה",
+      "summary": "דיווח ב\"לה מונד\" חושף כיצד נראה היומיום של הרודן הסורי לשעבר: בית מאובטח בפרברי מוסקבה, לימודי רוסית, חזרה לרפואת עיניים ופיקוח הדוק של שירותי הביטחון הרוסיים (חדשות בעולם)",
+      "link": "https://www.kikar.co.il/world-news/bashar-assad-screen-addict-medicine-student",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-10T11:02:13.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/world-news/six-killed-secret-nuclear-facility-putin-project",
       "title": "שישה נהרגו במתקן הגרעיני הסודי – ואז נחשף מה הם פיתחו עבור פוטין",
@@ -156,6 +183,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-10T10:43:46.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/celebs/only-fan/383965458",
+      "title": "לא \"אינשאללה\" וגם לא נרות חנוכה: אז מה כן מותר ללוסי אהריש?",
+      "summary": "השבוע בפודקאסט המופרע במדינה: ממשלת השינוי של גדי איזנקוט והפלפל המרוקאי שלו, סערת החנוכייה של לוסי אהריש, רגעי הקרינג' של עומר אדם וגם: למה מה שמותר לבת של ביונסה אסור לבת של אדל בספלוב?",
+      "link": "https://www.walla.co.il/celebs/only-fan/383965458",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-10T10:38:21.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/business/real-estate/article/22036687",
@@ -858,6 +894,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-10T09:03:12.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/tech/tech-news/383965433",
+      "title": "\"אני לא מסגיר אותך\": השיחות שנחשפו בין ChatGPT לרוצחת",
+      "summary": "שמונה חודשים לפני הטבח בקנדה, עובדי OpenAI המליצו לערב את המשטרה, אך ההנהלה דחתה את ההמלצה. כעת, אלפי הודעות שנחשפו מעלות שאלות קשות על אחריות החברה ועל כשלי מנגנוני הבטיחות של ChatGPT",
+      "link": "https://www.walla.co.il/tech/tech-news/383965433",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-10T09:02:07.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/haredim-news/hanukkah-message-light-home-before-street",
@@ -30891,15 +30936,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-05T11:17:14.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383964623",
-      "title": "מבול של גשם: מאות מילימטרים הצטברו ברחבי הארץ - וזה לא הסוף",
-      "summary": "ניצן מובילה את טבלת המשקעים עם 175 מ\"מ מאז יום רביעי, כשבתל אביב נמדדו 108 מ\"מ. אחרי מערכת הגשם החריגה, השירות המטאורולוגי מזהיר מפני מערכת משמעותית נוספת שתיכנס ביום ראשון ותימשך עד שלישי",
-      "link": "https://www.walla.co.il/news/israel/383964623",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-05T11:02:16.000Z"
     }
   ]
 }
