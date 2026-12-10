@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:46:07.039Z",
+  "updatedAt": "2026-12-10T20:01:13.936Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1397510",
+      "title": "ח\"כ שאול מרידור על היום שאחרי ההשבעה : \"אנחנו ננהג בכבוד מול אלו שאנחנו מחליפים\"",
+      "summary": "ח\"כ שאול מרידור מתייחס לממשלה החדשה שמושבעת הערב: \"היו בחירות בישראל והעם אמר את דברו. 48 מנדטים ניתנו לגוש השינוי וזה הרבה - אבל לא מספיק להקים ממשלה ולכן צריך ללכת לפשרות\"",
+      "link": "https://www.maariv.co.il/news/politics/article-1397510",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-10T19:54:39.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3879148",
+      "title": "בעקבות ההצלחה של GTA 6: המהלך המפתיע שנבחן ב-NBA",
+      "summary": "אדם סילבר בוחן דרכים לשנות את חוויית הצפייה ולהעניק לצופים גישה לכל פינה באולם, מהספסל ועד לחדרי ההלבשה. בארה\"ב הטילו ספק",
+      "link": "https://sports.walla.co.il/item/3879148",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-10T19:47:00.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3879104",
+      "title": "אירופית מהבלהות: יובנטוס פירקה את הפועל ב\"ש",
+      "summary": "אלופת ישראל חלמה על סנסציה בבוקרשט, אבל תוך פחות משבע דקות כבר נקלעה לפיגור כפול. אקהטור כבש מקרוב אחרי 57 שניות, ניקו גונסאלס הבקיע את השני במתפרצת (7) בדרך לפסגת הליגה האירופית",
+      "link": "https://sports.walla.co.il/item/3879104",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-10T19:45:00.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/studio-kikar/zot-chanukah-segulot-guide",
       "title": "\"אפילו למי שלכאורה אינו ראוי\": זה מה שאפשר לבקש ביום האחרון של חנוכה",
@@ -84,6 +111,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-10T19:07:15.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1397487",
+      "title": "כפי שנחשף במעריב: גדי איזנקוט יעבור ביום ראשון לבית מלון",
+      "summary": "הסיבה: יש קושי ממשי לאבטח את הדירה ברמת האבטחה השמורה לראש ממשלת ישראל. לאחר שגדי איזנקוט הודיע לנשיא כי \"עלה בידו\" להרכיב ממשלה, הוחלט בשב\"כ להעלות את רמת האבטחה סביב ראש הממשלה המיועד",
+      "link": "https://www.maariv.co.il/news/military/article-1397487",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-10T19:05:22.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1397487",
@@ -141,6 +177,15 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1397488",
+      "title": "יריב לוין נפרד ממשרד המשפטים – ויש לו מסר ברור לגבי הרפורמה",
+      "summary": "שר המשפטים היוצא יריב לוין סיכם את הקדנציה שלו, ופירט את המהלכים שקידם במהלך כמעט 4 שנים בתפקיד: \"אנחנו לא נוותר, עד שייעשה כאן צדק!\"",
+      "link": "https://www.maariv.co.il/news/law/article-1397488",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-10T18:58:38.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1397488",
       "title": "אחרי ארבע שנים: יריב לוין נפרד - \"שינוי תודעתי עמוק ותמיכה אדירה\"",
       "summary": "שר המשפטים היוצא יריב לוין סיכם את הקדנציה שלו, ופירט את המהלכים שקידם במהלך כמעט 4 שנים בתפקיד: \"אנחנו לא נוותר, עד שייעשה כאן צדק!\"",
       "link": "https://www.maariv.co.il/news/law/article-1397488",
@@ -151,7 +196,7 @@
     {
       "id": "walla:https://www.walla.co.il/news/politics/383965467",
       "title": "נקבעה החפיפה בין נתניהו לאיזנקוט, שיעבור לגור בירושלים",
-      "summary": "דיון השבעת ממשלת השינוי: רה\"מ המיועד צפוי לצלוח את ההצבעה, וכניראה גם עם רוב יהודי. עבאס: \"נצביע בעד\". סמוטריץ השווה את יעקב אשר לאוכלי חזיר",
+      "summary": "רגע לפני ההצבעה הגורלית: שרעבי וברקת נעדרים מהמליאה, אך איזנקוט צפוי לזכות ברוב. עבאס: \"נצביע בעד\". סמוטריץ השווה את יעקב אשר לאוכלי חזיר",
       "link": "https://www.walla.co.il/news/politics/383965467",
       "source": "וואלה",
       "sourceKey": "walla",
@@ -32295,33 +32340,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-05T20:01:22.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383964675",
-      "title": "\"שווה פי 11 מהאצבעות של בנט\": המשותפת בהצהרת כוונות",
-      "summary": "\"שווה פי 11 מהאצבעות של בנט\": המשותפת בהצהרת כוונות",
-      "link": "https://www.walla.co.il/news/politics/383964675",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-05T19:57:28.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/yahadut-hatorah-chairman-visits-rabbis",
-      "title": "הפגישה הסתיימה: ח\"כי דגל התורה עוזבים את בית הגרמ\"ה הירש",
-      "summary": "גדולי ישראל התכנסו הערב (מוצ\"ש) בכדי להכריע סופית בשאלת ההצטרפות לממשלה שמנסה להקים יו\"ר 'ישר', גדי איזנקוט | ח\"כי דגל התורה נפגשים עם הגר\"ד לנדו והגרמ\"ה הירש במטרה לקבל את ההכרעה (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/yahadut-hatorah-chairman-visits-rabbis",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-05T19:56:09.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22002448",
-      "title": "כולם לובשים חולצות מכופתרות - ואף אחד לא שם לב לזה",
-      "summary": "לא טעות ייצור: למה דווקא הלולאות העליונה והתחתונה בחולצה מכופתרת תפורות הפוך מכל השאר • וגם: ומה באמת מסתתר מאחורי השערות של כדור הטניס והחצץ בפסי הרכבת • מה המטרה",
-      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/22002448",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-05T19:52:48.000Z"
     }
   ]
 }
