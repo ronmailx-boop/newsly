@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T16:45:53.578Z",
+  "updatedAt": "2026-12-10T17:01:25.725Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,51 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/report-rabbi-landau-circle-recruits-meir-porush",
+      "title": "דיווח: בבית הגר\"ד לנדו מנסים לגייס את קולו של ח\"כ פרוש",
+      "summary": "בבית הגר\"ד לנדו פתחו היום בשיחות לאדמו\"רים כדי לגרום לח\"כ פרוש להצביע בעד הממשלה בראשות גדי איזנקוט |\"העניין רחוק מלהיות מובטח\" (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/report-rabbi-landau-circle-recruits-meir-porush",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-10T17:00:37.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/general/inbar-giti-haredi-draft-rabbis-ultimatum",
+      "title": "סעיף הגיוס נחשף: זה מה שהרבנים החרדים יידרשו להכריז בפומבי",
+      "summary": "ח\"כ ענבר גיטי מ\"ישר\", משותפות ניסוח המתווה, מגלה בראיון ל\"כיכר השבת\" התחייבות מפורשת בהסכם הקואליציוני, ומבהירה מה יקרה אם ההנהגה החרדית לא תעמוד בה (פוליטי)",
+      "link": "https://www.kikar.co.il/general/inbar-giti-haredi-draft-rabbis-ultimatum",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-10T16:57:13.000Z"
+    },
+    {
+      "id": "walla:https://finance.walla.co.il/item/3879107",
+      "title": "שוב עולה: העמלה המסתתרת - שמתייקרת",
+      "summary": "מ-1 בינואר 2027 תשלמו יותר על קבלת כספים בביט מעל 25 אלף שקל בשנה: התעריף יעלה מ-0.8% ל-1.1%. בדקנו כמה ישלם מי שמגיע ל-50 אלף או ל-100 אלף שקל בשנה, ומה אומרים בבנק הפועלים?",
+      "link": "https://finance.walla.co.il/item/3879107",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-10T16:53:00.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/r1ynsr00eqg",
+      "title": "נראה לאחרונה במקדונלד'ס: חשש לגורלו של ישראלי שנעדר במדריד זה 11 ימים",
+      "summary": "איתן משה אלמלם, בן 49, נחת בעיר ב-24 בנובמבר ומאז ניתק הקשר עימו. חמישה ימים לאחר מכן הוא נצפה בסניף מקדונלד'ס, שם סורב כרטיס האשראי שלו - וזו העדות האחרונה הידועה עליו. על פי משפחתו, הוא מתמודד נפש ומצבו הידרדר. החיפושים אחריו נמשכים ברחבי העיר, בסיוע הקהילה וחברת החילוץ \"מגנוס\"",
+      "link": "https://www.ynet.co.il/news/article/r1ynsr00eqg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-10T16:51:40.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1397439",
+      "title": "הרמז החריג של נתניהו בין השורות: \"לא יודע כמה זמן בורא עולם ייתן לי\"",
+      "summary": "בנאום שנשא לקראת סיום כהונתו, נתניהו התייחס לקורבנות שהקריב לאורך השנים והשמיע אמירה אישית חריגה. במהלך דבריו תועד איזנקוט צוחק, ובהמשך התפתח עימות בין נתניהו ליו\"ר הכנסת מתן כהנא.",
+      "link": "https://www.maariv.co.il/news/politics/article-1397439",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-10T16:51:03.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/ayom-bakikar/political-drama-before-eisenkot-swearing-in",
       "title": "הדרמה הפוליטית רגע לפני השבעת איזנקוט, ביטול הרפורמה והאסיר שברח מיוקר המחיה",
@@ -124,11 +169,20 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/rjvx3rdlql",
       "title": "נאום ההשבעה המלא של איזנקוט: \"הנאמנות תהיה לממלכה, לא למלך\"",
-      "summary": "ראש הממשלה הנכנס הודיע שוועדת חקירה ממלכתית לטבח 7 באוקטובר תוקם \"כבר בשבועות הקרובים\", ושחוקי ההפיכה המשטרית יבוטלו. הוא הציג מתווה גיוס שלפיו \"מי שלא לומד תורה מחויב בגיוס\", ופנה לאופוזיציה: \"אנחנו יכולים לעשות את זה בלעדיכם, אבל רוצים לעשות את זה איתכם\". הוא גם הזכיר את בנו גל, שנפל לפני שלוש שנים",
+      "summary": "ראש הממשלה הנכנס הודיע שוועדת חקירה ממלכתית לטבח 7 באוקטובר תוקם \"כבר בשבועות הקרובים\", ושחוקי המהפכה המשפטית יבוטלו. הוא הציג מתווה גיוס שלפיו \"מי שלא לומד תורה מחויב בגיוס\", ופנה לאופוזיציה: \"אנחנו יכולים לעשות את זה בלעדיכם, אבל רוצים לעשות את זה איתכם\". הוא גם הזכיר את בנו גל, שנפל לפני שלוש שנים",
       "link": "https://www.ynet.co.il/news/article/rjvx3rdlql",
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-10T16:17:11.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383965467",
+      "title": "נתניהו סירב לרדת; איזנקוט: \"נאמנות לממלכה - לא למלך\"",
+      "summary": "דיון השבעת ממשלת השינוי: ראש הממשלה המיועד צפוי לצלוח את ההצבעה, וכניראה גם עם רוב יהודי. נתניהו: \"אתם ממשלת שקר, מרמה והפרת אמונים\"",
+      "link": "https://www.walla.co.il/news/politics/383965467",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-10T16:13:00.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/other-sports/article/22038948",
@@ -655,7 +709,7 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/syscn4dxxe",
       "title": "מיירט שוגר לעבר מטרה חשודה בדרום סוריה",
-      "summary": "ימים מתוחים בגבול הצפון-מזרחי: בצה\"ל לא פירטו על המטרה שלעברה שוגר המיירט. לא הופעלו התרעות. בשבוע שעבר חוסלו שישה מחבלים חמושים שתכננו פיגוע בישראל",
+      "summary": "ימים מתוחים בגבול הצפון-מזרחי: בצה\"ל לא פירטו על המטרה שלעברה שוגר המיירט. לא הופעלו התרעות. דיווח באיראן: \"לא שוגר שום כטב\"ם לעבר מטרות בישראל\". בשבוע שעבר חוסלו שישה מחבלים חמושים שתכננו פיגוע",
       "link": "https://www.ynet.co.il/news/article/syscn4dxxe",
       "source": "ynet",
       "sourceKey": "ynet",
@@ -32097,51 +32151,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-05T17:01:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22001008",
-      "title": "שרון ליברמן המשיכה הלאה: \"פרק חדש בחיים שלי\"",
-      "summary": "שבועות ספורים אחרי המשבר הזוגי ופירוק הנישואים עם עדי גוילי, יוצרת התוכן כבר במקום אחר לגמרי - ומשתפת את העוקבים בהתרגשות: \"הרבה יותר קל להישאר במיטה\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22001008",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-05T16:59:31.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22001158",
-      "title": "עצרה את המפולת: 0:2 למכבי חיפה על הפועל חיפה",
-      "summary": "אחרי שני משחקים, רן בן שמעון יכול לרשום ניצחון ראשון בירוק שעצר רצף של חמישה משחקים עם נקודה בלבד בסך הכל • אנדראה נובאקוביץ' (30) ואיאד חלאילי (90+4) הכריעו",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22001158",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-05T16:54:04.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22001158",
-      "title": "חי מליגת העל: הפועל חיפה - מכבי חיפה 1:0",
-      "summary": "אנדראה נובאקוביץ' העלה את האורחת ליתרון ראשון בדקה ה-30 אחרי שיתוף פעולה נהדר עם סילבה קאני • רן בן שמעון ישיג ניצחון ראשון בירוק?",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22001158",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-05T16:54:04.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22001158",
-      "title": "חי מליגת העל: הפועל חיפה - מכבי חיפה 0:0",
-      "summary": "רן בן שמעון יחפש ניצחון ראשון על הקווים של הירוקים, אחרי ה-2:2 מול בית\"ר ירושלים • האדומים ינסו לנצל את התקופה המורכבת שעוברת היריבה העירונית ולהשיג ניצחון יוקרתי בסמי עופר",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22001158",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-05T16:54:04.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383964659",
-      "title": "המנדט של איזנקוט לקראת סיום, הרבנים ידונו הערב במתווה הגיוס",
-      "summary": "המתווה עונה על דרישות הרבנים, אך עלול לעורר התנגדות במפלגתו של איזנקוט ולהיתקל בקשיים משפטיים. לקראת תום המנדט, ייתכן שאיזנקוט יבקש מהנשיא ארכה להשלמת המגעים הקואליציוניים",
-      "link": "https://www.walla.co.il/news/politics/383964659",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-05T16:49:03.000Z"
     }
   ]
 }
