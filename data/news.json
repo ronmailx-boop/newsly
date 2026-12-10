@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T12:01:21.692Z",
+  "updatedAt": "2026-12-10T12:15:57.710Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/viral/article-1397305",
+      "title": "כוחות ההצלה הוזעקו בעקבות חשד לגופה בנהר - דבר לא הכין אותם לזה",
+      "summary": "שוטר שהגיע לזירה במסצ'וסטס הבחין בדמות לבושה שהסתבכה בחבל המחובר למזח. לאחר חילוצה התבררה זהותה המפתיעה, אך גם במשטרה המקומית התקשו להסביר כיצד הגיעה למקום",
+      "link": "https://www.maariv.co.il/news/viral/article-1397305",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-10T12:11:40.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1397306",
+      "title": "הצבא ברחובות: חיזבאללה הגיע לארמון הממשלה - והנשיא במסר חד משמעי",
+      "summary": "חיזבאללה הכריז על יום מחאה נגד ממשלת לבנון בעקבות פרשת משאית חומרי הנפץ, ושריו מחרימים את ישיבת הקבינט. עשרות נעצרו, יותר מ-115 אנשי ביטחון נפצעו והנשיא ג'וזף עון מסרב לסגת מהחלטתו",
+      "link": "https://www.maariv.co.il/news/world/article-1397306",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-10T12:01:57.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/recommendations/article/22037731",
+      "title": "עד חודש של טריות: כך תשמרו על התפוזים והמנדרינות",
+      "summary": "בניגוד לפירות אחרים, תפוזים ומנדרינות אינם ממשיכים להבשיל לאחר הקטיף • כמה שינויים פשוטים באופן האחסון יכולים להאריך משמעותית את חיי המדף שלהם • ויש גם טריק מפתיע עם מצרך שכבר נמצא במטבח שלכם",
+      "link": "https://www.israelhayom.co.il/food/recommendations/article/22037731",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-10T11:58:39.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/news/drama-mk-skips-key-vote",
       "title": "דרמה ב'ישר': חבר כנסת מהמפלגה הודיע שלא יגיע להצבעה",
       "summary": "בעוד גדי איזנקוט נלחם על כל קול, מתברר הבוקר כי חבר כנסת אחד ממפלגתו, כמיל אבו רוקון מאיים שלא להתייצב להשבעת הממשלה החדשה משום שלא קיבל תפקיד בממשלה החדשה | לשכת איזנקוט במגעים מולו (חדשות)",
@@ -39,6 +66,24 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-10T11:55:54.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22037407",
+      "title": "עלה בידן: אלה 10 הסדרות הכי לוהטות בעולם היום",
+      "summary": "האתר IMDB מפרסם את מצעד סדרות הטלוויזיה הכי פופולריות בעולם, בהסתמך על אלגוריתם דירוג הצופים שלו • אז מהן עשר ההפקות הכי לוהטות של IMDB נכון להיום, ואיפה אפשר לצפות בהן בישראל? לפניכם הרשימה המעודכנת ל-10 דצמבר 2026",
+      "link": "https://www.israelhayom.co.il/culture/tv/article/22037407",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-10T11:54:58.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383965467",
+      "title": "רגע האמת הגיע: הממשלה ה-38 יוצאת לדרך | משדר מיוחד",
+      "summary": "לקראת השבעת ממשלת איזנקוט הערב: כל הראיונות, ההתפתחויות ושידור ההשבעה במשדר משולב של וואלה ורדיו 103FM מהכנסת בשידור חי",
+      "link": "https://www.walla.co.il/news/politics/383965467",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-10T11:53:09.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/skyi3l00lql",
@@ -68,6 +113,24 @@
       "pubDate": "2026-12-10T11:52:29.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/tech/tech-news/article/22037380",
+      "title": "נשיא מיקרוסופט מזהיר: \"האנושות איבדה שליטה על ה-AI\"",
+      "summary": "בראד סמית' נשא נאום אזהרה חריף בוושינגטון והתריע כי קצב מתקפות הסייבר הוכפל וההצפנות של הבנקים ותשתיות המים נמצאות בסכנת פריצה • במקביל הציגה החברה תוכנית בת חמישה שלבים לרגולציה מחייבת, כולל זיהוי לקוחות בענן",
+      "link": "https://www.israelhayom.co.il/tech/tech-news/article/22037380",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-10T11:51:56.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22037736",
+      "title": "מטוס קרב רוסי בשמי איראן? התיעוד שעשוי להעיד על עסקת הנשק עם מוסקבה",
+      "summary": "תמונות שהופצו ברשתות החברתיות ובכלי התקשורת באיראן מתעדות לכאורה מטוס קרב רוסי מדגם סוחוי Su-30 מעל העיר משהד • אם יאומתו, הן עשויות לספק עדות ראשונה לאספקת המטוסים לחיל האוויר האיראני",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22037736",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-10T11:51:54.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/world-news/us-drops-iran-clause-from-security-law",
       "title": "אחרי שתי מערכות משותפות מול איראן: זה מה שנמחק מחוק הביטחון של ארה\"ב",
       "summary": "סעיף אחד עסק בפיתוח וייצור ביטחוני משותפים, השני בהרחבת שיתוף המודיעין עם ישראל. לפי הטור, האחריות להשמטה חוצה מפלגות בוושינגטון",
@@ -75,6 +138,24 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-10T11:50:07.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22037638",
+      "title": "הסרטון המדאיג של מיכל מ\"ווארט\": \"לא חיים לנצח\"",
+      "summary": "בסרטון חריג מתוך רכבה, כוכבת תוכנית השידוכים פנתה לעוקביה, ושיתפה מסר מסתורי על זמניות החיים מבלי לחשוף את הסיבה המלאה: \"אני לא כל כך יכולה לדבר על זה\"",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22037638",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-10T11:49:32.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/global/article/22037678",
+      "title": "משטרה הוזעקה: ג׳סטין ביבר מסתבך (שוב)",
+      "summary": "מסיבת חג מולד פרטית בהוליווד קיבלה במהלך הלילה תפנית לא צפויה, כשההופעה של ג'סטין ביבר משכה תשומת לב גם מחוץ לרשימת האורחים",
+      "link": "https://www.israelhayom.co.il/forreal/global/article/22037678",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-10T11:47:59.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/hybvqeogqg",
@@ -86,6 +167,24 @@
       "pubDate": "2026-12-10T11:47:49.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/tech/tech-news/article/22037591",
+      "title": "אחרי שגילה פרצות: אנתרופיק חוסמת את קלוד",
+      "summary": "ימים ספורים לאחר שאנתרופיק ו-OpenAI הודו כי מודלים שלהן איתרו חולשות במערכות ההצפנה של האינטרנט, אנתרופיק מעדכנת את מדיניות השימוש • קלוד ייחסם מפני פיתוח דרכים חדשות לפיצוח הצפנות קיימות ועתידיות",
+      "link": "https://www.israelhayom.co.il/tech/tech-news/article/22037591",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-10T11:46:52.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22037589",
+      "title": "דאגה ממצבו הרפואי של לוקה דונצ'יץ': \"נדלקו אורות האזהרה\"",
+      "summary": "אחרי שנים של פציעות בשרירים האחוריים ברגלו השמאלית, כוכב הלייקרס סובל הפעם מחבלה דווקא בשוק ברגלו הימנית • הסלובני לא התאמן יומיים, וייעדר מול יוטה על מנת לנוח חמישה ימים נוספים • מחשש מחזרה מוקדמת מפציעה, כפי שקרה יותר מפעם אחת בעבר, צף מחדש",
+      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22037589",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-10T11:45:40.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/opinions/article-1397301",
       "title": "הדבק שחיבר את ממשלת איזנקוט עלול להפוך לנקודת התורפה שלה | ד\"ר איתן לסרי",
       "summary": "הקמת ממשלת איזנקוט, ההסכמות עם החרדים וההישענות על המפלגות הערביות מעוררות שאלות באשר לאמינות הבטחות הבחירות וליכולת המשילות. המבחן האמיתי של הקואליציה יחל דווקא לאחר השבעתה",
@@ -93,6 +192,24 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-10T11:43:38.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22037444",
+      "title": "פחות מ-1%: הנתון הקיצוני של הפועל תל אביב ביורוליג",
+      "summary": "בדיקת \"היום\" חושפת את הפערים העצומים בשיתוף השחקנים המקומיים במפעל הבכיר באירופה • האדומים העניקו לישראלים ולמתאזרחים 19 דקות בלבד מתוך 3,000, כשרק שתי קבוצות מדורגות מתחתיהם • מכבי תל אביב, לעומת זאת, ניצבת במקום החמישי עם 28%",
+      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22037444",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-10T11:42:23.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/business/consumers/article/22037534",
+      "title": "ביט מייקרת שוב את העמלות: כמה תשלמו ומי יושפע מהשינוי?",
+      "summary": "אפליקציית התשלומים ביט הודיעה על העלאת עמלת קבלת הכספים מ-0.8% ל-1.1% למשתמשים המקבלים יותר מ-25 אלף שקלים בשנה • בבנק הפועלים טוענים כי ההתייקרות תשפיע על כ-9% בלבד ממשתמשי האפליקציה",
+      "link": "https://www.israelhayom.co.il/business/consumers/article/22037534",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-10T11:39:28.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/world-news/kaliningrad-putin-threat-europe",
@@ -123,12 +240,57 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1397300",
+      "title": "רונן צור מעריך: דרמה פוליטית עשויה להגיע מהכיוון של הליכוד בשעות הקרובות",
+      "summary": "שעות לפני השבעת ממשלת איזנקוט, היועץ האסטרטגי רונן צור מעריך כי ההפתעה הערב עשויה להגיע דווקא משורות הליכוד, ומסמן את חברי הכנסת שעשויים להפתיע את נתניהו ברגע האחרון",
+      "link": "https://www.maariv.co.il/news/politics/article-1397300",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-10T11:37:40.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1397300",
       "title": "רונן צור מעריך: דרמה פוליטית מהכיוון של הליכוד בשעות הקרובות",
       "summary": "שעות לפני השבעת ממשלת איזנקוט, היועץ האסטרטגי רונן צור מעריך כי ההפתעה הערב עשויה להגיע דווקא משורות הליכוד, ומסמן את חברי הכנסת שעשויים להפתיע את נתניהו ברגע האחרון",
       "link": "https://www.maariv.co.il/news/politics/article-1397300",
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-10T11:37:40.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/magazine/shishabat/article/22036043",
+      "title": "משי קלינשטיין נכנסה למלכודת, מול כל המדינה. לא מגיע לה",
+      "summary": "בכפפות משי החמיאו לה ב\"הכוכב הבא\" והבהירו שהיא כאן בזכות עצמה, אבל אל תשכחו מי ההורים שלה • גם שאר הנפו-בייביז ניסו בריאליטי לשבור את כבלי הייחוס, ונכשלו • וגם: סדרה להתמכר אליה, אחת לוותר עליה - וההרגל המסריח שחזר למסך",
+      "link": "https://www.israelhayom.co.il/magazine/shishabat/article/22036043",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-10T11:36:58.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/magazine/hashavua/article/22037317",
+      "title": "לברון ומסי הבאים: כשהחוג יצא משליטה, והילד מדמיין פודיום",
+      "summary": "בן 13 עם פוסטר של ג'ודוקא יפני בחדר • נערים שנפגשים במסדרון עם ארטיום דולגופיאט • ובוגרים שמכוונים למדליה ב-2032 • ראיון עם אייל אהרנסון, מנהל אקדמיית וינגייט למצוינות בספורט: \"אפשר לייצר ספורטאים אולימפיים באופן שיטתי\"",
+      "link": "https://www.israelhayom.co.il/magazine/hashavua/article/22037317",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-10T11:36:40.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/22037455",
+      "title": "טלי אורן שלחה מסר ברור למירי רגב: \"פעם אחרונה שאת משתמשת בקול שלי\"",
+      "summary": "השחקנית גילתה כי שרת התחבורה השתמשה במשפט המזוהה איתה להעברת מסר פוליטי • כך היא השיבה לה",
+      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22037455",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-10T11:36:17.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/you-may-find-interesting/article/22037500",
+      "title": "הנדסת לוגיסטיקה מתקדמת: המהפכה השקטה שמשנה את רצפת המפעל בישראל",
+      "summary": "שוק השינוע וההרמה מאיץ את המעבר המלא לחשמל וליתיום. מדוע מנהלי הרכש והלוגיסטיקה המובילים כבר לא מסתפקים ביבואן של מותג בודד, וכיצד המודל של \"איגל מלגזות\" מגדיר מחדש את ה-ROI בתעשייה?",
+      "link": "https://www.israelhayom.co.il/you-may-find-interesting/article/22037500",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-10T11:34:46.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/celebs/local-news/383965471",
@@ -138,6 +300,33 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-10T11:34:07.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/tech/tech-news/article/22037378",
+      "title": "118,000,000 דולר בסיכון: האזהרה של אנבידיה - והשכר החדש של ג'נסן הואנג",
+      "summary": "בדוח הרבעוני המעוכב שהגישה לרשות ניירות הערך, אנבידיה זינקה משלוש ל-11 אזהרות סיכון חמורות - מהפסדים על שבבים בסין וקנסות ייצוא, ועד תביעות משקיעים ובדיקת סיווגים ביטחוניים • במקביל, שכרו של המנכ\"ל ג'נסן הואנג קוצץ לדולר אחד בלבד עד 2028",
+      "link": "https://www.israelhayom.co.il/tech/tech-news/article/22037378",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-10T11:32:19.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22035075",
+      "title": "הודח מקורס טיס - וההיכרות עם אשתו בחוף: 5 דברים שלא ידעתם על איזנקוט",
+      "summary": "לפני שכבש את צמרת הפיקוד והפוליטיקה, דרכו של גדי איזנקוט הייתה מלאה בתפניות מפתיעות • מהרומן שהתחיל במועדון השיט באילת ועד לתחנה הראשונה והלא-צפויה שלו בצה\"ל: חמישה פרטים שכנראה לא הכרתם",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22035075",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-10T11:31:11.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/weather/article/22037206",
+      "title": "לאחר 12 ימי גשם רצופים: אלו השיאניות בארץ - וזה מה שצפוי בהמשך",
+      "summary": "המערכת החורפית נכנסת להפוגה אחרי 12 ימי גשם רצופים, שהביאו 100 עד 250 מ\"מ ברחבי הארץ ופתחו את עונת השלג בחרמון • ממוצע הטמפרטורות הארצי בדצמבר נמוך עד כה ב-1.9 מעלות מהרגיל • ביום ראשון בערב חזית קרה תביא גשמים חזקים וסופות רעמים",
+      "link": "https://www.israelhayom.co.il/weather/article/22037206",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-10T11:27:49.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/weather/article/22037206",
@@ -228,6 +417,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-10T11:18:16.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/tech/tech-news/article/22036923",
+      "title": "האיש של אנבידיה בישראל: הצעד החדש יצמצם את התלות",
+      "summary": "אופיר זמיר, דירקטור בכיר לתשתיות AI באנבידיה ישראל, מלווה מקרוב את פריסת יותר מ-200 אלף המעבדים הגרפיים שינחתו בארץ עד 2030 • בריאיון מיוחד הוא מסביר מה ההבדל בין חוות שרתים רגילה ל\"מפעל AI\", איך שבבים שפותחו ביקנעם יפעילו אותו - ואיך מתגברים על מגבלות החשמל",
+      "link": "https://www.israelhayom.co.il/tech/tech-news/article/22036923",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-10T11:14:16.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/tech/tech-news/article/22036923",
@@ -31098,60 +31296,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-05T12:24:49.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/tech/space/article/21999388",
-      "title": "נאס\"א חושפת: תיעוד מרהיב של הכוכב שהתפוצץ בשנת 1572",
-      "summary": "לפני 450 שנה הבחין האסטרונום טיכו ברהה באור מסתורי שהופיע בשמיים ונראה אפילו לאור יום • כעת משחררים חוקרים סרטון טיים-לאפס מרהיב המבוסס על נתוני טלסקופ צ'נדרה של נאס\"א, שמציג מקרוב את שרידי הסופרנובה ומגלה מה באמת קרה לכוכב שהתפוצץ",
-      "link": "https://www.israelhayom.co.il/tech/space/article/21999388",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-05T12:10:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/21999574",
-      "title": "בלי עונש מוות ועם התנצלות: מה יעלה בגורלו של רוצח מנכ\"ל ענקית ביטוחי הבריאות?",
-      "summary": "במכתב לשופטת התנצל לואיג'י מנג'יוני בפני משפחת הקורבן והסתייג מתומכיו • סנגוריו חשפו את הידרדרותו הנפשית וסירוב חברת הביטוח • ומה דורשת התביעה?",
-      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/21999574",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-05T12:10:19.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/opinions/383964619",
-      "title": "האפיפיור כרך בין הנוצרים לפלסטינים - אבל התעלם מהמציאות בשטח",
-      "summary": "גינוי האפיפיור להצבת כנסיות ביהודה ושומרון הציף מחדש את שאלת עתידם של הנוצרים במזרח התיכון. במקביל, הוותיקן מתעלם מהנתונים הדמוגרפיים ומהמציאות המורכבת של הקהילות הנוצריות באזור ובאירופה",
-      "link": "https://www.walla.co.il/news/opinions/383964619",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-05T12:03:44.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1395521",
-      "title": "יותר ממיליארד בני אדם ראו את התמונה השלו - היום הוא הלך לעולמו",
-      "summary": "צ'אק או'ריר, שצילם את הגבעה הירוקה שהפכה לרקע המפורסם של Windows XP, הלך לעולמו בגיל 84. מאחורי התמונה שנחשפו אליה יותר ממיליארד בני אדם מסתתר סיפור מקרי שהתחיל בנסיעה בקליפורניה",
-      "link": "https://www.maariv.co.il/news/world/article-1395521",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-05T12:03:28.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1395521",
-      "title": "הצלם שהגיע לכל מסך מחשב בעולם הלך לעולמו בגיל 84",
-      "summary": "צ'אק או'ריר, שצילם את הגבעה הירוקה שהפכה לרקע המפורסם של Windows XP, הלך לעולמו בגיל 84. מאחורי התמונה שנחשפו אליה יותר ממיליארד בני אדם מסתתר סיפור מקרי שהתחיל בנסיעה בקליפורניה",
-      "link": "https://www.maariv.co.il/news/world/article-1395521",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-05T12:03:28.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3878601",
-      "title": "חוזרים לישראל? ההתאחדות פועלת לשחק מול בלארוס בארץ",
-      "summary": "משחקי ההישרדות בדרג ב' של ליגת האומות יפגישו את נבחרת ישראל עם בלארוס בחודש מרץ. שתי הנבחרות לא מורשות לארח בשטחן ושתיהן פועלות להחזרת הנורמליות לקראת מוקדמות היורו",
-      "link": "https://sports.walla.co.il/item/3878601",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-05T12:02:41.000Z"
     }
   ]
 }
