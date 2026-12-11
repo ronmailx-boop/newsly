@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T11:01:01.630Z",
+  "updatedAt": "2026-12-11T11:15:52.632Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,42 @@
     }
   ],
   "items": [
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/s1gpiiteqe",
+      "title": "איזנקוט החליט: זה מזכיר הממשלה החדש",
+      "summary": "ראש הממשלה הודיע על מינויו של ירדן בר יוסף לתפקיד מזכיר הממשלה. בר יוסף הוא משפטן ומומחה למדיניות ציבורית שייסד את התוכנית לדיפלומטיה ציבורית באוניברסיטת רייכמן: \"נשיב את הממלכתיות, האמון והמקצועיות לדרג הציבורי\"",
+      "link": "https://www.ynet.co.il/news/article/s1gpiiteqe",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-11T11:06:05.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/ryahyrflmx",
+      "title": "חזר ללשכה, נכנס לסערה: הסוגיות הבוערות שהעלה הרמטכ\"ל בפני ליברמן",
+      "summary": "אחרי פגישה ב-4 עיניים עם זמיר, ליברמן צולל להכרעות הבוערות: היערכות להתלקחות מחודשת מול איראן, העברת 25 מיליארד שקל להתעצמות, שחרור סבב המינויים בצמרת צה\"ל, והחזרת המעצרים המנהליים ביהודה ושומרון. בשיחה בין השניים, העלה הרמטכ\"ל את סוגיית המחסור בחיילים, מול חוק הפטור המתגבש",
+      "link": "https://www.ynet.co.il/news/article/ryahyrflmx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-11T11:03:48.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/political-news/eisenkot-names-yarden-ben-yosef-government",
+      "title": "ראש הממשלה איזנקוט החליט: זה יהיה מזכיר הממשלה הבא",
+      "summary": "ירדן בן יוסף, משפטן ומומחה למדיניות ציבורית, כיהן כחבר המועצה להשכלה גבוהה וכסמנכ״ל קרן שוסטרמן | ראש הממשלה: ״יוביל את עבודת הממשלה ה־38 במצוינות, במקצועיות ובממלכתיות״ (חדשות)",
+      "link": "https://www.kikar.co.il/political-news/eisenkot-names-yarden-ben-yosef-government",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-11T11:03:19.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22045095",
+      "title": "היועץ האסטרטגי ישמש מזכיר הממשלה | המינויים של רה\"מ והשרים",
+      "summary": "איזנקוט בחר בירדן בן יוסף, משפטן וסא\"ל במילואים במערך המבצעים המיוחדים של אמ\"ן, לתפקיד מזכיר הממשלה • לפיד ימנה את יועצו המדיני למנכ\"ל משרד החוץ • מינויים חדשים גם במשרדי התקשורת, התיירות וביטחון הפנים",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22045095",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-11T10:59:25.000Z"
+    },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1397643",
       "title": "מה שנתניהו לא הצליח לספק לטראמפ – איזנקוט עשוי להביא",
@@ -68,6 +104,15 @@
       "pubDate": "2026-12-11T10:48:00.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/22044963",
+      "title": "גם כתבת חדשות 12 הגיעה: חגיגת יום ההולדת הגדולה של הביצה",
+      "summary": "יותר מ-1,200 אורחים, הופעה חיה של מרגול ורשימת מוזמנים שנראית כמו מי ומי בבידור הישראלי • האירוע השנתי של אורי צרור בהרצליה הפך שוב למפגש של כוכבים, עיתונאים ואנשי עסקים • מי עוד הגיע?",
+      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22044963",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-11T10:42:08.000Z"
+    },
+    {
       "id": "walla:https://www.walla.co.il/news/military/383965574",
       "title": "מאחורי הודעת הפרישה של מנכ\"ל משרד הביטחון: המהלך של ליברמן",
       "summary": "אמיר ברעם הודיע על סיום תפקידו, וליברמן מתכנן שינויים נוספים בצמרת משרד הביטחון. גם המזכיר הצבאי של רה\"מ צפוי לסיים; שלושה מועמדים להחליפו",
@@ -102,6 +147,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-11T10:35:33.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22038344",
+      "title": "מתחת לחופה בפעם השנייה: מור ממן ודוד אזולאי מתחתנים",
+      "summary": "שנה וחצי אחרי החופה הראשונה, ושבעה חודשים אחרי שהתגרשו, מלכת היופי לשעבר ואיש הנדל\"ן הופכים שוב לבעל ואשה: \"בפעם השנייה בנחת וברצון\"",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22038344",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-11T10:33:57.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/world/383965575",
@@ -210,6 +264,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-11T10:13:43.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/business/article/22044846",
+      "title": "המשימה הראשונה של שרת התקשורת: תאשר את הצעד הדרמטי בבזק?",
+      "summary": "הדרג המקצועי במשרד התקשורת אישר את ביטול ההפרדה המבנית בבזק • המהלך צפוי לאפשר לחברה ליהנות מנכס מס של 1.3 מיליארד שקל שנצבר בעקבות הפסדי yes לאורך השנים • מניית בזק מזנקת בכמעט 5% בבורסה",
+      "link": "https://www.israelhayom.co.il/business/article/22044846",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-11T10:13:28.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/business/article/22044846",
@@ -31341,78 +31404,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-06T11:18:34.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22004972",
-      "title": "עם זמרים מאיראן וסוריה: האלבום החדש של דודו טסה וג'וני גרינווד",
-      "summary": "האלבום החדש של הצמד, שהקים את הפרויקט Jarak Qaribak, כולל גרסאות חדשות לשירי האהבה הערביים הגדולים ביותר של המזרח התיכון • בין הזמרים שלוקחים חלק ישנם גם מי שמתגוררים במדינות אויב • טסה: \"רוצה להקדיש את האלבום לנו, לאחר ולמוזיקה, שלעיתים מזכירה לנו שאפשר להיות שונים ולהקשיב זה לזה\"",
-      "link": "https://www.israelhayom.co.il/culture/music/article/22004972",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T11:14:13.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/synagogue-worshipper-collapses-dies-during-prayer",
-      "title": "לעיני המתפללים: האורח התמוטט באמצע התפילה בבית הכנסת – ונפטר",
-      "summary": "גבר כבן 64, תושב ירושלים שהגיע להתארח אצל בתו במהלך השבת, התמוטט לפתע במהלך התפילה בבית הכנסת 'משכן שרה' בעיר. כוחות הרפואה שהוזעקו למקום ביצעו בו פעולות החייאה ממושכות, אך למרבה הצער נאלצו לקבוע את מותו. בזכות פעילות מתנדבי זק\"א מרחב נגב, גופתו שוחררה לקבורה והוא הובא למנוחות בירושלים (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/synagogue-worshipper-collapses-dies-during-prayer",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T11:13:29.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1395809",
-      "title": "שנה אחרי הפיגוע הרצחני בבונדיי: קבלת הפנים הקרה שקיבל ראש ממשלת אוסטרליה",
-      "summary": "שנה לאחר הפיגוע בבונדיי ביץ' באוסטרליה ציינו בקהילה היהודית את יום השנה לטבח, בנוכחות אנתוני אלבניזי. לפני כשבוע קיבל אחמד אל אחמד, שניטרל את אחד המחבלים, את העיטור האזרחי הגבוה ביותר במדינה",
-      "link": "https://www.maariv.co.il/news/world/article-1395809",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-06T11:12:16.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/article/22005717",
-      "title": "בשווי 40 אלף דולר: גנב גלגל מרכב הירח של נאס\"א וניסה למכור אותו בפייסבוק",
-      "summary": "קבלן לשעבר בסוכנות החלל נאס\"א הודה שגנב גלגל מרכב חלל מתוחכם המיועד לחקור את הירח וניסה למכור אותו ברשת החברתית • החלק הגנוב אינו גלגל רגיל, אלא רכיב הנדסי ייעודי שנבנה עבור רכב החלל שעלותו נאמדת בכ-450 מיליון דולר",
-      "link": "https://www.israelhayom.co.il/news/article/22005717",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T11:09:25.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rj3wy6mgml",
-      "title": "איזנקוט ונתניהו, הקימו ממשלת אחדות ושימו סוף לחרפת ההשתמטות",
-      "summary": "הכניעה לדרישות המפלגות החרדיות במשא ומתן הקואליציוני היא התנערות מהאחריות הלאומית שמצופה משני ראשי הגושים. במקום לגרור את ישראל לבחירות נוספות, עליהם להתפשר בסוגיות האחרות ולהקים ממשלה שתבטיח שוויון בנטל ולכידות אמיתית בחברה הישראלית",
-      "link": "https://www.ynet.co.il/news/article/rj3wy6mgml",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-06T11:08:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22005761",
-      "title": "על רקע המגעים להקמת הממשלה: התפקיד שבו מעוניין מאיר פרוש",
-      "summary": "לפי מקורות, חבר הכנסת מיהדות התורה מעוניין בתיק ירושלים והמורשת ומפעיל לחץ על דגל התורה להתחשב בדרישותיו • הפלגים החסידיים שכרו עורך דין מטעמם לגיבוש מתווה הגיוס • פרוש לא מסר תגובה לפנייתנו",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22005761",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T11:06:17.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22005757",
-      "title": "לא חשבתם לטוס לשם: 3 יעדים מפתיעים במרחק טיסה ישירה מישראל",
-      "summary": "בזמן שכולם מזמינים טיסות לאותן בירות אירופיות מוכרות, יש כמה ערים שנשארו מתחת לרדאר של הישראלים ומציעות שילוב של קולינריה, שופינג, היסטוריה ונופים מרהיבים - בלי להסתבך עם טיסות המשך",
-      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22005757",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T11:06:06.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22005695",
-      "title": "רגע לפני חגיגות המאה: המלון הוותיק סוגר את שעריו",
-      "summary": "מלון שאירח בני מלוכה, מנהיגים וכוכבים מאז 1927 ייסגר לשיפוץ של שנתיים וחצי • לפני כן יעלו למכירה פומבית כ-2,800 פריטים מחדריו • חלקם במחיר פתיחה של 30 אירו בלבד",
-      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22005695",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T11:03:13.000Z"
     }
   ]
 }
