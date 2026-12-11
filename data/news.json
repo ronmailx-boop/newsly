@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T19:16:04.096Z",
+  "updatedAt": "2026-12-11T19:31:01.432Z",
   "sources": [
     {
       "key": "ynet",
@@ -88,7 +88,7 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/bkbfq6fgmg",
       "title": "תגובת ממדאני להשבעת איזנקוט, והברכה ממלך מרוקו: \"שמח לשמוע שרה\"מ מרוקאי\"",
-      "summary": "שר החוץ לפיד שוחח עם מקבילו ממרוקו, שסיפר: \"המלך ואני שמחנו מאוד לשמוע שראש הממשלה החדש מרוקאי\". בהמשך דיבר גם עם ראש המודיעין של מצרים - שטרם התייחסה רשמית לחילופי השלטון. ראש העיר ניו יורק בירך על החלפת נתניהו, אך האשים את ישראל בביצוע \"רצח עם\" בעזה. כך הגיבו סנדרס ואל-סייד",
+      "summary": "שר החוץ לפיד שוחח עם מקבילו ממרוקו, שסיפר: \"המלך ואני שמחנו מאוד לשמוע שראש הממשלה החדש מרוקאי\". בהמשך דיבר גם עם ראש המודיעין של מצרים - שטרם התייחסה רשמית לחילופי השלטון. באיחוד האמירויות בירכו את איזנקוט, ראש העיר ניו יורק התרצה מהחלפת נתניהו אך האשים את ישראל בביצוע \"רצח עם\" בעזה. כך הגיבו סנדרס ואל-סייד",
       "link": "https://www.ynet.co.il/news/article/bkbfq6fgmg",
       "source": "ynet",
       "sourceKey": "ynet",
@@ -138,6 +138,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-11T18:18:10.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1397737",
+      "title": "3,404 שבויים בדרך הביתה: ההכרזה של דונלד טראמפ",
+      "summary": "טראמפ הודיע כי פוטין הסכים לשתי הפסקות אש לרגל החגים, וכי הושלם הסכם להשבת 3,404 שבויים מרוסיה ומאוקראינה. במקביל נבחנת בקשה להפוגה נוספת, כשהנשיא האמריקאי מקווה להתקדמות לקראת סיום המלחמה",
+      "link": "https://www.maariv.co.il/news/world/article-1397737",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-11T18:16:40.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1397737",
@@ -30054,105 +30063,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-06T19:31:05.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rk007177exg",
-      "title": "איזנקוט: אין מנוס אלא להקים ממשלה חדשה תחילה, ומשם להמשיך מו\"מ להרחבתה",
-      "summary": "בהצהרתו אמר איזנקוט שידו ״תמשיך להיות מושטת לכל הסיעות״, גם לליכוד, אך ציין: \"האפשרות לממשלת אחדות נדחתה על הסף, ולא על ידי. מי שאומר אחרת - משקר ביודעין\". את הממשלה היוצאת האשים ב\"קידום מהלכים מבצעיים כקלף במשא ומתן\": \"זהו מצב מסוכן. הגיע הזמן לבלימת חירום\". צפו בנאום המלא",
-      "link": "https://www.ynet.co.il/news/article/rk007177exg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-06T19:30:14.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383964830",
-      "title": "\"דחוף אמבולנסים לבלפור\": התגובות הציניות במערכת הפוליטית",
-      "summary": "גדי איזנקוט הכריז כי \"עלה בידו\" והתגובות מהגזרה הפוליטית זורמות בקצב מסחרר. בקואליציה היוצאת תוקפים בזעם, ואילו בגוש השינוי חוגגים | כל הציטוטים",
-      "link": "https://www.walla.co.il/news/politics/383964830",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-06T19:28:00.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383964830",
-      "title": "\"אמבולנסים בדרך לבלפור\": התגובות הציניות במערכת הפוליטית",
-      "summary": "גדי איזנקוט הכריז כי \"עלה בידו\" והתגובות מהגזרה הפוליטית זורמות בקצב מסחרר. בקואליציה היוצאת תוקפים בזעם, ואילו בגוש השינוי חוגגים | כל הציטוטים",
-      "link": "https://www.walla.co.il/news/politics/383964830",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-06T19:28:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22010219",
-      "title": "נתניהו על הכרזת איזנקוט: \"לא מתפטרים, מתנגדים\" | כל התגובות במערכת הפוליטית",
-      "summary": "פחות משלוש שעות לפני פקיעת המנדט, יו\"ר מפלגת ישר! הודיע רשמית כי עלה בידו להרכיב את הממשלה ה-38 • לפיד בירך: \"נעשה הכול כדי לסייע\" • הליכוד: \"עלה בידי טיבי\" • בן גביר עקץ: \"אללה בידם\"",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22010219",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T19:27:31.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22010219",
-      "title": "הליכוד על הכרזת איזנקוט: \"עלה בידי טיבי\" | כל התגובות במערכת הפוליטית",
-      "summary": "פחות משלוש שעות לפני פקיעת המנדט, יו\"ר מפלגת ישר! הודיע רשמית כי עלה בידו להרכיב את הממשלה ה-38 • לפיד בירך: \"נעשה הכול כדי לסייע\" • בן גביר עקץ: \"אללה בידם\"",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22010219",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T19:27:31.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22010219",
-      "title": "בגוש השינוי מברכים, בגוש נתניהו זועמים: התגובות על ה\"עלה בידי\" של איזנקוט",
-      "summary": "",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22010219",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T19:27:31.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/eisenkot-announces-forms-government",
-      "title": "המסר של הרצוג לאיזנקוט: \"צריך למנוע בחירות נוספות\"",
-      "summary": "בשיחת טלפון דרמטית יו\"ר 'ישר!' גדי איזנקוט הודיע לנשיא המדינה יצחק הרצוג כי עלה בידו להרכיב את הממשלה, מבלי שהחרדים הודיעו שהצטרפו | הנשיא הגיב: \"צריך למנוע בחירות נוספות ולמנוע קרע בעם״ | כעת עובר הכדור ליו\"ר הכנסת, מתן כהנא - שדעתו בנושא אינה ברורה (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/eisenkot-announces-forms-government",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T19:24:34.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22010063",
-      "title": "צופית גרנט מודה: \"מרעיד לי את הלב\"",
-      "summary": "מגישת הטלוויזיה ואישתו של הזמר והיוצר שולי רנד תיעדה רגע פרטי בביתה והודתה",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22010063",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T19:22:49.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22010067",
-      "title": "התנועה הקטנה שמסגירה את קייט מידלטון מול הנסיך ויליאם",
-      "summary": "מומחה לשפת גוף ניתח את קייט מידלטון והנסיך וויליאם בקבלת הפנים האחרונה בטירת וינדזור, וזיהה הבדל אחד ברור ביניהם • תנועה קטנה שלה מזכירה את הנסיכה דיאנה • ומה שהידיים של וויליאם מגלות על היחסים עם אביו",
-      "link": "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22010067",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T19:19:25.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/hkthfe7eqg",
-      "title": "איש בגוש השינוי לא העמיד את נתניהו מול אחדות בלי חרדים",
-      "summary": "אחרי שלוש שנות מלחמה שגבתה אלפי הרוגים ורבבות פצועים, אלו שמתיימרים להיקרא גוש השינוי מקבלים מהרבנים אישור לשחרר מצה\"ל עשרות אלפי צעירים בריאים. זה אפילו לא בושה, זה כרסום ביסודות הציונות",
-      "link": "https://www.ynet.co.il/news/article/hkthfe7eqg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-06T19:18:54.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/hanukkah-candle-lighting-students-watch-rabbi",
-      "title": "הַמֵּאִיר לָאָרֶץ; התלמידים חזו בנועם עבודתו של רבם בהדלקת הנרות",
-      "summary": "ראש מוסדות 'המאיר לארץ', הגאון רבי ישראל אברג'ל, בהדלקת נר שלישי של חנוכה | במעמד השתתפו כלל תלמידיו מרחבי הארץ שבאו לחזות בנועם עבודתו (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/hanukkah-candle-lighting-students-watch-rabbi",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T19:17:30.000Z"
     }
   ]
 }
