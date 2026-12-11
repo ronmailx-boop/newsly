@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T20:15:49.194Z",
+  "updatedAt": "2026-12-11T20:31:01.977Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/ryxoprtl7l",
+      "title": "דיווחים על אירוע ירי במרכז איסלאמי בארצות הברית: \"יש נפגעים\"",
+      "summary": "משטרת העיר מילווקי שבמדינת ויסקונסין עדכנה על אירוע ירי במרכז איסלאמי בעיר, היורה טרם נעצר: \"נראה שישנם נפגעים רבים כתוצאה מירי, החשוד חמוש באקדח\"",
+      "link": "https://www.ynet.co.il/news/article/ryxoprtl7l",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-11T20:17:14.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/travel/aviation/article/22046671",
+      "title": "מחדל אבטחה בענקית הלואו-קוסט: פרטים אישיים של חצי מיליון נוסעים נחשפו",
+      "summary": "ענקית הלואו-קוסט האירית, ריינאייר, הודיעה כי שמות, פרטי התקשרות ומספרי הזמנות של מאות אלפי נוסעים נחשפו בעקבות פרצת אבטחה אצל ספק שירותי התשלומים שלה • החברה החלה לעדכן את הלקוחות שנפגעו • גם חברות תעופה גדולות נוספות משתמשות בשירותי אותו ספק",
+      "link": "https://www.israelhayom.co.il/travel/aviation/article/22046671",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-11T20:14:59.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/weather/article/22046603",
+      "title": "אחרי 310 מ\"מ: שבת רגועה לפני שהגשם והשלג חוזרים",
+      "summary": "בשבת הבוקר יהיה נוח, ובהמשך ייתכן גשם מקומי בעיקר בדרום • בראשון בערב הגשם יתחזק בצפון ובמרכז, ובשני צפוי שלג בחרמון • מערכת נוספת צפויה להיכנס בלילה שבין שני לשלישי ולהביא עמה כמה ימים של גשם וקור",
+      "link": "https://www.israelhayom.co.il/weather/article/22046603",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-11T20:12:34.000Z"
+    },
     {
       "id": "walla:https://www.walla.co.il/news/world/383965624",
       "title": "כבר ערכו סיור: המדינה מאפריקה ששוקלת להצטרף לכוח הייצוב בעזה",
@@ -29901,33 +29928,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-06T20:31:22.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3878630",
-      "title": "גשם של דמעות: בית\"ר חטפה גם מב\"ש - שחזרה לנצח",
-      "summary": "האלופה עלתה ליתרון בטדי משער של זאהי אחמד (49), שבישל את השני לג'בון איסט (82). סגניתה המתוסכלת איבדה את מיגל סילבה (30) ואלכסיס סרנה (68) בגלל פציעות, קריאות \"תתפטר\" לאלמוג כהן",
-      "link": "https://sports.walla.co.il/item/3878630",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-06T20:30:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/eisenkot-statement-sparks-political-storm",
-      "title": "ליברמן: \"מצפה שנתבשר מחר על הצטרפות יהדות התורה לקואליציית השינוי\"",
-      "summary": "סערה במערכת הפוליטית לאחר הודעתו של יו\"ר ישר גדי איזנקוט כי עלה בידו להרכיב את הממשלה ה-38 | \"צעד נוסף בדהירה של גוש השמאל לממשלת אסון\" (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/eisenkot-statement-sparks-political-storm",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T20:22:51.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22010516",
-      "title": "עם מופע חריג של יובל זוסמן: הפועל ירושלים ניצחה את בני הרצליה",
-      "summary": "הישראלי השפיע בכל תחום על הפרקט, קני לופטון ג'וניור כיכב עם דאבל-דאבל והאדומים נשארו מושלמים בכל המסגרות עם 71:90 באולם היובל",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22010516",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T20:17:10.000Z"
     }
   ]
 }
