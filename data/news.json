@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T05:15:55.140Z",
+  "updatedAt": "2026-12-11T05:30:55.227Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,60 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/political-news/eisenkot-first-cabinet-meeting",
+      "title": "איזנקוט אחרי ההצבעה הסוערת בכנסת: \"נכנסים לתפקיד בתקופה מאוד טעונה\"",
+      "summary": "בישיבה הראשונה של הממשלה ה-38 דיבר גדי איזנקוט על אחריות כבדה וחרדת קודש, והתייחס לכועסים | ההחלטה הראשונה: הרכב הקבינט המדיני-ביטחוני",
+      "link": "https://www.kikar.co.il/political-news/eisenkot-first-cabinet-meeting",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-11T05:27:07.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1397576",
+      "title": "נתניהו הלך, אבל הלחץ נשאר: המבחן של איזנקוט בוושינגטון",
+      "summary": "חילופי השלטון בישראל מעוררים תקווה בקרב הדמוקרטים המתונים, אך באגף הפרוגרסיבי דורשים להגביל את הסיוע הצבאי ולהטיל סנקציות. אצל הרפובליקנים ממתינים לראות כיצד יתפתחו היחסים בין טראמפ לאיזנקוט",
+      "link": "https://www.maariv.co.il/news/world/article-1397576",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-11T05:23:11.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/hamas-iran-react-eisenkot-government",
+      "title": "\"תחילת מתן הדין\": בטהראן מגיבים אחרי חילופי השלטון בירושלים",
+      "summary": "ארגון הטרור חמאס: שינוי הממשלות לא משנה את אופיה הטרוריסטי של ישראל • בטהראן תוקפים: \"קצב עזה הובס כמו תומכיו בוושינגטון\" | התגובות המלאות (בעולם)",
+      "link": "https://www.kikar.co.il/world-news/hamas-iran-react-eisenkot-government",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-11T05:20:37.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/news/weather-forecast-shabbat-storm-sunday-monday",
+      "title": "רעמים, שלג בחרמון וחשש להצפות: זה היום שבו הגשם צפוי לחזור",
+      "summary": "גשמים מקומיים צפויים בשבת בעיקר בדרום הארץ • מיום ראשון בלילה צפויה מערכת חורפית נוספת עם סופות רעמים וחשש להצפות | התחזית המלאה (בארץ)",
+      "link": "https://www.kikar.co.il/news/weather-forecast-shabbat-storm-sunday-monday",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-11T05:15:31.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383965538",
+      "title": "בלי עתיד? בלי תקווה? בלי רוב? הסקר שצריך להדאיג את איזנקוט",
+      "summary": "47% מהציבור מתנגדים לממשלה החדשה, לעומת 43% שתומכים בה. 71% לא היו משנים את הצבעתם בעקבות תוצאות הבחירות, אך בקרב מצביעי גוש איזנקוט שיעור מי שהיו משנים את הצבעתם מגיע ל-35%, ובקרב מצביעי ביחד ל-70%",
+      "link": "https://www.walla.co.il/news/israel/383965538",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-11T05:04:05.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/restaurant-reviews/article/22040418",
+      "title": "מסושי קצבים ועד דגים על החוף: 4 סיבות מצוינות להגיע לאשדוד",
+      "summary": "מסעדת בשרים ותיקה עם תפריט שלא מפסיק להפתיע, כריכי דגים במקום קטן ונחבא, פוד טראק מול הגלים ומסעדה יפנית-פרואנית מרשימה • מיקה לופו וייס יצאה ליום טעימות באשדוד וחזרה עם ארבע המלצות ששוות את הנסיעה",
+      "link": "https://www.israelhayom.co.il/food/restaurant-reviews/article/22040418",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-11T05:04:00.000Z"
+    },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22043584",
       "title": "ישראל לכודה במשבר ממלכתיות: מה שכחנו מאז ימי בן-גוריון?",
@@ -84,6 +138,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-11T04:26:00.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/yokra14986555",
+      "title": "בלי ימי חסד: הסוגיות הנפיצות שמחכות לממשלה החדשה - והמבחן הגדול הראשון",
+      "summary": "קואליציה צרה, משתמטים ומילואימניקים זועמים: גדי איזנקוט ייאלץ לגלות כישורי תמרון יוצאי דופן כדי לשרוד כראש ממשלה. המכשול הראשון - חוק פטור מגיוס, שבלי העברתו החרדים יצביעו נגד התקציב והממשלה תיפול. וזה עוד לפני האופוזיציה הלוחמת בראשות נתניהו",
+      "link": "https://www.ynet.co.il/news/article/yokra14986555",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-11T04:24:25.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/yokra14986555",
@@ -32250,87 +32313,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-06T05:31:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22003563",
-      "title": "מאחורי מסיבות היוקרה מסתתרת תוכנית נקמה אכזרית",
-      "summary": "ג'סי מיי לי (\"צל ועצם\") וטובי סטיבנס (\"מפרשים שחורים\") מככבים ב\"העונה\", דרמת מתח על צעירה שחודרת לחברה הגבוהה בהונג קונג כדי לנקום במשפחה עשירה ורבת עוצמה • דמי מור במרכז סרט תיעודי על הקאמבק הגדול שלה • פרקים חדשים של \"קופה ראשית\" ו\"ברקוני\" ועוד תכנים שעולים היום (ראשון) בטלוויזיה בישראל",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/22003563",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T05:30:43.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3878638",
-      "title": "אבדיה נלחם לבד, פורטלנד התרסקה והודחה מגביע ה-NBA",
-      "summary": "הבלייזרס סיימו עם 36 אחוז מהשדה ומהעונשין והפסידו 102:88 לממפיס ברבע הגמר. הישראלי סיפק 23 נקודות (1 מ-6 מהקו), 9 ריבאונדים ו-5 אסיסטים אבל זה לא הספיק ללא לילארד והנדרסון. מוראנט הוביל עם 26, ספנס",
-      "link": "https://sports.walla.co.il/item/3878638",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-06T05:29:56.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3878638",
-      "title": "אחרי ערב התקפי אומלל: דני אבדיה ופורטלנד הודחו מגביע ה-NBA",
-      "summary": "הבלייזרס סיימו עם 36 אחוז מהשדה ומהעונשין והפסידו 102:88 לממפיס ברבע הגמר. הישראלי סיפק 23 נקודות (1 מ-6 מהקו), 9 ריבאונדים ו-5 אסיסטים אבל זה לא הספיק ללא לילארד והנדרסון. מוראנט הוביל עם 26, ספנס",
-      "link": "https://sports.walla.co.il/item/3878638",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-06T05:29:56.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1395685",
-      "title": "האימפריה מכה שנית: סין עולה שלב במירוץ החימוש בחלל",
-      "summary": "ניסוי חשאי בבייג'ינג חושף נשק המסוגל ליירט טילים מהחלל, ובוושינגטון חוששים כי העליונות האמריקאית נמצאת בסכנה. כעת המרוץ בין המעצמות מקבל תפנית דרמטית",
-      "link": "https://www.maariv.co.il/news/world/article-1395685",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-06T05:26:23.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1395690",
-      "title": "ממשלת לבנון מסרבת להיכנע - וחיזבאללה מכריז על \"יום ראשון השחור\"",
-      "summary": "פעילי חיזבאללה קוראים ל\"יום ראשון השחור\" בלבנון, לאחר חמישה ימי מחאה אלימה שבהם נפצעו יותר מ-80 אנשי ביטחון. נעים קאסם מאיים להמשיך בהפגנות ללא הגבלת זמן, בעוד הממשלה מסרבת לסגת מהחלטותיה",
-      "link": "https://www.maariv.co.il/news/world/article-1395690",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-06T05:24:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22003556",
-      "title": "שעות לפקיעת המנדט: איזנקוט יודיע היום בצהריים לנשיא \"עלה בידי\"",
-      "summary": "יו\"ר \"ישר!\" גדי איזנקוט מתכונן להכריז \"עלה בידי\" בקרוב • ששת הח\"כים של \"ביחד\" הצטרפו למפלגה, אבישר בן חורין - שרת האוצר המיועדת",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22003556",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T05:24:29.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22003556",
-      "title": "שעות לפקיעת המנדט: \"מורדי בנט\" הצטרפו - הרבנים יכריעו היום",
-      "summary": "יו\"ר \"ישר!\" גדי איזנקוט מתכונן להכריז \"עלה בידי\" בקרוב • ששת הח\"כים של \"ביחד\" הצטרפו למפלגה, אבישר בן חורין - שרת האוצר המיועדת",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22003556",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T05:24:29.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1395688",
-      "title": "חיסול בצמרת חמאס: ראש הזרוע הצבאית הותקף בבניין בעזה",
-      "summary": "ראש הממשלה ושר הביטחון הודיעו כי צה\"ל והשב\"כ חיסלו את נאפז סביח, ראש הזרוע הצבאית של חמאס, בתקיפה בבניין רב קומות בעיר עזה. לפי דיווחים מהרצועה, ארבעה בני אדם נהרגו בתקיפה",
-      "link": "https://www.maariv.co.il/news/military/article-1395688",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-06T05:21:41.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22003510",
-      "title": "אכזבה לדני אבדיה: פורטלנד הודחה מגביע ה-NBA ברבע הגמר",
-      "summary": "הטרייל בלייזרס התקשו ללא דמיאן לילארד וג'רו הולידיי, והפסידו 102:88 בבית לממפיס • 23 נקודות לישראלי, שרשם משחק רע מקו העונשין • המנצחת גם עקפה את המפסידה בדרך למקום החמישי במערב",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22003510",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T05:21:11.000Z"
     }
   ]
 }
