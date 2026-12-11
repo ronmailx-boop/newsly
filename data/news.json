@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:45:49.808Z",
+  "updatedAt": "2026-12-11T07:01:12.842Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,60 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim/iran-chief-rabbi-hanukkah-tehran",
+      "title": "20,000 יהודים בטהראן: כך נראה חג החנוכה בבית הכנסת המרכזי של איראן",
+      "summary": "הרב יהודה גראמי, רבה הראשי של איראן, עמד בראש הדלקת הנרות ב'יוסף אבאד', חרף התנאים המורכבים תחת המשטר",
+      "link": "https://www.kikar.co.il/haredim/iran-chief-rabbi-hanukkah-tehran",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-11T06:59:38.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/military/383965539",
+      "title": "לוחמי גולני חזרו מלבנון לבסיס ללא חשמל: \"מתנהלים בחשיכה\"",
+      "summary": "אחרי הלחימה בדרום לבנון הועברו לוחמי גדוד 12 לבסיסים בגולן, שם נתקלו בתנאים קשים. ההורים מוחים על היעדר חשמל ומים חמים ועל הקור בבסיס, ובעקבות פנייתם שוחררו חלק מהלוחמים לבתיהם",
+      "link": "https://www.walla.co.il/news/military/383965539",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-11T06:57:00.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1397592",
+      "title": "גוש נתניהו מחא כפיים לבנט – ושרת האוצר עקצה",
+      "summary": "ההצבעה על הקמת ממשלת איזנקוט המחישה את עומק הקרע בין בנט לשותפיו לשעבר, כאשר לירן אבישר בן חורין לא נותרה אדישה למתרחש במליאה ועקצה את מי שעמד עד לאחרונה בראש מפלגתה",
+      "link": "https://www.maariv.co.il/news/politics/article-1397592",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-11T06:56:53.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/peoples/yishai-lapidot-birthday-surprise-cyprus",
+      "title": "59 שנה והפתעה אחת: ישי לפידות נכנס לבית חב\"ד לאצ'י והתרגש",
+      "summary": "בית חב\"ד בקפריסין הפתיע את הזמר ישי לפידות • הרב מנדי ואסתי ליפסקר עמדו מאחורי החגיגה (ברנז'ה)",
+      "link": "https://www.kikar.co.il/peoples/yishai-lapidot-birthday-surprise-cyprus",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-11T06:52:44.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/opinions/383965549",
+      "title": "לא כולם ניצחו, אבל נתניהו הפסיד: זה היה שווה את המחיר",
+      "summary": "ממי פאר חוגג את חילופי השלטון, מסביר מדוע הפשרות עם החרדים והתמיכה מבחוץ של המפלגות הערביות היו הכרחיות, וקורא למתנגדים להחזיר את המנדט | דעה",
+      "link": "https://www.walla.co.il/news/opinions/383965549",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-11T06:49:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/tech/tech-news/383965550",
+      "title": "מחדל אבטחה עולמי: פרטי הדרכונים של מנהיגי העולם נחשפו",
+      "summary": "פרצות אבטחה במערכות ביקורת הגבולות של שש מדינות חשפו מידע אישי של מיליוני בני אדם, בהם מנהיגים, בני מלוכה ומיליארדרים. מנכ\"ל OpenAI סם אלטמן כבר החליף את דרכונו, וממשלת בריטניה פתחה בחקירה דחופה",
+      "link": "https://www.walla.co.il/tech/tech-news/383965550",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-11T06:45:00.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/political-news/maariv-poll-eisenkot-government-support",
       "title": "סקר: כמה זמן תשרוד הממשלה, והאם מצביעי יהדות התורה תומכים בה?",
@@ -32106,33 +32160,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-06T07:01:22.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1395714",
-      "title": "6 ישראלים נעצרו בחשד לריגול עבור איראן - והפרט המטריד על בני משפחתם",
-      "summary": "שישה צעירים, בהם חייל, נעצרו בחשד לביצוע משימות עבור המודיעין האיראני תמורת תשלום במטבעות דיגיטליים. חלקם פעלו בקבוצת טלגרם בשם \"הסוכנים\" וצילמו אתרים ברחבי הארץ. נגד חמישה יוגשו כתבי אישום",
-      "link": "https://www.maariv.co.il/news/law/article-1395714",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-06T06:53:06.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1395714",
-      "title": "6 ישראלים נעצרו בחשד לריגול עבור איראן - אחד מהם חייל",
-      "summary": "שישה צעירים, בהם חייל, נעצרו בחשד לביצוע משימות עבור המודיעין האיראני תמורת תשלום במטבעות דיגיטליים. חלקם פעלו בקבוצת טלגרם בשם \"הסוכנים\" וצילמו אתרים ברחבי הארץ. נגד חמישה יוגשו כתבי אישום",
-      "link": "https://www.maariv.co.il/news/law/article-1395714",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-06T06:53:06.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22003862",
-      "title": "לא רק לקוחות של העירייה: המיזם שהופך את התושבים לשותפים",
-      "summary": "71 תושבי רחובות מרקעים, מגזרים ושכונות שונות התכנסו במטרה להשפיע על המדיניות העירונית • במסגרת \"אספת האזרחים\" הם מגבשים מנגנון לקביעת השימוש במבני הציבור • \"אנחנו לא צריכים להסכים על הכול כדי לבנות יחד עיר טובה יותר\"",
-      "link": "https://www.israelhayom.co.il/news/local/article/22003862",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T06:48:29.000Z"
     }
   ]
 }
