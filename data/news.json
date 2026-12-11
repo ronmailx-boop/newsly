@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:01:22.512Z",
+  "updatedAt": "2026-12-11T08:15:54.433Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,24 @@
     }
   ],
   "items": [
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/r1511v7ye7e",
+      "title": "הערכה בליכוד: התוכנית של ברקת נגד נתניהו רחבה יותר | זה הסיוע שיקבל מגוש השינוי",
+      "summary": "בליכוד סבורים כי הקריאה הדרמטית של שר הכלכלה היוצא לנתניהו להתפטר מראשות המפלגה היא חלק ממהלך רחב, שכולל גיוס ח\"כים לצורך פיצול הסיעה. בגוש השינוי מתכוונים לסייע לברקת בהליכי חקיקה שיאפשרו פיצול של פחות משליש סיעה כנדרש",
+      "link": "https://www.ynet.co.il/news/article/r1511v7ye7e",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-11T08:05:16.000Z"
+    },
+    {
+      "id": "walla:https://finance.walla.co.il/item/3879097",
+      "title": "מתחת לפני השטח: המלחמה השקטה על העולם של מחר",
+      "summary": "מתחת לפני השטח: המלחמה השקטה על העולם של מחר",
+      "link": "https://finance.walla.co.il/item/3879097",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-11T08:01:00.000Z"
+    },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1397610",
       "title": "גדי איזנקוט בכותל, ליברמן בקריה: היום הראשון של הממשלה החדשה יצא לדרך",
@@ -68,6 +86,15 @@
       "pubDate": "2026-12-11T07:55:28.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/trending-online/article/22044137",
+      "title": "צפו: מה לחשה שרת האוצר לבנט? הקטע ששיגע את הרשת",
+      "summary": "יו\"ר \"ביחד\" הצביע נגד ממשלת איזנקוט, בעוד לירן אבישר בן חורין, שהייתה ברשימתו של בנט ופרשה ממנה לפני מינויה לשרת האוצר, נראתה מסננת לעברו כמה מילים בחיוך • ברשת ניסו לפענח את תנועות שפתיה.",
+      "link": "https://www.israelhayom.co.il/news/trending-online/article/22044137",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-11T07:53:14.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/haredim/ozen-resigns-interior-ministry-dg",
       "title": "ישראל אוזן עוזב את משרד הפנים ונפרד במכתב: זה האיש שהוא בחר להודות לו",
       "summary": "המנכ\"ל הודיע לראש הממשלה ושר הפנים גדי איזנקוט על סיום תפקידו מיד לאחר השבעת הממשלה. במכתבו כתב על \"תחושת שליחות ואחריות ציבורית\"",
@@ -86,6 +113,24 @@
       "pubDate": "2026-12-11T07:50:33.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/opinions-sport/article/22043887",
+      "title": "המהלך הנואש של דימיטריס איטודיס - אבל זה כבר מאוחר",
+      "summary": "המאמן ספסל את הכוכב הגדול וסיליה מיציץ', אבל הפור כבר נפל - והסרבי יישאר בעוד שהיווני יעזוב • את ההחלטות הוא היה צריך לקבל עוד הרבה לפני כן, עכשיו הבעיות של הפועל תל אביב כבר שייכות לסרג'יו סקאריולו",
+      "link": "https://www.israelhayom.co.il/sport/opinions-sport/article/22043887",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-11T07:50:10.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22044092",
+      "title": "הפרידה של מיכל מ\"ווארט\": \"אני עדיין בהדחקה\"",
+      "summary": "כוכבת הריאליטי ששודכה ליהודה גרין, כתבה הבוקר סטורי כואב ומתגעגע. \"הייתי נותנת הכל רק לחבק אותך חיבוק אחד\"",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22044092",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-11T07:46:23.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/security-news/idf-demolishes-gush-etzion-attacker-home",
       "title": "פיצוץ בלילה בחברון: צה\"ל הרס את ביתו של המחבל שדרס שתי קטינות",
       "summary": "לוחמי יהל\"ם הרסו את בית המחבל אמג'ד נתשה, שביצע את פיגוע הדריסה בצומת גוש עציון ב-31 במאי. בצבא הודיעו: הפעילות המבצעית ביהודה ושומרון תימשך",
@@ -93,6 +138,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-11T07:45:38.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/22044117",
+      "title": "אדל פיש מ\"ווארט\": \"לא מאמינה שבחרתי במכוער הזה\"",
+      "summary": "כוכבת ריאליטי השידוכים של רשת 13 לא הצליחה להתאפק אחרי ליל השבעת הממשלה, ושיתפה את הנאום הסוער של איתמר בן גביר מול השר גולדקנופף מיהדות התורה • המילים שבחרה להוסיף לא השאירו מקום לספק",
+      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22044117",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-11T07:41:23.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/haredim-news/secular-teens-returning-to-tradition",
@@ -129,6 +183,24 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-11T07:31:21.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3879179",
+      "title": "אבדיה משלם את המחיר: התלות שהופכת לבעיה של פורטלנד",
+      "summary": "אבדיה משלם את המחיר: התלות שהופכת לבעיה של פורטלנד",
+      "link": "https://sports.walla.co.il/item/3879179",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-11T07:31:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/other/article/22043868",
+      "title": "סערה בגן עדן: הציקלון \"קאני\" זורע הרס במלדיבים",
+      "summary": "ממשלת המלדיבים הכריזו על הסופה כ\"אסון לאומי\" כש-5,000 בני אדם פונו ובתים הוצפו במדינת האיים • טיסות הופסקו לגמרי ואלפים נותרו מבודדים באיים השונים",
+      "link": "https://www.israelhayom.co.il/news/world-news/other/article/22043868",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-11T07:30:11.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1397603",
@@ -534,6 +606,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-11T05:32:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22043650",
+      "title": "חילופי מנכ\"לים וחפיפה עם נתניהו: ממשלת איזנקוט נכנסת לתפקיד",
+      "summary": "ראש הממשלה יעלה לקבר בנו גל, וייפגש עם ראש האופוזיצב-13:00 • ליברמן כבר נפגש עם הרמטכ\"ל ועם שרת האוצר, ועשוי להפוך עוד היום החלטה של קודמו בתפקיד • טראמפ הזמין את איזנקוט לפגישה \"בקרוב מאוד\"",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22043650",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-11T05:28:10.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22043650",
@@ -31836,150 +31917,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-06T08:16:27.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/opinions-sport/article/22004212",
-      "title": "כשכל המצלמות עליו: רן בן שמעון בהתנהגות שלא ראויה למאמן במכבי חיפה",
-      "summary": "ההשתלחות של המאמן בסדריק דון אחרי החמצה גדולה נקלטה בשידור, והמאמן חייב לקחת בחשבון שכל מילה שהוא אומר תישמע • המאמן צריך לאמץ את הקישור האחורי שהצטיין בדרבי • ומדוע הפועל חיפה צריכה להתנצל על מימוש חופש המחאה?",
-      "link": "https://www.israelhayom.co.il/sport/opinions-sport/article/22004212",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T08:15:24.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22004442",
-      "title": "תיכנס לכדורסל הישראלי: יואב כץ יקבל פנייה דרמטית",
-      "summary": "הפועל חיפה בסכנת פירוק לאחר שמנהלת הליגה הלאומית הציבה לה אולטימטום • מספר שחקנים כבר סיכמו בקבוצות אחרות • בהנהלה מעוניינים להציע לבעלי קבוצת הכדורגל לרכוש גם את קבוצת הכדורסל",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22004442",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T08:15:24.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/opinions-sport/article/22004212",
-      "title": "דווקא כשנגמר לה הכישרון, מכבי חיפה החלה לשחק כדורגל",
-      "summary": "הסגל הירוק מוגבל מאוד בלי ברוניניו וברזאו, אבל ההכרה במגבלות שיחקה תפקיד מפתח בניצחון בדרבי • רן בן שמעון צריך לאמץ את החיבור בקישור האחורי, ולא להשתלח בשחקנים כשכל המצלמות עליו • ומדוע הפועל חיפה צריכה להתנצל על מימוש חופש המחאה?",
-      "link": "https://www.israelhayom.co.il/sport/opinions-sport/article/22004212",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T08:15:24.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/consumers/article/22004162",
-      "title": "ה\"פלאפלייה\" של מאור זגורי נמכרת: הקבוצה שרוכשת 60% מרשת אוכל הרחוב",
-      "summary": "קמרי קמעונאות רכשה 60% מרשת אוכל הרחוב \"האק\", שהקים יוצר \"זגורי אימפריה\" עם סוכן האמנים ניב עשת כהן • הרשת, שמונה חמישה סניפים ועוד חמישה בהקמה, מתכננת להתרחב באמצעות עשרות פודטראקים ברחבי הארץ",
-      "link": "https://www.israelhayom.co.il/business/consumers/article/22004162",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T08:14:18.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/consumers/article/22004162",
-      "title": "האקזיט של מאור זגורי: קבוצת הקמעונאות שרוכשת 60% מרשת אוכל הרחוב",
-      "summary": "קמרי קמעונאות רכשה 60% מרשת אוכל הרחוב \"האק\", שהקים יוצר \"זגורי אימפריה\" עם סוכן האמנים ניב עשת כהן • הרשת, שמונה חמישה סניפים ועוד חמישה בהקמה, מתכננת להתרחב באמצעות עשרות פודטראקים ברחבי הארץ",
-      "link": "https://www.israelhayom.co.il/business/consumers/article/22004162",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T08:14:18.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22004381",
-      "title": "5 אורחים: הסוד של שימי תבורי",
-      "summary": "הזמר חמישה עשורים של להיטים בזמר הישראלי • כולל הופעות חמישה אמנים אורחים שזהותם נשמרת בסוד",
-      "link": "https://www.israelhayom.co.il/culture/music/article/22004381",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T08:11:44.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1395747",
-      "title": "תיעוד מפחיד: שלושה עוברי אורח נבלעו באדמה - ושרדו בנס",
-      "summary": "שתי נשים וגבר צעדו ברחוב בטורקיה, כשלפתע נפער מתחתיהם בור בעומק חמישה מטרים. מצלמות האבטחה תיעדו את רגעי האימה, וצוותי החילוץ שהוזעקו למקום הצליחו להוציא את השלושה בחיים",
-      "link": "https://www.maariv.co.il/news/viral/article-1395747",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-06T08:11:43.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/le-pen-courts-meloni-european-right-alliance",
-      "title": "לקראת 2027: לה פן תפגש עם מלוני כדי לבסס ברית ימין אירופית",
-      "summary": "אחרי שנים של מחלוקות בין השתיים, מנהיגת הימין הצרפתי מגיעה לפגישה עם ראש ממשלת איטליה בניסיון לגבש חזית משותפת מול הממסד האירופי (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/le-pen-courts-meloni-european-right-alliance",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T08:09:52.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22004317",
-      "title": "לראשונה מאז מותו של חברה הטוב: דנה אינטרנשיונל חוזרת",
-      "summary": "הזמרת עלתה אמש (שבת) לבמת הבארבי באירוע שציין 22 שנים לפרוצ'י הפקות • עבורה זו הופעה טעונה במיוחד, אחרי שאיבדה את האיש שליווה אותה משנות התשעים ועד הזכייה עם \"דיווה\"",
-      "link": "https://www.israelhayom.co.il/culture/music/article/22004317",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T08:09:13.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22004339",
-      "title": "משי קליינשטיין: \"אני יושבת במונית ובוכה\"",
-      "summary": "רגע אחד מהבית תפס את משי קלינשטיין בדיוק באמצע יום עבודה, ומה שקרה אחר כך כבר היה הרבה פחות זוהר",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22004339",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T08:08:54.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22004289",
-      "title": "התוכנית החלופית של איזנקוט: מה יקרה אם החרדים לא יענו עד הערב",
-      "summary": "המנדט פוקע בחצות, וביהדות התורה עדיין ממתינים להכרעת הרבנים והאדמו\"רים • לאיזנקוט שלוש דרכים: להכריז \"עלה בידי\" על ממשלה בלי החרדים, לבקש מהנשיא ארכה של עד 14 יום, או לאבד את המנדט • המפתח: 11 חברי המשותפת",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22004289",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T08:03:24.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/law/article/22004129",
-      "title": "11 חודשים לאחר ששוחרר ממעצר - נעצר שוב בחשד לירי, בו נרצח אדם",
-      "summary": "בית המשפט החליט לשחרר את רשאד סקאפי למעצר בית למרות התנגדות הפרקליטות, שהזהירה מפני מסוכנותו • לפי כתב אישום חדש, הוא הפר את תנאי שחרורו והשתתף בחילופי ירי באבו תור בירושלים, שבהם נהרג אדם ושלושה נוספים נפצעו",
-      "link": "https://www.israelhayom.co.il/news/law/article/22004129",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T08:03:00.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1395734",
-      "title": "\"לא נוכל לחכות לנאט\"ו\": המלחמה באוקראינה זולגת לפולין",
-      "summary": "טילים וכטב\"מים רוסיים חודרים לשטח פולין, וורשה מחמירה את נהלי ההגנה האווירית ונערכת לתגובה עצמאית במקרה של מתקפה. בקרמלין מזהירים מפני השלכות, ובנאט\"ו חוששים מהסלמה",
-      "link": "https://www.maariv.co.il/news/world/article-1395734",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-06T08:02:36.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/other-sports/article/22004284",
-      "title": "המאמן התחנן שיפרוש, הוא סירב - ואגדת ה-UFC שוב התרסקה",
-      "summary": "ישראל אדסניה ספג הפסד חמישי ברציפות, הפעם לרומן קופילוב שקיבל התראה של שלושה ימים בלבד • הלוחמים הבכירים הגיבו בלעג ובכאב, ועתידו של הכוכב בן ה־37 לוט בערפל • \"אני חושב ששברתי את כף הרגל בסיבוב הראשון או השני\"",
-      "link": "https://www.israelhayom.co.il/sport/other-sports/article/22004284",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T08:02:25.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22004152",
-      "title": "\"קופה ראשית\" הפתיעה בענק, רשת 13 חטפה מכה",
-      "summary": "\"קופה ראשית: הסרט\" ניצח את קשת 2 בפריים טיים של שישי עם 294 אלף צופים, שודר שוב בשבת וכבש גם את המקום הראשון בדירוג הסרטים של נטפליקס בישראל • ברשת 13 נרשמה מפלה: \"מוריה ושגב\" צנחה ל-1.8% ו-49 אלף צופים בלבד, וחן ליברמן בכאן 11 עקפה אותה • אילה חסון התחזקה במהדורת החדשות, בעוד \"הזמר במסכה\" משכה 534 אלף צופים",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/22004152",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T08:02:03.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/what-happens-smokers-after-six-hours",
-      "title": "\"אני פשוט לא רוצה לעשן\": מה קרה למעשנים אחרי 6 שעות?",
-      "summary": "הם ניסו להתאפק, הבטיחו לעצמם ש\"אחרי החגים מפסיקים\", וסבלו מההרגל היומיומי בין הסדרים ובליל שישי. אברהם, דניאל ואושרי חושפים איך מפגש אחד בשיטת אלן קאר הפך את הגמילה ממשימה בלתי אפשרית לשחרור אמיתי - בלי ייסורים ובלי כוח רצון (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/what-happens-smokers-after-six-hours",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T08:01:32.000Z"
     }
   ]
 }
