@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T13:15:54.432Z",
+  "updatedAt": "2026-12-11T13:30:52.392Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,15 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1397687",
+      "title": "מיליי מאיים על פרויקט הנפט הישראלי – ובריטניה מכינה תגובה",
+      "summary": "הסכסוך סביב איי פוקלנד מחריף בעקבות איומיו של נשיא ארגנטינה להטיל סנקציות על חברות המעורבות בקידוחי נפט באזור. בלונדון מגבשים שורת צעדי תגמול חריפים",
+      "link": "https://www.maariv.co.il/news/world/article-1397687",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-11T13:22:16.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/opinions/article-1397685",
       "title": "גל העלייה הבא עלול לתפוס את ישראל לא מוכנה | הרב יעקב ישראל הרצוג",
       "summary": "האנטישמיות הגואה בעולם עשויה להוביל לגל עלייה משמעותי, אך ישראל עדיין אינה ערוכה לכך כראוי. לצד אתגרי הדיור, התעסוקה והתשתיות, דווקא טמונה הזדמנות אסטרטגית",
@@ -48,6 +57,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-11T13:05:51.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/22045567",
+      "title": "אחרי 8 סניפים: רשת ההמבורגרים האהובה פתחה סניף כשר ראשון",
+      "summary": "רשת ההמבורגרים M32, שהתחילה כמטבח רפאים בהרצליה בימי הקורונה והפכה לאחת המבוקשות במשלוחים בישראל, עשתה מהלך שלא עשתה אף פעם • הסניף החדש כבר פתוח לקהל • באיזו עיר הוא נמצא, ולמי הרשת פונה עכשיו לראשונה",
+      "link": "https://www.israelhayom.co.il/food/food-news/article/22045567",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-11T13:04:46.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1397665",
@@ -210,6 +228,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-11T12:27:52.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/rknsfuyx7e",
+      "title": "נרצח ברכב, כשאשתו במושב לידו: אב ל-12 נורה למוות בנגב",
+      "summary": "סלאמה אלעקה נורה למוות ברכב בערערה שבנגב. הוא פונה לבית החולים במצב קשה, שם נאלצו הרופאים לקבוע את מותו. בנוסף, בנו בן ה- 17 נפצע בינוני",
+      "link": "https://www.ynet.co.il/news/article/rknsfuyx7e",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-11T12:24:07.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/rknsfuyx7e",
@@ -1209,6 +1236,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-11T08:00:59.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1397610",
+      "title": "הממשלה של איזנקוט יוצאת לדרך: מי שנכנס ומי שיוצא | עושים סדר",
+      "summary": "אחרי השבעת ממשלת איזנקוט בכנסת, ראש הממשלה הגיע לביקור רשמי במקום. בלי תהליך חפיפה מסודר, אביגדור ליברמן הגיע לקריה ונפגש עם הרמטכ\"ל זמיר | פגישת נתניהו-איזנקוט החלה",
+      "link": "https://www.maariv.co.il/news/politics/article-1397610",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-11T07:59:54.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1397610",
@@ -31044,105 +31080,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-06T13:30:58.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/spain-police-seize-ivory-elephant-items",
-      "title": "ראיתם פעם תכשיט שנהב מקרוב? המשטרה תפסה סוחרים על חם - ופרסמה את הסרטון",
-      "summary": "98 פריטי שנהב פילים נתפסו בספרד במבצע 'Rib-Tool 2026' • שני חשודים נחקרים בחשד לסחר בלתי חוקי במינים מוגנים | זה השווי המוערך של התכשיטים (בעולם)",
-      "link": "https://www.kikar.co.il/world-news/spain-police-seize-ivory-elephant-items",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T13:29:00.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/travel/news-travel/383964746",
-      "title": "מהמרגלות ועד לפסגה: מתיחת הפנים שיעבור החרמון",
-      "summary": "עשרות מיליוני שקלים יושקעו בפיתוח טיילות, מדרחובים, תצפיות ואתרי מורשת ביישובים דרוזיים, צ'רקסיים, בדואיים וערביים בגולן ובגליל ובעוד ערים בארץ. הפרויקטים צפויים להסתיים עד סוף 2027",
-      "link": "https://www.walla.co.il/travel/news-travel/383964746",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-06T13:28:00.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1395840",
-      "title": "גיא פלג הימם את המאזינה: \"בלי נתניהו הוא אוויר. הוא לא מביא שני מצביעים\"",
-      "summary": "סוניה מבת ים, ששבה לישראל לאחר 35 שנים בארצות הברית, שוחחה עם גיא פלג בתוכניתו ב־103fm ושיתפה באכזבתה מנפתלי בנט, שלו הצביעה בבחירות. השיחה התפתחה לדיון על נאמנותם של חברי הכנסת מהליכוד לנתניהו",
-      "link": "https://www.maariv.co.il/news/politics/article-1395840",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-06T13:24:34.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/schumer-announces-retirement-senate-2028",
-      "title": "אחרי 50 שנה בפוליטיקה: הסנאטור היהודי מפתיע - והיורשת המסוכנת שאולי תחליף אותו",
-      "summary": "מנהיג הדמוקרטים בסנאט מודיע במפתיע על פרישה מתוכננת | אחד היהודים הבכירים ביותר בפוליטיקה האמריקנית שעדיין עמד לצד ישראל למרות ביקורת, מודיע כי אלו שנותיו האחרונות הפוליטיקה | ההודעה מגיעה ימים ספורים אחרי שהבטיח מחדש את ההנהגה על הסנאט | מי יירש את מושבו בניו יורק (בעולם)",
-      "link": "https://www.kikar.co.il/news/schumer-announces-retirement-senate-2028",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T13:24:08.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/healthy/nutritionanddiet/383964773",
-      "title": "\"לא אותו אדם\": איך נראה ממדאני אחרי פחות משנה בתפקיד?",
-      "summary": "מאז שזוהראן ממדאני נכנס ללשכת ראש העיר, בניו יורק לא מפסיקים לדבר על המשקל שלו שעלה. שניים מקודמיו מספרים מה קורה להרגלי האכילה כשהיומן מתמלא בארוחות שמישהו אחר מארגן",
-      "link": "https://www.walla.co.il/healthy/nutritionanddiet/383964773",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-06T13:22:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/22005782",
-      "title": "טירוף החנוכה: זה מספר הסופגניות שהוזמנו בוולט בדקה",
-      "summary": "נתוני ההזמנות של וואלט בסוף השבוע הראשון של חנוכה חושפים באיזה יום נרשם שיא הביקוש • אז איזה אזור בארץ הזמין הכי הרבה סופגניות? וגם: בגזרת המילויים, טעם אחד גרף יותר ממחצית מההזמנות והשאיר את כל המתחרים הרחק מאחור",
-      "link": "https://www.israelhayom.co.il/food/food-news/article/22005782",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T13:21:05.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1395845",
-      "title": "התקשר עשר פעמים למוקד החירום - ואז המשטרה פרצה לביתו",
-      "summary": "גבר מהולנד הטריד את המוקדנים כדי להביע את כעסו על השוטרים, והתעלם מאזהרותיהם. גם כשהכוחות הגיעו למקום הוא סירב לשתף פעולה, ובחר בצעד מפתיע שהוביל למעצרו",
-      "link": "https://www.maariv.co.il/news/viral/article-1395845",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-06T13:19:21.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/law/383964725",
-      "title": "הצעד החריג במשפט הנאשם ברצח ספיר נחום: \"הוא עדיין מסוכן\"",
-      "summary": "הפרקליטות הזהירה היום כי שחרורו של רובין חלאילה, הנאשם ברצח ספיר נחום, יסכן את הציבור והביעה חשש כי יימלט. הסנגור טוען כי הראיות נגדו כורסמו משמעותית וכי משפטו לא יסתיים גם ב-2027",
-      "link": "https://www.walla.co.il/news/law/383964725",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-06T13:17:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/chanukah-segulot-guide",
-      "title": "כל הסגולות לחנוכה: מעשירות ועד בנים תלמידי חכמים",
-      "summary": "מביטול הקליפות והאור הגנוז, דרך סגולות לזיכרון, שמירה ופרנסה – ועד ההבטחה לבנים תלמידי חכמים | הרב יוסף חיים אוהב ציון עם לקט הסגולות והרמזים לימי החנוכה | \"מיעוטא דמיעוטא זהירין בכל פרטיה ודקדוקיה\"",
-      "link": "https://www.kikar.co.il/haredim-news/chanukah-segulot-guide",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T13:16:28.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22006880",
-      "title": "שוטף כלים, מתדלק ומאבטח: העבודות של הסלבס - לפני שהתפרסמו",
-      "summary": "ממכירת סלולרי וקיפול בגדים ועד אבטחת כוכבת פופ עולמית: כך התפרנסו שמונה מהשמות הכי גדולים בישראל רגע לפני שכבשו את הבמות והמסך",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22006880",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T13:16:26.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22006880",
-      "title": "תודו שלא ידעתם: העבודות המפתיעות של הסלבס - לפני שהתפרסמו",
-      "summary": "ממכירת סלולרי וקיפול בגדים ועד אבטחת כוכבת פופ עולמית: כך התפרנסו שמונה מהשמות הכי גדולים בישראל רגע לפני שכבשו את הבמות והמסך",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22006880",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T13:16:26.000Z"
     }
   ]
 }
