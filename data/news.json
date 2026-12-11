@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T09:31:00.316Z",
+  "updatedAt": "2026-12-11T09:45:45.949Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/syfl0nyxqg",
+      "title": "מייגן והארי, סם אלטמן וביל גייטס: פרצת הענק שחשפה מידע מ-800 אלף דרכונים",
+      "summary": "ממשלת בריטניה פתחה ב\"בדיקה דחופה\" של טענות שלפיהן פרטי דרכונים של מאות אלפי בני אדם הודלפו בשל פרצה במערכות הגירה של 6 מדינות. בין אלו שפרטיהם דלפו: מייסד OpenAI וראשי ממשלות בריטניה בעבר",
+      "link": "https://www.ynet.co.il/news/article/syfl0nyxqg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-11T09:40:56.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/news/altshuler-mamlachti-haredi-education-law",
+      "title": "שרת החינוך החדשה תקדם באופן מיידי את החוק שהחרדים פעלו לבלום",
+      "summary": "השרה החדשה מכריזה כי תקדם חקיקה לטובת החינוך הממלכתי-חרדי • בהסכם הקואליציוני שוריינו 400 מיליון שקל לפיתוח התחום | כך ינהגו הנציגים החרדים בממשלה (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/news/altshuler-mamlachti-haredi-education-law",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-11T09:36:56.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383965561",
+      "title": "שובו של מיזם הטילים והבאת ש\"ס לממשלה: ליברמן חושף את תכניתו",
+      "summary": "בריאיון למעריב אמר שר הביטחון כי יפעל להקים חיל טילים נפרד, ימנה צוות לבחינת תחקירי 7 באוקטובר, והעריך שש\"ס תצטרף לממשלה בתוך חודשיים",
+      "link": "https://www.walla.co.il/news/politics/383965561",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-11T09:32:00.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/news/ben-horin-pr-firm-drops-strauss-mizrahi-clients",
       "title": "3 לקוחות מרכזיים בחוץ: המחיר שמשלם משרד היח\"צ של בעלה של שרת האוצר",
       "summary": "משרד בן־חורין אלכסנדרוביץ' מודיע על סיום ההתקשרות עם שטראוס, מזרחי-טפחות ואיגוד לשכות המסחר • הצעד נעשה וולונטרית עוד לפני גיבוש הסדר ניגוד העניינים | מה צפוי לקרות ללקוחות נוספים (פוליטי מדיני)",
@@ -39,6 +66,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-11T09:28:22.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3879184",
+      "title": "לישראל יש דני נוסף, שמטריף את הנטס ושובר שיאים",
+      "summary": "לישראל יש דני נוסף, שמטריף את הנטס ושובר שיאים",
+      "link": "https://sports.walla.co.il/item/3879184",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-11T09:28:00.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/skmneefl7l",
@@ -31557,105 +31593,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-06T09:49:43.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22004806",
-      "title": "הלחץ המדיני שבדרך: אסור לישראל לוותר על הישגיה הצבאיים",
-      "summary": "התקרית בדרום סוריה והתלהטות הרוחות בלבנון ממחישות עד כמה האזור רחוק מיציבות • השילוב בין הרצון הבינלאומי לסגור זירות לאילוצים הפוליטיים בישראל עלול לדחוף אותה להסכמים רופפים במחיר של ויתורים אסטרטגיים",
-      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22004806",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T09:43:27.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/faith-and-tradition/article/22005004",
-      "title": "טיילור מלכוב על שמירת הנידה: \"לא זכיתי בלוטו\"",
-      "summary": "כמעט שש שנים אחרי שעוררה דיון סוער בעקבות חשיפה אישית, כוכבת הרשת החליטה להזכיר לעוקבים את הפרשה ההיא • הפעם היא בחרה לעשות זאת בהומור",
-      "link": "https://www.israelhayom.co.il/lifestyle/faith-and-tradition/article/22005004",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T09:42:38.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1395781",
-      "title": "הפגישה הסודית של בנט עם שני הבכירים שלו - מקורבו טוען: \"לשלם צ'קים לרב לנדו\"",
-      "summary": "סגן השר לשעבר אביר קארה מתח ביקורת קשה ב-103fm על המרד של חברי מפלגת ביחד, טען שבנט שלם עם הבחירה להתעקש על ברית המשרתים וממשלת האחדות והתייחס לאפשרות שיעבור לליכוד",
-      "link": "https://www.maariv.co.il/news/politics/article-1395781",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-06T09:40:02.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1395781",
-      "title": "מקורבו של בנט על אחורי הקלעים של המרד במפלגה: \"רצו מאוד להשפיל אותו\"",
-      "summary": "סגן השר לשעבר אביר קארה מתח ביקורת קשה ב-103fm על המרד של חברי מפלגת ביחד, טען שבנט שלם עם הבחירה להתעקש על ברית המשרתים וממשלת האחדות והתייחס לאפשרות שיעבור לליכוד",
-      "link": "https://www.maariv.co.il/news/politics/article-1395781",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-06T09:40:02.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/law-and-order/man-waives-inheritance-regrets-court-ruling",
-      "title": "ויתר על הירושה לטובת אחיו ואז התחרט; בית המשפט הפתיע בפסיקה שלו",
-      "summary": "אדם חתם על מסמכים שבהם ויתר על חלקו בירושת אביו לטובת אחיו, במטרה להרחיק את הנכסים מנושיו. בית המשפט קבע כי המסמכים חסרי תוקף (משפט)",
-      "link": "https://www.kikar.co.il/law-and-order/man-waives-inheritance-regrets-court-ruling",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T09:39:52.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/22005101",
-      "title": "אייל ברקוביץ' פתח הכל: \"ברגע שהשעו אותי הבנתי\"",
-      "summary": "איש התקשורת התייחס בפודקאסט המשפחתי למעבר ל-i24NEWS, סיפר על חילוקי הדעות עם ההנהלה החדשה והודה כי השעייתו הייתה חלק מהסיבות לעזיבה • \"הם רוצים משהו יותר מעודן, יותר ממלכתי, ואני לא רוצה את זה\"",
-      "link": "https://www.israelhayom.co.il/sport/offside/article/22005101",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T09:37:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22005001",
-      "title": "מתכוננים לתרחיש קיצון: כך מתאמנים לוחמי הלוט\"ר באילת לחילוץ בני ערובה",
-      "summary": "בתרגיל מיוחד דימו הלוחמים השתלטות מחבלים על בית מלון בעיר • צוות \"הקופים\" תרגל לחימה בגובה וגלישה למבנים • מפקד היחידה: \"אנחנו חייבים לשמר את היכולת ואת הכשירות\"",
-      "link": "https://www.israelhayom.co.il/news/defense/article/22005001",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T09:37:03.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1395776",
-      "title": "נתוני אקלים נחשפו - המדענים מזהירים: \"זה לא היה אמור לקרות לפני 2034\"",
-      "summary": "שיא התחממות עולמי חריג מעורר דאגה בקרב חוקרי האקלים, שמזהירים מפני החרפה בגלי חום, בצורות והצפות ברחבי העולם. החשש המרכזי: שנת 2027 עלולה לשבור שיאים נוספים",
-      "link": "https://www.maariv.co.il/news/viral/article-1395776",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-06T09:36:15.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/law-and-order/electric-company-retiree-scammed-178000-shekels",
-      "title": "תליון ב-10 אלף שקל שהפך למלכודת: גמלאי חברת חשמל רומה ב-178 אלף שקל",
-      "summary": "מוכרת תכשיטים לשעבר ניצלה את אמונו של גמלאי חברת החשמל, השתמשה בפרטי האשראי שלו והבטיחה לו החזרים כספיים שלא הגיעו. בית המשפט קבע כי מדובר בתרמית (משפט)",
-      "link": "https://www.kikar.co.il/law-and-order/electric-company-retiree-scammed-178000-shekels",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T09:35:41.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/rabbi-klemenson-regrets-supporting-eisenkot",
-      "title": "הרב שאיבד את בנו ותמך באיזנקוט: \"מרגיש אידיוט, מרומה - וחרד לגורל הציונות\"",
-      "summary": "הרב בני קלמנזון, אב שכול ומרבני הציונות הדתית שתמכו בגדי איזנקוט בבחירות, מתחרט על תמיכתו ומבקש סליחה מהשר סמוטריץ' • קורא לנתניהו להתפשר או ללכת לבחירות (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/news/rabbi-klemenson-regrets-supporting-eisenkot",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T09:32:28.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3878634",
-      "title": "\"מתי עשית סקס לאחרונה?\": הריאיון שהרס את הכוכבת",
-      "summary": "הריאיון הקטסטרופלי של אלינה סביטולינה עשה לה נזק תדמיתי, חשף דברים שהיא לא רצתה (\"מתי עשית סקס לאחרונה?\") אבל גם המחיש את המחיר של משחק בצל המלחמה",
-      "link": "https://sports.walla.co.il/item/3878634",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-06T09:31:34.000Z"
     }
   ]
 }
