@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T20:31:01.977Z",
+  "updatedAt": "2026-12-11T20:46:03.540Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383965627",
+      "title": "ברקע ההסלמה בין סעודיה לחות'ים: שגרירות ארה\"ב מחדשת אזהרתה",
+      "summary": "השגרירות קוראת לאזרחים האמריקנים לגלות ערנות מוגברת, להכיר את מיקומם של המרחבים המוגנים ולהצטייד במזון, במים ובתרופות. עוד מזהירה השגרירות מפני האפשרות של ביטולי טיסות וסגירת מרחבים אוויריים",
+      "link": "https://www.walla.co.il/news/world/383965627",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-11T20:36:20.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383965628",
+      "title": "מספר נפגעים באירוע ירי במרכז איסלאמי בוויסקונסין",
+      "summary": "לפי דיווחים בכלי תקשורת מקומיים, לפחות שני בני אדם נפגעו מירי במרכז האיסלאמי דעווה שבעיר. עד כה לא אושרו הרוגים ולא ברור אם היורה נעצר. המשטרה ביקשה מהציבור להתרחק מהאזור",
+      "link": "https://www.walla.co.il/news/world/383965628",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-11T20:28:41.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22046721",
+      "title": "אירוע ירי במרכז מוסלמי בארה\"ב: \"קורבנות מרובים\"",
+      "summary": "כוחות משטרה רבים הוזעקו למרכז האסלאמי דאווה בעיר מילווקי שבמדינת ויסקונסין • מלשכת ראש העיר נמסר כי ככל הנראה יש כמה נפגעים • טרם התברר אם היורה נעצר",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22046721",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-11T20:22:34.000Z"
+    },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/ryxoprtl7l",
       "title": "דיווחים על אירוע ירי במרכז איסלאמי בארצות הברית: \"יש נפגעים\"",
@@ -66,6 +93,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-11T19:56:51.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1397752",
+      "title": "מלך מרוקו שמע על גדי איזנקוט - והגיב באופן לא צפוי",
+      "summary": "בשיחה עם שר החוץ יאיר לפיד, בירך שר החוץ המרוקאי נאסר בוריטה על חילופי השלטון בישראל וחשף את תגובתו של מלך מרוקו כששמע על מוצאו של ראש הממשלה החדש גדי איזנקוט",
+      "link": "https://www.maariv.co.il/news/world/article-1397752",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-11T19:56:32.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1397752",
@@ -29838,96 +29874,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-06T20:54:30.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/opinions/article/22010690",
-      "title": "קונספירציית בנט־לפיד: מי הרוויח מהמהלכים האחרונים?",
-      "summary": "יו\"ר ביחד סלל את דרכו חזרה לימין • שותפו למפלגה הבטיח את מקומו בראש גוש השינוי • ואיזנקוט קיבל את ראשות הממשלה - לפחות עד הבחירות הבאות • כולם ייפגשו בסיבוב הבא",
-      "link": "https://www.israelhayom.co.il/opinions/article/22010690",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T20:45:33.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/brazil-helicopter-crash-power-lines",
-      "title": "אימה בברזיל מול המצלמה: מסוק פגע בקווי חשמל - והתרסק על הכביש",
-      "summary": "מסוק תחזוקה פגע בקווי מתח גבוה והתרסק על כביש בצפון-מערב מדינת סאו פאולו | באופן מפתיע, שלושת אנשי הצוות נפצעו ופונו לבית חולים, אך כולם שרדו | התיעוד המפחיד מהאירוע (בעולם)",
-      "link": "https://www.kikar.co.il/world-news/brazil-helicopter-crash-power-lines",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T20:42:09.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/law-and-courts/rabbinical-court-private-marriage-assets-ruling",
-      "title": "נישואין מחוץ לרבנות: כך הכריע בית הדין על חלוקת הרכוש",
-      "summary": "בני זוג נישאו כדת משה וישראל בטקס פרטי מחוץ לרבנות • בית הדין הגדול קבע שהם כפופים במלואם לחוק יחסי ממון | הפסיקה שמסכנת הסכמי ממון פרטיים (משפט)",
-      "link": "https://www.kikar.co.il/law-and-courts/rabbinical-court-private-marriage-assets-ruling",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T20:41:42.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/ryd00lhmxxe",
-      "title": "הימור חייו של איזנקוט",
-      "summary": "אם איזנקוט לא יצליח להרחיב את הממשלה, אם באמצעות החרדים או אם בנס ע\"י צירוף הליכוד או חלקיו – הוא מוביל את ישראל לסבב בחירות נוסף. ההבטחה להחליף את נתניהו בוצעה, אבל במחיר של בחירות נוספות",
-      "link": "https://www.ynet.co.il/news/article/ryd00lhmxxe",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-06T20:40:27.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/father-hostage-hunger-strike-eisenkot-home",
-      "title": "אביו של החטוף יפתח בשביתת רעב מול ביתו של איזנקוט: \"זעקת מחאה\"",
-      "summary": "אביו של החטוף עידן שתיוי ז״ל הודיע כי החל ממחר יקים אוהל מחאה ויפתח בשביתת רעב מול ביתו של ח״כ איזנקוט | \"אני לא יכול לעמוד מנגד ולשתוק\" (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/father-hostage-hunger-strike-eisenkot-home",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T20:39:25.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383964837",
-      "title": "\"התאבדות בשידור חי\": בנט הסביר מדוע שיקר",
-      "summary": "נפתלי בנט התראיין במהדורת חדשות 12 והגיב לדרמה הפוליטית ופירוק סיעתו. הוא הודה בטעויות, התעקש על חשיבותה של ממשלת האחדות והבהיר כי הוא לא יוצא מהמשחק הפוליטי",
-      "link": "https://www.walla.co.il/news/politics/383964837",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-06T20:37:00.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383964837",
-      "title": "\"התאבדות בשידור חי\": רגע לפני ההכרזה - בנט \"שבר שתיקה\"",
-      "summary": "נפתלי בנט התראיין במהדורת חדשות 12 והגיב לדרמה הפוליטית ופירוק סיעתו. הוא הודה בטעויות, התעקש על חשיבותה של ממשלת האחדות והבהיר כי הוא לא יוצא מהמשחק הפוליטי",
-      "link": "https://www.walla.co.il/news/politics/383964837",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-06T20:37:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/tucker-carlson-i-dont-hate-israel",
-      "title": "טאקר קרלסון מפתיע: \"אני לא שונא את ישראל\" - והוא אפילו מסביר למה",
-      "summary": "ברקע הביקורת החריפה שהוא נוהג להשמיע נגד ישראל, הפרשן האמריקני הבהיר כי אין לו שנאה כלפי המדינה: \"אני מסרב לעשות זאת, משום שהדת שלי אוסרת עליי לשנוא. זה לא טוב לאדם\" | הדברים נאמרו ימים ספורים לאחר שהתבטא בנושא בתוכניתו ובמהלך שיחה בפורום דוחא (חדשות)",
-      "link": "https://www.kikar.co.il/world-news/tucker-carlson-i-dont-hate-israel",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T20:34:10.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/meet-the-government-coalition-portfolio-split",
-      "title": "הכירו את הממשלה: חלוקת התיקים המסתמנת בקואליציית איזנקוט",
-      "summary": "לאחר ה\"עלה בידי\": זו חלוקת התיקים המסתמנת בממשלת איזנקוט, והתיקים השמורים לחרדים (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/meet-the-government-coalition-portfolio-split",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T20:32:01.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22010409",
-      "title": "מ\"עלה בידי\" ועד ללשכת ראש הממשלה: כל השלבים בדרך להשבעה | עושים סדר",
-      "summary": "לאחר שאיזנקוט הודיע לנשיא כי עלה בידו להרכיב ממשלה, עומדים לרשותו ימים ספורים להשלמת המגעים הקואליציוניים ולגיוס הרוב הדרוש בכנסת • מתי יפורסמו ההסכמים הקואליציוניים, כיצד תתנהל הצבעת האמון, מדוע לא נדרשים בהכרח 61 חברי כנסת ומתי ייכנסו ראש הממשלה והשרים לתפקידיהם?",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22010409",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T20:31:22.000Z"
     }
   ]
 }
