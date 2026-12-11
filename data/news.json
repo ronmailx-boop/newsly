@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T07:01:12.842Z",
+  "updatedAt": "2026-12-11T07:15:52.171Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/political-news/eisenkot-western-wall-first-day-pm",
+      "title": "מהכנסת לכותל: זה הדבר הראשון שאיזנקוט ביקש בלילה שבו נשבע",
+      "summary": "ראש הממשלה החדש נשא תפילה עם רב הכותל שמואל רבינוביץ לשלום המדינה וחיילי צה\"ל, הדליק נר שביעי של חנוכה, והוצג לו נר קדום מימי בית ראשון (חדשות)",
+      "link": "https://www.kikar.co.il/political-news/eisenkot-western-wall-first-day-pm",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-11T07:10:08.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/yahadut-hatorah-eisenkot-coalition-deal",
+      "title": "קראו את סעיף 8. אחר כך נדבר | מאמר מערכת",
+      "summary": "בתמונה מאתמול יעקב אשר לוחץ את ידו של רונן מנליס. שניהם מחייכים, אבל רק אחד מהם קרא את האותיות הקטנות | לשמאל, שחתם על כל מה שנשבע שלא יחתום, ולימין, שכועס עלינו היום: לא שכחנו דבר, תסתכלו מה הושג | מאמר מערכת (חרדים)",
+      "link": "https://www.kikar.co.il/haredim-news/yahadut-hatorah-eisenkot-coalition-deal",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-11T07:09:39.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/healthy/sexualdysfunction/383965552",
+      "title": "איך להתחיל פרק ב' בחיים - בלי להיפרד: הנוסחה להצלחה בזוגיות",
+      "summary": "בתחילת הקשר רצינו לדעת הכול. אחרי כמה שנים, אנחנו כבר בטוחים שאנחנו יודעים מה הצד השני יגיד. יועצת הזוגיות לירון אלדר מסבירה איך חוזרים להתעניין במי שלצדנו, גם בלי לחכות למשבר",
+      "link": "https://www.walla.co.il/healthy/sexualdysfunction/383965552",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-11T07:06:00.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/haredim/iran-chief-rabbi-hanukkah-tehran",
       "title": "20,000 יהודים בטהראן: כך נראה חג החנוכה בבית הכנסת המרכזי של איראן",
       "summary": "הרב יהודה גראמי, רבה הראשי של איראן, עמד בראש הדלקת הנרות ב'יוסף אבאד', חרף התנאים המורכבים תחת המשטר",
@@ -39,6 +66,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-11T06:59:38.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22043912",
+      "title": "צרכנים שימו לב: עוגת גזר של דודו אוטמזגין יורדת מהמדפים",
+      "summary": "בעקבות תלונת לקוח התגלו בעוגת הגזר גבינת שמנת וחמאה שלא צוינו ברשימת הרכיבים ובסימון האלרגנים • ההחזרה נוגעת לעוגת גזר במשקל 500 גרם, עם תאריכי תפוגה עד 25 בדצמבר 2026 • האיסוף מתבצע בתיאום עם שירות המזון במחוז חיפה",
+      "link": "https://www.israelhayom.co.il/news/local/article/22043912",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-11T06:57:55.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/military/383965539",
@@ -78,6 +114,15 @@
     },
     {
       "id": "walla:https://www.walla.co.il/tech/tech-news/383965550",
+      "title": "מיליונים נחשפו ברשת, בהם נסיכים ומיליארדרים: פרצת הענק",
+      "summary": "פרצות אבטחה במערכות ביקורת הגבולות של שש מדינות חשפו מידע אישי של מיליוני בני אדם, בהם מנהיגים, בני מלוכה ומיליארדרים. מנכ\"ל OpenAI סם אלטמן כבר החליף את דרכונו, וממשלת בריטניה פתחה בחקירה דחופה",
+      "link": "https://www.walla.co.il/tech/tech-news/383965550",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-11T06:45:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/tech/tech-news/383965550",
       "title": "מחדל אבטחה עולמי: פרטי הדרכונים של מנהיגי העולם נחשפו",
       "summary": "פרצות אבטחה במערכות ביקורת הגבולות של שש מדינות חשפו מידע אישי של מיליוני בני אדם, בהם מנהיגים, בני מלוכה ומיליארדרים. מנכ\"ל OpenAI סם אלטמן כבר החליף את דרכונו, וממשלת בריטניה פתחה בחקירה דחופה",
       "link": "https://www.walla.co.il/tech/tech-news/383965550",
@@ -93,6 +138,24 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-11T06:43:49.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/22043847",
+      "title": "המבחן הראשון של אינזקוט: שיקום היחסים עם ארה\"ב",
+      "summary": "היחסים עם ארה\"ב מידרדרים והאנטישמיות גוברת, לכן המפגש עם טראמפ חייב להציג ברית איתנה, בלי עימותים פומביים ובלי לפגוע בביטחון ישראל• עליו לפעול מול הממשל, הקונגרס והקהילה היהודית כדי להבטיח את המשך התמיכה",
+      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22043847",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-11T06:41:33.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22043836",
+      "title": "לצד לוקה דונצ'יץ': דני אבדיה רשם נתון נדיר ביותר",
+      "summary": "הכוכב הישראלי קבע שיא קריירה שלילי של 11 איבודים, דבר שלא קרה ב-NBA בכל העונה שעברה • למרות זאת, בפורטלנד סימנו אותו כנקודה חיובית: \"כשצריכים נקודות - הולכים אליו\"",
+      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22043836",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-11T06:37:55.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1397586",
@@ -150,7 +213,7 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/opinions/article-1397509",
-      "title": "מה שאין לנתניהו ויש לאיזנקוט: התכונה ששינתה את כללי המשחק | בן כספית",
+      "title": "גדי איזנקוט: האיש שהצליח לעשות לנתניהו את מה שאיש לא הצליח לפניו | בן כספית",
       "summary": "איך איזנקוט פירק את נתניהו ואת הגוש שלו? הוא עשה מה שנתניהו היה עושה, וגם עשה, לאורך שנות דור. הוא פשוט הבין שבלי לפנות את הריקבון מלשכת ראש הממשלה, אי אפשר יהיה להביא שינוי כלשהו",
       "link": "https://www.maariv.co.il/news/opinions/article-1397509",
       "source": "מעריב",
@@ -168,7 +231,7 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/opinions/article-1397509",
-      "title": "גדי איזנקוט: האיש שהצליח לעשות לנתניהו את מה שאיש לא הצליח לפניו | בן כספית",
+      "title": "מה שאין לנתניהו ויש לאיזנקוט: התכונה ששינתה את כללי המשחק | בן כספית",
       "summary": "איך איזנקוט פירק את נתניהו ואת הגוש שלו? הוא עשה מה שנתניהו היה עושה, וגם עשה, לאורך שנות דור. הוא פשוט הבין שבלי לפנות את הריקבון מלשכת ראש הממשלה, אי אפשר יהיה להביא שינוי כלשהו",
       "link": "https://www.maariv.co.il/news/opinions/article-1397509",
       "source": "מעריב",
@@ -250,7 +313,7 @@
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22043650",
       "title": "היום הראשון של איזנקוט: אזכרה לבנו ופגישה עם נתניהו",
-      "summary": "ראש הממשלה ה-15 נכנס לתפקיד • בתזמון סמלי במיוחד יעלה לקברו של גל איזנקוט ז\"ל, שנפל ברצועת עזה לפני שלוש שנים • ליברמן ייפגש עם שר האוצר אבישר בן חורין",
+      "summary": "שעות לאחר השבעתו, איזנקוט כבר שוחח עם טראמפ על איראן, עזה והרחבת הסכמי אברהם - והוזמן לפגישה עם הנשיא • במקביל, שרי הממשלה נכנסים לתפקידיהם, וליברמן עשוי כבר היום להפוך את אחת ההחלטות של קודמו בתפקיד",
       "link": "https://www.israelhayom.co.il/news/politics/article/22043650",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
@@ -32016,150 +32079,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-06T07:16:52.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/629/hanukkah-fasting-halacha-rule",
-      "title": "גם בחנוכה: אסור להישאר בצום עד חצות היום",
-      "summary": "\"הלכה ב-60 שניות\" ב'כיכר השבת' עם הפוסק הגאון רבי בנימין חותה - פינת הלכה יומית קצרה ואקטואלית | ובפינה היומית: קמתם מאוחר בחנוכה? אל תישארו בצום עד חצות היום • צפו (יהדות)",
-      "link": "https://www.kikar.co.il/629/hanukkah-fasting-halacha-rule",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T07:12:43.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/rain-flood-warning-israel-police",
-      "title": "100 מ\"מ גשם ושיטפונות צפויים: כך מתכוננת המשטרה",
-      "summary": "מערכת גשם משמעותית צפויה בימים הקרובים במישור החוף, במרכז ובירושלים, לצד חשש לגלישת מים לצירי תנועה ושיטפונות בנחלים ובאזור ים המלח | שוטרי המשטרה פרוסים בשטח, ומזהירים: \"התרחקו מאזורים מוצפים ומסכני חיים\" (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/rain-flood-warning-israel-police",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T07:12:33.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/bku8vkzg7g",
-      "title": "צילמו אתרים תמורת כסף: שישה ישראלים, אחד מהם חייל, נעצרו בחשד לריגול לאיראן",
-      "summary": "שב\"כ והמשטרה חשפו פרשה נוספת שבה נחשדים תושבי המרכז שביצעו משימות ביטחוניות עבור גורמי מודיעין של המשטר. התמורה הועברה אליהם במטבעות דיגיטליים. נגד חמישה מהם הוגשו כתבי אישום. גם בני משפחותיהם נחקרו",
-      "link": "https://www.ynet.co.il/news/article/bku8vkzg7g",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-06T07:12:27.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/radioactive-material-seized-dirty-bomb-raid",
-      "title": "בקולומביה חשפו מכשירים עם חומרים רדיואקטיביים ללא אישור",
-      "summary": "פשיטה משותפת של המשטרה וסוכנות ATF האמריקנית בבוגוטה הובילה לחשד מהחזקה בלתי מוסדרת של חומרים מסוכנים (בעולם)",
-      "link": "https://www.kikar.co.il/world-news/radioactive-material-seized-dirty-bomb-raid",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T07:11:12.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/radioactive-material-seized-dirty-bomb-raid",
-      "title": "פצצה מלוכלכת: חומר רדיואקטיבי מסוכן נתפס בפשיטה דרמטית",
-      "summary": "פשיטה משותפת של המשטרה הקולומביאנית והאמריקנים חשפה ממצא חריג, שהעלה מחדש את החשש מפני נשק רדיולוגי המכונה \"פצצה מלוכלכת\" (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/radioactive-material-seized-dirty-bomb-raid",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T07:11:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22004017",
-      "title": "גם בלי החרדים: איזנקוט צפוי להכריז \"עלה בידי\"",
-      "summary": "המנדט פוקע הלילה בחצות, ויו\"ר ישר! נערך להודיע לנשיא שהרכיב ממשלה, עוד לפני ההכרעה ביהדות התורה • חברי הכנסת של ישר! לא עודכנו רשמית • ג'בארין: כל חברי המשותפת יתמכו • פורשי ביחד מקבלים ארבעה תיקים וסגן שר",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22004017",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T07:11:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22003956",
-      "title": "הצלפות בכבלי חשמל וכוויות: השוטרים נכנסו לבית וגילו את הזוועה",
-      "summary": "אם ושני בניה חשודים בתקיפה אכזרית של בנות המשפחה, בהן קטינה וצעירה בהיריון, בעקבות תיעוד אינטימי שהגיע לידי אחד החשודים • אחת המתלוננות סובלת משברים בארובות העיניים ובגב • השלושה מכחישים את המיוחס להם",
-      "link": "https://www.israelhayom.co.il/news/crime/article/22003956",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T07:09:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22003940",
-      "title": "400 דולר בקריפטו על צילום בניין בנתניה: חמישה נאשמים בקשר עם המודיעין האיראני",
-      "summary": "שישה תושבי מרכז הארץ ובהם חייל צה\"ל בן 20 נעצרו • כתב אישום הוגש נגד חמישה מהם שנאשמים כי הטמינו שקיות כלור, תיעדו מתקנים רגישים ואף צילמו מתוך בסיס צבאי • הפרקליטות מבקשת לעצור את החמישה עד תום ההליכים",
-      "link": "https://www.israelhayom.co.il/news/crime/article/22003940",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T07:06:30.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22003940",
-      "title": "פרשת ריגול חמורה: שישה צעירים, בהם חייל, נעצרו בחשד לקשר עם איראן",
-      "summary": "שישה תושבי מרכז הארץ ובהם חייל צה\"ל בן 20 נעצרו • כתב אישום יוגש נגד חמישה מהם שנאשמים כי צילמו אתרים ברחבי הארץ, בין היתר באילת, אשדוד ונתניה, בהכוונת גורמי מודיעין איראניים • בתמורה קיבלו תשלום במטבעות דיגיטליים",
-      "link": "https://www.israelhayom.co.il/news/crime/article/22003940",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T07:06:30.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1395719",
-      "title": "\"אני לא רוצח סדרתי\": השוטרים עצרו נהג - ואז גילו סוד מצמרר במכוניתו",
-      "summary": "מה שהחל כתקרית זעם בכביש בארה\"ב התפתח לחקירה יוצאת דופן, שהובילה לממצא מפתיע נוסף במחסן סמוך. ההסבר שסיפק החשוד הצליח להפוך את הפרשה למוזרה עוד יותר",
-      "link": "https://www.maariv.co.il/news/viral/article-1395719",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-06T07:05:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22003910",
-      "title": "\"אל ניניו החזק בהיסטוריה\": האו\"ם מזהיר מפני חורף קיצוני",
-      "summary": "ארגון המטאורולוגיה העולמי צופה כי התופעה, החזקה ביותר מאז 1950, תימשך לפחות עד מרץ 2027 • שיטפונות, בצורות וגלי חום כבר פוגעים באזורים נרחבים בעולם • ומה המשמעות עבור ישראל?",
-      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22003910",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T07:05:32.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/ryyplyflmg",
-      "title": "תפקיד לכל פורש: חלוקת השלל לחברי הכנסת שעזבו את בנט",
-      "summary": "לירן אבישר בן חורין, איתן גינזבורג וקרן טרנר יכהנו כשרי האוצר, הבריאות והתחבורה בהתאמה. שתי הנשים גם יקבלו מושב בקבינט המדיני-ביטחוני. יונתן שלו יהיה סגן שר לענייני צעירים במשרד רה\"מ. מיכל נגרי וברוריה נעים ארמן יכהנו כיושבות ראש ועדה בכנסת. אלה התפקידים ששמורים ליהדות התורה",
-      "link": "https://www.ynet.co.il/news/article/ryyplyflmg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-06T07:05:28.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1395720",
-      "title": "תשע דקות מול כיתת יורים: הרגעים האחרונים של נידאל חסן",
-      "summary": "שני העיתונאים שהורשו לצפות בהוצאה להורג של נידאל חסן בבסיס פורט הוד שבטקסס תיארו הליך שנמשך תשע דקות בלבד, שבמהלכו שמר מבצע הטבח מ-2009 על שתיקה מוחלטת עד לירי של 14 חיילים",
-      "link": "https://www.maariv.co.il/news/world/article-1395720",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-06T07:04:13.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1395720",
-      "title": "ללא מילים אחרונות: כך הוצא להורג מבצע הטבח בפורט הוד",
-      "summary": "שני העיתונאים שהורשו לצפות בהוצאה להורג של נידאל חסן בבסיס פורט הוד שבטקסס תיארו הליך שנמשך תשע דקות בלבד, שבמהלכו שמר מבצע הטבח מ-2009 על שתיקה מוחלטת עד לירי של 14 חיילים",
-      "link": "https://www.maariv.co.il/news/world/article-1395720",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-06T07:04:13.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383964715",
-      "title": "לאחר המפץ הפוליטי: אלי כהן מסביר - כך בנט יוכל להצטרף לליכוד",
-      "summary": "בריאיון ל-103FM קרא שר האנרגיה ליו\"ר ביחד לשעבר להצטרף למחנה הלאומי, הפציר באיזנקוט להקים ממשלת אחדות והבהיר מדוע הוא מתנגד לשילוב מפלגות ערביות בקואליציה: \"הם תומכי טרור\"",
-      "link": "https://www.walla.co.il/news/israel/383964715",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-06T07:02:37.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1395718",
-      "title": "העסק נפתח על שם האב, הכסף זרם: איש יח\"צ נשלח לכלא",
-      "summary": "תומר רייכל הורשע בעבירות מס לאחר שלא דיווח על הכנסות של כ-7 מיליון שקל. בין היתר השתמש בעסק שנפתח על שם אביו ובחשבונות הבנק שלו. בית המשפט קבע כי ירצה בסך הכול 35 חודשי מאסר",
-      "link": "https://www.maariv.co.il/news/law/article-1395718",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-06T07:01:22.000Z"
     }
   ]
 }
