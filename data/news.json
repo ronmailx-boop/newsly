@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T12:01:05.077Z",
+  "updatedAt": "2026-12-11T12:15:46.106Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,60 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1397666",
+      "title": "צה\"ל מתרגל מלחמה בהפתעה בצפון: מה צפוי לתושבים",
+      "summary": "הדריכות בגבול הצפון: צה\"ל יחל ביום ראשון התרגיל אוגדתי של אוגדה 91 הפרוסה לאורך לבנון מהים ועד ההר. התרגיל יבחן תרחישים של קרבות הגנה בהם פלישה נרחבת לגליל ומעבר להתקפה לעומק לבנון",
+      "link": "https://www.maariv.co.il/news/military/article-1397666",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-11T12:13:30.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1397660",
+      "title": "בושה וחרפה: השבעת ממשלת איזנקוט חשפה את עומק הקרע ביהדות התורה | שלמה שמיר",
+      "summary": "עסקן חרדי ותיק ומוערך בירושלים הגדיר בשיחה פרטית את היחסים בין חברי הכנסת של יהדות התורה כ\"שנאת חינם בהיקף שיכול להחריב שלושה בתי מקדש\". ההצבעה על השבעת הממשלה המחישה זאת היטב",
+      "link": "https://www.maariv.co.il/news/opinions/article-1397660",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-11T12:04:07.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/entertainment/music/383965578",
+      "title": "\"אני מוזר, אבל לא יותר מכל אחת אחרת\": נושאי המגבעת תחזור?",
+      "summary": "קאמבק של \"נושאי המגבעת\"? נו, נו. סולן הלהקה הירושלמית הכי טובה למרחקים ארוכים, עדיין מעדיף את הדרכים הלא סלולות על פני האוטוסטרדה, ממשיך להביט קדימה בלבד ומסביר למה בעצם כולנו כל כך כל כך מוזרים",
+      "link": "https://www.walla.co.il/entertainment/music/383965578",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-11T12:04:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/tech/tech-news/383965584",
+      "title": "מטא סוגרת את הדלת למתחרים: הכלי שיעלם מוואטסאפ בישראל",
+      "summary": "החל מ-14 בדצמבר, משתמשי Instinct בישראל לא יוכלו להמשיך להשתמש בסוכן הבינה המלאכותית דרך וואטסאפ. ההחלטה של מטא מציפה מחדש את שאלת התחרות בשוק הבינה המלאכותית",
+      "link": "https://www.walla.co.il/tech/tech-news/383965584",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-11T12:02:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/news/liberman-zamir-shkedy-conscription-law",
+      "title": "ליברמן החליט: זה האלוף במילואים שיעמוד בראש ועדת חוק הגיוס",
+      "summary": "שר הביטחון קיים פגישת עבודה עם הרמטכ\"ל ועם הפרקליט הצבאי הראשי • אלוף (מיל') אליעזר שקדי יעמוד בראש הוועדה לגיבוש החוק | הפגישה הראשונה כבר ביום ראשון (צבא וביטחון)",
+      "link": "https://www.kikar.co.il/news/liberman-zamir-shkedy-conscription-law",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-11T12:01:54.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383965580",
+      "title": "צלו של הגנרל אחרי נפילת נתניהו: סיקור המהפך בעולם הערבי",
+      "summary": "\"סוף שלטונו של המלך\", הכריזו בעיתון המזוהה עם חיזבאללה, בסעודיה הבליטו את התחייבויות איזנקוט מול איראן וחמאס, ובאל-ג'זירה חגגו ח\"כים ערבים את הדחת נתניהו",
+      "link": "https://www.walla.co.il/news/world/383965580",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-11T12:01:00.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/political-news/netanyahu-persian-tweet-iran-people",
       "title": "נתניהו בציוץ בפרסית לעם האיראני: ״אל תדאגו, אני לא הולך לשום מקום״",
       "summary": "נתניהו פנה לעם האיראני בציוץ בפרסית והודה לו על תמיכתו • הבטיח להמשיך להיאבק במשטר הפושע באיראן | ״יום אחד תשתחררו מכבליו״ (גיאופוליטיקה)",
@@ -48,6 +102,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-11T11:51:08.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/22045219",
+      "title": "יעקב בוזגלו תוקף: \"תומכי נתניהו מבקשים ממני לעזוב את הארץ\"",
+      "summary": "כדורגלן העבר וכוכב תוכנית הריאליטי \"הבוזגלוס\" חגג את השבעת הממשלה החדשה: \"ניצחתי בהתערבות, אני את שלי כבר הרווחתי, עכשיו תורכם לארוז\"",
+      "link": "https://www.israelhayom.co.il/sport/offside/article/22045219",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-11T11:37:30.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/sjol2ufgmg",
@@ -151,7 +214,7 @@
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22045095",
       "title": "ירדן בן יוסף ישמש כמזכיר הממשלה | המינויים של איזנקוט והשרים",
-      "summary": "איזנקוט בחר בבן יוסף, משפטן וסא\"ל במילואים במערך המבצעים המיוחדים של אמ\"ן, לתפקיד מזכיר הממשלה • לפיד מינה את יועצו המדיני למנכ\"ל משרד החוץ • מינויים חדשים גם במשרדי התקשורת, התיירות וביטחון הפנים",
+      "summary": "איזנקוט בחר בירדן בן יוסף, סא\"ל במילואים במערך המבצעים המיוחדים של אמ\"ן, לתפקיד מזכיר הממשלה • מנכ\"ל ביטוח ישיר והממונה על התקציבים לשעבר, קובי הבר, ימונה למנכ\"ל משרד רה\"מ • ארבעה מינויים נוספים במשרדי הממשלה",
       "link": "https://www.israelhayom.co.il/news/politics/article/22045095",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
@@ -903,6 +966,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-11T08:00:59.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1397610",
+      "title": "לאחר שהגיע לכותל ליום הראשו כראש ממשלה: איזנקוט ונתניהו נפגשים",
+      "summary": "אחרי השבעת ממשלת איזנקוט בכנסת, ראש הממשלה הגיע לביקור רשמי במקום. בלי תהליך חפיפה מסודר, אביגדור ליברמן הגיע לקריה ונפגש עם הרמטכ\"ל זמיר | פגישת נתניהו-איזנקוט החלה",
+      "link": "https://www.maariv.co.il/news/politics/article-1397610",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-11T07:59:54.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1397610",
@@ -31134,105 +31206,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-06T12:16:49.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rysqjcflxl",
-      "title": "\"אני נוקר עליה\": שוטר מג\"ב נאשם שהיכה שוטרת עם הנשק שלו",
-      "summary": "תקרית בחמ\"ל בסיס בארותיים: מח\"ש מייחסת לנאשם תקיפה, איומים ורשלנות בנשק. שוטר שלישי שנכח במקום הסיט את הרובה כשהנאשם ניסה לדרוך אותו",
-      "link": "https://www.ynet.co.il/news/article/rysqjcflxl",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-06T12:14:32.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/ontheagenda/383964764",
-      "title": "\"מערכת היחסים הידרדרה מאוד\": ברקו מסביר למה עזב",
-      "summary": "בתוכניתו המשותפת עם אראל סג\"ל ב-103fm חשף אייל ברקוביץ' מה הוביל למעבר לערוץ 15 והודה שחייך כשראה את הרייטינג אחרי שעזב",
-      "link": "https://www.walla.co.il/entertainment/ontheagenda/383964764",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-06T12:13:34.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/hasidism/bialer-rebbe-honors-yeshiva-students",
-      "title": "בבת עינו | כך הוקיר האדמו\"ר מביאלה את מצטייני הישיבה",
-      "summary": "מעמד מרומם של כבוד התורה התקיים בישיבה הגדולה ביאלה באלעד בראשות האדמו\"ר, למאות הבחורים שנבחנו על מסכת בבא מציעא • בסיום הוקרו המצטיינים והאדמו\"ר פצח בריקוד נלהב (עולם הישיבות - חסידים)",
-      "link": "https://www.kikar.co.il/hasidism/bialer-rebbe-honors-yeshiva-students",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T12:13:13.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22006341",
-      "title": "כיוון את נשקו לעבר שוטרת והכה אותה: כתב אישום נגד שוטר מג\"ב",
-      "summary": "לפי כתב האישום שהגישה מח\"ש, במהלך משמרת לילה בבסיס מג\"ב ביהודה ושומרון התפתח ויכוח בין השניים, שהידרדר לאלימות ולאיומים • שוטר נוסף שנכח במקום נאלץ להתערב כמה פעמים כדי לעצור את הנאשם",
-      "link": "https://www.israelhayom.co.il/news/crime/article/22006341",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T12:12:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/tech/tech-news/article/22006343",
-      "title": "בגיל 84: הלך לעולמו הצלם מאחורי התמונה הכי מפורסמת בעולם",
-      "summary": "צ'ארלס או'ריר, הצלם האמריקני שתיעד ב-1996 את הגבעה הירוקה בקליפורניה שהפכה לרקע ברירת המחדל של מערכת ההפעלה Windows XP, הלך לעולמו בגיל 84 • הסיפור מאחורי התמונה הנצפית בהיסטוריה, שצולמה ללא טיפת פוטושופ - בדרך לדייט",
-      "link": "https://www.israelhayom.co.il/tech/tech-news/article/22006343",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T12:06:46.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/hasidism/tolna-ashdod-marks-rebbe-yahrzeit",
-      "title": "כ\"ח להסתלקותו | כך ציינו בטולנא אשדוד את הילולת האדמו\"ר זצ\"ל",
-      "summary": "לרגל 28 שנים להסתלקות זקנו האדמו\"ר מטולנא זצ\"ל • נכדו, האדמו\"ר מטולנא אשדוד, עלה בליל שישי להעתיר על קברו בהר הזיתים, ובמוצ\"ש ערך הדלקה, מלווה מלכה וחלוקת מעות חנוכה (חסידים)",
-      "link": "https://www.kikar.co.il/hasidism/tolna-ashdod-marks-rebbe-yahrzeit",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T12:06:04.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/radio/article/22006216",
-      "title": "אייל ברקוביץ' נגד לוסי אהריש: \"עשתה את כל הפרובוקציה\"",
-      "summary": "ימים אחרי המעבר לערוץ 15, המגיש מתייחס לראשונה ברדיו לסיבות שהובילו לעזיבה • הוא חושף כיצד היחסים עם רשת 13 הידרדרו ומפנה אצבע מאשימה כלפי הקולגה לשעבר",
-      "link": "https://www.israelhayom.co.il/culture/radio/article/22006216",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T12:04:48.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22004808",
-      "title": "אחרי בן זיני: עדי הימלבלוי עוברת לליגה של המיליונרים",
-      "summary": "אחרי עשור של נישואים, וזוגיות מתוקשרת עם בן זיני, עדי הימלבלוי מסתמנת כמי שמצאה השקעה חדשה: יזם ההייטק ליעד אגמון, שמכר את החברה שהקים למקדונלד'ס בכ-300 מיליון דולר.• הוא אולי לא מסתובב בלי חולצה ושר למצלמה, אבל גם הוא יודע לעשות עסקים עם המבורגרים - והיא כבר מכירה את התחום מקרוב, עוד מימי השותפות עם הגרוש במסעדת גורדוס • כך נפגשים הביצה, הבורסה והצ'יפס",
-      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22004808",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T12:04:31.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22004808",
-      "title": "אחרי בן זיני: עדי הימלבלוי עוברת לליגה של המיליונים",
-      "summary": "אחרי עשור של נישואים, וזוגיות מתוקשרת עם בן זיני, עדי הימלבלוי מסתמנת כמי שמצאה השקעה חדשה: יזם ההייטק ליעד אגמון, שמכר את החברה שהקים למקדונלד'ס בכ-300 מיליון דולר.• הוא אולי לא מסתובב בלי חולצה ושר למצלמה, אבל גם הוא יודע לעשות עסקים עם המבורגרים - והיא כבר מכירה את התחום מקרוב, עוד מימי השותפות עם הגרוש במסעדת גורדוס • כך נפגשים הביצה, הבורסה והצ'יפס",
-      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22004808",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T12:04:31.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1395827",
-      "title": "מהפסקות החשמל ועד למסך הגדול: כך מאיר חג החנוכה את יהודי מזרח אירופה",
-      "summary": "בעוד שבערים רבות בעולם חג החנוכה נחגג באווירה חגיגית ושגרתית, עבור הקהילות היהודיות באוקראינה וברוסיה מקבל החג השנה משמעות מוחשית ומרגשת במיוחד",
-      "link": "https://www.maariv.co.il/news/world/article-1395827",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-06T12:04:06.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22006338",
-      "title": "\"מאתרגים את עודד קטש כי הוא נסיך, לא עשה כלום כמאמן\"",
-      "summary": "פיני גרשון לא חסך ביקורת ממאמן הצהובים לאחר התבוסה לבאסקוניה, האחרונה בטבלת היורוליג • הוא התייחס לאחריותו של קטש בבניית הסגל, הסביר מה היה משנה במקומו וענה על השאלה אם עליו להתפטר: \"במבחן התוצאה זה לא נראה טוב יותר, זה נראה רע יותר\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22006338",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T12:01:15.000Z"
     }
   ]
 }
