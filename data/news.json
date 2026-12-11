@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:31:05.921Z",
+  "updatedAt": "2026-12-11T06:45:49.808Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/political-news/maariv-poll-eisenkot-government-support",
+      "title": "סקר: כמה זמן תשרוד הממשלה, והאם מצביעי יהדות התורה תומכים בה?",
+      "summary": "85% ממצביעי גוש נתניהו מתנגדים לממשלה, מול 87% תמיכה אצל מצביעי המפלגות הערביות • ביהדות התורה 51% נגד ו-38% בעד | רק 19% מאמינים שהיא תשרוד קדנציה שלמה (סקרים)",
+      "link": "https://www.kikar.co.il/political-news/maariv-poll-eisenkot-government-support",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-11T06:43:49.000Z"
+    },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1397586",
       "title": "פספסה פנייה בכביש – ומצאה את אחיה שנעדר יותר משנה",
@@ -87,7 +96,7 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/opinions/article-1397509",
-      "title": "גדי איזנקוט: האיש שהצליח לעשות לנתניהו את מה שאיש לא הצליח לפניו | בן כספית",
+      "title": "מה שאין לנתניהו ויש לאיזנקוט: התכונה ששינתה את כללי המשחק | בן כספית",
       "summary": "איך איזנקוט פירק את נתניהו ואת הגוש שלו? הוא עשה מה שנתניהו היה עושה, וגם עשה, לאורך שנות דור. הוא פשוט הבין שבלי לפנות את הריקבון מלשכת ראש הממשלה, אי אפשר יהיה להביא שינוי כלשהו",
       "link": "https://www.maariv.co.il/news/opinions/article-1397509",
       "source": "מעריב",
@@ -101,6 +110,15 @@
       "link": "https://www.kikar.co.il/haredim/rabbi-nevenzahl-arab-parties-coalition",
       "source": "כיכר השבת",
       "sourceKey": "kikar",
+      "pubDate": "2026-12-11T06:00:40.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1397509",
+      "title": "גדי איזנקוט: האיש שהצליח לעשות לנתניהו את מה שאיש לא הצליח לפניו | בן כספית",
+      "summary": "איך איזנקוט פירק את נתניהו ואת הגוש שלו? הוא עשה מה שנתניהו היה עושה, וגם עשה, לאורך שנות דור. הוא פשוט הבין שבלי לפנות את הריקבון מלשכת ראש הממשלה, אי אפשר יהיה להביא שינוי כלשהו",
+      "link": "https://www.maariv.co.il/news/opinions/article-1397509",
+      "source": "מעריב",
+      "sourceKey": "maariv",
       "pubDate": "2026-12-11T06:00:40.000Z"
     },
     {
@@ -32115,132 +32133,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-06T06:48:29.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22003869",
-      "title": "מדינה של קליקבייטים: \"הישרדות\" עבדה עלינו",
-      "summary": "הבטיחו הדחה, סיפקו מריחת זמן, הבטיחו חשיפה מטורפת, ולא קיימו • וגם כשנדמה שההפקה משחקת מלוכלך, יש מי שזוכות לחיבוק ממנה",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/22003869",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T06:44:03.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/rainiest-winter-opening-35-years-israel",
-      "title": "עונת הגשמים הכי גשומה מזה 35 שנה: הנתונים שמפתיעים את החזאים",
-      "summary": "השירות המטאורולוגי מעדכן כי הגשמים שחווינו עד הבוקר - זו פתיחת עונת הגשמים הגשומה ביותר מזה 35 שנה במרכז ובשפלה • כמויות המשקעים כבר מתקרבות למחצית מהכמות השנתית | מערכת גשם נוספת הגיעה הבוקר (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/rainiest-winter-opening-35-years-israel",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T06:43:55.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22003856",
-      "title": "אור של תקווה: הרקטה פגעה בבית החולים - שרידיה הפכו לחנוכייה",
-      "summary": "שלוש שנים אחרי שרקטה פגעה ישירות בברזילי, שרידיה הפכו לחנוכייה שתוצב במקום הפגיעה • הצוותים הרפואיים שטיפלו בכ-370 פצועים ב-7 באוקטובר ידליקו את הנרות בטקס מיוחד • מנהל בית החולים: \"אנחנו עדיין כאן, ואיש לא ינצח אותנו\"",
-      "link": "https://www.israelhayom.co.il/news/local/article/22003856",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T06:42:24.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1395706",
-      "title": "התואר כבר לא מספיק: המהפכה שמשאירה דור שלם מאחור",
-      "summary": "מהפכת ה-AI משנה את כללי המשחק: הצעירים נשארים בחוץ, והעובדים הוותיקים קוטפים את המיליונים",
-      "link": "https://www.maariv.co.il/news/world/article-1395706",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-06T06:41:59.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1395709",
-      "title": "אלי כהן קורא לממשלת אחדות: \"נפתלי בנט יכול לשלם 64 שקלים ולהיות חבר ליכוד\"",
-      "summary": "בריאיון לרדיו 103fm קרא שר האנרגיה אלי כהן לגדי איזנקוט להקים ממשלת אחדות והזמין את נפתלי בנט להתפקד לליכוד, תוך שהוא מזהיר מפני הקמת קואליציה שתישען על המפלגות הערביות",
-      "link": "https://www.maariv.co.il/news/politics/article-1395709",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-06T06:40:30.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3878649",
-      "title": "גיבורי הניצחון של מכבי חיפה, ומה עדיין חובה לשפר?",
-      "summary": "ירין לוי, עלי מוחמד וסילבה קאני סחטו מחמאות בשורות הירוקים אחרי הניצחון בדרבי, בן שמעון מסמן את הנקודות לשיפור, במועדון מודים: היכולת טעונה שיפור",
-      "link": "https://sports.walla.co.il/item/3878649",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-06T06:39:37.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22003854",
-      "title": "שם מוכר בליגת העל: המועמד החדש להפועל תל אביב | פרסום ראשון",
-      "summary": "אחרי שעזב את תפקידו כיו\"ר מכבי עירוני רמת גן, חן שניידרמן מועמד להתמנות למנכ\"ל האדומים - משרה שלא מאוישת מאז הפרידה מאורן חסון • עירוני נס ציונה מנהלת איתו משא ומתן",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22003854",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T06:36:45.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22003854",
-      "title": "בעל ניסיון בליגת העל: המועמד החדש להפועל תל אביב | פרסום ראשון",
-      "summary": "אחרי שעזב את תפקידו כיו\"ר מכבי עירוני רמת גן, חן שניידרמן מועמד להתמנות למנכ\"ל האדומים - משרה שלא מאוישת מאז הפרידה מאורן חסון • עירוני נס ציונה מנהלת איתו משא ומתן",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22003854",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-06T06:36:45.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/six-israelis-arrested-iran-espionage-telegram",
-      "title": "פרשת ריגול חדשה: שישה ישראלים גויסו בידי איראן - אחד מהם חייל בצה\"ל",
-      "summary": "שב\"כ ומשטרה עצרו שישה אזרחים שביצעו משימות עבור איראן תמורת קריפטו • קבוצת טלגרם בשם \"הסוכנים\" ניהלה את הקשר | כתב אישום יוגש היום נגד חמישה מהם (משטרה)",
-      "link": "https://www.kikar.co.il/news/six-israelis-arrested-iran-espionage-telegram",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-06T06:34:46.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383964711",
-      "title": "זעם בניו יורק: אלפים צעדו לזכר הטבח שהוכה למוות בתחתית",
-      "summary": "ג'קי ליאנג, טבח בן 42 שהיגר מסין לארצות הברית כדי לפרנס את משפחתו, הותקף בדרכו הביתה מהעבודה ומת מפצעיו. שלושה קטינים נעצרו בחשד למעורבות בתקיפה, הצעיר שבהם בן 12 בלבד",
-      "link": "https://www.walla.co.il/news/world/383964711",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-06T06:34:25.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383964711",
-      "title": "ניו יורק: אלפים בצעדה לזכר מהגר סיני שנרצח ברכבת התחתית",
-      "summary": "ג'קי ליאנג, טבח בן 42 שהיגר מסין לארצות הברית כדי לפרנס את משפחתו, הותקף בדרכו הביתה מהעבודה ומת מפצעיו. שלושה קטינים נעצרו בחשד למעורבות בתקיפה, הצעיר שבהם בן 12 בלבד",
-      "link": "https://www.walla.co.il/news/world/383964711",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-06T06:34:25.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/b1natdfxql",
-      "title": "הרבנים מתעכבים, איזנקוט נערך להכרזה בשעות הקרובות. ההערכה: יהדות התורה תצטרף",
-      "summary": "יו\"ר ישר מתכנן להודיע \"עלה בידי\" ולא ימתין לתשובה הסופית של החרדים - איתם יש לו תיאום מלא. כך או כך, הוא לא מתכוון לבקש ארכה מהנשיא. איזנקוט יצטרך להציג את ההסכמים הקואליציוניים גם עם חברי ביחד שמתמזגים איתו: גינזבורג צפוי לכהן כשר הבריאות, טרנר ואבישר בן חורין יהיו חברות בקבינט",
-      "link": "https://www.ynet.co.il/news/article/b1natdfxql",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-06T06:34:20.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/travel/news-travel/383964681",
-      "title": "מטבע \"שנקל\" מלפני 2,100 שנה התגלה בבקעת הירדן",
-      "summary": "נער מתנדב בחפירה ארכיאולוגית בנחל תרצה מצא מטבע מתקופתו של המלך אלכסנדר ינאי, שעליו מופיעות שתי קרני שפע ורימון, כפי שמופיע גם על מטבע שני השקלים של ישראל. זו הפעם הראשונה שמטבע מסוג זה מתגלה בארץ",
-      "link": "https://www.walla.co.il/travel/news-travel/383964681",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-06T06:32:00.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/sheva/south-news/383964688",
-      "title": "הדוח שחושף את ממדי ההברחות בנגב ואת הקשר לאיראן",
-      "summary": "מחקר של מכון ריפמן והשומר החדש מזהיר כי תשתית ההברחות מהנגב משמשת גם להעברת נשק ועלולה לשרת גורמים איראנים. לפי הדוח, כ-4,000 חציות גבול נרשמו ב-5 חודשים, ורשתות ההברחה ממשיכות להרחיב את פעילותן",
-      "link": "https://www.walla.co.il/sheva/south-news/383964688",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-06T06:32:00.000Z"
     }
   ]
 }
