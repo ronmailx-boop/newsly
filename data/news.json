@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T11:15:49.673Z",
+  "updatedAt": "2026-12-12T11:31:01.021Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1397836",
+      "title": "מרין לה פן מובילה בצרפת - אבל יש מועמד אחד שמנצח אותה בסקרים",
+      "summary": "ראש עיריית קאן זינק בסקרים לנשיאות צרפת, ולפי סקר אחד הוא היחיד שמצליח לגבור על מרין לה פן בסיבוב השני. תוכניתו כוללת קיצוץ של עד 450 אלף עובדי מדינה וצמצום דרמטי בהוצאות הציבוריות",
+      "link": "https://www.maariv.co.il/news/world/article-1397836",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-12T11:24:48.000Z"
+    },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/sy7c6cygxl",
       "title": "המסר מא-סיסי - וברכת מלך מרוקו לאיזנקוט: \"שמח לשמוע שרה\"מ מרוקאי\"",
@@ -381,6 +390,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-12T08:06:37.000Z"
+    },
+    {
+      "id": "walla:https://finance.walla.co.il/item/3879247",
+      "title": "אלביט מכרה רקטות לגרמניה בשווי 7 מיליארד יורו",
+      "summary": "הבונדסטאג יאשר השבוע רכישת רקטות במיליארד יורו שייוצרו בארץ. בשלב הבא, יקבל הבונדסוור רקטות ישראליות ב-6 מיליארד יורו, שייוצרו על אדמת גרמניה",
+      "link": "https://finance.walla.co.il/item/3879247",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-12T07:58:54.000Z"
     },
     {
       "id": "walla:https://finance.walla.co.il/item/3878977",
@@ -27633,87 +27651,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-07T11:31:56.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/course-site-hanukkah-sale-half-price",
-      "title": "אתר הקורסים מפציץ במבצעי חנוכה: ההזדמנות שלכם ללמוד בחצי מחיר",
-      "summary": "מה תמיד רציתם ללמוד אבל דחיתם בגלל המחיר? בחנוכה הזה כבר אין לכם תירוצים. אתר הקורסים סקולו יוצא במבצע יוצא דופן של 50% הנחה על כל הקורסים. עכשיו רק נשאר לכם לבחור מה בא לכם ללמוד",
-      "link": "https://www.kikar.co.il/haredim-news/course-site-hanukkah-sale-half-price",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-07T11:29:24.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/joint-list-bill-repeal-nation-state-law",
-      "title": "11 חתימות נגד חוק הלאום: הרשימה המשותפת חוזרת לתקוף",
-      "summary": "11 חברי כנסת מהרשימה המשותפת הניחו על שולחן הכנסת הצעה לביטול מלא של חוק הלאום • המהלך מגיע ימים ספורים לפני הצבעת האמון בממשלת איזנקוט | כל הפרטים (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/news/joint-list-bill-repeal-nation-state-law",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-07T11:29:23.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/joint-list-bill-repeal-nation-state-law",
-      "title": "11 חתימות נגד חוק הלאום: הרשימה המשותפת שבה לתקוף את החוק",
-      "summary": "11 חברי כנסת מהרשימה המשותפת הניחו על שולחן הכנסת הצעה לביטול מלא של חוק הלאום • המהלך מגיע ימים ספורים לפני הצבעת האמון בממשלת איזנקוט | כל הפרטים (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/news/joint-list-bill-repeal-nation-state-law",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-07T11:29:23.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/article/22013307",
-      "title": "הקונספירציה מתגשמת? ברוסיה טוענים: הפכנו יונים ל\"ביורחפנים\"",
-      "summary": "חברת הנוירוטכנולוגיה הרוסית Neiry טוענת כי הצליחה להשתיל אלקטרודות במוחן של יונים ולשלוט בהן מרחוק למרחק של יותר מ-100 קילומטרים • מומחים הביעו ספק באמינות המוצר • החברה טוענת כי הפיתוח החדש מיועד לשימוש אזרחי בלבד, אך מומחים מזהירים כי החברה המקורבת לקרמלין תציע גם שירותיים צבאיים",
-      "link": "https://www.israelhayom.co.il/news/world-news/article/22013307",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-07T11:24:15.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1396205",
-      "title": "אחרי בנט: איזנקוט בדרך לעשות \"כיפה חומה\" גם בצמרת הביטחונית",
-      "summary": "מקורות המעורים בפרטים מסרו שאיזנקוט נחוש להחליף את ראש השב\"כ דוד זיני וראש המוסד רומן גופמן בשבועות הקרובים. ניצן אלון מיועד לראש המל\"ל, וגם - שגריר חדש בוושינגטון",
-      "link": "https://www.maariv.co.il/news/politics/article-1396205",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-07T11:22:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/22013372",
-      "title": "פעם אטמו איתו ספינות – היום הוא מככב במטבח",
-      "summary": "במשך מאות שנים שימש החומר יוצא הדופן הזה את תעשיית הספנות וגם את הרפואה העממית • כיום הפינים מוסיפים אותו לגלידות, לשוקולד, לבירה ואפילו למנות גורמה במסעדות שף",
-      "link": "https://www.israelhayom.co.il/food/food-news/article/22013372",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-07T11:18:32.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22013602",
-      "title": "שלי ועומר מ\"האח הגדול\" כבר סגרו: \"נחתום על הסכם ממון\"",
-      "summary": "שלי סרבריאניקוב ועומר ציפורי עוד לא מאורסים, אבל על הכסף הם כבר דיברו • בראיון זוגי ל\"היום\" הם מסבירים מה יקרה לפני החתונה, למה הצעת הנישואים הפכה ל\"משימה בלתי אפשרית\" ומה היא גילתה עליו מחוץ לבית האח הגדול",
-      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/22013602",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-07T11:18:32.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/health/article/22013287",
-      "title": "במקום זריקה בכל יום: הבשורה לחולי הסוכרת בישראל",
-      "summary": "כללית תהיה הראשונה בישראל להציע למבוטחיה אינסולין ארוך טווח הניתן בזריקה אחת בשבוע, במקום הזרקה יומית • הטיפול מיועד לבני 18 ומעלה עם סוכרת מסוג 2, בהתאם להחלטת הרופא, ויינתן ללא צורך באישור מקדים • התרופה צפויה להגיע לבתי המרקחת בקרוב, ומבוטחי כללית ישלמו השתתפות עצמית של 15%",
-      "link": "https://www.israelhayom.co.il/health/article/22013287",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-07T11:17:29.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/eisenkot-haredi-coalition-talks",
-      "title": "איזנקוט הודיע לנשיא, ביהדות התורה עדיין לא החליטו: הנוסח המוסכם ממתין להכרעה",
-      "summary": "הצוותים המשפטיים גיבשו כבר בשבוע שעבר נוסח מוסכם בסוגיית מעמד בני הישיבות • מאז נמשכות ההתייעצויות, ובסיעה מתגלעת מחלוקת על המשך הדרך • ביהדות התורה: \"סוגיות הליבה טרם באו על פתרונן\" (אקטואליה, חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/eisenkot-haredi-coalition-talks",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-07T11:16:26.000Z"
     }
   ]
 }
