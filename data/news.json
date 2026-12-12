@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T08:15:49.023Z",
+  "updatedAt": "2026-12-12T08:30:56.080Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1397805",
+      "title": "מאות נפגעים וחשש לאסון נוסף: פיצוץ עצום במפעל חומרי נפץ בסרביה",
+      "summary": "סדרת פיצוצים במפעל לחומרי נפץ סמוך לבלגרד גרמה למאות נפגעים ולהרס נרחב ביישובים הסמוכים. הרשויות הורו על פינוי התושבים, בעוד כוחות הכיבוי מנסים למנוע פיצוצים נוספים",
+      "link": "https://www.maariv.co.il/news/world/article-1397805",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-12T08:23:07.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383965633",
+      "title": "ארה\"ב הציעה לנשיא קובה ולראול קסטרו לצאת לגלות בטורקיה",
+      "summary": "לפי \"ניו יורק טיימס\", ממשל טראמפ מאיים לחזור בקובה על המבצע שבו נלכד מדורו. בהוואנה מעריכים שהאיום אינו אמין כל עוד ארה\"ב שקועה במלחמה באיראן, אך בכיר קובני אחד לפחות אותת שהוא מוכן לעזוב",
+      "link": "https://www.walla.co.il/news/world/383965633",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-12T08:16:11.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22047367",
+      "title": "עם 50 מיליון דולר: ברוקלין רוצה להנחית כוכב לצד דני וולף",
+      "summary": "הטרייד הענק היה רק ההתחלה? בארצות הברית מדווחים כי הנטס מתכננים מהלך משמעותי נוסף בקיץ הקרוב, כשמלבד הסכום הפנוי מתחת לתקרת השכר, עומדות לרשותם 11 בחירות סיבוב ראשון בדראפט",
+      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22047367",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-12T08:06:37.000Z"
+    },
     {
       "id": "walla:https://finance.walla.co.il/item/3878977",
       "title": "שרת האוצר החדשה עוד לא התחילה לעבוד, וכבר שופטים אותה",
@@ -120,6 +147,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-12T07:06:44.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22047256",
+      "title": "פיצוץ קטלני במפעל ביטחוני בסרביה: דיווחים על הרוגים וכ־700 פצועים | צפו בתיעוד",
+      "summary": "הפיצוץ התרחש לפנות בוקר במחסן של מפעל באזור בלגרד • לפי דיווח בתקשורת המקומית, כ-700 בני אדם פונו לקבלת טיפול רפואי • תושבים פונו בעקבות האירוע, ונסיבות הפיצוץ טרם התבררו",
+      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22047256",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-12T07:00:09.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22047256",
@@ -28614,105 +28650,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-07T08:32:47.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/russia-hides-data-500-daily-deaths-peak-fighting",
-      "title": "500 הרוגים ביום ותוחלת חיים של 20 דקות: הנתונים שרוסיה מנסה להסתיר",
-      "summary": "ראש ה-CIA חשף נתונים חריגים שלפיהם חיילים רוסים חדשים המגיעים לקו החזית שורדים בממוצע בין 20 ל-30 דקות בלבד, וחייל רוסי נהרג מדי ארבע דקות (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/russia-hides-data-500-daily-deaths-peak-fighting",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-07T08:30:25.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3878769",
-      "title": "ההתאחדות מעלה הילוך: מי המאמן הזר שצפוי לאמן את הנבחרת?",
-      "summary": "ראשי ההתאחדות מתכוונים למצות את האפשרות למנות מאמן זר, ורק לאחר סבב ראיונות יחליטו על הכיוון. אם לא תימצא התאמה, ברק בכר ויוסי אבוקסיס עשויים להיכנס לתמונה. וגם: איך התקבלה הגרלת הבתים במוקדמות היורו?",
-      "link": "https://sports.walla.co.il/item/3878769",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-07T08:30:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/global/article/22012106",
-      "title": "המשטרה סגרה את החקירה נגד קייטי פרי",
-      "summary": "כמעט שמונה חודשים אחרי שרובי רוז האשימה את כוכבת הפופ בתקיפה מינית, המשטרה באוסטרליה הודיעה על סגירת החקירה. רוז מתחה ביקורת על התנהלות המשטרה, ואילו נגד פרי לא הוגש כתב אישום",
-      "link": "https://www.israelhayom.co.il/forreal/global/article/22012106",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-07T08:29:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/22011970",
-      "title": "אחרי בן זיני וזיו שעיה: עדי הימלבלוי מבלה עם הגרוש",
-      "summary": "במהלך חגיגת חנוכה עם ילדיהם, השחקנית ניסתה לצלם רגע קטן עם נדב פלד • אלא שהתוצאה הייתה שונה מהמתוכנן",
-      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22011970",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-07T08:25:01.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22012004",
-      "title": "הדרכון לבד כבר לא יספיק: אירופה משנה את הכללים - גם לישראלים",
-      "summary": "אישור כניסה בתשלום, מס תיירות שקופץ כבר בינואר ושינוי שיחשוף את המחיר האמיתי של טיסות הלואו קוסט • מתכננים חופשה באירופה ב-2027? אלה הכללים החדשים, וזה מה שהם עלולים לעשות לחשבון שלכם",
-      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22012004",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-07T08:24:41.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/police/police-aerial-speed-enforcement-171kmh",
-      "title": "מסוק משטרה איתר נהג שדהר ב-171 קמ\"ש בכביש",
-      "summary": "מסוק משטרתי איתר נהג שדהר ב-171 קמ\"ש בכביש • אכיפה משולבת מהאוויר ומהיבשה תפסה גם נהגים שיכורים ועוקפי קו הפרדה | הרישיונות נפסלו והרכבים הושבתו (משטרה)",
-      "link": "https://www.kikar.co.il/police/police-aerial-speed-enforcement-171kmh",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-07T08:24:39.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/security-news/idf-soldier-indicted-shooting-hebron-village",
-      "title": "יעמוד לדין: אישום נגד לוחם שירה בפלסטינים",
-      "summary": "לוחם ביחידה מובחרת ירה לעבר פלסטינים שיידו אבנים בכפר בדרום הר חברון • הפרקליטות הצבאית מייחסת לו חבלה בנסיבות מחמירות | הסנגוריה: פעל מתוך הגנה עצמית (צבא וביטחון)",
-      "link": "https://www.kikar.co.il/security-news/idf-soldier-indicted-shooting-hebron-village",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-07T08:23:51.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22011900",
-      "title": "\"מכבי תל אביב חייבת שחקן כמו אלייז'ה בראיינט\"",
-      "summary": "באתר \"באסקטניוז\" העלו השערות לגבי יעדים אפשריים אליהם כוכב הפועל תל אביב יוכל להתאים במקרה שיעזוב וקישרו גם את הצהובים: \"הוא לא יפתור להם את כל הבעיות, אבל החתמת שחקן בקליבר שלו יכולה להחזיר אופטימיות בקרב הקהל\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22011900",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-07T08:23:40.000Z"
-    },
-    {
-      "id": "walla:https://food.walla.co.il/item/3878767",
-      "title": "מזג האוויר מחייב: שוקו אלפיני סמיך ומחמם כמו באתרי סקי",
-      "summary": "סמיך, מפנק והכי כיף עם כפית: קבלו מתכון לשוקו האלפיני המעולה שמגישים באתרי הסקי, עם מרכיב סודי אחד שהופך אותו לקינוח חם ומנחם ב-10 דקות בדיוק",
-      "link": "https://food.walla.co.il/item/3878767",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-07T08:22:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22011911",
-      "title": "בין סכנת שיטפונות לנזק כלכלי: האם יש פיתרון לחסימת הכבישים בדרום?",
-      "summary": "כמעט 100 ק\"מ של כביש באזור ים המלח ללא רצף תחבורתי עד שליש מימי החורף • מחלוקת בין גופי חיזוי השיטפונות מקשה על מתן התרעות מדויקות • למרות קידום פרויקטים תשתיתיים, טרם הוצג לוח זמנים למתן מענה כולל",
-      "link": "https://www.israelhayom.co.il/news/local/article/22011911",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-07T08:18:10.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/celebs/local-news/383964886",
-      "title": "מזל טוב: מיקי חיימוביץ' ואלי אילדיס סבא וסבתא!",
-      "summary": "תשע שנים אחרי שהתגרשו, מיקי חיימוביץ' ואלי אילדיס חולקים רגע משפחתי מרגש עם הולדת נכדם הראשון",
-      "link": "https://www.walla.co.il/celebs/local-news/383964886",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-07T08:16:42.000Z"
     }
   ]
 }
