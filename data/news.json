@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T23:30:58.160Z",
+  "updatedAt": "2026-12-12T23:45:45.406Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383965694",
+      "title": "חנוכה תחת מתקפה: חנוכיות הושחתו ואירועים שובשו בשש מדינות",
+      "summary": "דו\"ח חדש תיעד 24 תקריות אנטישמיות הקשורות לחג בארה\"ב, בריטניה, בלגיה, גרמניה, פולין וארגנטינה. בין האירועים: השחתת חנוכיות, תקיפת משתתפים והסתה מצד חברי פרלמנט",
+      "link": "https://www.walla.co.il/news/world/383965694",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-12T23:31:47.000Z"
+    },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/trending-online/article/22051093",
       "title": "השרה נעמה לזימי מחפשת נהג: \"צריך להיות חכם\"",
@@ -27264,15 +27273,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-07T23:51:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/other/article/22017709",
-      "title": "חשבה שאיבדה את השמיעה - עד שהרופא גילה מה מסתתר באוזנה",
-      "summary": "צעירה מטייוואן התעוררה כשאינה שומעת באוזנה השמאלית, ואחד מבני משפחתה חשד כי תיקן נתקע בתוכה • בבדיקה התגלה גוש גדול של תאי עור מתים שחסם את תעלת האוזן • הרופא הסביר כיצד שימוש במקלוני צמר גפן עלול לגרום לחסימה מסוג זה",
-      "link": "https://www.israelhayom.co.il/news/world-news/other/article/22017709",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-07T23:31:17.000Z"
     }
   ]
 }
