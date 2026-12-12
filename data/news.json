@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T19:45:48.955Z",
+  "updatedAt": "2026-12-12T20:01:09.462Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,15 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/news/ayalon-blocked-kaplan-protest-arrests",
+      "title": "המחאה בקפלן גלשה לכביש: איילון נחסם לשני הכיוונים, שלושה נעצרו | תיעודים",
+      "summary": "מאות מפגינים ירדו לנתיבי איילון בתום עצרת הימין בקפלן • הצירים נחסמו בין רוקח לחיל השריון | המשטרה פועלת לפנותם ועצרה שלושה (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/news/ayalon-blocked-kaplan-protest-arrests",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-12T19:53:46.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/haredim-news/reiklin-attacks-rabbi-landau-holocaust-remark",
       "title": "\"מחזיר את ימי טרום השואה\" | המתקפה המשתלחת של שמעון ריקלין על הגר\"ד לנדו",
       "summary": "בעקבות הצטרפות יהדות התורה לממשלה, פרסם איש התקשורת הימני מערוץ 14 טקסט חריף נגד הציבור החרדי קרא לחשבון נפש בימין: \"צריך למצוא מסילות לליבו של הנוער החרדי ולהסביר לו לאיזו דרגת אבסורד הגיעה חברת הלומדים\" (חרדים)",
@@ -39,6 +48,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-12T19:37:15.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3879111",
+      "title": "טירוף שמשרת את ארסנל: בטרלול בין מנצ'סטר סיטי לצ'לסי",
+      "summary": "הולאנד ואנדיאיי הפכו במחצית השנייה, האורחת הגיבה עם מהפך משלה ודרמת VAR, אבל ספגה שוויון מעצמי מוזר של קולוויל (84)",
+      "link": "https://sports.walla.co.il/item/3879111",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-12T19:34:00.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22050254",
@@ -57,6 +75,24 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-12T19:24:24.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3879274",
+      "title": "עם שיא בן יותר מ-130 שנה: ברצלונה מחצה 0:6 את היריבה",
+      "summary": "האלופה עם 16 ניצחונות וממוצע של ארבעה שערים למשחק בליגה. צמדים לפרמין וז'סוס, ראפיניה כבש בפנדל ואדיימי חתם. גורן לא שותף",
+      "link": "https://sports.walla.co.il/item/3879274",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-12T19:24:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383965681",
+      "title": "אלפים מפגינים נגד ממשלת איזנקוט בקפלן, איילון נחסם",
+      "summary": "נתניהו קרא לתומכיו להגיע, ובן גביר דרש מהמשטרה לנהוג במוחים כפי שנהגה בהפגנות קודמות במקביל: עצרת תמיכה בממשלה בכיכר החטופים | ישיר",
+      "link": "https://www.walla.co.il/news/politics/383965681",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-12T19:22:00.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/politics/383965681",
@@ -417,6 +453,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-12T17:48:02.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/bkwnlligml",
+      "title": "אלפים בכיכר החטופים, עינב צנגאוקר: \"איזנקוט, אל תירא\"",
+      "summary": "אלפים התכנסו ב\"עצרת תקווה\" בכיכר, לצד בני משפחות חטופים ושורדי טבח: \"שחר של יום חדש, הבאנו את האור\". אביה של התצפיתנית רוני אשל: \"רונקי, כמה חיכיתי להגיע לכיכר הזאת עם חיוך\". במקביל: אלפי פעילי ימין בקפלן",
+      "link": "https://www.ynet.co.il/news/article/bkwnlligml",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-12T17:46:02.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/bkwnlligml",
@@ -26949,42 +26994,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-07T20:05:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22017130",
-      "title": "עוד שער נקי מול הגדולות: בני סכנין עצרה את הפועל תל אביב",
-      "summary": "הקבוצה של יוסי אבוקסיס, שלא ספגה העונה מול מכבי תל אביב, מכבי חיפה והפועל באר שבע, סחטה 0:0 מול השנייה בטבלת ליגת העל בגשם השוטף בדוחא • מכבי נתניה עקפה את חיפה ובית\"ר ירושלים עם 1:3 על מכבי פתח תקווה",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22017130",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-07T19:53:54.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383965003",
-      "title": "שיחת זום צבאית בין ישראל ללבנון: מה וושינגטון רוצה לראות?",
-      "summary": "משלחות צבאיות מישראל ומלבנון יקיימו שיחה בתיווך ארה\"ב כדי לבחון את התקדמות תוכנית הפיילוט לפירוק חיזבאללה מנשקו. במסגרת השיחה ידונו המשלחות בהתפתחויות בשטח וביישום התוכנית באזורים שנכללים בפיילוט",
-      "link": "https://www.walla.co.il/news/israel/383965003",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-07T19:53:20.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3878737",
-      "title": "הפועל תל אביב אכזבה מול הפתעת העונה בליגת העל",
-      "summary": "הפועל תל אביב אכזבה מול הפתעת העונה בליגת העל",
-      "link": "https://sports.walla.co.il/item/3878737",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-07T19:51:00.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/bjpz11kexxx",
-      "title": "חוק הפטור ייפסל בבג\"ץ? עמדות המומחים ששכרה יהדות התורה - וחילוקי הדעות",
-      "summary": "פרופ' אביעד הכהן סבור כי בג\"ץ יתקשה לפסול את החוק: \"יצליח 'לחיות' איתו\". גם פרופ' יואב דותן בעמדה דומה: \"המתווה עומד בדרישות המשפט החוקתי\". אבל פרופ' אריאל בנדור סבור ש\"אי אפשר לבטל את המעצרים\", ועו\"ד יצחק מירון ממליץ להישאר מחוץ לממשלה: \"המתווה רק מחמיר את המצוקה החרדית\"",
-      "link": "https://www.ynet.co.il/news/article/bjpz11kexxx",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-07T19:49:40.000Z"
     }
   ]
 }
