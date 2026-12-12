@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T18:22:22.767Z",
+  "updatedAt": "2026-12-12T18:31:03.297Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,24 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/news/kaplan-right-wing-rally-eisenkot",
+      "title": "היסטוריה בתל אביב: מחנה הימין כובש את קפלן במחאת ענק",
+      "summary": "עשרות אוטובוסים בדרך לקפלן למחות נגד ממשלת איזנקוט • במרחק מטרים עצרת תמיכה של משפחות חטופים | כוננות עליונה במשטרה (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/news/kaplan-right-wing-rally-eisenkot",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-12T18:26:55.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/hkmoc11sexg",
+      "title": "אלף מוחים בקפלן נגד ממשלת איזנקוט: \"משרתים של טיבי\" | ישיר",
+      "summary": "",
+      "link": "https://www.ynet.co.il/news/article/hkmoc11sexg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-12T18:22:50.000Z"
+    },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22049802",
       "title": "\"מכבי תל אביב צריכה להחליט, עודד קטש וקלאודיו קולדבלה די קשורים\"",
@@ -26859,33 +26877,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-07T18:31:26.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1396376",
-      "title": "בן 63 חשוד במעשה מגונה בחיילת - ונפל בפח שטמנה לו המשטרה",
-      "summary": "גבר חשוד בביצוע מעשה מגונה בחיילת במהלך נסיעה ברכבת. לאחר שניסיונות המשטרה לאתרו כשלו, הוחלט לבצע תרגיל חקירה באמצעות שוטרת שהתחזתה לקטינה",
-      "link": "https://www.maariv.co.il/news/law/article-1396376",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-07T18:26:51.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/kyiv-hanukkah-menorah-drone-attack",
-      "title": "דרמה בהדלקת החנוכיה הגדולה: השגרירים נמלטו למקלט בגלל אזעקות",
-      "summary": "דרמה בטקס הדלקת החנוכייה הגדולה בכיכר מידאן: שגרירים ונציגים דיפלומטיים מעשרות מדינות, בהם נציג ארה\"ב, נאלצו למהר למקלט סמוך בעקבות מתקפת רחפנים שדחתה את האירוע בשעה ועשרים - אך לבסוף נערכה ההדלקה בקור של מינוס שתי מעלות (בעולם)",
-      "link": "https://www.kikar.co.il/world-news/kyiv-hanukkah-menorah-drone-attack",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-07T18:24:49.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383964991",
-      "title": "בכירים לוואלה: איזנקוט אמר לטראמפ שהאיום הכימי מאיראן מתהווה",
-      "summary": "בכירים ישראלים ואמריקנים המעורים בפרטי השיחה אישרו כי איזנקוט הציג את סוגיית האורניום המועשר כדחופה יותר. טראמפ ביקש לברר אם איזנקוט ימשיך את שיתוף הפעולה עם וושינגטון מול איראן כפי שעשה נתניהו",
-      "link": "https://www.walla.co.il/news/world/383964991",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-07T18:24:08.000Z"
     }
   ]
 }
