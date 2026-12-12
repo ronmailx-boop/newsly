@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T08:30:56.080Z",
+  "updatedAt": "2026-12-12T08:46:06.044Z",
   "sources": [
     {
       "key": "ynet",
@@ -48,6 +48,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-12T08:16:11.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/travel/aviation/article/22047365",
+      "title": "יממה אחרי ריינאר: פריצת אבטחה בחברת לואו-קוסט נוספת",
+      "summary": "חברת וויז אייר אישרה כי גורם בלתי מורשה חדר למערכות האתר ונחשף לכתובות דוא\"ל ולנתונים הנגזרים מסיסמאות של לקוחות • בחברה מבהירים כי פרטי כרטיסי האשראי לא נפגעו • הלקוחות שהושפעו התבקשו להחליף סיסמה ולהיזהר מניסיונות התחזות",
+      "link": "https://www.israelhayom.co.il/travel/aviation/article/22047365",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-12T08:15:45.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22047367",
@@ -28506,150 +28515,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-07T08:47:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/political-news/lisnard-france-poll-surge-israel",
-      "title": "הפתעה במרוץ לנשיאות: מזנק בסקרים, מאתגר את לה פן ומציג קו תקיף בעד ישראל",
-      "summary": "ראש עיריית קאן דוד ליסנאר עוקף בכירי ימין וצובר תאוצה משמעותית בסקרים | המועמד הציג קו תקיף נגד חמאס ובעד ביטחון ישראל, אסר על בגדים איסלאמיסטיים בעירו ומזוהה עם הימין הקשה | כל הפרטים (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/political-news/lisnard-france-poll-surge-israel",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-07T08:43:43.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22012196",
-      "title": "אובססיה: שיתוף פעולה פריזאי חדש בכיכר המדינה",
-      "summary": "26 אמנים, אובססיות אישיות, יצירות שמשולבים בהן גם בשמים ושיתוף פעולה אופנתי עם מותג פריזאי • התערוכה החדשה בכיכר המדינה מחברת בין אמנות, אופנה וחושים",
-      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/22012196",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-07T08:43:07.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1396143",
-      "title": "זלנסקי מזהיר את בריטניה: \"פוטין שונא אתכם\"",
-      "summary": "בריאיון ל\"טלגרף\" הזהיר נשיא אוקראינה כי רוסיה מתכננת מתקפות היברידיות נגד בריטניה ושואפת לפגוע במרכז הפיננסי של לונדון. במקביל, דרש לשחרר מיליארדים מנכסי רוסיה המוקפאים לטובת קייב",
-      "link": "https://www.maariv.co.il/news/world/article-1396143",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-07T08:42:19.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1396143",
-      "title": "זלנסקי מזהיר מתרחיש הבלהות של בריטניה: \"פוטין שונא אתכם\" - והמתקפה שבדרך",
-      "summary": "בריאיון ל\"טלגרף\" הזהיר נשיא אוקראינה כי רוסיה מתכננת מתקפות היברידיות נגד בריטניה ושואפת לפגוע במרכז הפיננסי של לונדון. במקביל, דרש לשחרר מיליארדים מנכסי רוסיה המוקפאים לטובת קייב",
-      "link": "https://www.maariv.co.il/news/world/article-1396143",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-07T08:42:19.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22012257",
-      "title": "כ\"ץ: \"איזנקוט מונע תקיפה באיראן\" - יו\"ר ישר! בתגובה: \"שר הביטחון היוצא משקר\"",
-      "summary": "כ\"ץ טען כי נשיא המדינה ביקש מאיזנקוט להמתין והבטיח לתת לו ארכה ככל שיידרש • הוא הזהיר כי ממשלה שתישען על המפלגות הערביות, שאותן כינה \"תומכות טרור\", תבטל את האפשרות לתקיפה באיראן • איזנקוט והנשיא הרצוג הכחישו את הטענות שיוחסו להם",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22012257",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-07T08:41:39.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22012257",
-      "title": "כ\"ץ תוקף: \"איזנקוט מונע תקיפה באיראן\" - יו\"ר ישר! בתגובה: \"שר הביטחון היוצא משקר\"",
-      "summary": "כ\"ץ כתב כי נשיא המדינה ביקש מאיזנקוט להמתין והבטיח לתת לו ארכה ככל שיידרש • הוא הזהיר כי ממשלה שתישען על המפלגות הערביות תומכות הטרור, כלשונו, תבטל את האפשרות לתקיפה באיראן • איזנקוט: \"הוא משקר - הנשיא לא ביקש ממני להמתין עם הקמת הממשלה\"",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22012257",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-07T08:41:39.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22012257",
-      "title": "כ\"ץ תוקף את איזנקוט: \"הרצוג ביקש ממנו להמתין עם 'עלה בידי' בגלל איראן\"",
-      "summary": "כ\"ץ כתב כי נשיא המדינה ביקש מאיזנקוט להמתין והבטיח לתת לו ארכה ככל שיידרש • הוא הזהיר כי ממשלה שתישען על המפלגות הערביות תומכות הטרור, כלשונו, תבטל את האפשרות לתקיפה באיראן",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22012257",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-07T08:41:39.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1396141",
-      "title": "אישום בירושלים: אב נתן לבתו בת השנה לשחק באקדח אמיתי",
-      "summary": "תושב ירושלים בן 29 הואשם כי נתן לבתו בת השנה ושלושה חודשים לשחק באקדח אמיתי ומחסנית - ותיעד את זה בווידאו. בחקירתו הודה שנשא אקדח לביתו והצטלם כשהוא ובתו הקטינה אוחזים בו",
-      "link": "https://www.maariv.co.il/news/law/article-1396141",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-07T08:41:24.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1396139",
-      "title": "האוטובוס פרץ את הקיר והידרדר לעבר המכוניות: תיעוד מרגעי האימה",
-      "summary": "נהג האוטובוס טען כי הבלמים לא הגיבו, וכי מתוך בהלה לחץ בטעות על דוושת הגז. שני בני אדם נפצעו קל בתאונה החריגה באיזמיר שבטורקיה, שהסתיימה ללא נפגעים נוספים למרות פוטנציאל האסון",
-      "link": "https://www.maariv.co.il/news/viral/article-1396139",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-07T08:38:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/weather/article/22012074",
-      "title": "שלג בחרמון, גשמים ברחבי הארץ - והשיא החריג בכמויות המשקעים | צפו",
-      "summary": "כ־2 ס\"מ של שלג הצטברו במפלס התחתון באתר החרמון, שנותר סגור למבקרים • בצפון הגולן נמדדו 80 מ\"מ של גשם, ובדרום מישור החוף הצטברו עד כ־280 מ\"מ מאז תחילת המערכת • היום צפויים גשמים נוספים, רוחות חזקות וחשש לשיטפונות • מחר צפוי להיות היום הקר ביותר השבוע",
-      "link": "https://www.israelhayom.co.il/weather/article/22012074",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-07T08:37:48.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/success-secret-caring-for-others",
-      "title": "סוד ההצלחה - הדאגה לזולת: משא החיזוק של עמוד ההוראה במסיבת חנוכה",
-      "summary": "במהלך מסיבת חנוכה לאברכי כולל 'בית דוד' ונשותיהם ברמת אלחנן, חשף עמוד ההוראה הגאון רבי יצחק זילברשטיין את המפתח להתעלות רוחנית: \"אם אנחנו רוצים לגדול בתורה, יש דרך אחת – להתעניין בחבר ולשאול למה פניו זועפים\" | צפו (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/success-secret-caring-for-others",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-07T08:36:28.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22011875",
-      "title": "המתנדב מכיסופים במרוץ נגד הזמן: \"לא רוצה להיות עוד קורבן של 7 באוקטובר\"",
-      "summary": "רן גליקסמן לא מפסיק לתת: מלווה משפחות ב\"פעמונים\", ומתנדב במד\"א ובכיבוי אש • ב־7 באוקטובר שרד 27 שעות בממ\"ד בכיסופים • היום הוא נציג הציבור בהנהלת הקיבוץ שמתעקש לחזור לחיים • אבל הכליות שלו קורסות, הוא על סף דיאליזה, ובני משפחתו לא יכולים לתרום לו • \"עם הקלפים שמחלקים לי, אני מנסה לעשות את המיטב\" • אחרי שעזר לרבים - עכשיו תורנו להחזיר לו",
-      "link": "https://www.israelhayom.co.il/news/local/article/22011875",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-07T08:36:10.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/police/mistaarvim-arrest-wanted-kalkiliya",
-      "title": "עוד מבצע חשאי ביהודה ושומרון: מסתערבי מג\"ב עצרו מבוקש בקלקיליה",
-      "summary": "מסתערבי מג\"ב איו\"ש פעלו בהכוונת שב\"כ בעיר קלקיליה שבחטיבת אפרים • המבוקש נעצר ללא אירועים חריגים | כך בוצעה הפעילות הלילית (משטרה)",
-      "link": "https://www.kikar.co.il/police/mistaarvim-arrest-wanted-kalkiliya",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-07T08:35:37.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22012037",
-      "title": "גרושתו של חנן בן ארי: \"אי אפשר לחיות ככה\"",
-      "summary": "אם ילדיו של הזמר והיוצר, הסופרת הדסה בן ארי, פתחה את הלב וסיפרה באומץ על הדברים שלא ידעתם עליה. \"מרגישה שאין אף אחד שיציל אותי\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22012037",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-07T08:34:48.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22007555",
-      "title": "קמתם בבוקר? זה מה שאתם חייבים לעשות לפני הכל",
-      "summary": "לכל אחד מאיתנו יש \"שעון ביולוגי\", שמאפס את עצמו מדי יום לפי אור השמש • ההרגל הקטן שעוזר להתחיל את היום נכון, גם כשמעונן",
-      "link": "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22007555",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-07T08:33:46.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/council-member-lights-candles-dances-hanukkah",
-      "title": "חבר המועצת הדליק את הנרות ופצח בריקוד מול החנוכייה",
-      "summary": "אמש (ראשון) נר שלישי של חנוכה, הדליק חבר מועצת חכמי התורה וגאב\"ד יורה דעה הגאון הרב שלמה מחפוד את נרות החנוכה במעונו ברחוב אמרי חיים בבני ברק • בסיום המעמד פצח הרב רקד בריקוד נלהב מול הנרות • הצלם נועם אליהו השתתף ומגיש תיעוד מהקודש פנימה (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/council-member-lights-candles-dances-hanukkah",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-07T08:32:47.000Z"
     }
   ]
 }
