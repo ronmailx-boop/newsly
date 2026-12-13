@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T13:31:05.845Z",
+  "updatedAt": "2026-12-13T13:45:49.134Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/news/peretz-handwritten-note-against-eisenkot",
+      "title": "נחשף: זה הדף שכתב אליסף פרץ במליאה רגעים לפני שהצביע נגד ממשלת איזנקוט",
+      "summary": "שתי עמודות, בעד ונגד, מתחת לכותרת \"כלל ישראל\": לפי הפרסום ב'וואלה', חבר הכנסת רשם את שיקוליו בזמן הדיון הסוער על השבעת הממשלה, ביום חמישי האחרון",
+      "link": "https://www.kikar.co.il/news/peretz-handwritten-note-against-eisenkot",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-13T13:39:45.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22054703",
+      "title": "רגע ההכרעה של ממשלת לבנון: המבחן מול חיזבאללה - וההזדמנות של ישראל",
+      "summary": "העימותים ברחובות ביירות בעקבות חקירת פרשת משאית חומרי הנפץ, מעמידים את הרשויות בפני אתגר של אכיפת החוק וביסוס ריבונות המדינה • למרות החשש מהידרדרות למלחמת אזרחים, נרשמים סדקים בתמיכה בארגון הטרור • דווקא פעולה מאחורי הקלעים, לצד גיוס תמיכה בינלאומית, עשויה לסייע להחלשת הארגון ולחיזוק השלטון המרכזי",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22054703",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-13T13:29:35.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/hasidism/preliminary-match",
       "title": "זאת חנוכה של שמחה | אלפי חסידים פיזזו ב'פארשפיל' לנכד האדמו\"ר מויז'ניץ",
       "summary": "אלפי חסידי ויז'ניץ נטלו חלק אמש (מוצ\"ש) בשמחת הפארשפיל לקראת שמחת נישואי החתן, נכד האדמו\"ר מויז'ניץ, בן לחתנו הגה\"צ רבי נפתלי צבי טייטלבוים, בן אב\"ד וואלווע, עב\"ג הכלה נכדת האדמו\"רים מגורליץ ושידלובצא | השמחה המרוממת נערכה בהמשך לסעודה שלישית של שב\"ק זאת חנוכה (חסידים)",
@@ -39,6 +57,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-13T13:29:01.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3879372",
+      "title": "הבלאגן במכבי ת\"א עולה מדרגה: הכוכב הגדול בדרך החוצה",
+      "summary": "הבלאגן במכבי ת\"א עולה מדרגה: הכוכב הגדול בדרך החוצה",
+      "link": "https://sports.walla.co.il/item/3879372",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-13T13:28:54.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1398204",
@@ -86,6 +113,24 @@
       "pubDate": "2026-12-13T13:23:26.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22054826",
+      "title": "ארדואן בירך אישית את השוער שניצח את הפועל באר שבע",
+      "summary": "נשיא טורקיה אירח בלשכתו את ראשי בשיקטאש, ועל פי דיווחים במדינה הביע את התפעלותו מהופעתו של דואן אלמדאר בניצחון על הקבוצה הישראלית • השוער, שרשם שמונה הצלות בהופעת הבכורה שלו במועדון, העניק לנשיא חולצה חתומה באמצעות הנהלת הקבוצה",
+      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22054826",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-13T13:22:49.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383965708",
+      "title": "איזנקוט מינה את תא\"ל אמיר פרחי למזכירו הצבאי",
+      "summary": "פרחי, רש חטיבת ההפעלה באמ\"ן, שימש בעבר גם ראש לשכתו של איזנקוט כרמטכ\"ל. הוא יחליף את גיא מרקיזנו, מזכירו הצבאי רה\"מ לשעבר נתניהו",
+      "link": "https://www.walla.co.il/news/politics/383965708",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-13T13:21:00.000Z"
+    },
+    {
       "id": "walla:https://www.walla.co.il/news/politics/383965708",
       "title": "איזנקוט מינה את תת-אלוף אמיר פרחי למזכירו הצבאי",
       "summary": "תא\"ל פרחי, המכהן בתפקיד רגיש באמ\"ן, מילא שורת תפקידים מבצעיים בכוחות המיוחדים ובזרוע היבשה ונחשב למפקד שדה מוערך",
@@ -93,6 +138,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-13T13:21:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/design/article/22054600",
+      "title": "לא לשיש ולא לפרקט: כך תשתמשו בחומץ לניקוי הבית",
+      "summary": "חומר הניקוי הטבעי והזול הפך ללהיט ברשת, אלא שהוא לא מתאים לכל משטח בבית • כך תימנעו מנזקים מיותרים",
+      "link": "https://www.israelhayom.co.il/lifestyle/design/article/22054600",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-13T13:18:58.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/haredim-news/degel-hatorah-visit-rabbi-landau-hirsch",
@@ -156,6 +210,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-13T12:59:41.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1398194",
+      "title": "במטכ\"ל חששו ממנו: גדי איזנקוט החליט להיפרד מהר - הדרמה באקווריום של רה\"מ",
+      "summary": "ראש הממשלה מבקש למנות את תא\"ל אמיר פרחי, ששימש ראש לשכתו בתקופת כהונתו כרמטכ\"ל, במקומו של האלוף גיא מרקזינו. המינוי אינו צפוי לעורר התנגדות מצד אייל זמיר",
+      "link": "https://www.maariv.co.il/news/military/article-1398194",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-13T12:56:13.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1398194",
@@ -27174,159 +27237,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-08T13:47:38.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383965134",
-      "title": "עינב צנגאוקר פונה לשרון שרעבי, טרופר ופרץ: \"תהיו מנצחים\"",
-      "summary": "משפחות שכולות, משפחות חטופים ואנשי מילואים, לצד המפכ\"ל לשעבר משה קראדי, מתכנסות בקריאה לעצירת ההסתה הגוברת נגד גדי איזנקוט והממשלה המתהווה. ההצהרה נערכת בכיכר רבין, לקראת עצרת המתוכננת בשבת",
-      "link": "https://www.walla.co.il/news/israel/383965134",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-08T13:45:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22021505",
-      "title": "כוכב הישרדות חשף סוד מהאי: ''מאחורי הקלעים התנשקנו''",
-      "summary": "שחר סאול נשאל בריאיון ברשת 13 על הקשר עם כוכבת הרשת לרה גרינסס ושלף סקופ שאף מצלמה לא תיעדה • הזמר גם הודה במה שהטריד אותו על האי, בזמן שהיא, רגע אחרי ההדחה, כבר הבהירה שמחכה לשניהם שיחה לא פשוטה בכלל",
-      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22021505",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T13:44:59.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3878893",
-      "title": "טרגדיה: שחקן הנבחרת לשעבר נמצא מת עם פצעי דקירה",
-      "summary": "גופתו של תאנדו אנגומני בן ה-43, שרשם שש הופעות בנבחרת דרום אפריקה, נמצאה עירומה לצד נחל ביוהנסבורג, עם פצעי דקירה רבים",
-      "link": "https://sports.walla.co.il/item/3878893",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-08T13:43:33.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3878893",
-      "title": "שחקן הנבחרת לשעבר נרצח, ולמשטרה עדיין אין קצה חוט",
-      "summary": "גופתו של תאנדו אנגומני בן ה-43, שרשם שש הופעות בנבחרת דרום אפריקה, נמצאה עירומה לצד נחל ביוהנסבורג, עם פצעי דקירה רבים",
-      "link": "https://sports.walla.co.il/item/3878893",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-08T13:43:33.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/health/article-1396624",
-      "title": "יחף, רטוב וקופא מקור: פעוט בן שנתיים אותר לבדו ברחובות ירושלים",
-      "summary": "הפעוט נמצא במהלך הלילה כשהוא סובל מפגיעת קור. לאחר טיפול ראשוני פונה לבית החולים ושוחרר לביתו. השוטרים עברו מדלת לדלת במשך כשלוש שעות עד שאיתרו את אמו. נסיבות האירוע נחקרות",
-      "link": "https://www.maariv.co.il/news/health/article-1396624",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-08T13:42:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22021447",
-      "title": "מהנדסת חושפת: דיסני עוקבת אחריכם בפארקים שלה",
-      "summary": "יוצרות תוכן בטיקטוק טוענות שרשת חיישנים יודעת היכן נמצא כל מבקר, היכן היה ולאן סביר שילך • במקביל, דיסנילנד מתמודדת עם תביעה ייצוגית על סריקות הפנים בכניסה",
-      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22021447",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T13:42:23.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/icc-125-states-contact-group-trump-sanctions",
-      "title": "טראמפ הטיל סנקציות בגלל ישראל – ובהאג מכריזים מלחמה",
-      "summary": "125 המדינות החברות אישרו פה אחד הקמת קבוצת קשר דיפלומטית מול וושינגטון • המטרה: הסרת הסנקציות האמריקניות על בית הדין | המהלך בצל צווי המעצר נגד נתניהו וגלנט (בעולם)",
-      "link": "https://www.kikar.co.il/world-news/icc-125-states-contact-group-trump-sanctions",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-08T13:42:06.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/icc-125-states-contact-group-trump-sanctions",
-      "title": "המרד נגד טראמפ: 125 מדינות יוצאות למאבק נגד ארה\"ב",
-      "summary": "125 המדינות החברות אישרו פה אחד הקמת קבוצת קשר דיפלומטית מול וושינגטון • המטרה: הסרת הסנקציות האמריקניות על בית הדין | המהלך בצל צווי המעצר נגד נתניהו וגלנט (בעולם)",
-      "link": "https://www.kikar.co.il/world-news/icc-125-states-contact-group-trump-sanctions",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-08T13:42:06.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/icc-125-states-contact-group-trump-sanctions",
-      "title": "הם בלחץ: המדינות החברות בבית הדין הפלילי מפחדות מהסנקציות של טראמפ",
-      "summary": "125 המדינות החברות אישרו פה אחד הקמת קבוצת קשר דיפלומטית מול וושינגטון • המטרה: הסרת הסנקציות האמריקניות על בית הדין | המהלך בצל צווי המעצר נגד נתניהו וגלנט (בעולם)",
-      "link": "https://www.kikar.co.il/world-news/icc-125-states-contact-group-trump-sanctions",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-08T13:42:06.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/israel-tax-reform-vat-fruits-vegetables",
-      "title": "הקופה ריקה ובמשרד האוצר מגבשים רפורמת ענק: מע\"מ על פירות וירקות וסוף להטבות באילת",
-      "summary": "ועדה מיוחדת גיבשה רפורמת מס ענקית שכוללת את ביטול פטורי מע\"מ על פירות, ירקות וכן ביטול היסטורי של ההטבות שהוענקו לעיר הדרומית אילת • הטבות להורים וליישובים בסכנת ביטול | האזהרה: המע\"מ יזנק ל-20% | כל הפרטים (כלכלה בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/israel-tax-reform-vat-fruits-vegetables",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-08T13:39:01.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22021452",
-      "title": "ביצע מעשה מגונה בנוסעות, ניסה להימלט - ונעצר על ידי נהג האוטובוס",
-      "summary": "תושב בת ים חשוד שנגע בשתי נוסעות באיזורים אינטימיים • נהג האוטובוס מנע ממנו לברוח עד להגעת השוטרים שלקחו אותו לחקירה • מעצרו הוארך עד יום חמישי",
-      "link": "https://www.israelhayom.co.il/news/crime/article/22021452",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T13:38:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22021345",
-      "title": "הציטוטים של יו\"ר ועדת הכספים המיועד על הקהילה הגאה: \"יותר מסוכן מחמאס\"",
-      "summary": "לקראת השבעת הממשלה ומינויו האפשרי של ח\"כ יצחק פינדרוס לראשות ועדת הכספים, מתקפה חריפה בקהילה הגאה על השותפות עם גוש השינוי • ברקע: התבטאויות העבר החמורות, והבטחות הבחירות של מפלגות הקואליציה העתידית שצפויות להישאר במגירה",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22021345",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T13:35:42.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/trump-tiktok-money-victory-arch",
-      "title": "כמו בפריז: טראמפ מצא דרך יצירתית במיוחד כדי לממן את שער הניצחון שלו",
-      "summary": "נשיא ארה\"ב דונלד טראמפ מצא דרך יצירתית במיוחד כדי לממן את שער הניצחון שהוא מתכנן בוושינגטון הבירה | הדמוקרטים זועמים וטוענים לשימוש פסול בכספי ציבור | שער ניצחון בגובה 76 מטר - כבר בדרך (בעולם)",
-      "link": "https://www.kikar.co.il/world-news/trump-tiktok-money-victory-arch",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-08T13:35:14.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22021083",
-      "title": "\"מתה מלחץ על הצוואר\": ה-BBC ניסו לרכך כותרת על רצח במשפחת מהגרים",
-      "summary": "הרשת החברתית X התפוצצה בזעם לאחר ניסיו ברור של רשות השידור הבריטית להסתיר את העובדה כי אביה החורג של הנערה המוסלמית וואניה אסלאם • פרופסור שמרני בבריטניה הגיב: \"על מי אתם מנסים להגן?\"",
-      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22021083",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T13:32:50.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3878891",
-      "title": "פורטלנד לא בתמונה? המועמדות לצרף את כוכב ה-NBA",
-      "summary": "שאמס צ'ראניה מ-ESPN לא הזכיר את הבלייזרס בסקירה שלו, וטען כי המועמדות המובילות לצרף את שחקן הפנים הן גולדן סטייט, טורונטו ואטלנטה",
-      "link": "https://sports.walla.co.il/item/3878891",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-08T13:32:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22021462",
-      "title": "ההכרזה הדרמטית של אוקסיו-קורטז: \"לא מקבלת את ההחלטה בקלות ראש\"",
-      "summary": "יומיים אחרי שצ'אק שומר הודיע על פרישה, הכוכבת הפרוגרסיבית הכריזה שתתמודד על המושב שלו בניו יורק, ובכך שמה סוף לספקולציות על ריצה לבית הלבן • בכירים במפלגה כבר מביעים תמיכה, האגף השמאלי נשאר בלי מועמד טבעי למרוץ לנשיאות",
-      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22021462",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T13:32:15.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/celebs/local-news/383965131",
-      "title": "\"ללא ספק הייתה כימיה\": האם נועם בתן מצא אהבה?",
-      "summary": "הכימיה בין נועם בתן למתמודדת \"הכוכב הבא לאירוויזיון\", אמילי ליליאן, לא נעלמה מעיני הצופים, וכעת היא נשאלה אם השניים המשיכו לדבר גם אחרי הצילומים - וסיפקה תשובה מסקרנת במיוחד",
-      "link": "https://www.walla.co.il/celebs/local-news/383965131",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-08T13:31:21.000Z"
     }
   ]
 }
