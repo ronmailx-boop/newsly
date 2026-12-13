@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T07:31:06.594Z",
+  "updatedAt": "2026-12-13T07:37:44.012Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,15 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/israel/article-1398047",
+      "title": "פעילי ימין הפגינו מול ביתו של מנסור עבאס - עימותים פרצו במקום",
+      "summary": "כעשרה מפגינים מחו נגד שיתוף הפעולה עם רע\"ם בהקמת הממשלה וקראו להוציא את האחים המוסלמים מחוץ לחוק. תושבי השכונה ופעילי התנועה האסלאמית התעמתו עמם",
+      "link": "https://www.maariv.co.il/news/israel/article-1398047",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-13T07:35:19.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/haredim-news/bonei-olam-hosts-annual-medical-partners-event",
       "title": "בוני עולם קיימו את אירוע ההוקרה השנתי לשותפיהם הרפואיים",
       "summary": "במעמד המרגש, שהתקיים בהשתתפות אישי ציבור ובכירי הרפואה בישראל, הוענק אות הוקרה לרב אלימלך פירר ונחשפו תוכניות הארגון להקמת מרכז טיפולי משולב וחדשני (בריאות)",
@@ -57,6 +66,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-13T07:23:55.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/tech/tech-news/383965715",
+      "title": "איים לטבוח ביהודים בבית כנסת – השיחה עם קלוד הובילה למעצרו",
+      "summary": "צעיר בן 25 מטקסס איים על פי החשד לבצע טבח במתפללים יהודים במהלך שיחה עם הצ'אטבוט קלוד. אנתרופיק זיהתה את האיום ודיווחה ל-FBI, במקרה שמעלה מחדש את שאלת האחריות של חברות הבינה המלאכותית",
+      "link": "https://www.walla.co.il/tech/tech-news/383965715",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-13T07:23:35.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22051580",
@@ -471,6 +489,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-13T05:58:49.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383965705",
+      "title": "דרמה כלכלית על הבוקר: רשות המסים משביתה פעילות",
+      "summary": "ההנהלה הודיעה כי חלק מהמשתתפים בעיצומים לא יקבלו שכר ואחרים יקבלו שכר חלקי. הוועדים הורו לעובדים להתייצב הבוקר במשרדים וימסרו הנחיות בהמשך היום. העיצומים כבר השביתו את קבלת הקהל ואת המוקדים הטלפוניים",
+      "link": "https://www.walla.co.il/news/israel/383965705",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-13T05:54:05.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383965705",
@@ -932,21 +959,21 @@
       "pubDate": "2026-12-13T04:00:40.000Z"
     },
     {
-      "id": "walla:https://www.walla.co.il/news/world/383965685",
-      "title": "הוא ברח מספרד לפני תשע שנים - עכשיו הוא חוזר עם אותה דרישה",
-      "summary": "קרלס פוג'דמון, שהוביל את משאל העם על עצמאות קטלוניה ב-2017, שב לברצלונה לאחר תשע שנות גלות. אלא שבזמן שנאבק לקידום חזונו מחוץ לספרד, הבדלנים איבדו את השלטון בחבל והתמיכה בעצמאות נחלשה",
-      "link": "https://www.walla.co.il/news/world/383965685",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-13T04:00:00.000Z"
-    },
-    {
       "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22028096",
       "title": "יותר מ-30 שנה אחרי היווסדה: אניגמה מגיעה לישראל",
       "summary": "הפרויקט המוזיקלי שהפך לתופעה עולמית יגיע לשני מופעים בארץ • הלהיטים הגדולים יבוצעו בעיבודים חיים ובליווי הרכב נגנים מלא",
       "link": "https://www.israelhayom.co.il/culture/music/article/22028096",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
+      "pubDate": "2026-12-13T04:00:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383965685",
+      "title": "הוא ברח מספרד לפני תשע שנים - עכשיו הוא חוזר עם אותה דרישה",
+      "summary": "קרלס פוג'דמון, שהוביל את משאל העם על עצמאות קטלוניה ב-2017, שב לברצלונה לאחר תשע שנות גלות. אלא שבזמן שנאבק לקידום חזונו מחוץ לספרד, הבדלנים איבדו את השלטון בחבל והתמיכה בעצמאות נחלשה",
+      "link": "https://www.walla.co.il/news/world/383965685",
+      "source": "וואלה",
+      "sourceKey": "walla",
       "pubDate": "2026-12-13T04:00:00.000Z"
     },
     {
@@ -27111,60 +27138,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-08T07:38:35.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22018396",
-      "title": "בשל קריסת קיר בבית שמש - חלק משטח החניה התמוטט יחד עם כלי רכב שחנו במקום",
-      "summary": "מספר מכוניות נפלו למפלס התחתון, לאחר שקיר תמך קרס סמוך לתחנת מד\"א ברחוב בן צבי במהלך הלילה • האירוע הסתיים ללא נפגעים • צוותי העירייה והמשטרה הוזעקו למקום, והאזור גודר מחשש לסכנה • על פי הערכות ראשוניות, ייתכן שמזג האוויר הסוער והרוחות החזקות תרמו לקריסה",
-      "link": "https://www.israelhayom.co.il/news/local/article/22018396",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T07:34:40.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22018279",
-      "title": "\"גם את תקבלי מערוך בראש\": הבעל טען שזו בדיחה - והורשע",
-      "summary": "בית משפט השלום ברמלה הרשיע גבר שאיים על אשתו במהלך צפייה בריאיון עם שירה איסקוב • הבעל טען כי דבריו נאמרו בבדיחות הדעת, אך השופט דחה את גרסתו והרשיע אותו גם בתקיפה ובהצבת מכשירים למטרת האזנת סתר • \"עדותה של המתלוננת כמכלול היא עדות מהימנה ונעדרת סתירות ועומדת על יסודות איתנים\", קבע השופט",
-      "link": "https://www.israelhayom.co.il/news/crime/article/22018279",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T07:34:36.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22018434",
-      "title": "לראשונה מאז 1945: הימין הקיצוני שולט במדינה פדרלית בגרמניה",
-      "summary": "אולריך זיגמונד מ\"אלטרנטיבה לגרמניה\" נבחר לראשות ממשלת סקסוניה-אנהלט בסיבוב ההצבעה השני, עם 44 קולות • \"חמות האש\" קרסה: לפחות חמישה חברי פרלמנט ממפלגות אחרות הצביעו בעדו בהצבעה החשאית • ביציע הקהל: פעיל סטודנטים יהודי מחה נגד המפלגה, ובכירה בשמאל מחאה לו כפיים בעמידה",
-      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22018434",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T07:33:58.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22018434",
-      "title": "\"האיש המסוכן ביותר בגרמניה\" במרחק שלושה קולות מהשלטון",
-      "summary": "היום עשוי מועמד \"אלטרנטיבה לגרמניה\" להפוך לראשון מהימין הקיצוני שמנהיג מחוז בגרמניה מאז המלחמה • מצע המפלגה מדבר על \"תסביך אשמה\" ועל ביטול סיורי תלמידים במחנות הריכוז • מתנגדיו מפוצלים, ואם חלקם יימנעו בסיבוב השלישי, ייתכן שיספיקו לו קולות מפלגתו",
-      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22018434",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T07:33:58.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/zelensky-prosthetics-table-tennis-london",
-      "title": "לפני הכרזת הטילים: זלנסקי עצר למשחק טניס שולחן בלונדון",
-      "summary": "בדאונינג 10 הצטרף נשיא אוקראינה לראש ממשלת בריטניה אנדי ברנהאם במשחק זוגות עם משתמשי פרוטזות ידיים חדשניות",
-      "link": "https://www.kikar.co.il/world-news/zelensky-prosthetics-table-tennis-london",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-08T07:31:33.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/zelensky-prosthetics-table-tennis-london",
-      "title": "6,500 פרוטזות לחיילים: זלנסקי הפתיע עם משחק פינג-פונג",
-      "summary": "רגע לפני ההכרזה על משלוח טילי שיוט נוספים לאוקראינה, נשיא אוקראינה וראש ממשלת בריטניה אנדי ברנהאם הפתיעו כשהצטרפו למשחק זוגות בטניס שולחן (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/zelensky-prosthetics-table-tennis-london",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-08T07:31:33.000Z"
     }
   ]
 }
