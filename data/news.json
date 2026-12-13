@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:46:05.481Z",
+  "updatedAt": "2026-12-13T20:01:12.279Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,24 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/attempt-block-ayalon-highway-protest-arrests",
+      "title": "ניסו לחסום את איילון: 10 מפגינים נעצרו במחאת הימין בקפלן",
+      "summary": "כמאה מפגיני ימין התאספו הערב בקפלן וניסו לחסום את איילון | לפי הדיווחים, 10 מתוכם נעצרו (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/attempt-block-ayalon-highway-protest-arrests",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-13T19:55:07.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/hyzm4002eme",
+      "title": "אלו 8 סגני השרים שתתבקש לאשר הממשלה | זו העלות",
+      "summary": "עלות הפעלת לשכות סגני השרים נאמדת ב-3.5 מיליון שקל ב-2027. עוד על סדר היום של הממשלה: הקמת ועדת חקירה ממלכתית ל-7 באוקטובר והארכת המצב המיוחד בעורף - וביטול שינוי שם המשרד לביטחון לאומי",
+      "link": "https://www.ynet.co.il/news/article/hyzm4002eme",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-13T19:43:13.000Z"
+    },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/hyzm4002eme",
       "title": "מינוי סגני השרים שתתבקש לאשר הממשלה - והעלות",
@@ -66,6 +84,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-13T19:32:20.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3879345",
+      "title": "מהלך נהדר של אוסקר גלוך, עוד אסיסט למלך הבישולים",
+      "summary": "מלך הבישולים הכין בפעם התשיעית העונה, עם מהלך נהדר בצד שמאל שתורגם לשער על ידי בראנדט (14). ישבור גם בצורת כיבושים?",
+      "link": "https://sports.walla.co.il/item/3879345",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-13T19:30:00.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/forreal/15_minutes/article/22057667",
@@ -147,6 +174,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-13T19:09:34.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3879403",
+      "title": "באיירן מינכן בהלם: \"אנחנו פשוט לא טובים מספיק\"",
+      "summary": "לראשונה בעידן קומפני, באיירן הפסידה שני משחקים ברציפות. טה עצבני: \"לא הגיע לנו כלום\". אברל נשאל על חיזוק והפסיק ריאיון",
+      "link": "https://sports.walla.co.il/item/3879403",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-13T19:04:36.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22057626",
@@ -624,6 +660,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-13T17:14:07.000Z"
+    },
+    {
+      "id": "walla:https://cars.walla.co.il/item/3879393",
+      "title": "היא יכולה לשנות את החיים למשפחות רבות. אבל לא בישראל",
+      "summary": "מוסף הרכב של וואלה ומעריב: הקרוסאובר החשמלי של מרצדס הוא מהבודדים בשוק היוקרה שמציע 7 מושבים במידות קומפקטיות, לצד טסלה מודל Y. בדקנו מה הטווח האמיתי ולמה למרות היתרונות הוא עדיין לא נמכר בישראל",
+      "link": "https://cars.walla.co.il/item/3879393",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-13T17:11:09.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22056557",
@@ -27300,105 +27345,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-08T20:04:06.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/troper-resignation-likud-attack",
-      "title": "\"עומק הריקבון וגודל האיוולת\": מתקפה חריפה על חילי טרופר שהתפטר",
-      "summary": "בליכוד תוקפים בחריפות את התפטרותו של חילי טרופר • ח\"כ צביקה מור: \"איפה האחריות שלך?\" | התגובות הסוערות (פוליטי)",
-      "link": "https://www.kikar.co.il/news/troper-resignation-likud-attack",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-08T20:00:10.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22024645",
-      "title": "54 בעד, 46 נגד: אחרי פרישת טרופר - מפת הקולות להשבעת הממשלה",
-      "summary": "חילי טרופר התפטר, וגוש השינוי סופר את הקולות לקראת ההצבעה • אם חד\"ש-תע\"ל יתמכו, יהיה לממשלה רוב של 62 גם בלי יהדות התורה ובל\"ד • בליכוד תקפו את טרופר: \"בשעת מבחן כזאת, התפטרות היא הפקרת עם ישראל\"",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22024645",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T19:59:48.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22024645",
-      "title": "54 בעד, 46 נגד: אחרי פרישת טרופר - הח\"כים שבידיהם גורל ממשלת איזנקוט",
-      "summary": "חילי טרופר התפטר, וגוש השינוי סופר את הקולות לקראת ההצבעה • אם חד\"ש-תע\"ל יתמכו, יהיה לממשלה רוב של 62 גם בלי יהדות התורה ובל\"ד • בליכוד תקפו את טרופר: \"בשעת מבחן כזאת, התפטרות היא הפקרת עם ישראל\"",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22024645",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T19:59:48.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news-interviews/ram-aminach",
-      "title": "\"אי אפשר לתקוף באיראן לבד\" | ולמה איזנקוט מסוגל לקיים מה שנתניהו לא",
-      "summary": "תא\"ל (מיל') רו\"ח ראם עמינח – לשעבר היועץ הכספי לרמטכ\"ל וראש אגף התקציבים במשרד הביטחון – בריאיון מקיף המחולק לשני חלקים: בחלק הראשון הוא מנתח את האור הירוק של הרב לנדו ליעקב אשר ומסביר למה איזנקוט עשוי לקבל מבג\"ץ את הקרדיט שנתניהו לא קיבל; ובחלק השני הוא מפרק את הבטחת \"רשת הביטחון\" של ישראל כץ וקובע כי ישראל לא יכולה לתקוף באיראן לבדה – וכי הסכנה האמיתית היא הסרת הסנקציות והאובססיה לירושלים | צפו (פוליטי בטחוני)",
-      "link": "https://www.kikar.co.il/news-interviews/ram-aminach",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-08T19:52:07.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/ram-aminach",
-      "title": "\"אי אפשר לתקוף באיראן לבד\" | ולמה דווקא איזנקוט מסוגל לקיים הבטחות שנתניהו לא",
-      "summary": "תא\"ל (מיל') רו\"ח ראם עמינח – לשעבר היועץ הכספי לרמטכ\"ל וראש אגף התקציבים במשרד הביטחון – בריאיון מקיף המחולק לשני חלקים: בחלק הראשון הוא מנתח את האור הירוק של הרב לנדו ליעקב אשר ומסביר למה איזנקוט עשוי לקבל מבג\"ץ את הקרדיט שנתניהו לא קיבל; ובחלק השני הוא מפרק את הבטחת \"רשת הביטחון\" של ישראל כץ וקובע כי ישראל לא יכולה לתקוף באיראן לבדה – וכי הסכנה האמיתית היא הסרת הסנקציות והאובססיה לירושלים | צפו (פוליטי בטחוני)",
-      "link": "https://www.kikar.co.il/israel-news/ram-aminach",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-08T19:52:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22024576",
-      "title": "1:2 לברצלונה על מנצ'סטר סיטי, הפסד היסטורי לבאיירן מינכן",
-      "summary": "אוריין גורן צפה מהספסל במשחק שוויוני ושקול בקאמפ נואו עם הרבה מצבים, בסופו קבוצתו יצאה עם ידה על העליונה • פרמין לופס (35) וראפיניה (78) כבשו לזכות המארחת, ארלינג האלנד (73) השווה זמנית • באיירן מינכן הפסידה לראשונה מזה 13 שנה משחק ביתי בליגת האלופות",
-      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22024576",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T19:50:38.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22024576",
-      "title": "חי מליגת האלופות: ברצלונה - מנצ'סטר סיטי 0:1",
-      "summary": "קרב ענק בקאמפ נואו • האנגלים שולטים בכדור ומסוכנים יותר, אבל המארחת הצליחה לעלות ליתרון ראשונה משער של פרמין לופס (34) • אוריין גורן מחכה על הספסל להופעת בכורה בבוגרים",
-      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22024576",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T19:50:38.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22024576",
-      "title": "חי מליגת האלופות: ברצלונה - מנצ'סטר סיטי 0:0",
-      "summary": "קרב ענק בקאמפ נואו • האנגלים שולטים בכדור ומסוכנים יותר, המארחת מנסה לעקוץ בהתקפות מתפרצות ולהסתדר ללא לאמין ימאל ופדרי הפצועים • אוריין גורן מחכה על הספסל להופעת בכורה בבוגרים",
-      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22024576",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T19:50:38.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22024607",
-      "title": "מכה לישראל: התוכנית שנועדה להחליף את הסיוע הצבאי האמריקני נבלמה",
-      "summary": "ה\"וושינגטון פוסט\" דיווח כי מחוקקים בוושינגטון צפויים להסיר מחוק תקציב הביטחון (NDAA) את הסעיפים שנועדו להרחיב את שיתוף המודיעין עם ישראל ולשלב בין התעשיות הביטחוניות של שתי המדינות",
-      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22024607",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T19:49:20.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/military/383965193",
-      "title": "\"צונאמי\" של החלטות: בצה\"ל נערכים למינוי ליברמן לשר הביטחון",
-      "summary": "במערכת הביטחון נערכים לתרחיש בו תושבע הממשלה בחמישי ולטקס כניסתו לתפקיד בסוף השבוע. גורם ביטחוני לוואלה: מאחר ובכהונה הקודמת לא הספיק ליישם תוכניות, צפויה התערבות נרחבת, בין היתר בבניין הכוח של צה\"ל",
-      "link": "https://www.walla.co.il/news/military/383965193",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-08T19:48:13.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/law/383965192",
-      "title": "בעקבות גרסת מאי גולן: בכירה במשרד רה\"מ נחקרה באזהרה",
-      "summary": "דרורית שטיינמץ נחקרה פעם נוספת בחשד למעורבות בהכשרת מינוי בלשכת השרה, לאחר שגולן טענה כי המינויים נעשו כחוק. בפרקליטות מסתמן כי יוגש כתב אישום נגד השרה",
-      "link": "https://www.walla.co.il/news/law/383965192",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-08T19:48:00.000Z"
     }
   ]
 }
