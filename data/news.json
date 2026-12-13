@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T19:31:10.026Z",
+  "updatedAt": "2026-12-13T19:46:05.481Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,87 @@
     }
   ],
   "items": [
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/hyzm4002eme",
+      "title": "מינוי סגני השרים שתתבקש לאשר הממשלה - והעלות",
+      "summary": "עלות הפעלת לשכות סגני השרים נאמדת ב-3.5 מיליון שקל ב-2027. עוד על סדר היום של הממשלה: הקמת ועדת חקירה ממלכתית ל-7 באוקטובר והארכת המצב המיוחד בעורף - וביטול שינוי שם המשרד לביטחון לאומי",
+      "link": "https://www.ynet.co.il/news/article/hyzm4002eme",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-13T19:43:13.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/celebs/local-news/383965832",
+      "title": "בגיל 50: עדן הראל הפכה לסבתא!",
+      "summary": "אחרי שבנה הבכור ואשתו הפכו להורים בפעם הראשונה, מנחת הטלוויזיה לא הסתירה את ההתרגשות ושיתפה את הבשורה המשמחת עם עוקביה באינסטגרם, לצד תמונה ראשונה ומרגשת עם נכדה החדש",
+      "link": "https://www.walla.co.il/celebs/local-news/383965832",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-13T19:35:18.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/report-yahadut-hatorah-to-back-ag-baharav-miara",
+      "title": "דיווח: יהדות התורה תצביע בעד היועמ\"שית גלי בהרב מיארה",
+      "summary": "בניגוד לעמדתה בכנסת הקודמת, יהדות התורה תתמוך בביטול החוק לפיצול היועמ\"ש במסגרת המשמעת הקואליציונית (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/report-yahadut-hatorah-to-back-ag-baharav-miara",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-13T19:33:19.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/report-yahadut-hatorah-to-back-ag-baharav-miara",
+      "title": "דיווח: יהדות התורה תתמוך בחוק לטובת היועמ\"שית גלי בהרב מיארה",
+      "summary": "בניגוד לעמדתה בכנסת הקודמת, יהדות התורה תתמוך בביטול החוק לפיצול היועמ\"ש במסגרת המשמעת הקואליציונית (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/report-yahadut-hatorah-to-back-ag-baharav-miara",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-13T19:32:20.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/15_minutes/article/22057667",
+      "title": "התחלה חדשה: זוהר אייזיק בדייט אחרי הפרידה מהודיה - ויש תמונות",
+      "summary": "כשלושה חודשים וחצי אחרי שהקשר עם הודיה כהן הסתיים, יוצא \"האח הגדול\" נצפה בדייט עם בחורה צעירה. צפו בתמונות",
+      "link": "https://www.israelhayom.co.il/forreal/15_minutes/article/22057667",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-13T19:28:58.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/travel/aviation/article/22057780",
+      "title": "פרסום ראשון: אחרי יפן - ארקיע מבטלת טיסות נוספות",
+      "summary": "נוסעים שרכשו כרטיסים לפברואר ולמרץ 2027 קיבלו הודעות על ביטול טיסותיהם לאי שבאוקיינוס ההודי • בחברת התעופה מסבירים כי מדובר בהתאמות בלוח הטיסות, כפי שמקובל בענף",
+      "link": "https://www.israelhayom.co.il/travel/aviation/article/22057780",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-13T19:27:54.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/other-sports/article/22057639",
+      "title": "9 ניתוחים לא הספיקו: לינדזי וון הודיעה שחלתה בסרטן",
+      "summary": "גולשת הסקי האגדית חשפה כי נאלצה לעבור ניתוח להסרת גידול מהעפעף שלה • בדיקת שומות שביצעה לפני מספר שבועות אישרה את נוכחותם של תאים ממאירים והיא מיהרה לטפל בהם • \"תוסיפו את זה לרשימה, לא יכולה לחכות ש-2027 תתחיל\"",
+      "link": "https://www.israelhayom.co.il/sport/other-sports/article/22057639",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-13T19:21:18.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22057546",
+      "title": "המועמד הפרו-ישראלי שמאיים לעקוף את לה פן מהמרוץ לנשיאות צרפת",
+      "summary": "ראש עיריית קאן זינק בתוך שבועות ספורים והפך למועמד היחיד שמסוגל לנצח את מנהיגת הימין בסיבוב השני • ליסנאר, נחשב לקול פרו-ישראלי בולט, תקף את ההכרה של מקרון במדינה פלסטינית וכינה אותה \"טעות חמורה\"",
+      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22057546",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-13T19:21:12.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/h1j8rv2lqx",
+      "title": "הערכה: הכטב\"ם שיורט ביום השבעת הממשלה - שוגר מאיראן",
+      "summary": "האירוע התרחש ביום חמישי האחרון אז שוגר מיירט לעבר מה שהוגדר כ\"מטרה אווירית חשודה בדרום סוריה\". סוכנות ידיעות איראנית הכחישה כי שוגר כטב\"ם לעבר מטרות בישראל",
+      "link": "https://www.ynet.co.il/news/article/h1j8rv2lqx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-13T19:20:31.000Z"
+    },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/h1j8rv2lqx",
       "title": "הערכה: הכטב\"ם שיורט בשבוע שעבר בגזרת סוריה - שוגר מאיראן",
@@ -165,6 +246,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-13T18:24:43.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/22057451",
+      "title": "שתי מדינות מהמפרץ, שלא מקיימות יחסים עם ישראל, שיגרו ברכות לרה\"מ החדש",
+      "summary": "המסרים כללו נכונות לפתוח ערוץ קשר עם איזנקוט, בתיווך אמריקני ואמירתי וגם באופן ישיר • טראמפ מתנה את השלמת הסכם הגרעין האזרחי עם סעודיה בכינון יחסים עם ישראל • בממשל מצפים גם לצעדים ישראליים בסוגיה הפלסטינית, אך עמדותיהם של איזנקוט ולפיד מציבות מגבלות על מרחב התמרון",
+      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22057451",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-13T18:19:46.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/22057451",
@@ -1572,6 +1662,15 @@
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/culture/radio/article/22055688",
+      "title": "אופירה אסייג פנתה ליהודית רביץ: \"תקשיבי\"",
+      "summary": "מנחת 102FM הקדישה חלק מהתוכנית לזמרת, שלדבריה ספגה ביקורת אחרי לייקים ושיתופים פוליטיים • אסייג פנתה אליה ישירות מול המיקרופון, וביקשה מהמאזינים דבר אחד: \"ובואו נהיה מדינה\"",
+      "link": "https://www.israelhayom.co.il/culture/radio/article/22055688",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-13T14:27:06.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/radio/article/22055688",
       "title": "אופירה אסייג מחבקת את יהודית רביץ: \"כמה שהיא חטפה\"",
       "summary": "מנחת 102FM הקדישה חלק מהתוכנית לזמרת, שלדבריה ספגה ביקורת אחרי לייקים ושיתופים פוליטיים • אסייג פנתה אליה ישירות מול המיקרופון, וביקשה מהמאזינים דבר אחד: \"ובואו נהיה מדינה\"",
       "link": "https://www.israelhayom.co.il/culture/radio/article/22055688",
@@ -1929,6 +2028,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-13T13:39:45.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/global/article/22054976",
+      "title": "השחקנית טוענת: \"לא מקיימת יחסי מין כבר שנתיים\"",
+      "summary": "תמונות אינטימיות עם כוכב \"365 ימים\" עוררו מחדש את השמועות על זוגיות בין השניים • מייגן פוקס מיהרה להבהיר מה באמת קורה ביניהם",
+      "link": "https://www.israelhayom.co.il/forreal/global/article/22054976",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-13T13:38:50.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/forreal/global/article/22054976",
@@ -27291,69 +27399,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-08T19:48:00.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/h12vk5slql",
-      "title": "פי 5 מהממשלה: האמון בצה\"ל בהחלטות המבצעיות - ושחיקת תפיסת הממלכתיות",
-      "summary": "סקר הביטחון והדמוקרטיה לשנת 2026 של המכון הישראלי לדמוקרטיה משרטט את השינויים בעמדות הציבור היהודי: ירידה חדה בשיעור הרואים בצה\"ל, בשב\"כ ובמוסד גופים א-פוליטיים, שחיקה בתמיכה בערך \"טוהר הנשק\", עלייה בנכונות להגביל שירות נשים לטובת גיוס חרדים - ומה לגבי אלימות המתנחלים?",
-      "link": "https://www.ynet.co.il/news/article/h12vk5slql",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-08T19:46:05.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/israeli-shochet-found-dead-buenos-aires",
-      "title": "טרגדיה: שוחט ישראלי כבן 61 נמצא ללא רוח חיים בבית מלון בבואנוס איירס",
-      "summary": "טרגדיה קשה בדרום אמריקה: גבר ישראלי כבן 61, תושב מרכז הארץ ששימש כשוחט ושהה בארגנטינה במסגרת משלחת לקליטת בשר כשר, אותר ללא רוח חיים בחדרו בבית מלון בבואנוס איירס. נציגי החטיבה הבינלאומית של זק\"א, הרב הראשי לארגנטינה ומשרד החוץ פועלים כעת מול הרשויות המקומיות כדי למנוע נתיחה ולהביא את ארונו לקבורה בישראל בהקדם (בעולם)",
-      "link": "https://www.kikar.co.il/haredim-news/israeli-shochet-found-dead-buenos-aires",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-08T19:44:28.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383965190",
-      "title": "עוד עזיבה אצל טראמפ: מנהל התקשורת של הבית הלבן הודיע שיפרוש",
-      "summary": "סטיבן צ'אנג יעבור למגזר הפרטי אחרי עשור לצד טראמפ, ימים לאחר ההודעה על מינוי מייק וולץ לדובר הבית הלבן. כעת נותרת השאלה אם וולץ ינהל גם את מערך התקשורת",
-      "link": "https://www.walla.co.il/news/world/383965190",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-08T19:41:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22024521",
-      "title": "מה יקבל עבאס? ההבנות של גוש השינוי עם רע\"מ נחשפות",
-      "summary": "למרות ההבהרות במפלגת ישר! כי אין הסכם קואליציוני עם רע\"מ, בגוש השינוי מאשרים כי גובשו הבנות בנוגע לתקציבים לחברה הערבית ולתוכניות בנגב • הרשות האמונה על הסדרת התיישבות הבדואים צפויה לעבור למשרד שבראשו יעמוד יאיר גולן • ברקע: שאיפתה של רע\"מ לעצור את הריסת המבנים הבלתי חוקיים ולשנות את תוכנית ההסדרה",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22024521",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T19:40:35.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/bjrt10slml",
-      "title": "לייטר Out? אלה המועמדים של ממשלת איזנקוט לתפקיד שגריר ישראל בארה\"ב",
-      "summary": "הזירה הדיפלומטית צפויה להתחדש עם כינון הממשלה החדשה. מפקד חיל האוויר לשעבר שעשוי להיות השגריר בוושינגטון, המשרה שאינה מאוישת כבר זמן רב בלונדון, וכאב הראש מול שני מינויים פוליטיים טריים בממשלת נתניהו",
-      "link": "https://www.ynet.co.il/news/article/bjrt10slml",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-08T19:38:06.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/government-swearing-thursday-1330-estimate",
-      "title": "ההערכה: זה היום והשעה שבה תושבע ממשלתו החדשה של איזנקוט",
-      "summary": "טרופר התפטר מהכנסת ופינה את הדרך למועמד נוסף בסיעת ישר שצפוי לתמוך בהקמת הממשלה | בגוש השינוי מעריכים שההשבעה תתקיים ביום חמישי בשעה 13:30 | כל הפרטים על המרוץ הקואליציוני (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/news/government-swearing-thursday-1330-estimate",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-08T19:37:27.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/22024483",
-      "title": "בלי פיצה ובלי שווארמה: 8 הרשתות שהזמינו מהן הכי הרבה ב-2026",
-      "summary": "דירוג חדש של טאביט חושף אילו רשתות שלטו השנה בהזמנות הביתה • ארבע רשתות המבורגרים נכנסו לשמינייה • ובין הענקיות הצליח להשתחל גם בית קפה שכונתי תל אביבי",
-      "link": "https://www.israelhayom.co.il/food/food-news/article/22024483",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T19:34:03.000Z"
     }
   ]
 }
