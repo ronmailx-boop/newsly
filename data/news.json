@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T08:31:10.687Z",
+  "updatedAt": "2026-12-13T08:45:50.553Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,42 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/world-news/man-threatens-jews-ai-alerts-fbi",
+      "title": "איים \"לטבוח בכל יהודי שאראה\" ונעצר: מי שדיווח עליו ל-FBI לא היה בן אדם",
+      "summary": "בן 25 מסן אנטוניו שבטקסס חשוד שתכנן ירי המוני בבית כנסת. הוא כתב את הדברים בשיחה אחת, והצד השני העביר אותם לרשויות (חדשות בעולם)",
+      "link": "https://www.kikar.co.il/world-news/man-threatens-jews-ai-alerts-fbi",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-13T08:43:48.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1398081",
+      "title": "חשב שמצא אהבה: החייל נאלץ לקחת הלוואות בגלל סחיטה",
+      "summary": "ארבעה תושבי הצפון נאשמים כי יצרו דמות נשית פיקטיבית באפליקציית היכרויות וסחטו חייל בשירות סדיר באמצעות איומים בפרסום תמונה אינטימית. הפרקליטות מבקשת לעצור אותם עד תום ההליכים",
+      "link": "https://www.maariv.co.il/news/law/article-1398081",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-13T08:38:24.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/viral/article-1398075",
+      "title": "התחתנה בגיל 38 עם בן 85 - ואז הכניסה לתמונה את אחותה: \"מלכודת מתוכננת\"",
+      "summary": "בית המשפט בבריטניה גזר עונשי מאסר על שתי נשים שהורשעו בניצול כלכלי של קשיש, בהונאה שהיקפה נאמד בכ-300 אלף ליש\"ט. למרות ההרשעה, נישואיו של הקורבן עדיין בתוקף",
+      "link": "https://www.maariv.co.il/news/viral/article-1398075",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-13T08:36:13.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/news/cannabis-seeds-coffee-smuggling-ben-gurion",
+      "title": "\"זה לא קפה\": בלשי נתב\"ג חשפו מה הוסתר במזוודה שהביאו שני תושבי דימונה",
+      "summary": "בלשי יחידה 747 במרחב נתב\"ג עקבו אחר שני נוסעים שנחתו מברצלונה • באריזות \"קפה שחור טחון\" נמצאו כ-12 ק\"ג זרעי קנאביס | השניים יובאו היום לדיון מעצר (בארץ)",
+      "link": "https://www.kikar.co.il/news/cannabis-seeds-coffee-smuggling-ben-gurion",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-13T08:32:46.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1398076",
       "title": "יאיר גולן מינה את ח״כ מיכל רוזין ליו\"ר סיעת הדמוקרטים בכנסת",
       "summary": "יו\"ר המפלגה והשר לביטחון פנים הודיע על המינוי שמצטרף להיערכות הסיעה בקואליציה המתגבשת עם מפלגת ישר בראשות גדי איזנקוט",
@@ -39,6 +75,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-13T08:27:35.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22051907",
+      "title": "בת זוגו של בן שמעוני ז\"ל: \"אהבה חדשה לא מוחקת אהבה קודמת\"",
+      "summary": "יותר משלוש שנים לאחר שאיבדה את בן שמעוני ז\"ל, הדוגמנית סיפרה על המקום שתופסים האהבה והגעגוע בחייה • לצד תיעוד זוגי מהדלקת נרות חנוכה, היא שיתפה בהתלבטויות שמלוות אותה",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22051907",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-13T08:26:51.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/rk0eapjxml",
@@ -59,6 +104,24 @@
       "pubDate": "2026-12-13T08:24:41.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22051952",
+      "title": "אריזות \"קפה שחור\" נתפסו בנתב\"ג - מה שהיה בתוכן הפתיע גם את השוטרים",
+      "summary": "שני תושבי דימונה בשנות ה-30 לחייהם נעצרו הלילה לאחר שנחתו בטיסה מברצלונה • בחיפוש בכבודתם נמצאו אריזות שהתחזו ל\"קפה שחור טחון\" - כשבהן קילוגרמים של סם זרעי קנאביס • המשטרה תבקש להאריך את מעצרם",
+      "link": "https://www.israelhayom.co.il/news/crime/article/22051952",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-13T08:23:06.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/tech/tech-news/article/22051676",
+      "title": "איים לטבוח ביהודים בשיחה עם קלוד - ונעצר מיד",
+      "summary": "צעיר בן 25 מטקסס נעצר לאחר שכתב לצ'אטבוט קלוד כי בכוונתו לבצע טבח בבית כנסת מקומי • חברת אנתרופיק דיווחה מיד ל-FBI, והחשוד אותר לפי כתובת ה-IP • החשוד שוחרר בערבות של 6,000 דולר • כעת, המקרה מצית מחדש את הדיון על חובת הדיווח של חברות ה-AI מול פרטיות המשתמשים",
+      "link": "https://www.israelhayom.co.il/tech/tech-news/article/22051676",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-13T08:20:07.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/opinions/article-1398070",
       "title": "למפגינים שצעקו \"מוות לערבים\": עם איזה מטען ערכי חזרתם הביתה? | פרופ׳ יוסף משהראוי",
       "summary": "הקריאות הגזעניות והתקיפות נגד אזרחים ערבים בהפגנה אמש מעוררות שאלה מוסרית קשה: איזה דור מגדלים מי שמחנכים את ילדיהם לכבוד האדם, ובאותה נשימה משמיעים קריאות שנאה? גם לפוליטיקאים שנכחו שם יש אחריות",
@@ -77,6 +140,15 @@
       "pubDate": "2026-12-13T08:19:19.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22051844",
+      "title": "אחרי שנים של הופעות: המהלך החדש והמפתיע של טיפקס",
+      "summary": "קובי אוז וטיפקס מתכוננים להפוך את היכל התרבות לקרנבל מוזיקלי עם תזמורת החאפלה וההורה, שתספק עיבודים חדשים • \"זה משהו צועני גדול ושמח עם כל הלהיטים שלנו\"",
+      "link": "https://www.israelhayom.co.il/culture/music/article/22051844",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-13T08:18:09.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/political-news/mansour-abbas-eisenkot-coalition-doubt",
       "title": "מנסור עבאס הסביר כיצד ישפיע על ממשלת איזנקוט: \"איני יכול להבטיח שתמשיך להתקיים; נגיע למטרותינו\"",
       "summary": "יו\"ר רע\"מ מנסור עבאס שאמנם לא צורף באופן רשמי לקואליציה של איזנקוט, מזהיר מקשיים פרלמנטריים בממשלה הטרייה • עבאס מבהיר כי תמיכת מפלגתו \"אינה ניתנת בחינם\" וחשף את התוכניות שלו | בימין זועמים על \"כוח סחיטה תקדימי\" (פוליטי מדיני)",
@@ -84,6 +156,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-13T08:18:07.000Z"
+    },
+    {
+      "id": "hakolhayehudi:https://www.hakolhayehudi.co.ilhttps//fifth-column.hakolhayehudi.co.il/profile/ahmad-tibi",
+      "title": "מערפאת ועד איזנקוט: שלושים שנות האסטרטגיה הפוליטית של אחמד טיבי",
+      "summary": "בעיצומו של ניסיון חסר תקדים לטשטש את עמדותיהם של נציגי המפלגות הערביות בכנסת, הקול היהודי חוזר לדברים שאמרו ולמהלכים שקידמו, ובוחן כיצד הם מבקשים להשתמש בכוחם בכנסת כדי לפרק מבפנים את יסודותיה של ישראל כמדינה יהודית.",
+      "link": "https://www.hakolhayehudi.co.ilhttps//fifth-column.hakolhayehudi.co.il/profile/ahmad-tibi",
+      "source": "הקול היהודי",
+      "sourceKey": "hakolhayehudi",
+      "pubDate": "2026-12-13T08:18:00.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/opinions/article-1398069",
@@ -102,6 +183,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-13T08:13:18.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22051981",
+      "title": "\"כשבית\"ר ירושלים תחליט שאני צריך חוזה חדש - אחתום\"",
+      "summary": "\"הדבר הכי חשוב זה לתת הכל על הדשא\", אמר כוכב המועדון כשנשאל על עתידו • \"אני שמח מאוד בבית\"ר, טוב לי כאן. חשוב לי לשחק כאן\"",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22051981",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-13T08:10:36.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22051981",
@@ -138,6 +228,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-13T08:08:25.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3879321",
+      "title": "מקום 120 ב-NBA: הדעיכה המדאיגה של דני אבדיה",
+      "summary": "רק שני שחקנים בכל הליגה מגיעים יותר פעמים לקו העונשין, אך האחוזים רעים (70) ולא ברורים (\"זה חייב להיות משהו מנטלי\") - בטח בהתחשב בשיפור מהשדה ומחוץ לקשת. כל הנתונים",
+      "link": "https://sports.walla.co.il/item/3879321",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-13T08:08:09.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1398062",
@@ -201,6 +300,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-13T07:47:22.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383965717",
+      "title": "הפאניקה בהודו נעצרה: הטיגריס שטרף בני אדם נתפס בחיים",
+      "summary": "מאות אנשי כוחות הביטחון, רחפנים תרמיים ופילים שאומנו ללכידת חיות בר גויסו לחיפושים אחר הטיגריס בן ה-12. למרות גילו המתקדם ופציעה ברגל, הוא הצליח להימלט מגן חיות ולהתל בצוותי החיפוש",
+      "link": "https://www.walla.co.il/news/world/383965717",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-13T07:47:01.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/world/383965717",
@@ -327,6 +435,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-13T07:23:55.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/tech/tech-news/383965715",
+      "title": "איים לטבוח ביהודים - וכך ה-AI הוביל למעצרו",
+      "summary": "צעיר בן 25 מטקסס איים על פי החשד לבצע טבח במתפללים יהודים במהלך שיחה עם הצ'אטבוט קלוד. אנתרופיק זיהתה את האיום ודיווחה ל-FBI, במקרה שמעלה מחדש את שאלת האחריות של חברות הבינה המלאכותית",
+      "link": "https://www.walla.co.il/tech/tech-news/383965715",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-13T07:23:35.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/tech/tech-news/383965715",
@@ -462,6 +579,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-13T07:10:30.000Z"
+    },
+    {
+      "id": "walla:https://finance.walla.co.il/item/3879315",
+      "title": "הסגן של טראמפ: \"עידן הגלובליזציה נגמר\"",
+      "summary": "ג'יי די ואנס תקף את ראשי התאגידים האמריקנים, דרש להחזיר מפעלים הביתה ולהעניק לעובדים מניות: \"או שנקבל סוציאליזם\". לדבריו, \"אסור לבנות את הכלכלה היצרנית בעולם עם האוכלוסייה הכי זועמת בעולם\"",
+      "link": "https://finance.walla.co.il/item/3879315",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-13T07:07:52.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22051540",
@@ -27048,123 +27174,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-08T08:46:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/degel-hatorah-leadership-drama-hirsch",
-      "title": "צוותי המשא ומתן של יהדות התורה וישר יפגשו היום",
-      "summary": "התפתחות משמעותית בצמרת ההנהגה הליטאית: ראש הישיבה הגאון רבי משה הלל הירש הודיע לראש הישיבה הגאון רבי דב לנדו כי הוא מושך את ידיו מההכרעה בסוגיית ההצטרפות לקואליציה עם גוש השינוי ומתווה הגיוס המסתמן ומותיר את ההחלטה הבלעדית בידיו של הגר\"ד לנדו שהורה לח\"כ אשר להתקדם במו\"מ (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/degel-hatorah-leadership-drama-hirsch",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-08T08:42:04.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/yeshiva-world/avnei-nezer",
-      "title": "בישיבה בביתר; הראשל\"צ העביר את לפיד ההדלקה להרב זמיר כהן",
-      "summary": "מאות בני ישיבת 'אבני נזר' בביתר עילית השתתפו במסיבת חנוכה מרוממת בהשתתפות הראשון לציון הגאון רבי יצחק יוסף וראש הישיבה הגאון רבי זמיר כהן • במהלך המעמד רכש אחד מבכירי הישיבה את זכות ההדלקה תמורת התחייבות ללימוד 1,550 דפי גמרא וכיבד בה את הראשל\"צ שהעבירה לראש הישיבה (עולם הישיבות)",
-      "link": "https://www.kikar.co.il/yeshiva-world/avnei-nezer",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-08T08:40:06.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/hykejssgqx",
-      "title": "חשד לתקיפת פעוטות במעון פרטי בחיפה, המטפלות שוחררו",
-      "summary": "שבע החשודות מצוות פעוטון \"אורן\" בשכונת נווה שאנן נעצרו בתום חקירה, שבוע לאחר שניתן לו צו סגירה ל-60 יום. הן שוחררו למעצר בית בתנאים מגבילים. השופט מתח ביקורת: \"שימוש יתר בעבירה יוצר זילות\"",
-      "link": "https://www.ynet.co.il/news/article/hykejssgqx",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-08T08:38:27.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/hykejssgqx",
-      "title": "עוד פרשת התעללות: חשד לתקיפת פעוטות במעון פרטי בחיפה, שבע נעצרו",
-      "summary": "שבע החשודות מצוות פעוטון \"אורן\" בשכונת נווה שאנן נעצרו בתום חקירה, שבוע לאחר שניתן לו צו סגירה. הן שוחררו למעצר בית בתנאים מגבילים",
-      "link": "https://www.ynet.co.il/news/article/hykejssgqx",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-08T08:38:27.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/hykejssgqx",
-      "title": "עוד פרשת התעללות: חשד לתקיפת פעוטות בגן בחיפה, שבע נעצרו",
-      "summary": "שבע החשודות מצוות הגן בשכונת נווה שאנן נעצרו בתום חקירה, שבוע לאחר שניתן צו סגירה למוסד. שתי הגננות שוחררו בתנאים מגבילים",
-      "link": "https://www.ynet.co.il/news/article/hykejssgqx",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-08T08:38:27.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/consumers/article/22018497",
-      "title": "מהפכת ה-AI מגיעה לשגרת העבודה: הסטארטאפ הישראלי שגייס 10 מיליון דולר",
-      "summary": "חברת הסטרטאפ הישראלית Othello פיתחה מערכת בינה מלאכותית המספקת לאנשי מכירות תשובות והמלצות תוך כדי שיחה עם לקוחות • החברה השלימה גיוס של 10 מיליון דולר שישמש להרחבת פעילותה ולהאצת פיתוח המוצר • \"לא רק להגדיל את הארגון, אלא להעצים את האדם הבודד\", מסר מייסד החברה",
-      "link": "https://www.israelhayom.co.il/business/consumers/article/22018497",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T08:37:39.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/consumers/article/22018497",
-      "title": "*.*",
-      "summary": "*.*",
-      "link": "https://www.israelhayom.co.il/business/consumers/article/22018497",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T08:37:39.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/article/22018747",
-      "title": "מחבר ''אבא עשיר אבא עני'' קיבל החלטה חריגה: ''אני בחוץ''",
-      "summary": "רוברט קיוסאקי, שהמליץ במשך שנים על ביטקוין, הודיע שמכר את כל הקריפטו שלו בעקבות אזהרה מטרידה שקיבל • הוא פירט באילו נכסים הוא ממשיך להחזיק, אבל שעות ספורות אחר כך פרסם הבהרה שמציגה את המהלך באור אחר לגמרי",
-      "link": "https://www.israelhayom.co.il/lifestyle/article/22018747",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T08:37:20.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1396516",
-      "title": "מערכות ההגנה של רפאל בדרך לשותפה הגדולה במזרח: \"שוק אסטרטגי\"",
-      "summary": "רפאל וחברת סנטום אלקטרוניקס ההודית הודיעו על הקמת מיזם משותף לפיתוח וייצור מערכות הגנה מתקדמות בהודו. השותפות תאפשר להרחיב את הייצור המקומי, להעביר טכנולוגיות ישראליות ולפתח הזדמנויות יצוא",
-      "link": "https://www.maariv.co.il/news/military/article-1396516",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-08T08:34:52.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1396516",
-      "title": "המהלך החדש של רפאל - כיפת ברזל הודית: \"תמיכה לאורך מחזור החיים\"",
-      "summary": "רפאל וחברת סנטום אלקטרוניקס ההודית הודיעו על הקמת מיזם משותף לפיתוח וייצור מערכות הגנה מתקדמות בהודו. השותפות תאפשר להרחיב את הייצור המקומי, להעביר טכנולוגיות ישראליות ולפתח הזדמנויות יצוא",
-      "link": "https://www.maariv.co.il/news/military/article-1396516",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-08T08:34:52.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383965068",
-      "title": "התפקידים שדורשת יהדות התורה מאיזנקוט",
-      "summary": "למרות האור הירוק מהרב לנדו, גורם חרדי בכיר מבהיר לוואלה כי \"לא תהיה חתימה הבוקר\". המפלגה דורשת את משרדי השיכון, הפנים ועוד. ש\"ס: נשארים עם נתניהו",
-      "link": "https://www.walla.co.il/news/politics/383965068",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-08T08:34:00.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1396510",
-      "title": "מבקר המדינה הנכנס: \"ראיתי תמיד את ייעודי כמשרת ציבור\"",
-      "summary": "מבקר המדינה ונציב תלונות הציבור, השופט בדימוס יוסף אלרון, נכנס לתפקידו כמבקר המדינה. בחלק מנאום השבעתו התייחס לכנסת המכהנת: \"המקצועיות שלכם ראויה לשבח\"",
-      "link": "https://www.maariv.co.il/news/politics/article-1396510",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-08T08:32:12.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/hanukkah-celebration-erbil-iraq",
-      "title": "חנוכה 2026 בלב עיראק: יהודים חגגו בארביל, והתקשורת המקומית סערה",
-      "summary": "בזמן שבבגדאד אוסרים על קשרים עם ישראל, דווקא בצפון המדינה התקיים אירוע יוצא דופן שמשך את תשומת לבה של התקשורת המקומית (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/hanukkah-celebration-erbil-iraq",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-08T08:31:46.000Z"
     }
   ]
 }
