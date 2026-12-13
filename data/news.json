@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T13:45:49.134Z",
+  "updatedAt": "2026-12-13T14:01:09.906Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/g20-summit-florida-putin-video-zelensky-excluded",
+      "title": "פוטין הוזמן לפסגה של טראמפ בפלורידה – אבל הוא יגיע דרך המסך | זה מה שצפוי",
+      "summary": "פוטין ישתתף בשיחת וידאו מרוסיה ולברוב יעמוד בראש המשלחת בארה\"ב | הנשיא טראמפ הזמין את הנציגות הרוסית למרות החרם הבינלאומי ממנה סובלת המדינה | שי ג'ינפינג יגיע לארוחת ערב עם טראמפ | זלנסקי נותר מחוץ לרשימת המוזמנים (בעולם)",
+      "link": "https://www.kikar.co.il/world-news/g20-summit-florida-putin-video-zelensky-excluded",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-13T13:56:23.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/hasidism/wick-and-oil-lighting-ceremony-with-musicians",
+      "title": "בליווי כלי זמר | כך שרפו בדארג את הפתילות והשמנים",
+      "summary": "מאות חסידי דארג התכנסו אמש (מוצאי שבת קודש) למעמד המרומם של שריפת הפתילות והשמנים משיירי הקודש של נרות החנוכה | במהלך המעמד, שנערך בליווי כלי זמר, שרף האדמו\"ר את הפתילות ועודד בעוז את שירת החסידים אשר היווה כעין כנעילה מרוממת לימי החג (חסידים)",
+      "link": "https://www.kikar.co.il/hasidism/wick-and-oil-lighting-ceremony-with-musicians",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-13T13:54:32.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1398212",
+      "title": "אראל סג\"ל מתוודה: \"התמלאתי קנאה במחנה השמאל\"",
+      "summary": "ברדיו 103fm תקף חבר 'הדמוקרטים' את התנהלות מפגיני הימין בקפלן, התעמת עם אראל סג\"ל והביע חשש מהפיכת האלימות לתופעה שבועית. בהמשך הסביר מדוע הוא מקבל את השותפות עם החרדים בממשלת איזנקוט",
+      "link": "https://www.maariv.co.il/news/politics/article-1398212",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-13T13:48:45.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/news/peretz-handwritten-note-against-eisenkot",
       "title": "נחשף: זה הדף שכתב אליסף פרץ במליאה רגעים לפני שהצביע נגד ממשלת איזנקוט",
@@ -75,6 +102,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-13T13:28:10.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/entertainment/tv/383965777",
+      "title": "לי מייג'ורס, כוכב \"האיש ששווה מיליונים\", הלך לעולמו",
+      "summary": "פרידה מלי מייג'ורס, מהכוכבים הגדולים של הטלוויזיה האמריקאית בשנות ה-70 וה-80, שהלך לעולמו",
+      "link": "https://www.walla.co.il/entertainment/tv/383965777",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-13T13:27:35.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/world-news/french-couple-wins-lottery-four-times",
@@ -124,7 +160,7 @@
     {
       "id": "walla:https://www.walla.co.il/news/politics/383965708",
       "title": "איזנקוט מינה את תא\"ל אמיר פרחי למזכירו הצבאי",
-      "summary": "פרחי, רש חטיבת ההפעלה באמ\"ן, שימש בעבר גם ראש לשכתו של איזנקוט כרמטכ\"ל. הוא יחליף את גיא מרקיזנו, מזכירו הצבאי רה\"מ לשעבר נתניהו",
+      "summary": "פרחי, ראש חטיבת ההפעלה באמ\"ן, שימש בעבר גם ראש לשכתו של איזנקוט כרמטכ\"ל. הוא יחליף את גיא מרקיזנו, מזכירו הצבאי רה\"מ לשעבר נתניהו",
       "link": "https://www.walla.co.il/news/politics/383965708",
       "source": "וואלה",
       "sourceKey": "walla",
@@ -27138,105 +27174,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-08T14:02:02.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22021586",
-      "title": "סביב זהות המנכ\"ל: מתח ניהולי בהפועל תל אביב",
-      "summary": "היחסים המתוחים בין איש העסקים לסתיו שחם עלולים להוביל לסיום דרכו של היו\"ר, שמקבל גיבוי מיתר הבעלים • המהלך למעבר למונאקו היה זה שהחריף את המתיחות בהנהלה • דימיטריס איטודיס בדרך החוצה, וגם בחדר ההלבשה נוצרו מחנות",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22021586",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T14:00:08.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22021586",
-      "title": "מתח ניהולי בהפועל תל אביב: האירוע שחצה את הבעלים",
-      "summary": "היחסים המתוחים בין איש העסקים לסתיו שחם עלולים להוביל לסיום דרכו של היו\"ר, שמקבל גיבוי מיתר הבעלים • המהלך למעבר למונאקו היה זה שהחריף את המתיחות בהנהלה • דימיטריס איטודיס בדרך החוצה, וגם בחדר ההלבשה נוצרו מחנות",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22021586",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T14:00:08.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/davar-rishon/davar-rishon-2",
-      "title": "איש הנדל\"ן מזהיר: \"מאות מחזירים דירות, הקבלנים בקריסה\" | האם צריך מחיצה במסיבה המשפחתית?",
-      "summary": "התרסקות מחירי הדירות והטלטלה בשוק הנדל\"ן שנגרמה גם בגלל מבצעי ה-20/80 | מחיצה בשולחן חנוכה המשפחתי? צניעות או קיצוניות | \"הקבלנים בקריסה, מס הרכישה מטורף והמדינה חונקת\" | משה מנס ושוקי סלומון בתוכנית שעוסקת בכל מה שבוער במגזר | צפו בתוכנית המלאה והמרתקת (דבר ראשון)",
-      "link": "https://www.kikar.co.il/davar-rishon/davar-rishon-2",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-08T13:58:18.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/byhri00reml",
-      "title": "מאחז \"חלוצי עזה\" הוקם בשדרות, ראש העיר נמנע מפינוי: \"יעד ביניים לרצועה\"",
-      "summary": "כחודש אחרי שפעילי \"נחלה\" הקימו מאחז קרוואנים ליד תחנת הרכבת בשדרות, העירייה לא פעלה לפנותם וגלגלה את האחריות לרשות הארצית - למרות סמכויות האכיפה שבידיה. עבור המתנחלים מדובר בתחנה בדרך לעזה, כשברקע תמיכתו הפומבית של ראש העיר בהתיישבות ברצועה: \"לבנות על חורבות בית לאהיה\"",
-      "link": "https://www.ynet.co.il/news/article/byhri00reml",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-08T13:56:50.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/pentagon-blackmail-hegseth-threatens-democrats",
-      "title": "סחיטה באיומים גרסת הפנטגון: הגסת' שוקל מהלך דרמטי - ומאיים על הדמוקרטים",
-      "summary": "מזכר שגיבש שר ההגנה פיט הגסת' מורה להפסיק את הפעילות האמריקנית התומכת באוקראינה ולהתחיל בהיערכות להעברת כוחות המוצבים באירופה, במקרה שהממשל הפדרלי יושבת בעקבות אי הסכמה עם הדמוקרטים | טראמפ מאיים גם להקפיא את הסיוע החוץ האמריקני, בניסיון להפעיל לחץ על הקונגרס להגיע להסכמה על התקציב | כל הפרטים על הדרמה שמשתוללת בוושינגטון (חדשות)",
-      "link": "https://www.kikar.co.il/world-news/pentagon-blackmail-hegseth-threatens-democrats",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-08T13:55:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/22021517",
-      "title": "\"לא בשביל זה המכבים מתו\": הסופגניות שמטריפות את הגולשים",
-      "summary": "דווקא בחג שבו השמן הוא הכוכב הראשי, קונדיטורית הציגה גרסה לסופגנייה בלי טיגון עמוק ובלי סוכר לבן • הגולשים פחות התלהבו מהניסיון להפוך אותה לבריאה, והתגובות היו עסיסיות בהרבה מהסופגניות עצמן",
-      "link": "https://www.israelhayom.co.il/food/food-news/article/22021517",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T13:53:29.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/22021517",
-      "title": "\"לא בשביל זה המכבים מתו\": הסופגניות שמוציאות את הגולשים מדעתם",
-      "summary": "דווקא בחג שבו השמן הוא הכוכב הראשי, קונדיטורית הציגה גרסה לסופגנייה בלי טיגון עמוק ובלי סוכר לבן • הגולשים פחות התלהבו מהניסיון להפוך אותה לבריאה, והתגובות היו עסיסיות בהרבה מהסופגניות עצמן",
-      "link": "https://www.israelhayom.co.il/food/food-news/article/22021517",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T13:53:29.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim/yashar-housing-health-portfolio-request",
-      "title": "דיווח: ב'ישר' מבקשים מיהדות התורה לוותר על תיק השיכון – וזו הסיבה המפתיעה",
-      "summary": "דיווח: 'ישר' ביקשו מיהדות התורה להחליף את תיק השיכון בתיק הבריאות • הנימוק - לשמור את התיק עבור ש\"ס | בש\"ס מכחישים בתוקף וכך הגיבו במפלגתו של גדי איזנקוט (חדשות חרדים)",
-      "link": "https://www.kikar.co.il/haredim/yashar-housing-health-portfolio-request",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-08T13:53:15.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/mamdani-tax-the-rich-nyc",
-      "title": "גירעון של מיליארדים: ראש עיריית ניו יורק מצביע על העשירים כפתרון",
-      "summary": "ממדאני טוען שהעיר לא תוקצבה כראוי, ומבקש להעלות עד שלוש נקודות אחוז על בעלי ההכנסות הגבוהות ביותר",
-      "link": "https://www.kikar.co.il/world-news/mamdani-tax-the-rich-nyc",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-08T13:52:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22021552",
-      "title": "נחנק מרצועת תריס בביתו: נקבע מותו של התינוק בן שנתיים",
-      "summary": "הפעוט בן השנתיים פונה לבית החולים הדסה הר הצופים לאחר שנחנק בביתו מרצועת תריס • מותו נקבע בבית החולים, וגופתו לא הועברה למכון לרפואה משפטית",
-      "link": "https://www.israelhayom.co.il/news/local/article/22021552",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T13:48:17.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22021495",
-      "title": "דיווח: הקבוצות שמקדימות את פורטלנד במרדף אחרי אנתוני דייוויס",
-      "summary": "ב-ESPN דווח כי שלוש קבוצות, שאינן פורטלנד, הן המובילות לבצע טרייד על כוכב וושינגטון וויזארדס • בשלב זה, אין מגעים בין השחקן לקבוצתו הנוכחית על הארכת חוזה",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22021495",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T13:47:38.000Z"
     }
   ]
 }
