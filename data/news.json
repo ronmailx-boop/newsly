@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T11:30:59.286Z",
+  "updatedAt": "2026-12-13T11:45:57.783Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,96 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/viral/article-1398156",
+      "title": "חשב שעשה עסקה טובה - אבל הרולס רויס סיבכה אותו בפרשה בינלאומית",
+      "summary": "תושב איחוד האמירויות שילם כ-361 אלף דולר עבור מכונית יוקרה, ורק לאחר שמכר אותה התברר כי היא נגנבה בקנדה. הרכב הוחרם, והוא נדרש להשיב את הכסף לקונה ונקלע למאבק משפטי מול סוכנות הרכב",
+      "link": "https://www.maariv.co.il/news/viral/article-1398156",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-13T11:40:25.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1398152",
+      "title": "טל אוחנה על ממשלת אחדות: \"צריך לשאול את הצד השני\"",
+      "summary": "ח\"כ טל אוחנה חכמון (ישר!) רצתה מאוד אחדות, אבל זה לא קרה: \"הבנתי בימים האחרונים שהדבר הזה לא באמת התגבש\"",
+      "link": "https://www.maariv.co.il/news/politics/article-1398152",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-13T11:38:41.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383965751",
+      "title": "לפיד: מחויבים לתוכנית השלום בעזה, לא תקום מדינה פלסטינית",
+      "summary": "בנאום כניסתו לתפקיד הודיע שר החוץ החדש על \"החייאת\" הסכמי אברהם, שיקום מסיבי של תדמית ישראל בארה\"ב ובאירופה, ומאבק בטרור היהודי ביהודה ושומרון",
+      "link": "https://www.walla.co.il/news/politics/383965751",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-13T11:35:03.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/political-news/bennett-inquiry-committee-amit-solberg",
+      "title": "\"במשותף\": ההצעה הפומבית של נפתלי בנט לממשלה בראשות איזנקוט",
+      "summary": "איזנקוט עדכן את נשיא העליון על הקמת ועדת החקירה לשבעה באוקטובר, בנט בירך ומציע מתווה בחירה משותף לעמית ולסולברג: \"יגביר את אמון הציבור\" | צביקה מור הגיב גם הוא: \"די עם הרמיסה\" (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/political-news/bennett-inquiry-committee-amit-solberg",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-13T11:34:02.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1398153",
+      "title": "רצח וניסיון חיסול של אנשי דומרני: זה העונש שנגזר על השניים",
+      "summary": "לאון רמנטוב וניקיטה זסקו הורשעו ברצח שניר בוחבוט ובניסיון רצח אופיר ברנס, המזוהים עם שלום דומרני. לצד מאסרי העולם נגזרו עליהם 14 ו-13 שנות מאסר נוספות",
+      "link": "https://www.maariv.co.il/news/law/article-1398153",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-13T11:33:43.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/education/article/22053615",
+      "title": "הווידוי הכואב מהעבר– וההבטחה להורים: המבחן של שרת החינוך החדשה",
+      "summary": "עדי אלטשולר, שנכנסה לתפקידה עם הבטחה להציב את החינוך לגיל הרך בראש סדר העדיפויות, סיפרה על הקושי הכלכלי שחוותה כאם • במפלגתה מבטיחים להרחיב את הסבסוד ולהוזיל את העלויות להורים העובדים, אך ההסכמים הקואליציוניים כבר כוללים הטבות משמעותיות למשפחות החרדיות",
+      "link": "https://www.israelhayom.co.il/news/education/article/22053615",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-13T11:29:04.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/22053535",
+      "title": "מירן בוזגלו הגיעה למיון: \"לא סובל דיחוי\"",
+      "summary": "כוכבת \"הבוזגלוס\" כבר הייתה מוכנה לבילוי לילי, אלא ששיחה של בעלה מאור עם חברו שינתה את תוכניותיה • לאחר סדרת בדיקות בחדר המיון, שיתפה בתוצאות",
+      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22053535",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-13T11:27:22.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/22053000",
+      "title": "אסתר קנוחן מ\"ווארט\": \"משהו שחיכיתי המון זמן לשתף אתכן בו\"",
+      "summary": "בסרטון שהעלתה בתחילת השבוע סיקרנה אסתר קנוחן את העוקבים סביב הצעד הבא שלה ושל בעלה אריאל ג'יאן - וכעת היא חושפת בסדרת סטוריז במה מדובר ומגיבה בהתרגשות: \"אני בהלם מכמות הפניות שלכן!!!\"",
+      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22053000",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-13T11:27:15.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/22053680",
+      "title": "בצל הפציעה: הטיפול הרפואי שעבר אהבת השם גורדון",
+      "summary": "לוחם המואי תאי הישראלי, שמתאושש בימים אלה מניתוח בברכו, הגיע לביקור במרפאת השיניים ושיתף את עוקביו: \"שיניים זה חשוב מאוד\" • בעוד הוא נאלץ לוותר על השתתפותו כלוחם באירוע GFN 2 בהיכל מנורה מבטחים, אחיו כיבדי ורוח השם ייכנסו לזירה",
+      "link": "https://www.israelhayom.co.il/sport/offside/article/22053680",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-13T11:24:31.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/books/article/22053657",
+      "title": "אחרי יונית לוי: כתבת חדשות 12 פותחת פרק חדש",
+      "summary": "הכתבת הפוליטית של חדשות 12 פרסמה הודעה קצרה ברשתות, ושמרה את הפרטים לעצמה • היא לא הראשונה במערכת שעושה את הצעד, ומי שקדמה לה כבר בדרך להוליווד",
+      "link": "https://www.israelhayom.co.il/culture/books/article/22053657",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-13T11:19:34.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/rkz5zaogqx",
       "title": "איזנקוט והמזכיר הצבאי ייפגשו לשיחה על עתידו",
       "summary": "\"המבחן היחיד שיעמוד בפני כל משרת ציבור - נאמנותו לממלכה\", מסר איזנקוט ביום שישי, וברקע האפשרות כי יעצב מחדש את סביבתו הביטחונית של ראש הממשלה - האלוף גיא מרקיזנו עשוי לסיים את תפקידו בתום כחצי שנה. אחד המועמדים שהוזכרו לתפקיד - תא\"ל א' המשרת באמ\"ן",
@@ -39,6 +129,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-13T11:18:13.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/travel/aviation/article/22053597",
+      "title": "וויז אייר מתרחבת בתוך אירופה: החברה משיקה 6 קווים חדשים",
+      "summary": "ענקית הלואוקוסט פותחת קווי טיסה חדשים בתוך אירופה, כולל יוון • מחירי הכרטיסים יתחילו ב-35 ליש\"ט לכיוון, והטיסות כבר מוצעות למכירה",
+      "link": "https://www.israelhayom.co.il/travel/aviation/article/22053597",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-13T11:15:55.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1398146",
@@ -104,6 +203,15 @@
       "pubDate": "2026-12-13T11:03:02.000Z"
     },
     {
+      "id": "hakolhayehudi:https://www.hakolhayehudi.co.il/item/security/%D7%94%D7%95%D7%AA%D7%A8_%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D__%D7%90%D7%A0%D7%A9%D7%99_%D7%A7%D7%91%D7%A2_%D7%93%D7%A8%D7%95%D7%96%D7%99%D7%9D_%D7%94%D7%91%D7%A8%D7%99%D7%97%D7%95_%D7%9E%D7%A6%D7%91%D7%95%D7%A8%D7%99_%D7%A0%D7%A9%D7%A7_%D7%90%D7%93%D7%99%D7%A8%D7%99%D7%9D_%D7%9E%D7%A1%D7%95%D7%A8%D7%99%D7%94_%D7%9C%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+      "title": "הותר לפרסום: אנשי קבע דרוזים הבריחו מצבורי נשק אדירים מסוריה לישראל",
+      "summary": "מפקד מחלקת מכשול וטכנולוגיות בחטיבת החרמון ניצל את תפקידו להברחת כמויות אדירות של אמל\"ח כולל פצצות ומטולי RPG ברכבים צבאיים. אחיו, נגד בינוי בחטיבה, ואביו היו שותפים להברחות",
+      "link": "https://www.hakolhayehudi.co.il/item/security/%D7%94%D7%95%D7%AA%D7%A8_%D7%9C%D7%A4%D7%A8%D7%A1%D7%95%D7%9D__%D7%90%D7%A0%D7%A9%D7%99_%D7%A7%D7%91%D7%A2_%D7%93%D7%A8%D7%95%D7%96%D7%99%D7%9D_%D7%94%D7%91%D7%A8%D7%99%D7%97%D7%95_%D7%9E%D7%A6%D7%91%D7%95%D7%A8%D7%99_%D7%A0%D7%A9%D7%A7_%D7%90%D7%93%D7%99%D7%A8%D7%99%D7%9D_%D7%9E%D7%A1%D7%95%D7%A8%D7%99%D7%94_%D7%9C%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+      "source": "הקול היהודי",
+      "sourceKey": "hakolhayehudi",
+      "pubDate": "2026-12-13T11:03:00.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1398117",
       "title": "לפיד מציג את מדיניות החוץ החדשה של ישראל: \"ישראל חזרה\"",
       "summary": "שר החוץ הכריז על הרחבת הסכמי אברהם, החזרת השגריר למדריד, פתיחת השגרירות בדבלין וחיזוק היחסים עם שתי המפלגות בארה\"ב, והבהיר כי מדינה פלסטינית לא תקום בשנים הקרובות",
@@ -120,6 +228,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-13T10:56:49.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/22053014",
+      "title": "לפיד מחזיר את השגרירים לאירלנד ולספרד: \"הסתיימו החרמות\"",
+      "summary": "שר החוץ החדש הודיע בטקס החילופים שישראל תפתח מחדש את שגרירותה בדבלין, והבטיח לפעול ליישום תוכנית טראמפ בעזה • עוד הבהיר: \"מדינה פלסטינית לא תקום בשנים הקרובות\" • על האלימות ביהודה ושומרון: \"מי שתוקף פלסטינים, שורף בתים ומחלל מסגדים וכנסיות - הוא פושע וטרוריסט\"",
+      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22053014",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-13T10:56:46.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/22053014",
@@ -363,6 +480,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-13T10:14:52.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3879348",
+      "title": "ברצלונה בדרך לשיא בלתי נתפס? מספרי הכיבושים המדהימים",
+      "summary": "אם ימשיכו בקצב הזה, הקטלאנים ינפצו לרסיסים את השיא של ריאל מדריד: \"לא מוותרים לאף אחד על מילימטר\". לאפורטה חשף: כך נפלה עסקת ארלינג הולאנד",
+      "link": "https://sports.walla.co.il/item/3879348",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-13T10:12:47.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/politics/383965742",
@@ -624,6 +750,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-13T09:37:45.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/entertainment/ontheagenda/383965736",
+      "title": "התפתחות דרמטית בפרשת הרצח: ההורים ביטלו את התביעה",
+      "summary": "יותר משנה לאחר שגופתה של סלסט ריבס הרננדז נמצאה ברכבו של הזמר, הוריה החליטו למשוך את התביעה האזרחית שהגישו נגדו ונגד מקורביו. אלא שהמהלך אינו בהכרח מסמל סוף למאבק המשפטי של המשפחה",
+      "link": "https://www.walla.co.il/entertainment/ontheagenda/383965736",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-13T09:37:05.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/entertainment/ontheagenda/383965736",
@@ -27057,78 +27192,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-08T11:49:00.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383965107",
-      "title": "השגריר נגד הטרור היהודי: \"מחבלים בעזה אתם כן יודעים לאתר\"",
-      "summary": "שגריר ארצות הברית בישראל, מייק האקבי, השתתף בכנס של המכון הישראלי לדמוקרטיה ומתח ביקורת חריפה על אוזלת היד באכיפה ביהודה ושומרון ובשריפת הכנסיות בטייבה, בעבוד ובמזרח ירושלים",
-      "link": "https://www.walla.co.il/news/israel/383965107",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-08T11:45:00.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383965107",
-      "title": "\"אתם יודעים לאתר מחבלים בעזה, אבל מה עם עבריינים ביו\"ש?\"",
-      "summary": "שגריר ארצות הברית בישראל, מייק האקבי, השתתף בכנס של המכון הישראלי לדמוקרטיה ומתח ביקורת חריפה על אוזלת היד באכיפה ביהודה ושומרון ובשריפת הכנסיות בטייבה, בעבוד ובמזרח ירושלים",
-      "link": "https://www.walla.co.il/news/israel/383965107",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-08T11:45:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/nahal-sorek-dual-rescue-quad-jeep",
-      "title": "דרמה בנחל ליד בית שמש: משפחה שנסעה על טרקטורון - התהפכה וחולצה",
-      "summary": "מזג האוויר הסוער וגשמי הברכה: משפחה שלמה שיצאה לטיול סמוך לבית שמש, חולצה מג'יפ שהתהפך בנחל ליד יקב טפרברג | חמשת המחולצים טופלו בשטח (בארץ)",
-      "link": "https://www.kikar.co.il/news/nahal-sorek-dual-rescue-quad-jeep",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-08T11:42:03.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/tech/privacy-and-security/383965106",
-      "title": "משתמשים בטלגרם? הקוד הזדוני שמתפשט באפליקציה",
-      "summary": "בלי ללחוץ על קישור חשוד ובלי להתקין תוכנה: חוקר סייבר חשף כיצד האזנה להודעה קולית בטלגרם עלולה לאפשר לתוקפים להריץ קוד זדוני במכשיר. האם המשתמשים עדיין בסיכון?",
-      "link": "https://www.walla.co.il/tech/privacy-and-security/383965106",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-08T11:41:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim/united-torah-judaism-torato-omanuto-call",
-      "title": "פרסום ראשון: זו הקריאה הצפויה של גדולי ישראל על דיחוי \"תורתו אומנותו\"",
-      "summary": "ההנהגה הרוחנית תצא בקריאה כי ההיתר מיועד ללומדים בפועל בלבד • לא תישמע קריאה מפורשת להתגייס | הפרטים המלאים (חרדים)",
-      "link": "https://www.kikar.co.il/haredim/united-torah-judaism-torato-omanuto-call",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-08T11:39:13.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22020586",
-      "title": "הטירוף בים נמשך: רויאל קריביאן בונה את הדבר הגדול הבא",
-      "summary": "רויאל קריביאן החלה לבנות עוד אוניית ענק מהסדרה שהפכה את הקרוז לעיר נופש צפה, עם פארקי מים, שכונות ועשרות מסעדות • מתי היא תצא לים לראשונה, מה כבר מחכה לנוסעים באחיותיה, ואיזה פרט חשוב החברה עדיין שומרת בסוד",
-      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22020586",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T11:38:51.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22020139",
-      "title": "טירוף: כך תיראה עונת הסיום של סדרת הלהיט של HBO",
-      "summary": "מייק ווייט כבר מתכנן את העונה החמישית של \"הלוטוס הלבן\" • העונה השישית והאחרונה עשויה להפוך למפגש מחודש של הדמויות הבולטות מהעבר",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/22020139",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T11:34:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22020521",
-      "title": "אלמוג כהן אישר: בית\"ר ירושלים שוקלת לצרף מאמן מנוסה | פרסום ראשון",
-      "summary": "בשיחות בין המאמן לברק אברמוב וכפיר אדרי עלתה האפשרות לצרף איש מקצוע מנוסה שיסייע לו להתמודד עם הלחץ במועדון • כהן הביע נכונות למהלך, במידה ותימצא האישיות המתאימה • במקביל, הבעלים עדיין מנסה לשכנעו לחזור לעמדת המנהל המקצועי: \"עוד לא נאמרה המילה האחרונה בנושא\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22020521",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-08T11:34:40.000Z"
     }
   ]
 }
