@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:01:09.770Z",
+  "updatedAt": "2026-12-14T19:15:55.058Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,42 @@
   ],
   "items": [
     {
+      "id": "walla:https://sports.walla.co.il/item/3879509",
+      "title": "אוהד בית\"ר ירושלים הצית דגל של הפועל תל אביב ונעצר",
+      "summary": "שלושה אוהדים נעצרו בטדי, שניים מהם בעקבות שימוש בפירוטכניקה. במשטרה הבהירו: \"ננקוט באפס סובלנות נגד כל אירוע אלימות\"",
+      "link": "https://sports.walla.co.il/item/3879509",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-14T19:09:57.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1398725",
+      "title": "טראמפ הציב קו אדום לגבי איראן מול מנהיגי G20: \"לתקן את העולם\"",
+      "summary": "נשיא ארה\"ב פתח את ועידת G20 באתר הנופש שלו בדוראל, ואותת לגבי הקווים האדומים שאינם נתונים לפשרה במלחמה מול איראן. הוא גם דיבר על המלחמה באוקראינה, ופנה לשיתוף פעולה מפתיע עם סין",
+      "link": "https://www.maariv.co.il/news/world/article-1398725",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-14T19:06:05.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/abbas-threatens-eisenkot-conditional-support",
+      "title": "עבאס מאיים על איזנקוט: \"התמיכה שלנו על תנאי\"",
+      "summary": "יו\"ר רע\"ם מאוכזב מההחלטה שלא לצרף את מפלגתו לממשלה בשלב הראשון, ומבהיר כי התמיכה באיזנקוט זמנית ותלויה בקידום דרישות החברה הערבית ובכניסת רע\"ם לקואליציה (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/abbas-threatens-eisenkot-conditional-support",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-14T19:04:39.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383965997",
+      "title": "הסולחה בישראל ביתנו: ליברמן ושרעבי שמים את המשקעים מאחור",
+      "summary": "לאחר שח\"כ שרון שרעבי הצביע נגד הקמת הממשלה ועורר את זעמו של יו\"ר ישראל ביתנו, התייחס ליברמן להצבעתו בישיבת הסיעה הסגורה והבהיר: \"שרון איתנו\"",
+      "link": "https://www.walla.co.il/news/politics/383965997",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-14T19:00:00.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/haredim-news/eisenkot-degel-hatorah-draft-evaders-freeze",
       "title": "דיווח: הסיכום של איזנקוט עם יהדות התורה בנוגע למעצרים של בחורי ישיבות",
       "summary": "ראש הממשלה סיכם עם יהדות התורה על אישור הקפאת מעצרי העריקים כבר ביום ראשון • המהלך יוגדר כ'שינוי סדר עדיפויות באכיפה' כדי לעקוף את פסילת בג\"ץ | כך ייראה המעקף המשפטי (חדשות חרדים)",
@@ -41,6 +77,15 @@
       "pubDate": "2026-12-14T18:58:26.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22065466",
+      "title": "עופר ינאי יחכה: היורוליג טרם אישרה את בקשת הפועל תל אביב",
+      "summary": "בישיבת הדירקטוריון הוחלט לדחות את הדיון בנוגע לבקשות הרישיון למועד ההתכנסות הבא • האדומים מצפים לקבל מעמד של פרנצ'ייז במפעל, גם הפועל ירושלים מקווה לבשורות • וגם: הפערים מול ג'ארד באטלר",
+      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22065466",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-14T18:53:06.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/police/yamam-helicopter-raid-shanur-menashe",
       "title": "צפו: לוחמי הימ\"מ גלשו ממסוקי חיל האוויר אל גג בית חשוד בשא-נור",
       "summary": "לוחמי היחידה הלאומית ללוחמה בטרור פעלו בשיתוף שב\"כ וטייסת 123 של חיל האוויר • סרקו וחיפשו בביתו של חשוד בכפר שא-נור שבחטיבת מנשה | תיעוד ממצלמות הקסדה (משטרה)",
@@ -48,6 +93,51 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-14T18:52:20.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22065706",
+      "title": "עבאס וסגלוביץ פונים לימין: \"בואו נשב סביב שולחן אחד\"",
+      "summary": "על רקע המתיחות בין הגושים, יו\"ר רע\"מ וח\"כ סגלוביץ \"מושיטים יד\" לציבור הימני • השניים מציעים לקיים שיח משותף ולגבש הסכמות גם לנוכח חילוקי הדעות • עבאס: \"פנינו לרב שי פירון על מנת שיוביל את התהליך וייצור מרחב לשיח מכבד, פתוח ואמיתי בין הצדדים\"",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22065706",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-14T18:45:52.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/opinions/article/22065718",
+      "title": "ביבי מלך ישראל, לא נתניהו",
+      "summary": "מצביעי ליכוד יכולים לבקר את החלטות נתניהו סביב שולחן השבת – אבל ברגע שהשמאל חוגג את לכתו, האינסטינקט המחנאי מתעורר • מילואימניקים שלחצו על הממשלה היוצאת מפנים עכשיו את האש כלפי הממשלה החדשה, ונתניהו נהנה מכל רגע",
+      "link": "https://www.israelhayom.co.il/opinions/article/22065718",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-14T18:45:04.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22065660",
+      "title": "\"למילים יש השלכות\": עינב בובליל תובעת את ניב גלבוע",
+      "summary": "אחרי שהמגיש תקף אותה בשידור בעקבות סרטון שבו נראה בנה בוכה על תוצאות הבחירות, בובליל שיגרה מכתב מעורך דין, עם דרישה להסרת התכנים ופיצוי בסך 200 אלף שקלים",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22065660",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-14T18:44:38.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22065698",
+      "title": "אבוקה מיציע של הפועל תל אביב נזרקה לעבר אוהדי בית\"ר ירושלים",
+      "summary": "האבוקות הרבות שהודלקו בשני מחנות האוהדים בפתיחת המשחק הובילו גם לאירוע מסוכן, כשהאבוקה לא הגיעה ליעדה בזכות ההפרדה • המשטרה עצרה אוהד של הירושלמים שהצית דגל של היריבה",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22065698",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-14T18:42:36.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/22065604",
+      "title": "רומי גונן נגד יאיר לפיד: \"אלוהים רואה הכל\"",
+      "summary": "שורדת השבי התייחסה לדבריו של לפיד, שהתייחס לאזרחים שחיים בעזה • \"אותם 'אזרחים מסכנים' שאתה מדבר עליהם מרצים עכשיו את העונש שמגיע להם\"",
+      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22065604",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-14T18:42:11.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/haredim/schneider-hospital-synagogue-closure-kohanim",
@@ -77,6 +167,24 @@
       "pubDate": "2026-12-14T18:35:00.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/opinions/article/22065117",
+      "title": "למשחק הדמוקרטי אכן יש כללים - הראשון שבהם הוא לקבל את הכרעת הבוחר",
+      "summary": "נראה שמימי ההפגנות נגד רבין ועד היום, כאילו לא למדנו כלום • הפגנות הן נשמת אפה של הדמוקרטיה, אבל מרגע שהן הופכות להסתה - הן הופכות למסוכנות • תפקידה של מנהיגות אחראית, משני הצדדים - למנוע הידרדרות לאזורים מסוכנים",
+      "link": "https://www.israelhayom.co.il/opinions/article/22065117",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-14T18:32:44.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22065644",
+      "title": "\"הופעות ריקות מתוכן\": הביקורת על דני אבדיה ופורטלנד",
+      "summary": "למרות העונה הנהדרת של הכוכב הישראלי, בארה\"ב הצביעו על שתי נקודות התורפה שלו - איבודי הכדור והיכולת ההגנתית • \"הוא מספק מספרים רבים, אבל לאחרונה הם לא מתורגמים לניצחונות\"",
+      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22065644",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-14T18:32:18.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/world-news/baku-school-hanukkah-candle-lighting",
       "title": "במדינה המוסלמית: כך ילדי שלוש הקהילות בבירה חגגו את חג החנוכה",
       "summary": "מעמד מרגש נערך בקהילה היהודית של אזרבייג'ן בחג החנוכה החולף • הרב איסייב: \"כאור נרות הילדים כך אני רואה את עתיד החיים היהודיים באזרבייג'ן\" | חנוכה במדינה מוסלמית (בעולם)",
@@ -84,6 +192,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-14T18:32:15.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3879475",
+      "title": "חי: הפועל רוצה לחזור לפסגה עם ניצחון על בית\"ר, אך נענשה מהר",
+      "summary": "האדומים יצמצמו את הפער ממכבי תל אביב לשתי נקודות אם ינצחו בטדי, אלא שהירושלמים רוצים לנקום על התבוסה בסיבוב הראשון ולהתקרב לצמרת. מוצ'ה וקאלו בהרכב המארחת, אווסו ב-11 מנגד",
+      "link": "https://sports.walla.co.il/item/3879475",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-14T18:30:00.000Z"
     },
     {
       "id": "walla:https://sports.walla.co.il/item/3879475",
@@ -525,6 +642,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-14T17:00:21.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22064853",
+      "title": "דיווח בבלומברג: ארה\"ב הגיעה להסכם מכירת עשרות מטוסי F-35 לסעודיה",
+      "summary": "ריאד חתמה על השלב האחרון לפני מגעים לחוזה של עד 24.3 מיליארד דולר לרכישת עד 48 חמקנים • באיפא\"ק התריעו מ\"חששות כבדים בנוגע ליתרון הצבאי האיכותי של ישראל\", אך הקונגרס לא פעל • ומתי המטוסים צפויים להגיע לממלכה",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22064853",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-14T16:54:19.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22064853",
@@ -1050,6 +1176,15 @@
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/business/article/22064033",
+      "title": "רוכשי מחיר למשתכן תובעים את רמ\"י ב-150 מיליון שקל: \"שילמנו מאות אלפי שקלים יותר בשל שומה שגויה\"",
+      "summary": "206 רוכשי דירות במסגרת תוכנית \"מחיר מטרה\" בקדימה־צורן הגישו תביעה נגד רשות מקרקעי ישראל ומשרד הבינוי והשיכון • לטענתם, המדינה קבעה שווי מנופח לדירות שרכשו, בעוד שבמכרז מאוחר יותר באותה השכונה נקבע שווי נמוך משמעותית",
+      "link": "https://www.israelhayom.co.il/business/article/22064033",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-14T15:04:47.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/business/article/22064033",
       "title": "רכשו דירה בהנחה ותובעים מהמדינה 150 מיליון שקל: \"שילמנו מאות אלפי שקלים יותר מדי\"",
       "summary": "206 רוכשי דירות במסגרת תוכנית \"מחיר מטרה\" בקדימה־צורן הגישו תביעה נגד רשות מקרקעי ישראל ומשרד הבינוי והשיכון • לטענתם, המדינה קבעה שווי מנופח לדירות שרכשו, בעוד שבמכרז מאוחר יותר באותה השכונה נקבע שווי נמוך משמעותית",
       "link": "https://www.israelhayom.co.il/business/article/22064033",
@@ -1128,6 +1263,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-14T14:47:24.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22063708",
+      "title": "קונספט חדש: קבוצת ''קסטרו-הודיס'' החליטה על צעד ראשון מסוגו",
+      "summary": "קבוצת קסטרו-הודיס פתחה חנות חדשה בשם \"פרייסלס\", שבה כל הפריטים של מותגי הקבוצה נמכרים במחיר של עד 39.9 שקלים • לעת עתה מדובר בסניף אחד בלבד, שנפתח במרכז קניות חדש בצפון הארץ ומציע פריטים לכל המשפחה וגם לבית",
+      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/22063708",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-14T14:45:06.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22063708",
@@ -27165,96 +27309,6 @@
       "source": "הקול היהודי",
       "sourceKey": "hakolhayehudi",
       "pubDate": "2026-12-09T19:21:00.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1397096",
-      "title": "נתניהו במסר מוקלט בהפגנת הימין מול הכנסת: \"מסובבים את גדי על האצבע הקטנה\"",
-      "summary": "בעצרת הימין המתקיימת מול הכנסת נגד הקמת ממשלת גדי איזנקוט, ראש הממשלה בנימין נתניהו תקף בחריפות את איזנקוט, את הממשלה המתגבשת ואת חילי טרופר שהתפטר מהכנסת. גם בן גביר נשא דברים, ואיזנקוט הגיב למתקפה",
-      "link": "https://www.maariv.co.il/news/politics/article-1397096",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-09T19:14:38.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/law/article/22033156",
-      "title": "רגע לפני ההשבעה: היועמ\"שית סוגרת את התיקים נגד גלעד קריב, מירי רגב ואלי כהן",
-      "summary": "קריב, שצפוי להיכנס מחר לתפקיד שר, נחקר בחשד להדלפת מידע מוועדת החוץ והביטחון • תיק הדרכונים הדיפלומטיים נגד כהן נגנז בשל קשיים ראייתיים, אך בעקבות החקירה חודדו הנהלים במשרד החוץ • יותר משנתיים לאחר תחקיר \"המקור\", הסתיימה החקירה בעניינה של רגב מבלי שזומנה למסור עדות",
-      "link": "https://www.israelhayom.co.il/news/law/article/22033156",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T19:13:44.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1397092",
-      "title": "הטעות של 7 באוקטובר חוזרת - והפעם מול המשטר בסוריה | עמית יגור",
-      "summary": "שנתיים לאחר נפילת אסד, ההמלצה לחתור להסדר ביטחוני עם דמשק מעוררת ביקורת. האסלאמיזציה, רדיפת המיעוטים וההשפעה הטורקית מציבות סימני שאלה על ההנחה שהמשטר הסורי יכול להיות שותף יציב",
-      "link": "https://www.maariv.co.il/news/opinions/article-1397092",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-09T19:10:59.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1397092",
-      "title": "ישראל שוב בדרך לאותה טעות? האזהרה מפני הסדר עם סוריה",
-      "summary": "שנתיים לאחר נפילת אסד, ההמלצה לחתור להסדר ביטחוני עם דמשק מעוררת ביקורת. האסלאמיזציה, רדיפת המיעוטים וההשפעה הטורקית מציבות סימני שאלה על ההנחה שהמשטר הסורי יכול להיות שותף יציב",
-      "link": "https://www.maariv.co.il/news/opinions/article-1397092",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-09T19:10:59.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383965371",
-      "title": "היועמ\"שית החליטה לסגור את תיקי החקירה נגד בכירי הליכוד",
-      "summary": "תיקי החקירה בפרשת הדרכונים הדיפלומטיים והדלפת המידע מוועדת החוץ והביטחון ייגנזו בשל קשיים ראייתיים. בעניינה של רגב נקבע כי אין בתשתית הראייתית כדי להצדיק את המשך החקירה",
-      "link": "https://www.walla.co.il/news/israel/383965371",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-09T19:07:53.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383965371",
-      "title": "היועמ\"שית סגרה את התיקים נגד גלעד קריב, אלי כהן ומירי רגב",
-      "summary": "תיקי החקירה בפרשת הדרכונים הדיפלומטיים והדלפת המידע מוועדת החוץ והביטחון ייגנזו בשל קשיים ראייתיים. בעניינה של רגב נקבע כי אין בתשתית הראייתית כדי להצדיק את המשך החקירה",
-      "link": "https://www.walla.co.il/news/israel/383965371",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-09T19:07:53.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/right-wing-reacts-elisaf-peretz-decision",
-      "title": "\"מימין אריה, משמאל שפן\": בימין מגיבים להחלטתו הדרמטית של אליסף פרץ",
-      "summary": "איתמר בן גביר: \"משפחה שעשויה מחומר אחר\" | אמיר אוחנה: \"אליסף המכבי\" | בועז ביסמוט: \"עם ישראל מאחוריך\" | אלמוג כהן פרסם תמונות של פרץ ואיזנקוט: \"מימין אריה, משמאל שפן\" | הימין מגיב להחלטתו הדרמטית של פרץ (פוליטי)",
-      "link": "https://www.kikar.co.il/israel-news/right-wing-reacts-elisaf-peretz-decision",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-09T19:07:50.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22033108",
-      "title": "אלירז שדה מודה בעקבות ההישג של אילנית: \"אני מקנא\"",
-      "summary": "מגישת הטלוויזיה זכתה להכרה במסגרת סיכום השנה של גוגל • בעלה, שתיעד את הרגע, סיפק הסבר מפתיע להצלחה שלה",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22033108",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T19:03:54.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22032902",
-      "title": "יותר מ-5 מיליון דולר: השמלה של הנסיכה דיאנה שברה שיא",
-      "summary": "\"שמלת הנקמה\" שהנסיכה לבשה בשנת 1994, שעות אחרי שהמלך צ'ארלס הודה שבגד בה, נמכרה בסכום עתק במכירה פומבית • מדובר בסכום הגבוה ביותר ששולם אי פעם עבור שמלה",
-      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/22032902",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T19:02:51.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22032902",
-      "title": "למעלה מ-5 מיליון דולר: השמלה של הנסיכה דיאנה שברה שיא",
-      "summary": "\"שמלת הנקמה\" שהנסיכה לבשה בשנת 1994, שעות אחרי שהמלך צ'ארלס הודה שבגד בה, נמכרה בסכום עתק במכירה פומבית • מדובר בסכום הגבוה ביותר ששולם אי פעם עבור שמלה",
-      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/22032902",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T19:02:51.000Z"
     }
   ]
 }
