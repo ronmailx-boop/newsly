@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T07:01:05.289Z",
+  "updatedAt": "2026-12-14T07:15:57.723Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/hjfozm6g7g",
+      "title": "אליסף פרץ לאנשי ישר: לא עזבתי את המפלגה, אפעל במשמעת קואליציונית",
+      "summary": "חבר הכנסת שהצביע נגד הקמת הממשלה בישיבת כינונה הבהיר בשיחות עם אנשי מפלגתו של איזנקוט כי הוא יגיע לישיבת הסיעה היום: \"אהיה תחת משמעת קואליציונית\"",
+      "link": "https://www.ynet.co.il/news/article/hjfozm6g7g",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-14T07:09:35.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/siberia-driver-candles-windshield-ice",
+      "title": "\"הכול בסדר, אפשר להמשיך\": נהג שנתקע בלי חימום במינוס 36 מעלות הפתיע",
+      "summary": "לפי הדיווח בערוץ חדשות רוסי, מערכת החימום שבקה בכביש בבוריאטיה שבסיביר. הנהג הציב שלושה חפצים על לוח המחוונים כדי להמיס את הקרח, והמשיך בנסיעה (חדשות בעולם)",
+      "link": "https://www.kikar.co.il/world-news/siberia-driver-candles-windshield-ice",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-14T07:07:26.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383965880",
+      "title": "\"המזכיר התבלבל\": מקורב לאיזנקוט טוען - זו הסיבה להדחה",
+      "summary": "טל רוסו, מקורבו של ראש הממשלה איזנקוט, הסביר בריאיון ברדיו 103fm מדוע הוחלט להחליף את המזכיר הצבאי גיא מרקיזנו: \"הפך את התפקיד שלו לשרת של בנימין נתניהו, נכנס לנושאים פוליטיים, היה בפגישות פוליטיות\"",
+      "link": "https://www.walla.co.il/news/politics/383965880",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-14T07:02:00.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/viral/article-1398428",
       "title": "רכשו דירה יוקרתית, האישה התאהבה בשכן - והבעל איים: \"אני יכול להרוס אותך\"",
       "summary": "מסיבות הבריכה והמפגשים החברתיים בבניין היוקרתי הפכו, לטענת הבעל, לרומן בין אשתו לשכן המתגורר בדירה ממול. לאחר שתיעד את השניים, הציב לאשתו תנאים לא פשוטים",
@@ -41,13 +68,22 @@
       "pubDate": "2026-12-14T06:59:59.000Z"
     },
     {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/ultra-orthodox-girl-7-critically-injured-rescued",
+      "id": "kikar:https://www.kikar.co.il/haredim-news/flatbush-brooklyn-fire-girl-critical-hanukkah",
       "title": "ילדה חרדית בת 7 נפצעה קשה; כוחות ההצלה חילצו אותה ברגע האחרון",
       "summary": "ילדה בת 7 נפצעה באורח קריטי בשריפה קשה שפרצה בליל שבת זאת חנוכה בבית מגורים בשכונת פלטבוש שבברוקלין. עשרות לוחמי אש ומתנדבי 'הצלה' הוזעקו לזירה וחילצו את הלכודים דרך חלונות הקומה השנייה | בהמשך התייצב מצבה, ובמכבי האש חוקרים חשד כי נר שנותר דולק הוא שגרם להתלקחות (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/ultra-orthodox-girl-7-critically-injured-rescued",
+      "link": "https://www.kikar.co.il/haredim-news/flatbush-brooklyn-fire-girl-critical-hanukkah",
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-14T06:59:01.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3879430",
+      "title": "\"זה נראה כמו ת\"א\": סערה אנטישמית בדרבי של רומא",
+      "summary": "אוהדי הזאבים שרו נגד לאציו תוך אזכור ישראל לצד שלטים אנטישמיים וקריאות \"מוסוליני\" בדרבי הסוער של הבירה האיטלקית",
+      "link": "https://sports.walla.co.il/item/3879430",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-14T06:58:00.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/news/harry-security-politicians-demand-review",
@@ -102,6 +138,24 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-14T06:48:01.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22059052",
+      "title": "ברגע האחרון: שני סגני שרים נוספים מטעם ישר! צפויים להתמנות במשרד רה\"מ",
+      "summary": "ענבר גיטי הרוש וכמיל אבו רוקון צפויים לקבל היום את אישור הממשלה למינוים • בכך יעלה מספר סגני השרים בממשלה החדשה לתשעה • כפי שפורסם אמש ב\"היום\", עלות המינויים הקודמים הוערכה בכ־3.5 מיליון שקלים, עוד לפני הוספת שני התפקידים החדשים",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22059052",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-14T06:46:05.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22058993",
+      "title": "ז'וזה מוריניו יצא להגנת כוכב ריאל מדריד: \"תניחו לו\"",
+      "summary": "המאמן שבר שיא של פפ גווארדיולה בהפרש של משחק אחד ב-0:5 הגדול על אוסאסונה • ויניסיוס ג'וניור כבש שער ענק, וזכה לחיבוק מהקהל ומהבוס: \"לא כל שחקן יכול להבקיע ממצב כזה\"",
+      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22058993",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-14T06:42:35.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/politics/383965854",
@@ -246,6 +300,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-14T06:00:35.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22058881",
+      "title": "לפני מכבי תל אביב: תשובת אקס הפועל ירושלים להצעה מהיורוליג",
+      "summary": "ז'לגיריס קובנה, שתפגוש השבוע את הצהובים וגם את הפועל תל אביב, ממשיכה לחפש מאמן חדש • דאיניוס אדומייטיס, שאימן בעבר בבירה, סירב להצעה על מנת להתמקד בתפקידו כמאמן נבחרת ליטא",
+      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22058881",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-14T05:52:00.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22058881",
@@ -27462,42 +27525,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-09T07:16:18.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3878971",
-      "title": "הטורקים איימו \"נזרוק אתכם לים\", והפכו לבדיחה של אירופה",
-      "summary": "הטורקים איימו \"נזרוק אתכם לים\", והפכו לבדיחה של אירופה",
-      "link": "https://sports.walla.co.il/item/3878971",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-09T07:11:18.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/travel/travelsinisrael/383965237",
-      "title": "הן נראות כמו שלוליות, אבל בלעדיהן הטבע הישראלי עלול להפסיד",
-      "summary": "במהלך 100 השנים האחרונות הצטמצמה כמות בריכות החורף בישראל משמעותית. איך שומרים על בית הגידול הייחודי הזה, שהוא גם יפה לעין וגם משמש מגוון רב של מינים?",
-      "link": "https://www.walla.co.il/travel/travelsinisrael/383965237",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-09T07:08:56.000Z"
-    },
-    {
-      "id": "walla:https://food.walla.co.il/item/3878983",
-      "title": "כבר 100 שנה שהוא מסתתר בפולין. עכשיו יחטפו אותו בתל אביב",
-      "summary": "במעטה מחתרתי, המאפה הפולני בן 100 השנים קם לתחיה",
-      "link": "https://food.walla.co.il/item/3878983",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-09T07:08:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22025939",
-      "title": "כוכב \"הישרדות\" חושף: \"זו היתה חוויה חצי טראומטית בשבילי\"",
-      "summary": "שרד כדי לספר: שמעון וקנין הגיע לריאליטי המאתגר בלי כושר ובלי להכיר את חוקי הג'ונגל, אבל הצליח להפוך לאחד המתמודדים הבולטים והאהובים בעונה (\"לא ידעתי שזה כ\"כ קשה\") • עכשיו, אחרי הבריתות, השקרים וההדחות, הוא נמצא בעמדה המושלמת לזכות (\"בסוף אתה רוצה לשדרג את החיים ומדובר במיליון שקלים\")",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/22025939",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T07:03:56.000Z"
     }
   ]
 }
