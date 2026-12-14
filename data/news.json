@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T07:46:03.745Z",
+  "updatedAt": "2026-12-14T08:01:02.329Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,42 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1398451",
+      "title": "הייתי בחדרים שבהם נולדה הקונספציה: ועדת החקירה חייבת לחזור ל-2009 | עמית יגור",
+      "summary": "מי שבאמת רוצה להבין את הקונספציה של עזה – חייב להתחיל את המנדט של ועדת החקירה במבצע \"עופרת יצוקה\" (סוף 2008–תחילת 2009) ולא ב\"צוק איתן\" (2014) – אני הייתי שם",
+      "link": "https://www.maariv.co.il/news/opinions/article-1398451",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-14T07:57:13.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1398449",
+      "title": "600 משפחות שכולות נגד המהלך של איזנקוט: \"רמיסה\"",
+      "summary": "לקראת החלטת הממשלה על ועדת חקירה ממלכתית, שני פורומים של משפחות שכולות מזהירים מפני \"רמיסה\" ודורשים לחקור גם את בית המשפט העליון. חמישה ח\"כים מהאופוזיציה מצטרפים לדרישה",
+      "link": "https://www.maariv.co.il/news/politics/article-1398449",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-14T07:54:22.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/jerusalem-pedestrian-dies-hit-and-run",
+      "title": "טרגדיה בירושלים: נקבע מותו של הולך הרגל שנפגע בתאונת 'פגע וברח'",
+      "summary": "קבע מותו של הולך הרגל לאחר שפונה במצב קשה עד אנוש לבית החולים שערי צדק בעקבות תאונת \"פגע וברח\" בשדרות הנשיא השישי | המשטרה פתחה בחקירה ובסריקות לאיתור הרכב שנמלט (חדשות)",
+      "link": "https://www.kikar.co.il/israel-news/jerusalem-pedestrian-dies-hit-and-run",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-14T07:52:44.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/british-weapon-yemen-saada-airstrike",
+      "title": "32 מההרוגים חיכו לשחרור: חשד שסעודיה תקפה את הכלא בתימן בחימוש בריטי",
+      "summary": "ה\"גרדיאן\" מדווח כי מומחי נשק זיהו בזירה בסעדה רכיב ממערכת הנחיה שפיתחה ריית'און הבריטית | האסירים היו אמורים לצאת בעסקת חילופי שבויים (חדשות בעולם)",
+      "link": "https://www.kikar.co.il/world-news/british-weapon-yemen-saada-airstrike",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-14T07:52:28.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/viral/article-1398435",
       "title": "רגע לפני חגיגות ה-400: מבשלת הבירה המיתולוגית סוגרת את שעריה",
       "summary": "מבשלת וולטרס, שנוסדה בגרמניה בשנת 1627, תיסגר בסוף החודש בעקבות קשיים כלכליים. גם עצומה שעליה חתמו אלפי תושבים לא הצליחה להציל את המפעל ההיסטורי, אבל למותג עצמו צפויה תפנית מפתיעה",
@@ -39,6 +75,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-14T07:40:38.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/sk92sgalmx",
+      "title": "השרה קרן טרנר התפטרה מהכנסת - והנציג היחיד מקו העימות ייכנס במקומה",
+      "summary": "ניסן זאבי מביחד, תושב כפר גלעדי שהוביל במלחמה מאבק לשיקום הגליל, יחליף את שרת התחבורה במסגרת החוק הנורבגי. השבעתו צפויה ביום רביעי. \"זאת שליחות ציבורית בשם מאות אלפי תושבי הצפון המבקשים שקולם יישמע\", אמר",
+      "link": "https://www.ynet.co.il/news/article/sk92sgalmx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-14T07:39:20.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/sk92sgalmx",
@@ -61,7 +106,7 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/r1sx0wpxml",
       "title": "איזנקוט: \"התחייבנו שתוך שנה וחצי יפורק חמאס. תפקידנו לעשות זאת\"",
-      "summary": "לראשונה מאז ערב השבעתה, הממשלה החדשה בראשות איזנקוט מתכנסת לישיבה שבה צפויים השרים לאשר הקמת ועדת חקירה ממלכתית לחקר טבח 7/10. משפחות שכולות הוזמנו לחלק מהדיון, השרים יאשרו מינוי של 10 סגנים",
+      "summary": "לראשונה מאז ערב השבעתה, הממשלה החדשה בראשות איזנקוט מתכנסת לישיבה שבה צפויים השרים לאשר הקמת ועדת חקירה ממלכתית לחקר טבח 7/10. משפחות שכולות הוזמנו לחלק מהדיון, השרים יאשרו מינוי של 10 סגנים. רה\"מ: \"היום אנחנו לוקחים אחריות על העבר, עלינו ללמוד איפה כשלנו\"",
       "link": "https://www.ynet.co.il/news/article/r1sx0wpxml",
       "source": "ynet",
       "sourceKey": "ynet",
@@ -27408,132 +27453,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-09T08:01:36.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22026277",
-      "title": "\"דוחפים שהפועל ירושלים תהיה ביורוליג כמה שיותר מהר\"",
-      "summary": "פתיחת העונה המושלמת של הקבוצה: \"לא חושב שמישהו היה מהמר שנהיה בלתי מנוצחים בשלב כזה\" • סשה אוברדוביץ': \"המאמן לשנים קדימה\" • התקציב: \"גדל משנה לשנה בעשרות אחוזים\" • השיחות עם מכבי תל אביב: \"מבינה את ההשפעה החיובית שנוכל להביא\" • גל מקל, מבעלי הפועל ירושלים, בראיון בלעדי",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22026277",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T08:00:08.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1396848",
-      "title": "ביירות בוערת: תומכי חיזבאללה חוסמים כבישים ומתעמתים עם הצבא",
-      "summary": "תומכי ארגון הטרור חסמו הבוקר כבישים בביירות ובבקעת הלבנון, אחרי לילה של עימותים עם הצבא. המחאה נגד העברת פרשת משאית חומרי הנפץ למועצה השיפוטית הגיעה ליומה התשיעי. עאון: ההחלטה סופית",
-      "link": "https://www.maariv.co.il/news/world/article-1396848",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-09T07:58:38.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/consumers/article/22026297",
-      "title": "הוט מייקרת שוב את חבילת ספורט 1 - זה המחיר החדש",
-      "summary": "לקוחות HOT קיבלו הודעה על התייקרות של 7 שקלים בחודש בחבילת ערוצי הספורט של צ'רלטון, שתעלה החל מינואר 2027 99.90 שקלים • המחיר החדש ישתווה לזה של yes ויהיה גבוה ב-10 שקלים מהתעריף בפרטנר TV",
-      "link": "https://www.israelhayom.co.il/business/consumers/article/22026297",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T07:57:47.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/belz-rebbe-refuses-support-eisenkot-government",
-      "title": "לא לפני אישור החוק: האדמו\"ר מבעלזא מסרב בנתיים לתמוך בממשלת איזנקוט",
-      "summary": "ח\"כ אליקים שטארק נפגש בלילה עם האדמו\"ר מבעלזא ויצא עם תשובה שלילית • בסיעה טוענים כי הוצע לו תפקיד שר, אך ההכרעה היא דעת תורה | ‏גורמים בסיעות החרדיות: \"אין אירוע אמיתי עם בעלזא, שטארק דורש סגן שר במשרד הדתות. זה האירוע\" (חדשות חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/belz-rebbe-refuses-support-eisenkot-government",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-09T07:57:15.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim/belz-rebbe-refuses-support-eisenkot-government",
-      "title": "לא לפני אישור החוק: האדמו\"ר מבעלזא מסרב לתמוך בממשלת איזנקוט",
-      "summary": "ח\"כ אליקים שטארק נפגש בלילה עם האדמו\"ר מבעלזא ויצא עם תשובה שלילית • בסיעה טוענים כי הוצע לו תפקיד שר, אך ההכרעה היא דעת תורה (חדשות חרדים)",
-      "link": "https://www.kikar.co.il/haredim/belz-rebbe-refuses-support-eisenkot-government",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-09T07:57:15.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/musk-chip-implanted-30-people",
-      "title": "30 בני אדם כבר הושתל בהם השבב של מאסק - וזה רק הצעד הראשון",
-      "summary": "נוירלינק מדווחת על התקדמות גם בהשבת הדיבור וגם בפרויקט שאפתני להחזרת הראייה לעיוורים (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/musk-chip-implanted-30-people",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-09T07:57:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22026295",
-      "title": "קים אור אזולאי על הביקורות: \"זה פשוט אכזרי\"",
-      "summary": "אחרי שמכירת הכובעים הפגומים ב-479 שקל עוררה ביקורת ברשת והגיעה גם לטלוויזיה, קים אור אזולאי מגיבה לראשונה בהרחבה, מסבירה למה בחרה למכור אותם ומבהירה איפה מבחינתה הביקורת הפכה לאישית ופוגעת",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22026295",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T07:56:03.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/tv/383965244",
-      "title": "שלמה קרעי יכול לנוח, עם מספרים כאלה התאגיד סוגר את עצמו",
-      "summary": "שלמה קרעי יכול לנוח, עם מספרים כאלה התאגיד סוגר את עצמו",
-      "link": "https://www.walla.co.il/entertainment/tv/383965244",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-09T07:55:58.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/tv/383965244",
-      "title": "נתוני הצפייה של כאן 11 צריכים להדאיג גם את המעטים שבצופיו",
-      "summary": "נתוני הצפייה של כאן 11 צריכים להדאיג גם את המעטים שבצופיו",
-      "link": "https://www.walla.co.il/entertainment/tv/383965244",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-09T07:55:58.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1396847",
-      "title": "טראמפ עובר לפלורידה ל-23 ימים - ומכין מהלך חריג",
-      "summary": "בזמן שהדמוקרטים נערכים לחקירות והרפובליקנים כבר חושבים על היום שאחריו, טראמפ מתכנן שהות ממושכת במיוחד באחוזתו בפלורידה. בבית הלבן מבהירים כי הנשיא ימשיך לעבוד גם משם",
-      "link": "https://www.maariv.co.il/news/world/article-1396847",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-09T07:55:03.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/rabbi-kanievsky-lights-hanukkah-candles",
-      "title": "פרסומי ניסא במלוא הדרה: הגר\"ש קנייבסקי הדליק נרות חנוכה בחלון ביתו",
-      "summary": "ראש הישיבה, הגאון רבי שלמה קנייבסקי, הדליק את נרות החנוכה כאשר החנוכייה מונחת בחלון ביתו הפונה לרחובה של עיר התורה והחסידות בני ברק, לקיום מצוות פרסומי ניסא בפני העוברים והשבים (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/rabbi-kanievsky-lights-hanukkah-candles",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-09T07:54:18.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/washington-decision-israel-did-not-expect",
-      "title": "ההחלטה הדרמטית בוושינגטון: ישראל לא ציפתה למהלך הזה",
-      "summary": "המחוקקים האמריקנים החליטו להשמיט מהצעת חוק התקציב הביטחוני השנתי את התוכנית להרחבת שיתוף הפעולה הצבאי וחילופי המודיעין עם ישראל | ההחלטה התקבלה לאחר לחץ מצד חברי קונגרס וארגוני זכויות אדם, שהתנגדו להעמקת הקשרים הביטחוניים על רקע הלחימה בעזה (חדשות)",
-      "link": "https://www.kikar.co.il/news/washington-decision-israel-did-not-expect",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-09T07:52:25.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/hasidism/crowds-flock-macau-menorah",
-      "title": "אחוז שרעפי קודש ליד החנוכייה | המונים נוהרים למאקאווא",
-      "summary": "המונים נוהרים בימים אלו של ימי החנוכה לקריית אתא, כדי לחזות בנועם עבודתו הטמירה של הגה\"צ גאב\"ד מאקאווא במעמד הדלקת נרות החנוכה כשהוא אחוז שרעפי קודש | שוקי לרר מגיש תיעוד מרהיב מרגעי הדבקות של הגאב\"ד הנערץ ליד החנוכייה המאירה (חסידים)",
-      "link": "https://www.kikar.co.il/hasidism/crowds-flock-macau-menorah",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-09T07:49:48.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/skzvtdulme",
-      "title": "תושב הצפון נרצח ביריות. החשד: הקורבן לא היה היעד",
-      "summary": "216 נרצחים בחברה הערבית מתחילת השנה: גבר בן 62 נורה למוות במהלך נסיעה ברכבו בעיר עראבה, מותו נקבע בבית החולים בטבריה. לפי החשד, הירי כוון לנהג מיניבוס",
-      "link": "https://www.ynet.co.il/news/article/skzvtdulme",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-09T07:48:16.000Z"
     }
   ]
 }
