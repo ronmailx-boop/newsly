@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:31:07.025Z",
+  "updatedAt": "2026-12-14T10:46:05.839Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "walla:https://www.walla.co.il/news/politics/383965922",
+      "title": "הלומי קרב שוב פרצו לדיון וצרחו עם בן ברק: \"יא אפס, חי בסרט\"",
+      "summary": "מספר הלומי קרב נכחו בדיון הועדה המסדרת והתעמתו עם יו\"ר ועדת חוץ וביטחון המיועד, ח\"כ רם בן ברק. הם הטיחו בו דברים קשים לאחר שנטען כי אמר שאין להם זכויות יתר",
+      "link": "https://www.walla.co.il/news/politics/383965922",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-14T10:43:00.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1398528",
+      "title": "בן כספית למגל: \"ככל שתפנימו את זה מהר יותר, כן ייטב\"",
+      "summary": "ינון מגל השמיע הקלטה ישנה יאיר לפיד על אודות החוק הנורווגי. בן כספית בא מפויס: \"מבין את מצבך, טעמה של התבוסה חמוץ\"",
+      "link": "https://www.maariv.co.il/news/politics/article-1398528",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-14T10:35:20.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/celebs/paparazzi/383965925",
+      "title": "צמוד צמוד: הבילוי הלילי של צמד המגישים-מתחרים מהטלוויזיה",
+      "summary": "שנה אחרי שהזוגיות שלהם נחשפה בעקבות בילוי בהופעה של הפרויקט של רביבו, זוג העיתונאים הגיע שוב לראות את ההרכב האהוב עליהם – והפעם הפפראצי תפס אותם מקרוב",
+      "link": "https://www.walla.co.il/celebs/paparazzi/383965925",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-14T10:32:00.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/political-news/herzog-amit-inquiry-committee-consultation",
       "title": "הרצוג מברך על ועדת החקירה הממלכתית: ייפגש בקרוב עם נשיא העליון עמית",
       "summary": "הממשלה אישרה היום את הקמת ועדת החקירה הממלכתית לחקר ה-7 באוקטובר • הרצוג: יש חשיבות לאמון הציבור בוועדה | הנשיא ועמית ייפגשו בקרוב (פוליטי מדיני)",
@@ -41,6 +68,33 @@
       "pubDate": "2026-12-14T10:28:46.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22060872",
+      "title": "\"הזדמנות לשינוי\" ו\"אתחול ביחסים\": האיחוד האירופי נערך לביקור שרת החוץ בישראל",
+      "summary": "שרת החוץ של האיחוד האירופי קאיה קאלאס בירכה את הקמת הממשלה החדשה וציינה כי \"הסימנים הראשונים חיוביים\" • במקביל, שרת החוץ של אירלנד הציבה תנאים ל\"אתחול היחסים\", בהם הקפאת הבנייה ב-E1 והעברת כספים לרשות הפלסטינית • שר החוץ האיטלקי שוחח עם לפיד והביע נכונות לארח שיחות בנושא לבנון",
+      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22060872",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-14T10:26:58.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22060818",
+      "title": "שבעה פרסים בתחרות אחת: זו חברת הקרוזים הטובה בעולם",
+      "summary": "רויאל קריביאן גרפה שבעה פרסים בטקס השנתי של מגזין התיירות Travel Weekly, בהם פרס אוניית הקרוזים הטובה ביותר, האי הפרטי הטוב ביותר והבידור הטוב ביותר בים • בקיץ הקרוב תחזור אחת מאוניות הדגל של החברה לים התיכון",
+      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22060818",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-14T10:26:56.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/tech/research/article/22060411",
+      "title": "זה לא רק בראש: 4 סיבות מדוע חתך נייר כואב יותר ממה שהוא צריך",
+      "summary": "חתך זעיר מנייר לא כואב בגלל רגישות יתר או הגזמה • 4 סיבות ביולוגיות ומעשיות מסבירות מדוע העצבים נותרים חשופים לאוויר ומדוע הפציעה מציקה באצבע שלכם במשך ימים שלמים",
+      "link": "https://www.israelhayom.co.il/tech/research/article/22060411",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-14T10:26:51.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/sjuacxplqg",
       "title": "צנחן אוקראיני הסתתר מהרוסים 5 שנים - ונמלט מהשטח הכבוש על רחפן ענק | תיעוד חריג",
       "summary": "דניס, צנחן לשעבר בצבא אוקראינה, נותר בעיר אולשקי שנכבשה בתחילת המלחמה מחשש שהקעקועים על גופו יסגירו את עברו הצבאי - גם כשמאות מתושביה פונו בחסות הפסקת אש. במבצע לילי יוצא דופן, ב-11 מעלות מתחת לאפס, הוא חולץ מהאוויר באמצעות רחפן ענק מעל נהר הדנייפר - עד לשטח שבשליטת קייב. צפו",
@@ -48,6 +102,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-14T10:25:43.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22060870",
+      "title": "רק לפני שבוע: הפספוסים מיום הצילום האחרון של לירית בלבן",
+      "summary": "קטע פספוסים שצולם מאחורי הקלעים של העונה החמישית של \"חברות\" חושף את לירית בלבן ז\"ל ביום הצילום האחרון שלה, צוחקת ומצחיקה את שותפתיה לסצנה",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22060870",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-14T10:23:54.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/rjczzepe7g",
@@ -84,6 +147,24 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-14T10:20:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/health/article/22059997",
+      "title": "אבסורד: סייעו להכניס תרופה לסל - וכעת הם \"בריאים מדי\" בשבילה",
+      "summary": "שמונה חולים באנגיואדמה תורשתית, מחלה גנטית מסכנת חיים, קיבלו במשך יותר מחמש שנים טיפול חדשני במסגרת מחקר קליני • בעקבות הירידה בתדירות ההתקפים, מאוחדת מסרבת לממן את המשך הטיפול, בעוד שביתר הקופות הוא אושר • אחד החולים: \"רוצים שיהיה לי התקף שחוסם את הנשימה ורק אז אני אהיה זכאי לתרופה\" • מאוחדת: \"המטופלים לא עומדים בקריטריון\"",
+      "link": "https://www.israelhayom.co.il/health/article/22059997",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-14T10:19:48.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/hezbollah-supporters-block-lebanon-central-bank",
+      "title": "אחרי משאיות חומר נפץ: חיזבאללה חוסם את הבנק המרכזי בביירות",
+      "summary": "תומכי חיזבאללה חסמו את הכניסות למבנה, גררו פחי אשפה אל הכבישים הסמוכים והניפו את דגלי הארגון | ברקע: שבועיים של מחאה נגד ממשלת לבנון (חדשות בעולם)",
+      "link": "https://www.kikar.co.il/world-news/hezbollah-supporters-block-lebanon-central-bank",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-14T10:18:51.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/world-news/hezbollah-supporters-block-lebanon-central-bank",
@@ -129,6 +210,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-14T10:10:47.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22059895",
+      "title": "\"סליחה שרק עכשיו אחותיקי\", \"אורי זה בשבילך\" | כל התגובות לוועדת החקירה שתקום",
+      "summary": "שלוש שנים אחרי, הממשלה אישרה פה אחד הקמת ועדת חקירה ממלכתית לטבח ה-7 באוקטובר • קהילות העוטף והורים שכולים בירכו על \"חובת חקר האמת שיציל חיים\" בעוד משפחות שכולות אחרות טענו שוועדה שתמונה בידי נשיא העליון \"רומסת ומבזה מאות משפחות\"",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22059895",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-14T10:09:44.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22059895",
@@ -1281,6 +1371,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-14T07:07:26.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22052840",
+      "title": "לירית בלבן הלכה לעולמה בגיל 55",
+      "summary": "השחקנית והקומיקאית נפטרה לאחר מאבק במחלה קשה. במהלך קריירה של כשלושה עשורים בתיאטרון, בטלוויזיה ובקולנוע גילמה שורה של דמויות בלתי נשכחות, ובראשן נעמי כפית ב\"הבורר\" ופזית חכם ב\"חברות\"",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22052840",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-14T07:07:22.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22052840",
@@ -27255,114 +27354,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-09T10:49:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22028289",
-      "title": "אחרי הזוגיות המתוקשרת: עדי הימלבלוי והגרוש טסו לחו\"ל - ביחד",
-      "summary": "הדוגמנית והשחקנית פרסמה לפני זמן קצר תיעוד שלה לפני ותוך כדי חופשה עם הגרוש ואבי שני ילדיה, נדב פלד. \"אוי לא, מה עשינו? זה הולך להיות ארוך\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22028289",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T10:45:48.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22028289",
-      "title": "עדי הימלבלוי והגרוש טסו לחופשה משותפת בחו\"ל: \"שיהיה לנו בהצלחה\"",
-      "summary": "הדוגמנית והשחקנית פרסמה לפני זמן קצר תיעוד שלה לפני ותוך כדי חופשה עם הגרוש ואבי שני ילדיה, נדב פלד. \"אוי לא, מה עשינו? זה הולך להיות ארוך\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22028289",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T10:45:48.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22028289",
-      "title": "עדי הימלבלוי והגרוש מתקרבים: \"שיהיה לנו בהצלחה\"",
-      "summary": "הדוגמנית והשחקנית פרסמה לפני זמן קצר תיעוד שלה לפני ותוך כדי חופשה עם הגרוש ואבי שני ילדיה, נדב פלד. \"אוי לא, מה עשינו? זה הולך להיות ארוך\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22028289",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T10:45:48.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22028105",
-      "title": "אחרי 14 שנים שבהן לא נפתח לציבור: המבנה העתידני נהרס",
-      "summary": "שני הצינורות העתידניים הפכו לאחד מסמליה של בירת גיאורגיה, אך מעולם לא שימשו לייעודם המקורי • עבודות ההריסה כבר בעיצומן, וזה מה שצפוי להיבנות במקום",
-      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22028105",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T10:44:49.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1396924",
-      "title": "המנכ\"ל התבלבל בין אות לספרה - ומיליון דולר ירדו לטמיון",
-      "summary": "מנכ\"ל חברת טכנולוגיה רפואית בארה\"ב ביקש להעביר תשלום לאחד מספקי החברה, אך הכסף הגיע לארנק דיגיטלי שאיש אינו יודע למי הוא שייך. לאחר מאבק משפטי ממושך, בית המשפט דחה את דרישת החברה לקבל את כספה בחזרה",
-      "link": "https://www.maariv.co.il/news/viral/article-1396924",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-09T10:43:41.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/tech/tech-news/article/22028343",
-      "title": "דובי פרנסס בתחזית נועזת: \"עכשיו הזמן להכפיל''",
-      "summary": "המשקיע ואיש העסקים דובי פרנסס בנה מחדש תרשים ויראלי שדירג את מדינות העולם לפי תחושות בטן, והפעם עם נתונים • המקום של ישראל בדירוג, לפי החישוב שלו, עשוי להפתיע רבים • והתחזית שלו לעשור הבא כוללת גם גל עלייה",
-      "link": "https://www.israelhayom.co.il/tech/tech-news/article/22028343",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T10:43:15.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/hjxsbilxxx",
-      "title": "ניפוץ חלונות והשחתת הבריכה: תיעוד מהוונדליזם בקאנטרי שבו נמנעה הפרדה",
-      "summary": "שבועיים אחרי שבית המשפט פסק שהקאנטרי החדש בבית שמש לא יופעל בהפרדה מגדרית מלאה, זרעו אלמונים הרס רב במבנה. בין היתר נגרם נזק לחדרי המשאבות, חדר הבקרה ומערכות הכלור. ראש העיר העריך את הנזק במיליוני שקלים: \"הקאנטרי עבר פוגרום, הדרך ללבן חילוקי דעות היא בדרכים החוקיות\"",
-      "link": "https://www.ynet.co.il/news/article/hjxsbilxxx",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-09T10:39:52.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22027965",
-      "title": "\"הפועל ומכבי תל אביב שלטו בהכל, בגלל זה לא הצלחתי בנבחרת\"",
-      "summary": "שחקן נבחרת ישראל לשעבר, דורון רבינזון, נזכר בפריצה במכבי פתח תקווה: \"באותו יום הבקעתי גם בנוער וגם בבוגרים, שתיהן ניצחו 0:1\" • במעבר להפועל פתח תקווה: \"כבשתי בדרבי, אבא שלי קיבל התקף לב ולקחו אותו באמבולנס\" • ומלין על הלוזונים: \"לא מכבדים את שחקני העבר\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22027965",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T10:38:07.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/r1qz00j8gxl",
-      "title": "\"אהרוג כמה שיותר\": צעיר מהרצליה מואשם בתכנון פיגוע נגד ערבים",
-      "summary": "\"אני לא צוחק, זה לא איום\". אלה חלק מהדברים שלפי הפרקליטות כתב אילעי טיאר בן ה-24 לעובדת סוציאלית, כשהודה בפניה כי בכוונתו לבצע פיגוע. הוא סיפר לה גם שהצטייד בסכין, ושיתף גם את שותפו לדירה - ואדם שפגש בחנות",
-      "link": "https://www.ynet.co.il/news/article/r1qz00j8gxl",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-09T10:37:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/you-may-find-interesting/article/22028092",
-      "title": "למה כל כך קשה לנו להיפרד? התשובה טמונה במיחזור",
-      "summary": "הנטייה לאגור מכשירי טלפון ומטענים ישנים קשורה פעמים רבות בהרגלים ובחששות שהוטמעו בנו עם השנים • קמפיין חדש של תאגיד מא\"י נותן לכם נקודת מבט חדשה על אגירת הפסולת האלקטרונית בבתים ומסייע לכם לעשות את הצעד הבא - ובקלות",
-      "link": "https://www.israelhayom.co.il/you-may-find-interesting/article/22028092",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T10:36:56.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra14984487",
-      "title": "גרמניה על הקצה",
-      "summary": "ההשתלטות ההיסטורית של מפלגת ימין קיצוני על מדינת מחוז בגרמניה, לראשונה מאז 1945, אינה מפתיעה, אך העובדה שקרוב ל-30% מהמצביעים הגרמנים מדווחים כי הם עומדים להצביע ל\"אלטרנטיבה לגרמניה\" בבחירות הכלליות של המדינה כולה, אינה מעידה שהם פשיסטים, אנטישמים, מתנגדי האיחוד ושונאי להט\"בים. זו הצבעת מיאוס מהכלכלה המדשדשת ובשל אובדן הביטחון האישי, אך גם עדות שההיסטוריה נשכחה",
-      "link": "https://www.ynet.co.il/news/article/yokra14984487",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-09T10:35:27.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383965296",
-      "title": "הסלמה בעימותים מול חיזבאללה, פעילי הארגון הטילו מצור בביירות",
-      "summary": "היום התשיעי לעימותים האלימים של אנשי חיזבאללה מול גורמי השלטון בלבנון: הפורעים הטילו מצור על חלקים מרכזיים בעיר הבירה, תוך שהם מציתים וחוסמים צירים ראשיים | צפו בתיעודים",
-      "link": "https://www.walla.co.il/news/world/383965296",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-09T10:31:12.000Z"
     }
   ]
 }
