@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T21:15:52.324Z",
+  "updatedAt": "2026-12-14T21:31:04.583Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/israel/article-1398764",
+      "title": "הוכרזה \"פקודת אש\": שרפה פרצה בבניין מגורים בירושלים, חשש ללכודים",
+      "summary": "שרפה פרצה בבניין ברחוב בן יהודה בירושלים, על פי דיווחים יש חשש ללכודים במקום ואנשים המסתגרים בביתם. כוחות רבים של הצלה, משטרה וכבאות נמצאים בזירה",
+      "link": "https://www.maariv.co.il/news/israel/article-1398764",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-14T21:23:55.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/jerusalem-high-rise-fire-hundreds-feared-trapped",
+      "title": "חשש למאות לכודים בשריפה שפרצה במגדל רב קומות בירושלים",
+      "summary": "שריפה ענקית פרצה ב'מגדל העיר' בירושלים, במקום מספר רב של לכודים | הוכרז בכבאות והצלה פקודת מכת אש (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/jerusalem-high-rise-fire-hundreds-feared-trapped",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-14T21:19:10.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/sj1gnapgxg",
+      "title": "שריפה פרצה במגדל רב קומות בירושלים, חשש לעשרות לכודים",
+      "summary": "כוחות גדולים של כבאות והצלה ומד\"א הוזעקו ל\"מגדל העיר\" בבירה, בעקבות שריפה שפרצה בבניין רב הקומות. חשש שעשרות בני אדם לכודים במבנה, דיירים מנופפים עם פנים מהחלונות",
+      "link": "https://www.ynet.co.il/news/article/sj1gnapgxg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-14T21:16:42.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/world-news/trump-announces-arms-deal-turkey",
       "title": "כלי נשק קטלניים: טראמפ הכריז על עסקה מסוכנת עם טורקיה",
       "summary": "נשיא ארצות הברית דונלד טראמפ הכריז על עסקה למכירת מטוסי F-35 לטורקיה (בעולם)",
@@ -41,9 +68,18 @@
       "pubDate": "2026-12-14T21:08:42.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22066453",
+      "title": "מאות פרצו לדשא: העונש שמאיים על בית\"ר ירושלים",
+      "summary": "מאות אוהדים פרצו לכר הדשא בטדי לאחר שריקת הסיום מול הפועל תל אביב • בגין הפריצה ההמונית והדלקת האבוקות ביציעים, הצהובים-שחורים מסתכנים בקנס מצטבר של 75 אלף שקל • בנסיבות מסוימות יופעל העונש על תנאי של משחק חוץ ללא קהל - אך תקדים מהעבר מעודד את הקבוצה",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22066453",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-14T21:05:44.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1398758",
       "title": "רשמית: דונלד טראמפ הכריז על מכירת מטוסי F-35 לטורקיה",
-      "summary": "נשיא ארה\"ב דונלד טראמפ עדכן כי ארה\"ב וטורקיה הגיעו להסכמה: \"הגענו להסדר בנוגע למכירת מטוסי F-35 לטורקיה\", אמר טראמפ והוסיף: \"טורקיה נהגה בצורה מצוינת\"",
+      "summary": "טראמפ הודיע על הסדר למכירת מטוסי F-35 לטורקיה לאחר שלדבריו אנקרה עמדה בתנאי האמריקאי ונפטרה ממערכות ההגנה הרוסיות. עם זאת, הנשיא האמריקאי נמנע מלחשוף לאן הן מועברות",
       "link": "https://www.maariv.co.il/news/world/article-1398758",
       "source": "מעריב",
       "sourceKey": "maariv",
@@ -66,6 +102,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-14T20:53:28.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22066395",
+      "title": "דיפלומטית בכירה, סייעה לקידום הנורמליזציה: הכירו את שגרירת מרוקו בישראל",
+      "summary": "בנתהילה, דיפלומטית מקצועית שכיהנה כסגנית השגריר בוושינגטון, הייתה מעורבת במהלך חידוש היחסים בין ירושלים לרבאט בעקבות הסכמי אברהם ואושרה לתפקיד בידי המלך מוחמד השישי • המינוי מצטרף להחלטה שהתקבלה בספטמבר לשדרג את דרג היחסים בין המדינות ולמנות שגרירים עד סוף 2026",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22066395",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-14T20:52:42.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22066395",
@@ -1038,6 +1083,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-14T17:10:41.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/rk4t1stgql",
+      "title": "ארה\"ב בדרך למכירת 48 מטוסי F-35 לסעודיה, טראמפ: \"הגענו להסכם עם טורקיה\"",
+      "summary": "בבלומברג דווח כי סעודיה תפתח במו\"מ מול יצרנית המטוסים לוקהיד-מרטין על עסקה בשווי של כ-24 מיליארד דולרים - בצל ההתנגדות בישראל למכירה. בפסגת ה-G20 הכריז נשיא ארה\"ב: \"הגענו להסכם היום עם טורקיה למכירת ה-F-35, מספר גדול\"",
+      "link": "https://www.ynet.co.il/news/article/rk4t1stgql",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-14T17:08:58.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/rk4t1stgql",
@@ -27219,123 +27273,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-09T21:42:21.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/capricorn/article/21991984",
-      "title": "מזל גדי, תחזית הורוסקופ יומית 10.12.2026",
-      "summary": "רגשות של התעלות ושמחה מציפים אתכם. אתם מרגישים שיפור בהרגשה הפיסית ומקדישים זמן לפעילות ספורטיבית יותר מתמיד",
-      "link": "https://www.israelhayom.co.il/horoscopes/capricorn/article/21991984",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T21:30:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aquarius/article/21991986",
-      "title": "מזל דלי, תחזית הורוסקופ יומית 10.12.2026",
-      "summary": "גלו ערנות מול אנשים בני מזלות אדמה. יום מתאים למפגשים על רקע חברתי במיוחד עם בני המין השני",
-      "link": "https://www.israelhayom.co.il/horoscopes/aquarius/article/21991986",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T21:30:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/pisces/article/21991988",
-      "title": "מזל דגים, תחזית הורוסקופ יומית 10.12.2026",
-      "summary": "התחזקות כוחותיכם הפנימיים, עקב שינוי מסוים בדפוסי המחשבה שהופכים אתכם לעיתים לקורבן, משפיעה עליכם לטובה. על מנת שתוכלו להמשיך בהתמודדות הקשה, יש לחזק את קו המחשבה החדש על ידי התנהגות מעשית תואמת",
-      "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/21991988",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T21:30:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/virgo/article/21991980",
-      "title": "מזל בתולה, תחזית הורוסקופ יומית 10.12.2026",
-      "summary": "למרות הניסיונות לטאטא דברים אל מתחת לשטיח, קונפליקט ישן עולה על הפרק. אתם נוטים לבחור בדרך הקלה ולא להתמודד כרגע עם פתרון שמהווה טיפול שורש",
-      "link": "https://www.israelhayom.co.il/horoscopes/virgo/article/21991980",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T21:30:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/libra/article/21991981",
-      "title": "מזל מאזניים, תחזית הורוסקופ יומית 10.12.2026",
-      "summary": "מילת המפתח ליום זה היא: וויתור. הרצון שלכם לשלוט ולהביע דעה על כל מה שזז יכולה להאיץ תהליכים של הרס ופגיעה במערכות רגישות, במיוחד בתחום האישי",
-      "link": "https://www.israelhayom.co.il/horoscopes/libra/article/21991981",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T21:30:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/scorpio/article/21991982",
-      "title": "מזל עקרב, תחזית הורוסקופ יומית 10.12.2026",
-      "summary": "אפילו למי שקרוב אליכם באמת, קשה לדעת מה מתחולל בנפשכם פנימה. למסתוריות שלכם יש קסם משלה",
-      "link": "https://www.israelhayom.co.il/horoscopes/scorpio/article/21991982",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T21:30:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/sagittarius/article/21991983",
-      "title": "מזל קשת, תחזית הורוסקופ יומית 10.12.2026",
-      "summary": "הימנעו מזעזועים בחיי המשפחה. למרות שישנם רגעים בהם נדמה לכם שהגעתם עד קצה היכולת, אתם עדיין לא בשלים לשנות את מה שדרוש כדי ליצור שיפור משמעותי",
-      "link": "https://www.israelhayom.co.il/horoscopes/sagittarius/article/21991983",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T21:30:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aries/article/21991975",
-      "title": "מזל טלה, תחזית הורוסקופ יומית 10.12.2026",
-      "summary": "היום אתם מרגישים על גג העולם. חיי האהבה שלכם מתאוששים בכיף",
-      "link": "https://www.israelhayom.co.il/horoscopes/aries/article/21991975",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T21:30:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/taurus/article/21991976",
-      "title": "מזל שור, תחזית הורוסקופ יומית 10.12.2026",
-      "summary": "סוף השבוע עובר עליכם בהרהורים. אתם מבלים ומבזבזים כספים על ימין ועל שמאל",
-      "link": "https://www.israelhayom.co.il/horoscopes/taurus/article/21991976",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T21:30:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/gemini/article/21991977",
-      "title": "מזל תאומים, תחזית הורוסקופ יומית 10.12.2026",
-      "summary": "סוף השבוע עובר עליכם בהרהורים. אתם מבלים ומבזבזים כספים על ימין ועל שמאל",
-      "link": "https://www.israelhayom.co.il/horoscopes/gemini/article/21991977",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T21:30:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/cancer/article/21991978",
-      "title": "מזל סרטן, תחזית הורוסקופ יומית 10.12.2026",
-      "summary": "אופטימיות זהירה היא התחושה שאתם חשים ביום זה. במהלך סוף השבוע, ההרגשה תלך ותתחזק, עקב מספר אירועים דומים שהמשותף להם- רצון של אחרים להתקרב אליכם",
-      "link": "https://www.israelhayom.co.il/horoscopes/cancer/article/21991978",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T21:30:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/leo/article/21991979",
-      "title": "מזל אריה, תחזית הורוסקופ יומית 10.12.2026",
-      "summary": "השתתפותכם באירוע חברתי משמעותי, מסמנת התחלה של דרך חדשה עבורכם. היצירתיות מתעוררת ואתם יכולים לתפוס את ההזדמנות או לתת לה להתמסמס ולהיעלם, כמו בפעמים קודמות",
-      "link": "https://www.israelhayom.co.il/horoscopes/leo/article/21991979",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T21:30:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22033828",
-      "title": "בגלל חובות של מיליונים: כוכב ה-NBA הודה בפרשת ההימורים",
-      "summary": "מאליק ביזלי, שבעונת 2024/25 הפך לקלע השלשות החמישי בהיסטוריה של הליגה שהגיע ל-300 שלשות בעונה אחת, הודה בבית משפט פדרלי כי שינה במכוון את ביצועיו כדי לסייע למהמרים • בתמורה, הופחתו חובות ההימורים שלו • העונש המרבי: 20 שנות מאסר",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22033828",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T21:26:37.000Z"
     }
   ]
 }
