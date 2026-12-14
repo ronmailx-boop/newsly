@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:48:07.391Z",
+  "updatedAt": "2026-12-14T11:01:13.880Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,69 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/hjdbwrae7l",
+      "title": "אחרי שנדחק מחוץ לכנסת: זה הג'וב החדש של אלקין",
+      "summary": "זאב אלקין, שכיהן כשר בממשלת נתניהו והיה אחראי על מנהלת תקומה ושיקום הצפון, הגיע למקום ה-32 ברשימת הליכוד לכנסת - ונשאר מחוצה לה. הוא צפוי לקבל תפקיד בהסתדרות הציונית, ולהחליף איש ליכוד אחר שמקורב לשר החוץ היוצא סער",
+      "link": "https://www.ynet.co.il/news/article/hjdbwrae7l",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-14T10:58:49.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/rishon-lezion-chief-rabbi-urges-yeshiva-students",
+      "title": "הקריאה של הראשון לציון לבני הישיבות: להסתובב בגאווה עם סיכת 'עריק'",
+      "summary": "הראשון לציון, הגאון רבי יצחק יוסף, פנה לבחורי הישיבות המוגדרים עריקים והציע להפוך את התיוג הציבורי והמשפטי לסימן גאווה: \"אם היה אפשר להוציא סיכה ולכתוב עליה 'עריק' - בגאווה להסתובב עם זה!\"(חרדים)",
+      "link": "https://www.kikar.co.il/haredim-news/rishon-lezion-chief-rabbi-urges-yeshiva-students",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-14T10:56:10.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3879452",
+      "title": "עוזר מציון: ההזדמנות הגדולה של יוני עוזר בבית\"ר ירושלים",
+      "summary": "עוזר מציון: ההזדמנות הגדולה של יוני עוזר בבית\"ר ירושלים",
+      "link": "https://sports.walla.co.il/item/3879452",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-14T10:56:00.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/h1ajuspx7e",
+      "title": "הלומי קרב זעמו בכנסת: \"מכרתם אותנו בשביל כסף וכיסא\" | צפו במהומה",
+      "summary": "מתמודדים עם הלם קרב הגיעו לוועדה המסדרת ומחו על מינוי ח\"כ יצחק פינדרוס לראשות ועדת הכספים וח\"כ גבי לסקי לראשות ועדת הרווחה: \"צריך לירוק עליכם\". \"נלחמנו כדי שתתפללו עלינו ומכרתם אותנו\", אמרו לפינדרוס",
+      "link": "https://www.ynet.co.il/news/article/h1ajuspx7e",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-14T10:54:14.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/viral/article-1398542",
+      "title": "הרכב פרץ את קיר הקניון ונותר תלוי באוויר - פרט אחד מנע אסון",
+      "summary": "אדם שהתיישב מאחורי ההגה בניסיון להזיז רכב מסחרי באינדונזיה איבד שליטה עליו. 12 אנשי כיבוי והצלה הוזעקו לזירה, והנהג נזקק לטיפול רפואי לאחר שנכנס להלם בעקבות התקרית",
+      "link": "https://www.maariv.co.il/news/viral/article-1398542",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-14T10:51:10.000Z"
+    },
+    {
+      "id": "walla:https://finance.walla.co.il/item/3879455",
+      "title": "החרם נגד ישראל מגיע עד לפורמולה 1: \"נסיים באופן מיידי\"",
+      "summary": "בעקבות מחאת עובדים ביטלה אסטון מרטין חוזה חסות עם אונדס האמריקנית, שמושקעת בתעשיות ביטחוניות בישראל וזכתה בחוזה לאספקת רחפנים לצה\"ל",
+      "link": "https://finance.walla.co.il/item/3879455",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-14T10:50:00.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1398544",
+      "title": "ערן חייא מערער על הרחבת החקירה נגדו בפרשת בן כהן",
+      "summary": "עורכי דינו של ערן חייא הגישו ערעור למחוזי בתל אביב בעקבות כוונת המשטרה לייחס לו מעורבות גם בניסיון חיסולו של בן כהן, חשד שלא נכלל בבקשת ההסגרה המקורית שהועברה לרשויות בארה\"ב",
+      "link": "https://www.maariv.co.il/news/law/article-1398544",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-14T10:49:45.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/health/article-1398537",
       "title": "לא רק הפחתת תיאבון - זריקת הרזיה חדשה תציב רף חדש של ירידה במשקל",
       "summary": "אחרי ההצלחה של אוזמפיק, וויגובי ומונג'רו, תרופה ניסיונית חדשה מציגה מנגנון פעולה נוסף שעשוי להגביר את הירידה במשקל. אלא שלצד התוצאות המרשימות, גם תופעות הלוואי מעוררות שאלות",
@@ -39,6 +102,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-14T10:46:25.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383965922",
+      "title": "הלומי קרב צרחו על בן ברק: \"יא אפס, חי בסרט\"",
+      "summary": "מספר הלומי קרב נכחו בדיון הועדה המסדרת והתעמתו עם יו\"ר ועדת חוץ וביטחון המיועד, ח\"כ רם בן ברק. הם הטיחו בו דברים קשים לאחר שנטען כי אמר שאין להם זכויות יתר",
+      "link": "https://www.walla.co.il/news/politics/383965922",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-14T10:43:00.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/politics/383965922",
@@ -159,6 +231,15 @@
     },
     {
       "id": "walla:https://www.walla.co.il/news/military/383965831",
+      "title": "בדיון הסודי הזה קבעו מפקדי חמאס את עתיד הזרוע הצבאית",
+      "summary": "מחקר חדש חושף מסמך שלל סודי ביותר של ארגון הטרור: פגישת חירום בת חמש שעות בינואר 2025 מגלה כיצד ניסו בכירי החטיבה הצפונית לאחות את השברים, לשקם מנהרות ולשמור על משילות תחת אש צה\"ל",
+      "link": "https://www.walla.co.il/news/military/383965831",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-14T10:20:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/military/383965831",
       "title": "המודיעין חשף: הדיון הסודי בחמאס - כך נשלוט גם תחת אש",
       "summary": "מחקר חדש חושף מסמך שלל סודי ביותר של ארגון הטרור: פגישת חירום בת חמש שעות בינואר 2025 מגלה כיצד ניסו בכירי החטיבה הצפונית לאחות את השברים, לשקם מנהרות ולשמור על משילות תחת אש צה\"ל",
       "link": "https://www.walla.co.il/news/military/383965831",
@@ -273,6 +354,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-14T10:07:55.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/tech/tech-news/383965920",
+      "title": "משתיקים אותנו? הדו\"ח החדש שמוכיח שנמאס לכם",
+      "summary": "22% מהישראלים ביטלו או השתיקו פושים, 14% מחקו אפליקציות חדשות ו-18% עזבו קבוצות עדכונים בוואטסאפ או בטלגרם. דו\"ח חדש חושף כיצד השתנו הרגלי צריכת החדשות שלנו",
+      "link": "https://www.walla.co.il/tech/tech-news/383965920",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-14T10:03:00.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/tech/tech-news/383965920",
@@ -27291,96 +27381,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-09T11:01:39.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/law-and-order/iranian-agent-contact-prison-sentence",
-      "title": "כמעט חמש שנים בכלא על קשר עם סוכן איראני",
-      "summary": "עדן דבס, תושב רמת גן שהורשע במגע עם סוכן חוץ איראני וביצע עבורו משימות תמורת תשלום במטבעות דיגיטליים, נידון ל-58 חודשי מאסר בפועל (חדשות)",
-      "link": "https://www.kikar.co.il/law-and-order/iranian-agent-contact-prison-sentence",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-09T11:00:16.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/hasidism/film",
-      "title": "חיים בנט מנצח | כך נראים לילות החנוכה בסערט ויז'ניץ",
-      "summary": "אלפי חסידים נוהרים מדי ערב למרכז החסידות בחיפה להשתתף במעמדי הדלקת הנרות של האדמו\"ר מסערט ויז'ניץ • במהלך המעמד סובב הרבי בין החסידים בעת אמירת הפזמונים, בליווי חברי המקהלה ומקהלת הילדים בניצוחו של ר' חיים בנט • צפו בתיעוד ממוצאי שבת וממעמדי ההדלקה במהלך ימות השבוע (חסידים)",
-      "link": "https://www.kikar.co.il/hasidism/film",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-09T11:00:05.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/nvidia-ceo-embarrassing-testimony-account",
-      "title": "\"אני לא יודע מה הוא חשב\": העדות המביכה על מנכ\"ל אנבידיה",
-      "summary": "בכיר באנבידיה העיד בפני הקונגרס כי הופתע לגלות שהמנכ\"ל לקח את הטלפון האישי שלו לסין, בניגוד להנחיות האבטחה של החברה (מעניין)",
-      "link": "https://www.kikar.co.il/world-news/nvidia-ceo-embarrassing-testimony-account",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-09T10:56:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22028611",
-      "title": "אחרי כמעט 40 שנה: המלון הוותיק ייסגר לצמיתות",
-      "summary": "המתחם הוותיק, הכולל 293 חדרים ומרכז כנסים ענק, נמכר לרוכש שלא ימשיך להפעיל אותו במתכונתו הנוכחית - ומותיר עשרות אירועים ללא בית",
-      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22028611",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T10:56:54.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/stabs-police-officer-flees-window-camera",
-      "title": "שרף שוטר וברח מהחלון: העימות הדרמטי מול המצלמות",
-      "summary": "מצלמות הגוף תיעדו את העימות שהסתיים בפיצוץ, בכוויות לשוטר ובמרדף של יותר מיממה, עד למעצרו של החשוד (מעניין)",
-      "link": "https://www.kikar.co.il/world-news/stabs-police-officer-flees-window-camera",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-09T10:56:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/maariv-lanoar/teen-magazine/article/22028329",
-      "title": "משנאה לאהבה: הדמויות שגרמו לנו לשנות את דעתנו",
-      "summary": "התחלנו בלשנוא אותן, אבל איפשהו בדרך התאהבנו. קבלו את הדמויות מסדרות הנוער שעברו את השינוי הכי מפתיע על המסך",
-      "link": "https://www.israelhayom.co.il/maariv-lanoar/teen-magazine/article/22028329",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T10:55:36.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/police/abu-dis-arrests-molotov-cocktails",
-      "title": "11 חשודים נעצרו בחשד לזריקת בקבוקי תבערה על כוחות הביטחון",
-      "summary": "במבצע מעצרים משולב באבו דיס, לוחמי מג\"ב איו\"ש ושוטרי מחוז ש\"י עצרו 11 חשודים במעורבות בהשלכת מטענים ובקבוקי תבערה לעבר כוחות הביטחון | תיעוד (משטרה)",
-      "link": "https://www.kikar.co.il/police/abu-dis-arrests-molotov-cocktails",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-09T10:55:31.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/police/abu-dis-arrests-molotov-cocktails",
-      "title": "בני 15 עד 30: 11 חשודים נעצרו בחשד לזריקת בקבוקי תבערה על כוחות הביטחון",
-      "summary": "במבצע מעצרים משולב באבו דיס, לוחמי מג\"ב איו\"ש ושוטרי מחוז ש\"י עצרו 11 חשודים במעורבות בהשלכת מטענים ובקבוקי תבערה לעבר כוחות הביטחון | תיעוד (משטרה)",
-      "link": "https://www.kikar.co.il/police/abu-dis-arrests-molotov-cocktails",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-09T10:55:31.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22028016",
-      "title": "שעה לחתימה: יהדות התורה מוותרת על ראשות ועדת הכנסת - איזה תיקים יקבלו",
-      "summary": "אחרי שהחתימה לא יצאה אל הפועל בלילה, הצדדים עובדים על מנת להספיק להגיש את ההסכמים הקואליציוניים בטווח 24 השעות • הערכה: אשר \"מורח זמן\" כדי לצבור הישגים • כל העדכונים",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22028016",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T10:49:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22028016",
-      "title": "שעה לחתימה: יהדות התורה מוותרת על ראשות ועדת הכנסת, והתיק של גולדקנופף",
-      "summary": "אחרי שהחתימה לא יצאה אל הפועל בלילה, הצדדים עובדים על מנת להספיק להגיש את ההסכמים הקואליציוניים בטווח 24 השעות • הערכה: אשר \"מורח זמן\" כדי לצבור הישגים • כל העדכונים",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22028016",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T10:49:46.000Z"
     }
   ]
 }
