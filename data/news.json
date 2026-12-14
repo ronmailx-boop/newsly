@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T14:45:50.184Z",
+  "updatedAt": "2026-12-14T15:01:17.428Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/news/stray-dogs-gaza-envelope-gazelle-kerem-shalom",
+      "title": "כלבים משוטטים מעזה פולשים לבסיסי צה\"ל: מה קרה לצבייה שנקלעה לדרכם",
+      "summary": "מאות כלבים משוטטים נצפו בעוטף עזה מאז פרוץ המלחמה • להקה תקפה צבייה בבסיס סמוך לכרם שלום ועופרה לא אותר | אזהרת וטרינר רשות הטבע והגנים (בארץ)",
+      "link": "https://www.kikar.co.il/news/stray-dogs-gaza-envelope-gazelle-kerem-shalom",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-14T14:52:03.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/bjyflktexx",
+      "title": "הערעור נדחה: הנאשמות מפרשת רצח בניהו רזי ישוחררו למעצר בית",
+      "summary": "בית המשפט העליון דחה את עיקר ערר הפרקליטות, ואגם צרפי ושילת חוטה, הנאשמות במעורבות ברצח, ישוחררו למעצר בית באיזוק אלקטרוני. השופט אסר עליהן להשתמש בטלפון ובמחשב, והורה לנעול בסיסמה גם את מכשירי המפקחים - בין היתר מחשש שהשתיים ייצרו קשר עם משפחת הנרצח ויגרמו לה סבל נוסף",
+      "link": "https://www.ynet.co.il/news/article/bjyflktexx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-14T14:51:19.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/news/netanyahu-likud-faction-attack-coalition",
+      "title": "נתניהו הזכיר את ראשי הערים המוסלמים בלונדון ובניו יורק והזהיר: \"משה ליאון יהיה הקורבן הראשון\"",
+      "summary": "יו\"ר האופוזיציה כינה את ועדת החקירה הממלכתית \"ועדת טיוח פוליטית\" • הזהיר את ראש עיריית ירושלים ליאון מפני פגיעה ברוב היהודי בבירה | תאגיד \"כאן\" השיב: \"פוליטיקאים לא מעורבים\" (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/news/netanyahu-likud-faction-attack-coalition",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-14T14:50:18.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/news/netanyahu-likud-faction-attack-coalition",
       "title": "נתניהו הזהיר את משה ליאון ותקף את הממשלה: \"המדינה היהודית בסכנה\"",
       "summary": "יו\"ר האופוזיציה כינה את ועדת החקירה הממלכתית \"ועדת טיוח פוליטית\" • הזהיר את ראש עיריית ירושלים ליאון מפני פגיעה ברוב היהודי בבירה | תאגיד \"כאן\" השיב: \"פוליטיקאים לא מעורבים\" (פוליטי מדיני)",
@@ -48,6 +75,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-14T14:41:18.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383965975",
+      "title": "פסגת ה־G20: טראמפ ייפגש עם ארדואן - מחר יארח את נשיא סין",
+      "summary": "נשיא ארה\"ב יפתח הערב את הפסגה בפלורידה, כשברקע שורת סוגיות שמעסיקות גם את ישראל: מכירת מטוסי F-35 לטורקיה, הרחבת הסכמי אברהם ושיתוף הפעולה הגרעיני עם סעודיה. מחר ייפגש עם נשיא סין",
+      "link": "https://www.walla.co.il/news/world/383965975",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-14T14:41:00.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1398642",
@@ -255,6 +291,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-14T14:04:49.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1398621",
+      "title": "העיתון האיראני הציג את נתניהו בשער - עם כינוי משפיל במיוחד",
+      "summary": "העיתון האיראני השמרני \"וטן אמרוז\" הקדיש את עמוד השער שלו למתקפה נגד ראש הממשלה לשעבר בנימין נתניהו, תוך ניצול אכזבתו המיוחסת לו מממשל טראמפ לאחר חילופי השלטון ושילוב ציטוטים שלו",
+      "link": "https://www.maariv.co.il/news/world/article-1398621",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-14T14:04:25.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1398621",
@@ -932,10 +977,10 @@
       "pubDate": "2026-12-14T12:21:51.000Z"
     },
     {
-      "id": "kikar:https://www.kikar.co.il/general/yossi-taieb-shas-90000-votes-interview",
+      "id": "kikar:https://www.kikar.co.il/news-interviews/yossi-taieb-shas-90000-votes-interview",
       "title": "העקיצה של בכיר ש\"ס לדגל התורה: \"מה הבטיחו ומה קיימו? סימן שאלה",
       "summary": "חה\"כ מש\"ס מודה בריאיון ל'כיכר השבת' בירידה בכוחה של התנועה, אך דוחה את הטענה לקריסה, ומבהיר מהאופוזיציה: נתמוך בחוק גיוס מוסכם (חרדים)",
-      "link": "https://www.kikar.co.il/general/yossi-taieb-shas-90000-votes-interview",
+      "link": "https://www.kikar.co.il/news-interviews/yossi-taieb-shas-90000-votes-interview",
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-14T12:20:51.000Z"
@@ -27318,132 +27363,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-09T15:01:18.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1397026",
-      "title": "ממשלת איזנקוט מתגבשת: המינוי המסתמן של שירה שפירא",
-      "summary": "לקראת השבעת ממשלת איזנקוט, ח\"כ שירה שפירא ממפלגת ישר! צפויה לכהן כשרת המורשת, החוסן לאומי והלכידות חברתית, לצד הנצחת 7 באוקטובר. המינוי מסתמן על רקע חילוקי הדעות בישר! והתפטרותו של חילי טרופר",
-      "link": "https://www.maariv.co.il/news/politics/article-1397026",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-09T15:00:54.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/22030312",
-      "title": "על חשבונם: המחווה של מאור ומירן בוזגלו ל-50 לוחמים",
-      "summary": "50 לוחמים ולוחמות מאוגדת איו\"ש, שקיבלו 24 שעות של הפוגה מהשירות הצבאי, הוזמנו לארוחה מלאה במסעדת ג'ומה שבבעלות בני הזוג בתל אביב • זו לא הפעם הראשונה שבה השניים מתגייסים למען חיילים וכוחות הביטחון",
-      "link": "https://www.israelhayom.co.il/food/food-news/article/22030312",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T15:00:26.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22031094",
-      "title": "7 שנים חיפשה מצפון בעולם, עד שמצאה את פרנצ׳סקה אלבנזה",
-      "summary": "כחודש אחרי שהפריחה בפרלמנט האירי טענות שלא אומתו על כלבים שאולפו לאנוס עצירים, זכתה שליחת האו״ם בפרס הבכיר של אמנסטי, שחודש אחרי שבע שנים • ביום זכויות האדם הבינלאומי נדרש האו״ם להשיב אם כללי האתיקה שלו חלים גם עליה",
-      "link": "https://www.israelhayom.co.il/news/local/article/22031094",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T14:59:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22030370",
-      "title": "איזנקוט עשוי לסיים את עידן נתניהו, אך צריכים להיות לו \"כאבי בטן\"",
-      "summary": "יו\"ר ישר! וראש הממשלה המיועד הצליח לפרק את הברית בין רה\"מ היוצא לחרדים, אך תמורת מחירים גבוהים במיוחד • לצד ההישגים, ובראשפ ביטול הרפורמה המשפטית, יהדות התורה תקבל הרבה מאוד כוח - וכסף • פרשנות",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22030370",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T14:59:02.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22030370",
-      "title": "איזנקוט עשוי להוביל לסוף עידן נתניהו, אך צריכים להיות לו כאבי בטן",
-      "summary": "יו\"ר ישר! וראש הממשלה המיועד הצליח לפרק את הברית, אך תמורת מחירים גבוהים במיוחד • לצד ההישגים, ובראש ביטול הרפורמה המשפטית החרדים יקבלו הרבה מאוד כוח - וכסף",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22030370",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T14:59:02.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22030681",
-      "title": "נכנעו להתקפות: אלביט מכרה מפעל כטב\"מים בבריטניה",
-      "summary": "בתום קמפיין אלים של ארגון הטרור \"Palestine Action\", אלביט מערכות מוותרת על המפעל שהחזיקה מאז 1995 במחוז סטפורדשייר • הרוכשת הבריטית הבהירה: \"כל קשר עסקי עם ישראל הופסק לחלוטין\" • באלביט אמרו כי מדובר ב\"תיעדוף השקעות\" • הפרו-פלשתינים חגגו: \"ניצחון למאבק\"",
-      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22030681",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T14:57:17.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/ryxjdhiexl",
-      "title": "ניפץ שמשות ואיים על עובדים: אישום נגד הגבר שהטיל אימה על תושבי הרצליה",
-      "summary": "ש' נעצר שוב ושוב, נשלח לבדיקה פסיכיאטרית ושוחרר. כעת הוגש נגדו כתב אישום הכולל עשרה סעיפים. בין היתר, הוא נאשם שניפץ את דלתות הזכוכית של בניין העירייה, איים על עובדת ברשות האוכלוסין והשליך אבנים על רכבים במקום. במקרים נוספים הוא שפך מים על פקידה בדואר ושבר זכוכיות בתחנות אוטובוס",
-      "link": "https://www.ynet.co.il/news/article/ryxjdhiexl",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-09T14:56:13.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1397024",
-      "title": "בדיקת מעריב קבעה: 14 הסעיפים שעלולים להפיל את ממשלת איזנקוט",
-      "summary": "ברית זוגיות, מסחר בשבת, הפרדה מגדרית ותקציבי הישיבות: עיון בהסכמים הקואליציוניים של איזנקוט חושף התחייבויות מנוגדות לשותפותיו ומנגנונים שיאפשרו ליהדות התורה לבלום חקיקה שהובטחה למפלגות אחרות",
-      "link": "https://www.maariv.co.il/news/politics/article-1397024",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-09T14:52:18.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1397024",
-      "title": "בדיקת מעריב קבעה: 14 הסעיפים שעשויים להפיל את ממשלת איזנקוט",
-      "summary": "ברית זוגיות, מסחר בשבת, הפרדה מגדרית ותקציבי הישיבות: עיון בהסכמים הקואליציוניים של איזנקוט חושף התחייבויות מנוגדות לשותפותיו ומנגנונים שיאפשרו ליהדות התורה לבלום חקיקה שהובטחה למפלגות אחרות",
-      "link": "https://www.maariv.co.il/news/politics/article-1397024",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-09T14:52:18.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1397024",
-      "title": "בדיקת מעריב: 14 המוקשים שעלולים לפרק את ממשלת איזנקוט",
-      "summary": "ברית זוגיות, מסחר בשבת, הפרדה מגדרית ותקציבי הישיבות: עיון בהסכמים הקואליציוניים של איזנקוט חושף התחייבויות מנוגדות לשותפותיו ומנגנונים שיאפשרו ליהדות התורה לבלום חקיקה שהובטחה למפלגות אחרות",
-      "link": "https://www.maariv.co.il/news/politics/article-1397024",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-09T14:52:18.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/hyxh51pgme",
-      "title": "יתנגד לממשלה? פגישה מכרעת בין איזנקוט לאליסף פרץ",
-      "summary": "פרסום ראשון: הח\"כ שעדיין לא החליט איך להצביע בהשבעת הממשלה נועד עם איזנקוט לפגישה מכרעת. בימים האחרונים הציב תנאי: תמיכה - תמורת הבטחה לצאת לבחירות מיד לאחר ההשבעה",
-      "link": "https://www.ynet.co.il/news/article/hyxh51pgme",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-09T14:51:16.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/hyxh51pgme",
-      "title": "יתנגד לממשלה? פגישה מכרעת בין איזנקוט לאליסף פרץ | פרסום ראשון",
-      "summary": "ניסיונות שכנוע אחרונים: יום לפני ההשבעה פרץ עדיין לא החליט אם לתמוך בממשלה. בימים האחרונים הציב תנאי: תמיכה - תמורת הבטחה לצאת לבחירות מיד לאחר ההשבעה",
-      "link": "https://www.ynet.co.il/news/article/hyxh51pgme",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-09T14:51:16.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/r1th3a8xme",
-      "title": "רק גברים, עבר ניאו-נאצי - וכסף ל\"בדלנים מסקסוניה\" שתכננו הפיכה: זה קבינט הימין הקיצוני בגרמניה",
-      "summary": "בגרמניה המומים מעליית הימין הקיצוני לשלטון בסקסוניה-אנהלט, וזהות חברי הקבינט שמינה ראש ממשלת מדינת המחוז מה-AfD צפויה רק להגביר את החשש: שר הפנים שאחראי על השב\"כ המקומי - שחקר את המפלגה - כינה אותו \"שטאזי 2.0\", ראש הלשכה היה בעבר בארגון נוער שטיפח \"אליטה ניאו-נאצית\", שר האוצר הודה שמימן הלוואה של 100,000 אירו לחשודים בתכנון הפיכה נאצית, לדבריו בלי לדעת מה זממו - ושר החינוך תועד מצדיע במועל יד: \"חיקיתי טקס של אבירים\"",
-      "link": "https://www.ynet.co.il/news/article/r1th3a8xme",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-09T14:50:23.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/real-estate/article/22030978",
-      "title": "אושרה תב\"ע לפינוי בינוי של קבוצת יהודה לוי ל-640 דירות חדשות בקריית ים",
-      "summary": "בפרויקט בשדרות ירושלים בעיר ייבנו 3 מגדלים בני 32 קומות ו-3 בניינים בני 9 קומות, כמו גם שטחי מסחר, תעסוקה ומבני ציבור • מתוכננות 6 כיתות גן ילדים, בית כנסת והקצאת שטח להקמת בית ספר • 95% מבעלי הדירות כבר נתנו הסכמתם, לאחר שיתוף ציבור נרחב",
-      "link": "https://www.israelhayom.co.il/business/real-estate/article/22030978",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-09T14:49:31.000Z"
     }
   ]
 }
