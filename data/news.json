@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T19:31:07.675Z",
+  "updatedAt": "2026-12-15T19:45:50.293Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,13 +32,40 @@
   ],
   "items": [
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22074436",
+      "title": "ליאון רוזנברג שולל קאמבק: \"לא רוצה לחזור\"",
+      "summary": "בעקבות מפגש מקרי בסופר בקפריסין עם זוג ישראלים ששאל אם ישוב ארצה אחרי השבעת הממשלה החדשה, המגיש פרסם פוסט חשוף והסביר למה הוא נשאר באי השכן: \"מעדיף שגרה רגועה על רכבת ההרים הרגשית הזו\"",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22074436",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-15T19:29:16.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/news/likud-eisenkot-gaza-plan-clash",
       "title": "הליכוד: \"מפוררים את השגי המלחמה\" | כך הגיבו במפלגתו של איזנקוט",
-      "summary": "הליכוד: הממשלה נכנעת ללחצים ומפרקת הישגי מלחמה • ישר!: כל ההחלטות התקבלו בממשלת נתניהו | חילופי האשמות חריפים (פוליטי מדיני)",
+      "summary": "הליכוד: הממשלה נכנעת ללחצים ומפרקת הישגי מלחמה | ישר: כל ההחלטות התקבלו בממשלת נתניהו | תיעוד מהתכנסות הקבינט המדיני ביטחוני של איזנקוט - לראשונה (פוליטי מדיני)",
       "link": "https://www.kikar.co.il/news/likud-eisenkot-gaza-plan-clash",
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-15T19:29:02.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/entertainment/cinema/383966200",
+      "title": "נז״א״ בשורטליסט לאוסקר, ״עצמאות״ נשאר בחוץ",
+      "summary": "שנתיים אחרי שזכו באוסקר על \"אין ארץ אחרת\", יובל אברהם ורחל שור שוב במרוץ לפרס עם סרטם \"נז\"א\". נציג ישראל בקטגוריית הסרט הבינלאומי נותר בחוץ, ואילו שני סרטים נוספים של יוצרים ישראלים העפילו",
+      "link": "https://www.walla.co.il/entertainment/cinema/383966200",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-15T19:28:20.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/business/article/22074324",
+      "title": "מחלוצי שוק ההון הישראלי: עמנואל קוק, ממייסדי IBI, הלך לעולמו בגיל 92",
+      "summary": "קוק היה ממובילי התחרות מול הבנקים בתעשיית ניהול ההשקעות בישראל • במשך יותר משישה עשורים היה פעיל בשוק ההון והמשיך להגיע למשרד עד יומו האחרון • מנכ\"ל IBI ספד לו: \"זכינו ללמוד ממנו, לעבוד לצדו ולבנות את IBI ברוחו ובצלמו\"",
+      "link": "https://www.israelhayom.co.il/business/article/22074324",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-15T19:21:05.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22074019",
@@ -48,6 +75,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-15T19:13:36.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22074339",
+      "title": "חי מהיורוליג: פנרבחצ'ה - הפועל תל אביב 14:10",
+      "summary": "בצל הפרידה המתקרבת מדימיטריס איטודיס, ועל רקע שינויים צפויים בסגל, האדומים חייבים ניצחון ומתארחים אצל הטורקים במינכן",
+      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22074339",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-15T19:12:11.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22074339",
@@ -232,7 +268,7 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/bkuzmwy11mx",
       "title": "הקבינט כונס לראשונה: עסק בכל הזירות, השרים קיבלו סקירות עומק על איראן",
-      "summary": "רה\"מ איזנקוט כינס את חברי הקבינט לישיבה ראשונה. הם נדרשו בין השאר לחתום על מסמכי סודיות ועסקו בכל הזירות הפתוחות. בשבוע הבא צפוי איזנקוט לצאת למסעו המדיני הראשון, שבו ייפגש עם הנשיא טראמפ. תיאומים אחרונים לקראת הביקור. טראמפ הבטיח מוקדם יותר: \"יהיה מעניין\"",
+      "summary": "רה\"מ איזנקוט כינס את חברי הקבינט לישיבה ראשונה. הם נדרשו בין השאר לחתום על מסמכי סודיות ועסקו בכל הזירות הפתוחות. בין המשתתפים: ראש המל\"ל המיועד והמזכיר הצבאי החדש - לצד זה המודח",
       "link": "https://www.ynet.co.il/news/article/bkuzmwy11mx",
       "source": "ynet",
       "sourceKey": "ynet",
@@ -402,6 +438,15 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/israel/article-1399085",
+      "title": "הבניין לא קיבל אישור כבאות - והדיירים כמעט מתו",
+      "summary": "עו\"ד אופיר שמשון, חולץ ממגדל העיר בירושלים, על ההתנהלות בזמן השרפה: \"ההנחיה הייתה להיות בשירותים שהם פנימיים, לסתום את הפתחים עם מטלית\"",
+      "link": "https://www.maariv.co.il/news/israel/article-1399085",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-15T17:36:28.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/israel/article-1399085",
       "title": "\"רק אסון מזיז דברים במדינה\": העובד שניצל מהשרפה בירושלים מתריע",
       "summary": "עו\"ד אופיר שמשון, חולץ ממגדל העיר בירושלים, על ההתנהלות בזמן השרפה: \"ההנחיה הייתה להיות בשירותים שהם פנימיים, לסתום את הפתחים עם מטלית\"",
       "link": "https://www.maariv.co.il/news/israel/article-1399085",
@@ -471,6 +516,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-15T17:20:12.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22073146",
+      "title": "מאיה זיו הבייביסיטר מתרגשת מהרגע עם אייל גולן: \"כמה חיכיתי\"",
+      "summary": "מאיה זיו, השמרטפית של ילדיו הקטנים של הזמר, שיתפה רגע מיוחד שלפי דבריה חיכתה לו זמן רב",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22073146",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-15T17:19:43.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22073146",
@@ -27507,33 +27561,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-10T19:47:55.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3879104",
-      "title": "אירופית מהבלהות: יובנטוס פירקה את הפועל ב\"ש",
-      "summary": "אלופת ישראל חלמה על סנסציה בבוקרשט, אבל תוך פחות משבע דקות כבר נקלעה לפיגור כפול. אקהטור כבש מקרוב אחרי 57 שניות, ניקו גונסאלס הבקיע את השני במתפרצת (7) בדרך לפסגת הליגה האירופית",
-      "link": "https://sports.walla.co.il/item/3879104",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-10T19:45:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/studio-kikar/zot-chanukah-segulot-guide",
-      "title": "\"אפילו למי שלכאורה אינו ראוי\": זה מה שאפשר לבקש ביום האחרון של חנוכה | סגולות 'זאת חנוכה'",
-      "summary": "הקשר לחיתום ימי הרחמים מאלול ועד הושענא רבה; הכוונות להשגת פרנסה, רפואה, זיווגים, ומציאת חן והלכות מעשיות - מה עושים בשמן ובפתילות שנותרו וכיצד נוהגים כש\"זאת חנוכה\" חל בשבת? | הרב אברהם מימון פורש במשדר \"ימי בינה\" ב'אולפני כיכר', בהגשת יוסי עבדו, את הרשימה המלאה של סגולות היום השמיני והאחרון של חג החנוכה • צפו במשדר המלא (חנוכה)",
-      "link": "https://www.kikar.co.il/studio-kikar/zot-chanukah-segulot-guide",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-10T19:35:40.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/studio-kikar/zot-chanukah-segulot-guide",
-      "title": "\"אפילו למי שלכאורה אינו ראוי\": זה מה שאפשר לבקש ביום האחרון של חנוכה",
-      "summary": "הקשר לחיתום ימי הרחמים מאלול ועד הושענא רבה; הכוונות להשגת פרנסה, רפואה, זיווגים, ומציאת חן והלכות מעשיות - מה עושים בשמן ובפתילות שנותרו וכיצד נוהגים כש\"זאת חנוכה\" חל בשבת? | הרב אברהם מימון פורש במשדר \"ימי בינה\" ב'אולפני כיכר', בהגשת יוסי עבדו, את הרשימה המלאה של סגולות היום השמיני והאחרון של חג החנוכה • צפו במשדר המלא (חנוכה)",
-      "link": "https://www.kikar.co.il/studio-kikar/zot-chanukah-segulot-guide",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-10T19:35:40.000Z"
     }
   ]
 }
