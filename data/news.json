@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T15:45:52.669Z",
+  "updatedAt": "2026-12-15T16:01:14.894Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/haredim/beit-shemesh-balcony-collapse-caught-on-video",
+      "title": "תיעוד דרמטי: כך נראה הרגע בו קרסה המרפסת בבית שמש",
+      "summary": "בתיעוד דרמטי ממצלמות אבטחה נראה הרגע בו קרסה המרפסת בבית שמש ופצעה אדם אחד, חרדי תושב העיר | צפו בתיעוד (חדשות)",
+      "link": "https://www.kikar.co.il/haredim/beit-shemesh-balcony-collapse-caught-on-video",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-15T15:54:24.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/rkbcta0eme",
+      "title": "טראמפ: נספק מהר F-35 לטורקיה. אדון עם איזנקוט על איראן - הוא לא ייתן להם נשק גרעיני",
+      "summary": "נשיא ארה\"ב אישר כי רה\"מ איזנקוט יבקר בארה\"ב בשבוע הבא, ואמר כי ידון איתו באיראן. \"סגנון שונה מאוד\", אמר עליו ביחס לנתניהו. הוא הבטיח כי יסתדר איתו \"נהדר\". לארדואן הבטיח אספקה מהירה של מטוסי הקרב המתקדמים: \"הם כבר הוכנו\"",
+      "link": "https://www.ynet.co.il/news/article/rkbcta0eme",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-15T15:47:25.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/celebs/local-news/383966171",
+      "title": "יאיר נתניהו לא הגיע לדיון - ויאלץ לשלם הון עתק לסתיו שפיר",
+      "summary": "לאחר שביקש ברגע האחרון לדחות את הדיון או להעיד בזום, בית המשפט מחק את תביעתו של יאיר נתניהו נגד סתיו שפיר וחייב אותו לשלם לה הוצאות בסך 10,000 שקלים",
+      "link": "https://www.walla.co.il/celebs/local-news/383966171",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-15T15:45:05.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/security-news/zamir-opposes-lieberman-secretary-removal",
       "title": "ראש בראש: זמיר שם ברקס לליברמן - ומתנגד להדחת המזכיר",
       "summary": "הרמטכ\"ל אייל זמיר שיגר היום הודעה לתקשורת בה שידר את המסר כי הוא מתנגד להדחתו של המזכיר הצבאי לשר הביטחון | מנגד, הרמטכ\"ל קידם את הדחתו המיידית של מזכירו הצבאי של ראש הממשלה | צה\"ל פוליטי? (חדשות)",
@@ -39,6 +66,24 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-15T15:45:03.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383966169",
+      "title": "הרמטכ\"ל שם ברקס לליברמן: \"המזכיר הצבאי יישאר בתפקידו\"",
+      "summary": "שעות בודדות לאחר שפורסם כי שר הביטחון אביגדור ליברמן מבקש להחליף את מזכירו הצבאי - הרמטכ\"ל פרסם הודעה חריגה שבה הבהיר כי הוא בולם את המהלך בשלב זה",
+      "link": "https://www.walla.co.il/news/politics/383966169",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-15T15:36:21.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1399048",
+      "title": "\"לקחו את הסיכום והציגו את זה כהדחה\": לאחר הודעת הרמטכ\"ל - סביבת שר הביטחון מבהירה",
+      "summary": "צה\"ל הבהיר כי המזכיר הצבאי של שר הביטחון, תא\"ל הישאם איברהים, ימשיך בתפקידו עד סבב המינויים, ובסביבת ליברמן מדגישים שההבהרה נעשתה בתיאום עם השר: \"לקחו את הסיכום והציגו את זה כהדחה\"",
+      "link": "https://www.maariv.co.il/news/military/article-1399048",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-15T15:32:06.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1399048",
@@ -61,7 +106,7 @@
     {
       "id": "walla:https://www.walla.co.il/news/politics/383966133",
       "title": "ח\"כ רוטמן על ביטול חוק היועמ\"שית: \"בהרב מיארה קיבלה שוחד\"",
-      "summary": "חבר הכנסת טען באולפן וואלה שהיועצת העניקה לחרדים ארכה לביטול הטבות למשתמטים בתמורה לתמיכה בחוק",
+      "summary": "חבר הכנסת טען באולפן וואלה שהיועצת העניקה לחרדים ארכה לביטול הטבות למשתמטים בתמורה לתמיכה בחוק. עוד תקף: \"הממשלה ממנה ג'ובים מהמקפצה\"",
       "link": "https://www.walla.co.il/news/politics/383966133",
       "source": "וואלה",
       "sourceKey": "walla",
@@ -84,6 +129,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-15T15:26:40.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383966166",
+      "title": "טראמפ לארדואן: ״המטוסים שלכם מוכנים, תקבלו אותם מהר״",
+      "summary": "נשיא ארה״ב אמר לעמיתו הטורקי בפסגת ה-G20 כי אנקרה עומדת בתנאים לקבלת המטוסים, אך לא מסר מועד אספקה או הודיע על עסקה חתומה. בין המחמאות לארדואן, סיפר: ״כשבנאט״ו לא מצליחים להסתדר איתו, מתקשרים אליי\"",
+      "link": "https://www.walla.co.il/news/world/383966166",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-15T15:26:32.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/other/article/22072139",
@@ -264,6 +318,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-15T14:55:59.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1399034",
+      "title": "זיני ביקש, כ\"ץ סירב - עכשיו ליברמן עשוי לתת אור ירוק לצווי המעצר",
+      "summary": "על רקע שיא של כחמש שנים באירועי הפשיעה הלאומנית היהודית ביו\"ש, שר הביטחון אביגדור ליברמן יכנס ביום חמישי דיון עם בכירי מערכת הביטחון. ההערכה היא כי בדיון יוחלט על הוצאת צווי מעצר מינהליים ראשונים",
+      "link": "https://www.maariv.co.il/news/military/article-1399034",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-15T14:52:21.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1399034",
@@ -1065,6 +1128,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-15T12:57:45.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1398991",
+      "title": "לאחר ההצהרה הדרמטית של טראמפ: ישראל הכינה את חבילת החימוש",
+      "summary": "כוונת טראמפ למכור מטוסי F-35 לטורקיה ולערב הסעודית מציבה אתגר בפני העליונות האווירית של ישראל במזרח התיכון. איזנקוט יציג לנשיא האמריקאי את דרישות ישראל לשימור היתרון הטכנולוגי של חיל האוויר",
+      "link": "https://www.maariv.co.il/news/military/article-1398991",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-15T12:55:49.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1398991",
@@ -27354,150 +27426,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-10T16:01:16.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22040936",
-      "title": "כלת פרס נובל לשלום תקפה את ישראל בטקס: \"עברתי דמוניזציה\"",
-      "summary": "נאבי פילאי קיבלה היום את פרס נובל לשלום באוסלו • \"מצאנו ראיות לרצח עם שביצעה ישראל בעזה\", אמרה בנאום הזכייה. היא גם טענה שהוועדה שבראשה עמדה הייתה \"הראשונה לגנות את מתקפת חמאס על ישראל ב-7 באוקטובר\" • ישראל לא שלחה נציג לטקס, וארה\"ב הורידה את דרג הנציגות שלה",
-      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22040936",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T16:00:40.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1397413",
-      "title": "סכנה בריאותית בבסיס צה\"ל: שנה וחצי חלפה, ומפגעי האסבסט טרם הוסרו",
-      "summary": "המשרד להגנת הסביבה מתריע כבר שנה וחצי מפני \"חשיפה למפגעי אסבסט חמורים בבסיס קציעות שבדרום המסכנים את בריאותם של חיילי הבסיס\", אבל למרות תלונות חיילים המפגעים לא סולקו",
-      "link": "https://www.maariv.co.il/news/military/article-1397413",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-10T16:00:02.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/municipal/article/22041008",
-      "title": "בגיל 79: הלך לעולמו מפקד מג\"ב וראש עיריית חדרה לשעבר ישראל סדן",
-      "summary": "סדן, יליד חדרה שלחם במלחמת יום הכיפורים, התגייס למשטרה והגיע לדרגת ניצב כמפקד משמר הגבול השמיני, שם פתח לראשונה קורס לוחמות ופיקד על הכוחות במהומות מנהרות הכותל • בעיריית חדרה ובלשכת ראש העיר ניר בן חיים פרסמו הודעת אבל והוקרה לפועלו הציבורי ולתרומתו לעיר",
-      "link": "https://www.israelhayom.co.il/news/municipal/article/22041008",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T15:59:54.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/22040938",
-      "title": "תקף מינית בת 15: כוכב הרשת שתומך בחמאס הסתבך בענק",
-      "summary": "הקיקבוקסר לשעבר וכוכב הרשת השנוי במחלוקת עומד בפני ארבעה סעיפי אישום חדשים בגין עבירות מין שביצע לכאורה בקטינה ב-2012 • מספר סעיפי האישום נגדו בבריטניה עלה ל-46, בהם עשרה בגין אונס • הוא מוחזק במעצר בארצות הברית ונאבק בהסגרתו",
-      "link": "https://www.israelhayom.co.il/sport/offside/article/22040938",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T15:58:53.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/22040938",
-      "title": "תקף מינית בת 15: כוכב הרשת שתמך בחמאס הסתבך בענק",
-      "summary": "הקיקבוקסר לשעבר וכוכב הרשת השנוי במחלוקת עומד בפני ארבעה סעיפי אישום חדשים בגין עבירות מין שביצע לכאורה בקטינה ב-2012 • מספר סעיפי האישום נגדו בבריטניה עלה ל-46, בהם עשרה בגין אונס • הוא מוחזק במעצר בארצות הברית ונאבק בהסגרתו",
-      "link": "https://www.israelhayom.co.il/sport/offside/article/22040938",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T15:58:53.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/knesset-votes-sworn-in-38th-government",
-      "title": "איזנקוט בפנייה לערבים: \"חוויתם מתקפה קשה ומכוערת. נדאג שתוכלו לבנות חיים טובים\"",
-      "summary": "מליאת הכנסת התכנסה היום בשעה 17:30 לדיון שבסופו תתקיים ההצבעה על השבעת הממשלה ה-38 בראשות גדי איזנקוט | חברי כנסת מהליכוד הוצאו מהמליאה במהלך הדיון | איזנקוט: \"אעשה הכל להגדיל את מספר המתגייסים\" (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/knesset-votes-sworn-in-38th-government",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-10T15:58:35.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/consumers/article/22027626",
-      "title": "מאימוני ריצה לחופשה בארץ",
-      "summary": "השלב החדש בפעילות של נביעות: אחרי שהתמקדה בחודשים האחרונים בפעילות ספורטיבית, חברת המים המינרליים מרחיבה את מהלך \"שלישי לגוף ולנשמה\"",
-      "link": "https://www.israelhayom.co.il/business/consumers/article/22027626",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T15:54:16.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/interviews/ben-gvir-attacks-yahadut-hatorah-coalition",
-      "title": "בן גביר תוקף את יהדות התורה: זו טעות היסטורית - ליברמן ישתמש ויזרוק אתכם",
-      "summary": "רגעים לפני שהוא מפנה את לשכתו לטובת יאיר גולן, השר לביטחון לאומי היוצא מתייצב מול מצלמת \"כיכר השבת\" ומזהיר מפני ביטול המשמר הלאומי והחזרת התנאים למחבלים (פוליטי)",
-      "link": "https://www.kikar.co.il/interviews/ben-gvir-attacks-yahadut-hatorah-coalition",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-10T15:51:43.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/knesset-votes-sworn-in-38th-government",
-      "title": "איזנקוט: \"המהלך הראשון של הממשלה - הקמת ועדת חקירה ממלכתית לטבח השבעה באוקטובר\"",
-      "summary": "מליאת הכנסת התכנסה היום בשעה 17:30 לדיון שבסופו תתקיים ההצבעה על השבעת הממשלה ה-38 בראשות גדי איזנקוט | גם בתרחיש המחמיר ביותר, הממשלה צפויה להשיג את הרוב הדרוש להשבעתה (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/knesset-votes-sworn-in-38th-government",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-10T15:51:02.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/magazine/hashavua/article/22040618",
-      "title": "מכונת הרעל כבר נתנה לאיזנקוט טעימה מהמציאות הקשה שמחכה לו",
-      "summary": "איזנקוט יביא ללשכת ראש הממשלה מודל אחר של מנהיגות: מאופק במקום מתלהם, מקצועי במקום מאולתר, ממלכתי במקום אישי • אלא שהדרך להחזיר את ההיגיון למערכת, לשקם את מוסדות המדינה ולאחות את השסע החברתי תהיה רצופה במבחנים קשים",
-      "link": "https://www.israelhayom.co.il/magazine/hashavua/article/22040618",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T15:48:58.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/rabbi-dessler-letter-daughter-hanukkah",
-      "title": "\"התאחדו זמירותינו\": מכתבו האישי והמטלטל של המשגיח הגר\"א דסלר לבתו מעבר לים | חשיפה",
-      "summary": "בליל ג' דחנוכה תש\"א, תחת ההפצצות באנגליה וכשהמשפחה מפוזרת על פני שלוש יבשות, הפך המשגיח דמעות של געגוע לאמונה שמקצרת מרחקים | מכתב אישי שנכתב לבתו בת ה-14 שעשתה את דרכה מקלם לאוסטרליה, חושף את משנת \"מכתב מאליהו\" בגובה העיניים – בתוך ביתו פנימה | איך מתמודדים עם פרידה כואבת וחוסר ודאות? המכתב שמראה כי האמונה היא לא סיסמה תיאורטית, אלא כוח שמחבר נשמות | חשיפה (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/rabbi-dessler-letter-daughter-hanukkah",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-10T15:48:42.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/rabbi-dessler-letter-daughter-hanukkah",
-      "title": "מכתבו האישי והמטלטל של המשגיח הגר\"א דסלר לבתו מעבר לים | חשיפה",
-      "summary": "בליל ג' דחנוכה תש\"א, תחת ההפצצות באנגליה וכשהמשפחה מפוזרת על פני שלוש יבשות, הפך המשגיח דמעות של געגוע לאמונה שמקצרת מרחקים | מכתב אישי שנכתב לבתו בת ה-14 שעשתה את דרכה מקלם לאוסטרליה, חושף את משנת \"מכתב מאליהו\" בגובה העיניים – בתוך ביתו פנימה | איך מתמודדים עם פרידה כואבת וחוסר ודאות? המכתב שמראה כי האמונה היא לא סיסמה תיאורטית, אלא כוח שמחבר נשמות | חשיפה (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/rabbi-dessler-letter-daughter-hanukkah",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-10T15:48:42.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/sytgaeugme",
-      "title": "איזנקוט נחנק כשהזכיר את בנו: \"נחוצה הנהגה שתחתום את פרק 7 באוקטובר\"",
-      "summary": "יו\"ר ישר ביקש את אמון הכנסת והתרגש כשהזכיר את בנו גל שנפל במלחמה. בנאומו הבטיח להגדיל את צה\"ל, להקים ועדת חקירה לטבח 7/10, לשקם את הקשר עם העולם המערבי ולפעול לשינוי המצב בחברה הערבית. נתניהו: \"הממשלה החדשה לא תשרוד שבוע בלי תמיכה של מפלגות תומכות טרור\"",
-      "link": "https://www.ynet.co.il/news/article/sytgaeugme",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-10T15:48:10.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/sytgaeugme",
-      "title": "איזנקוט מבקש את אמון הכנסת: \"נחוצה הנהגה שתחתום את פרק 7 באוקטובר\"",
-      "summary": "יו\"ר ישר עלה לדוכן ומציג את ממשלתו, אחריו ינאם נתניהו. לפי מפת הקולות המסתמנת, כ-59 ח\"כים צפויים לתמוך באיזנקוט, בהם 8 חברי רע\"מ ולפחות 5 מ-7 חברי יהדות התורה. אליסף פרץ הודיע שיצביע נגד וכך גם בנט, אליקים שטארק קיבל הוראה להתנגד. בגוש איזנקוט מתכננים לכנס את הממשלה עוד הערב",
-      "link": "https://www.ynet.co.il/news/article/sytgaeugme",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-10T15:48:10.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/knesset-votes-sworn-in-38th-government",
-      "title": "מהומה במליאה: ח\"כ אלמוג כהן ואופיר כץ הוצאו החוצה",
-      "summary": "מליאת הכנסת התכנסה היום בשעה 17:30 לדיון שבסופו תתקיים ההצבעה על השבעת הממשלה ה-38 בראשות גדי איזנקוט | גם בתרחיש המחמיר ביותר, הממשלה צפויה להשיג את הרוב הדרוש להשבעתה (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/knesset-votes-sworn-in-38th-government",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-10T15:47:32.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22040836",
-      "title": "מהפכה בכדורגל האנגלי: המאמנים יוכלו לערער על החלטות השופטים",
-      "summary": "בדומה לכדורסל, החל מינואר תיכנס לשימוש במסגרת גביע ה-EFL Trophy מערכת שתאפשר למאמנים לדרוש בדיקה חוזרת של החלטות שיפוט • כל קבוצה תקבל שני ערעורים במשחק • כך תעבוד השיטה החדשה",
-      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22040836",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T15:46:49.000Z"
     }
   ]
 }
