@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T07:45:46.507Z",
+  "updatedAt": "2026-12-15T08:00:36.603Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/world-news/uss-gerald-ford-vertrep-helicopter-resupply",
+      "title": "אספקה ל-4,500 אנשי צוות: כך מקבלת נושאת המטוסים מזון וציוד בלב ים",
+      "summary": "בלי רציף, בלי עגינה ובלי לעצור את ההפלגה: כך מתבצעת אחת הפעולות הלוגיסטיות המורכבות של הצי האמריקאי (חדשות בעולם)",
+      "link": "https://www.kikar.co.il/world-news/uss-gerald-ford-vertrep-helicopter-resupply",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-15T07:57:04.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/yeshiva-world/spanish-students-study-175000-talmud-pages",
+      "title": "הבחורים הספרדים קיבלו על עצמם ללמוד 175 אלף דפי גמרא",
+      "summary": "במעמד רב רושם בהיכל הישיבה הגדולה 'רכסים' קיבלו על עצמם המוני בחורים לחזור ארבע פעמים על מסכת בבא בתרא במסגרת מכירת הנרות • תיעוד וסיקור (עולם הישיבות)",
+      "link": "https://www.kikar.co.il/yeshiva-world/spanish-students-study-175000-talmud-pages",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-15T07:54:26.000Z"
+    },
+    {
+      "id": "walla:https://finance.walla.co.il/item/3879553",
+      "title": "כמעט 9 מיליארד דולר נגנבו השנה בקריפטו. רובם בשוד אחד",
+      "summary": "כמעט 9 מיליארד דולר נגנבו השנה בקריפטו. רובם בשוד אחד",
+      "link": "https://finance.walla.co.il/item/3879553",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-15T07:49:00.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/viral/article-1398827",
       "title": "זוהרן ממדאני יעניק לתושבים קעקועים בחינם - אבל יש מלכוד",
       "summary": "ראש עיריית ניו יורק מציע לתושבים מזכרת יוצאת דופן לרגל שינוי במערך פינוי האשפה בעיר. 31 זוכים יקבלו קעקוע של חולדה, פח זבל או משאית אשפה - ויישארו עם המזכרת הזאת לכל החיים",
@@ -61,11 +88,20 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/rj3cdwrxmg",
       "title": "הצעת חברת הקואליציה - שמאתגרת את החרדים: לא שירת בצבא? לא יוכל להיות בקבינט",
-      "summary": "",
+      "summary": "פרסום ראשון: לאחר שאמרה כי \"לעמוד בדרישות החרדים יעשה נזק עצום\", ממשיכה יו\"ר הוועדה לביטחון פנים, מירב כהן, לאתגר את השותפות איתם. הצעה שהעלתה מחדש קוראת לא לאפשר לח\"כ שהיה עריק להתמנות לקבינט - או לשר שחייב לפי תפקידו להצטרף לוועדת השרים לענייני ביטחון לאומי",
       "link": "https://www.ynet.co.il/news/article/rj3cdwrxmg",
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-15T07:32:03.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/entertainment/ontheagenda/383966067",
+      "title": "אמריקה שלה: הזמרת הישראלית שכיכבה גם ב\"טונייט שואו\"",
+      "summary": "עם הגולגול שהפך לסימן ההיכר שלה, מופע שלא נפל לרגע מאלו של עמיתיה המקומיים וקריצה משעשעת לקהל האמריקאי, נגה ארז מדלגת על המכשולים שבדרך וכובשת עוד פסגה בארה\"ב",
+      "link": "https://www.walla.co.il/entertainment/ontheagenda/383966067",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-15T07:29:35.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/world-news/warren-buffett-will-inheritance-revealed",
@@ -213,7 +249,7 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1398811",
-      "title": "שאול מרידור מודה \"לא תמיד היועץ המשפטי לממשלה צודק\" ומסביר מדוע",
+      "title": "שאול מרידור מודה: \"לא תמיד היועץ המשפטי לממשלה צודק\" - ומסביר מדוע",
       "summary": "בריאיון לרדיו 103fm התייחס שר הכלכלה שאול מרידור לביטול החוק להחלשת היועמ\"ש, תקף בחריפות את יריב לוין וחשף את חילוקי הדעות בקואליציה ואת השיחה שקיים עם אליסף פרץ",
       "link": "https://www.maariv.co.il/news/politics/article-1398811",
       "source": "מעריב",
@@ -471,6 +507,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-15T06:17:00.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/israel/article-1398803",
+      "title": "האזהרה המדינית של עפר שלח לאחר חילופי השלטון בישראל",
+      "summary": "פרשן הספורט והחוקר הבכיר במכון INSS התייחס בריאיון ל-103fm לשובו לעמדת השידור בהיכל, ל\"חלון החסד\" שנפתח מול העולם בעקבות חילופי השלטון – ולסיבה שבגללה ועדות חקירה ממלכתיות נכשלו לדעתו בהשגת מטרותיהן",
+      "link": "https://www.maariv.co.il/news/israel/article-1398803",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-15T06:16:32.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/israel/article-1398803",
@@ -1060,7 +1105,7 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/hjedrq0xmg",
       "title": "המהפכה של לוין נמחקת: בוטל סופית גם החוק להחלשת היועמ\"ש",
-      "summary": "אחרי ביטול שינוי הרכב הוועדה לבחירת שופטים, הכנסת ביטלה סופית גם את החוק שנועד להחליש את מעמד היועץ המשפטי לממשלה. 59 תמכו מול 40 מתנגדים. ח\"כ מירב כהן: \"נחזור לראשית הצירים ונקדם חקיקה חדשה בכבוד, יש מה לתקן\"",
+      "summary": "אחרי ביטול שינוי הרכב הוועדה לבחירת שופטים, הכנסת ביטלה סופית גם את החוק שנועד להחליש את מעמד היועץ המשפטי לממשלה. 59 תמכו מול 40 מתנגדים. ח\"כ מירב כהן: \"נחזור לראשית הצירים ונקדם חקיקה חדשה בכבוד, יש מה לתקן\". חברי הכנסת שרון שרעבי ואליסף פרץ הצביעו עם הקואליציה",
       "link": "https://www.ynet.co.il/news/article/hjedrq0xmg",
       "source": "ynet",
       "sourceKey": "ynet",
@@ -27624,87 +27669,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-10T08:01:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/tech/tech-news/article/22034804",
-      "title": "התרופה הישראלית שעשויה לסייע בשיקום מערכת העצבים",
-      "summary": "חברת נוראקסון דיווחה על תוצאות מעודדות בניסוי בתאי עצב אנושיים • הממצאים עשויים לסייע בפיתוח טיפול לפגיעות בחוט השדרה ובעצב הראייה",
-      "link": "https://www.israelhayom.co.il/tech/tech-news/article/22034804",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T07:58:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/article/22034901",
-      "title": "מכבי תל אביב השיקה מדים מיוחדים לציון 120 שנה להקמת המועדון",
-      "summary": "הצהובים יעלו מול הפועל ירושלים בשבת עם חולצה הכוללת גוונים של צהוב וכחול על רקע לבן, כדי לייצג את הצבעים שלבשה הקבוצה לאורך השנים",
-      "link": "https://www.israelhayom.co.il/sport/article/22034901",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T07:58:40.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/article/22034901",
-      "title": "מכבי תל אביב השיקה מדים מיוחדים לציון 120 להקמת המועדון",
-      "summary": "הצהובים יעלו מול הפועל ירושלים בשבת עם חולצה הכוללת גוונים של צהוב וכחול על רקע לבן, כדי לייצג את הצבעים שלבשה הקבוצה לאורך השנים",
-      "link": "https://www.israelhayom.co.il/sport/article/22034901",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T07:58:40.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22032575",
-      "title": "ההצבעה נפתחה! המצעד הבינלאומי השנתי של גלגלצ ו\"היום\" יוצא לדרך",
-      "summary": "רגע לפני שהשנה האזרחית מסתיימת, המצעד הבינלאומי השנתי יוצא לדרך - ואתם תקבעו מי יהיו הזוכים הגדולים • איפה מצביעים ובאיזה פרס שווה אפשר לזכות? קבלו את כל הפרטים",
-      "link": "https://www.israelhayom.co.il/culture/music/article/22032575",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T07:57:34.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22034943",
-      "title": "פורטלנד בבעיה: העדכון בנוגע לשני כוכבי הקבוצה",
-      "summary": "דמיאן לילארד וג'רו הולידיי ייעדרו גם מהמשחק מול דאלאס, כך עולה מדוח הפציעות הרשמי של ה-NBA • השניים החמיצו גם את ההפסד לממפיס ברבע גמר הגביע • דני אבדיה, שמעמיד ממוצע של 23.9 נקודות למשחק העונה, יידרש להמשיך להוביל את הטרייל בלייזרס",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22034943",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T07:57:10.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22034777",
-      "title": "השוק העתידני שהפך למוקד של חקירות פליליות",
-      "summary": "ראשון שוק אמור היה להיות מתחם קניות מהפכני, שבו מרוכזות חנויות דומות אחת ליד השנייה לנוחות הצרכנים שמחפשים מוצרים מסוג מסוים • אלא שבעיות ניהול, תביעות אזרחיות וחשדות להפרת חוקים הפכו אותו לגווייה של הבטחה גדולה שלא מומשה",
-      "link": "https://www.israelhayom.co.il/news/local/article/22034777",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T07:54:06.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/books/article/22026704",
-      "title": "90 לא.ב יהושע: על היצרים והפוליטיות בסיפוריו המוקדמים",
-      "summary": "ההוצאה המחודשת של אסופת סיפוריו הקצרים של א.ב. יהושע מספקת מבט פנורמי על גוף יצירתו",
-      "link": "https://www.israelhayom.co.il/culture/books/article/22026704",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T07:54:01.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22034785",
-      "title": "״יורקת לבאר שממנה היא שותה״: סכסוך הקרקעות בין ק.מלאכי לבאר טוביה מחריף",
-      "summary": "במכתב התראה לראש העיר אליהו זוהר דורשת המועצה האזורית באר טוביה לעצור את קידום רובע האלה ולחזור בה מהבקשה להרחיב את גבולות העיר • המועצה מאיימת לקזז 4.45 מיליון שקל מהכספים שהיא מעבירה לעירייה, בגין חוב שלטענתה נותר מהסכמים קודמים • בקריית מלאכי, שבה מתגוררים כ־30 אלף תושבים על שטח של חמישה קמ\"ר בלבד, מכנים את איום הקיזוז \"בלתי חוקי\"",
-      "link": "https://www.israelhayom.co.il/news/local/article/22034785",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T07:49:36.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/powers-shift-from-asher-to-yisrael-beitenu",
-      "title": "דרעי: \"העברת רשות האוכלוסין לליברמן - סכנה\"; אשר: \"הסמכויות יישארו אצלי\"",
-      "summary": "במפלגת ש״ס פרסמו הודעה חריגה בחריפותה נגד היוזמה להוציא את רשות האוכלוסין וההגירה מאחריות משרד הפנים ולהעבירה לידי משרד העלייה והקליטה , המצוי בשליטת ליברמן | 'יהדות התורה' הכחישה: הרשות תיחשאר בשליטת יעקב אשר (פוליטי)",
-      "link": "https://www.kikar.co.il/haredim-news/powers-shift-from-asher-to-yisrael-beitenu",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-10T07:46:55.000Z"
     }
   ]
 }
