@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:16:07.999Z",
+  "updatedAt": "2026-12-15T11:30:54.461Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,51 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/bar-mitzvah-boy-kiddush-for-guests",
+      "title": "חתן בר מצווה יכול לעשות קידוש לאורחים?",
+      "summary": "הגאון רבי נחום נוסבכר, מראשי ישיבת \"שער התלמוד\", בפינת הלכה חדשה ב'כיכר השבת' - \"דקה מבית ההוראה\", על-פי פסקיו של הגאון רבי עמרם פריד | ובפינה היומית: חתן בר מצווה יכול לעשות קידוש לאורחים? • צפו (יהדות)",
+      "link": "https://www.kikar.co.il/haredim-news/bar-mitzvah-boy-kiddush-for-guests",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-15T11:22:53.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/hasidism/hanukkah-candle-lighting-in-zutshka",
+      "title": "מהדלקת הנרות ועד שריפת הפתילות: חנוכה בזוטשקא",
+      "summary": "במהלך ימי החנוכה התכנסו חסידי זוטשקא בהמוניהם למעמדי הקודש בראשות האדמו\"ר מזוטשקא, החל ממעמדי הדלקת הנרות המרוממים, וכן מסיבת חנוכה מיוחדת שנערכה עבור ילדי החסידות, שבמהלכה עברו התשב\"ר אצל האדמו\"ר וקיבלו מידיו מטבעות 'חנוכה געלט' | במוצאי שב\"ק 'זאת חנוכה' ערך האדמו\"ר את הטיש ובסיומו שרף את הפתילות והשמנים שנותרו מימי החנוכה (חסידים)",
+      "link": "https://www.kikar.co.il/hasidism/hanukkah-candle-lighting-in-zutshka",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-15T11:17:51.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/israel/article-1398941",
+      "title": "לאייל ברקוביץ' נמאס: \"מה זה מעניין אותי מי התחיל? זה מגעיל\"",
+      "summary": "אייל ברקוביץ' ואראל סג\"ל דיברו בתכניתם ב-103FM על התנהגות האוהדים במשחק אתמול. סג\"ל האשים את אוהדי הפועל תל-אביב שהתחילו וברקו התעצבן ואמר: \"לא מעניין אותי מי התחיל, מי סיים - בושה!\"",
+      "link": "https://www.maariv.co.il/news/israel/article-1398941",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-15T11:16:05.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/magazine/shishabat/article/22069095",
+      "title": "שמורה של בעל החיים המסתורי בדרך להיפתח בישראל: \"זה חלום שהתגשם\"",
+      "summary": "אין להם לב, מוח או איברים פנימיים, אבל בים יש להם תפקיד חשוב מאין כמוהו • גנים מרהיבים ביופיים של \"ספוגים ימיים\", שהתגלו בישראל, ממתינים לאישור שר הפנים - והחוקרים מקווים שיוכרזו כבר בזמן הקרוב: \"זה חלום שהתגשם\" • צפו",
+      "link": "https://www.israelhayom.co.il/magazine/shishabat/article/22069095",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-15T11:14:55.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/recipes/article/21928569",
+      "title": "בהשראת אייל שני: רוזלך פיצה ב-5 דקות עבודה",
+      "summary": "השף אייל שני השיק בלנדוור גרסה מלוחה למאפה המזוהה עם הרשת, ואנחנו לקחנו את הרעיון למטבח הביתי • בלי ללוש ובלי לחכות להתפחה, עם שכבות בצק פריכות וגבינה נמסה בכל ביס",
+      "link": "https://www.israelhayom.co.il/food/recipes/article/21928569",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-15T11:10:31.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/sjkpo9rl7g",
       "title": "פרשה מזעזעת במרכז הארץ: חשוד שפגע מינית במשך שנים בקטין - ביחד עם אחרים",
       "summary": "פרסום ראשון: כתב אישום יוגש נגד תושב המרכז, שעל פי החשד תקף מינית עם אחרים את אותו קטין, שכיום הוא בשנות העשרה לחייו. בפרשה אחרת: נעצר תושב ת\"א בחשד לביצוע עבירות מין בצעירה במוסד דתי",
@@ -41,6 +86,15 @@
       "pubDate": "2026-12-15T11:09:34.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22069884",
+      "title": "אחרי איזנקוט: גם ליברמן מדיח את מזכירו הצבאי",
+      "summary": "שר הביטחון הודיע לאלוף הישאם איברהים על סיום תפקידו • בניגוד לאלוף גיא מרקיזנו, שהחלפתו הגיעה לאחר שעמד במוקד מחלוקת בין הרמטכ\"ל לשר הביטחון הקודם, איברהים נחשב לקצין מוערך • החלפת מזכיר צבאי לאחר חודשים ספורים אינה נהוגה",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22069884",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-15T11:06:35.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/haredim-news/balcony-collapse-man-30-critically-injured",
       "title": "מרפסת קרסה במהלך עבודה; גבר כבן 30 נפצע קשה",
       "summary": "גבר כבן 30 נפצע באורח קשה לאחר שמרפסת שעליה עבד ברחוב בן איש חי קרסה לפתע | כונני 'איחוד הצלה' שהוזעקו לזירה העניקו לו טיפול רפואי ראשוני והוא פונה לבית החולים להמשך טיפול (חדשות)",
@@ -48,6 +102,24 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-15T11:02:21.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22069644",
+      "title": "ארבעה חודשים לפני פסח: מבצעי החופשות כבר כאן - אלה המחירים",
+      "summary": "שייט בעקבות מיליוני צבעונים בשלוש מדינות באירופה, חופשה משפחתית בדרום גרמניה המשלבת פארק מים טרופי וטיולים בהרי האלפים, ומלונות באילת בהנחות של עד 35% • ענף התיירות כבר נערך לחופשת האביב, וזה מה שמציעים למקדימים להזמין",
+      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22069644",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-15T11:01:15.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22069839",
+      "title": "מרפסת קרסה בבית שמש: גבר כבן 30 נפצע קשה",
+      "summary": "הצעיר שהה על המרפסת במהלך עבודתו, כאשר היא קרסה • הוא פונה לבית החולים במצב קשה • צוותי הביטחון וההנדסה של העירייה הגיעו לזירה",
+      "link": "https://www.israelhayom.co.il/news/local/article/22069839",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-15T11:00:59.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/security-news/idf-strikes-hezbollah-bekaa-valley-residents-tip",
@@ -141,6 +213,15 @@
     },
     {
       "id": "walla:https://sports.walla.co.il/item/3879581",
+      "title": "הערב זה קורה: ״הרגע הגדול של אוריין גורן בברצלונה״",
+      "summary": "בספרד קיימת תמימות דעים שהישראלי בן ה-17 יקבל הערב (22:00, ספורט4) דקות ראשונות במדי ברצלונה: \"אוריין, עכשיו תורך\"",
+      "link": "https://sports.walla.co.il/item/3879581",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-15T10:46:00.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3879581",
       "title": "הרגע הגדול יגיע הערב: הישראלי בקבוצה הטובה בעולם",
       "summary": "בספרד קיימת תמימות דעים שהישראלי בן ה-17 יקבל הערב (22:00, ספורט4) דקות ראשונות במדי ברצלונה: \"אוריין, עכשיו תורך\"",
       "link": "https://sports.walla.co.il/item/3879581",
@@ -201,6 +282,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-15T10:36:14.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22069121",
+      "title": "תחקיר בארה\"ב: \"מחפשים חולי דמנציה\" - שיטת העוקץ של העגלות הישראליות",
+      "summary": "תחקיר רשת NPR חושף שיטת מכירה אגרסיבית לכאורה באלפי דוכנים וחנויות קוסמטיקה בבעלות ישראלית ברחבי ארה\"ב • לקוחות ועובדים לשעבר העידו על ניצול מכוון של קשישים, חולי דמנציה ובעלי מוגבלויות, לצד עבודה לא חוקית על ויזת תייר והעלמות מס • אחת החברות המעורבות הגיבה: \"בחודשים האחרונים חוזקו הפיקוח והאכיפה על תקני הזכיינים ואף בוטלו רישיונות\"",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22069121",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-15T10:36:13.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22069121",
@@ -27759,123 +27849,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-10T11:31:11.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/weather/article/22037206",
-      "title": "לאחר 12 ימי גשם רצופים: אלו השיאניות בארץ - וזה מה שצפוי בהמשך",
-      "summary": "המערכת החורפית נכנסת להפוגה אחרי 12 ימי גשם רצופים, שהביאו 100 עד 250 מ\"מ ברחבי הארץ ופתחו את עונת השלג בחרמון • ממוצע הטמפרטורות הארצי בדצמבר נמוך עד כה ב-1.9 מעלות מהרגיל • ביום ראשון בערב חזית קרה תביא גשמים חזקים וסופות רעמים",
-      "link": "https://www.israelhayom.co.il/weather/article/22037206",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T11:27:49.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/weather/article/22037206",
-      "title": "לאחר 12 ימי גשם רצופים: אלו 10 השיאניות בארץ - וזה מה שצפוי בהמשך",
-      "summary": "המערכת החורפית מסתיימת אחרי 12 ימי גשם רצופים, שהביאו 100 עד 250 מ\"מ ברחבי הארץ ופתחו את עונת השלג בחרמון • ממוצע הטמפרטורות הארצי בדצמבר נמוך עד כה ב-1.9 מעלות מהרגיל • אחרי הפוגה בסוף השבוע, חזית קרה תביא ביום ראשון בערב גשמים חזקים וסופות רעמים",
-      "link": "https://www.israelhayom.co.il/weather/article/22037206",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T11:27:49.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/political-news/shaul-meridor-named-economy-minister",
-      "title": "שר הכלכלה שאול מרידור מודה: \"שילמנו מחירים כבדים כדי להקים ממשלה עם החרדים\"",
-      "summary": "ביום השבעת הממשלה בראשות גדי איזנקוט, שר הכלכלה הנכנס שאול מרידור מתייצב מול מצלמת \"כיכר השבת\" ומודה בפשרות שנעשו מול המפלגות החרדיות: \"הלכנו דרך לכיוון החרדים כדי להקים ממשלה יציבה ולתקן את כל שאר הדברים במדינה\" (פוליטי)",
-      "link": "https://www.kikar.co.il/political-news/shaul-meridor-named-economy-minister",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-10T11:26:28.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/general/shaul-meridor-named-economy-minister",
-      "title": "שר הכלכלה הנכנס שאול מרידור, מודה: \"שילמנו מחירים כבדים כדי להקים ממשלה עם החרדים\"",
-      "summary": "ביום השבעת הממשלה בראשות גדי איזנקוט, שר הכלכלה הנכנס שאול מרידור מתייצב מול מצלמת \"כיכר השבת\" ומודה בפשרות שנעשו מול המפלגות החרדיות: \"הלכנו דרך לכיוון החרדים כדי להקים ממשלה יציבה ולתקן את כל שאר הדברים במדינה\" (פוליטי)",
-      "link": "https://www.kikar.co.il/general/shaul-meridor-named-economy-minister",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-10T11:26:28.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/shas-reveals-conversion-asterisk-deal-yisrael",
-      "title": "'כוכבית גיור' חוזר? ש\"ס חושפת פרט מטריד בהסכם עם 'ישראל ביתנו'",
-      "summary": "עיון מעמיק בסעיפים הקטנים של ההסכם הקואליציוני חושף מהלך שקט שעלול לטענת ש\"ס לשנות את פני המדינה מקצה לקצה | בתנועת ש\"ס מרימים דגל אדום ומזהירים: \"מדובר בסכנה חמורה\" | בחזרה ל'כוכבית גיור'? (חדשות)",
-      "link": "https://www.kikar.co.il/news/shas-reveals-conversion-asterisk-deal-yisrael",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-10T11:26:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22037236",
-      "title": "לוסי אהריש: \"בסוף ערבי נשאר ערבי\"",
-      "summary": "מגישת חדשות 13 ובת זוגו של השחקן צחי הלוי תועדה רגע לפני המשדר ההיסטורי של השבעת ממשלת איזנקוט. למי אמרה \"איזה תומך טרור אתה\"?",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22037236",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T11:24:20.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383965469",
-      "title": "המגעים מאחורי הקלעים: הלחץ של לשכת נתניהו על שרעבי",
-      "summary": "שעות לפני הצבעת האמון, ביקר שרעבי בקבר אחיו יוסי, שנחטף ונרצח על ידי מחבלי חמאס. זאת בזמן שבסביבת נתניהו מנסים לגייס מתנגדים להקמת ממשלת איזנקוט באמצעות משפחות שכולות ומי שמזוהים עם אירועי 7 באוקטובר",
-      "link": "https://www.walla.co.il/news/politics/383965469",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-10T11:21:45.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383965469",
-      "title": "בלשכת נתניהו מפעילים לחץ על שרון שרעבי להתנגד לממשלה",
-      "summary": "שעות לפני הצבעת האמון, ביקר שרעבי בקבר אחיו יוסי, שנחטף ונרצח על ידי מחבלי חמאס. זאת בזמן שבסביבת נתניהו מנסים לגייס מתנגדים להקמת ממשלת איזנקוט באמצעות משפחות שכולות ומי שמזוהים עם אירועי 7 באוקטובר",
-      "link": "https://www.walla.co.il/news/politics/383965469",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-10T11:21:45.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1397294",
-      "title": "הקבינט של איזנקוט יוצא לדרך - ויש הבדל אחד בולט לעומת נתניהו",
-      "summary": "הקבינט המדיני-ביטחוני בראשות איזנקוט יצטמצם מ-11 לשמונה חברים, בהם רמטכ\"ל, ראש שב\"כ ושר ביטחון לשעבר. בהרכב החדש יכהנו שישה גברים ושתי נשים, ששיעורן בקבינט יעלה לרבע מחבריו",
-      "link": "https://www.maariv.co.il/news/politics/article-1397294",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-10T11:21:10.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1397292",
-      "title": "האמת מאחורי הפיצוץ במרכז הגרעין הרוסי",
-      "summary": "הפיצוץ אירע במבנה של מחלקה 19 במפעל מספר 1, כחמישה קילומטרים ממרכז סארוב, והיה עז במיוחד עד שהגופות הושחתו קשות. קרוביו של אחד הקורבנות ספד: \"איך יקיריו אמורים להמשיך הלאה?\"",
-      "link": "https://www.maariv.co.il/news/world/article-1397292",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-10T11:20:35.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/tech/animals/article/22037255",
-      "title": "בלי להפעיל כוח: 3 דרכים לגרום לכלב להפסיק למשוך ברצועה",
-      "summary": "סיזר מילאן מדגים כיצד מיקום הרצועה והאנרגיה של הבעלים קובעים אם הטיול יהפוך למאבק כוחות • למה רתמת גוף מעודדת משיכה ואיך תרגיעו גם כלב דומיננטי ברגעים ספורים",
-      "link": "https://www.israelhayom.co.il/tech/animals/article/22037255",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T11:20:25.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1397285",
-      "title": "1,130 עבירות תנועה: הפך לשיאן הקנסות - ורישיונו עדיין בתוקף",
-      "summary": "אלי מבזבז, יהודי מברוקלין, חצה צמתים באור אדום, נסע במהירות מופרזת ליד בתי ספר וצבר 25 דוחות בתוך 29 שעות בלבד. הוריו שילמו יותר מ-71 אלף דולר, ואמו מסבירה: \"הוא עדיין נער\"",
-      "link": "https://www.maariv.co.il/news/viral/article-1397285",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-10T11:19:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/recommendations/article/22028928",
-      "title": "הטעות בבישול באינדוקציה שעלולה לעלות לכם ביוקר",
-      "summary": "הן מהירות, יעילות וחסכוניות באנרגיה, אבל הרגל בישול שנראה תמים בכיריים גז עלול לגרום לנזק של ממש כשעוברים לאינדוקציה • שינוי קטן בהרגלי הבישול יכול לחסוך לכם כסף, למנוע ארוחות שרופות ובמקרים קיצוניים גם להגן על בריאותכם",
-      "link": "https://www.israelhayom.co.il/food/recommendations/article/22028928",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T11:18:16.000Z"
     }
   ]
 }
