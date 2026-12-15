@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T18:15:51.834Z",
+  "updatedAt": "2026-12-15T18:31:03.375Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,13 +32,85 @@
   ],
   "items": [
     {
-      "id": "kikar:https://www.kikar.co.il/news/materna-complaints-parents-health-ministry",
+      "id": "walla:https://www.walla.co.il/news/politics/383966187",
+      "title": "בליכוד מעריכים: נתניהו לא יחרים את ועדת החקירה הממלכתית",
+      "summary": "גורמים בכירים בליכוד מעריכים כי יו\"ר האופוזיציה ישתף פעולה עם הוועדה, שאת חבריה ימנה נשיא בית המשפט העליון יצחק עמית",
+      "link": "https://www.walla.co.il/news/politics/383966187",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-15T18:30:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/hasidism/satmar-rebbe-lights-historic-menorah",
+      "title": "דורות של קדושה | הרבי מסאטמר הדליק במנורה ההיסטורית של ה'קדושת יו\"ט'",
+      "summary": "תיעוד מרהיב מימי החנוכה בצל האדמו\"ר מסאטמר במרכז החסידות בווילאמסבורג • בליל נר שביעי הדליק הרבי בהתרגשות מיוחדת במנורת הכסף המיוחסת של הרה\"ק בעל ה'קדושת יו\"ט' זיע\"א • וגם, תיעוד מתפילת שחרית יוקדת עם אלפי ילדי החמד שזכו בהמשך לקבל 'מעות חנוכה' (חסידים)",
+      "link": "https://www.kikar.co.il/hasidism/satmar-rebbe-lights-historic-menorah",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-15T18:28:27.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/news/eisenkot-orders-netanyahu-security-review",
+      "title": "הנקמה של איזנקוט: הורה \"לבחון מחדש את האבטחה לנתניהו\" - והתגובה הזועמת",
+      "summary": "הוועדה המייעצת צפויה לדון מחדש במעטפת האבטחה של ראש הממשלה לשעבר ובני משפחתו, לרבות משך ההגנה על שרה נתניהו והיחידה שתופקד עליה | במקביל, בלשכת ראש הממשלה מבקשים לפנות את בני הזוג מהדירה בירושלים – אך בשב\"כ מסתייגים מהמהלך בשלב זה (חדשות)",
+      "link": "https://www.kikar.co.il/news/eisenkot-orders-netanyahu-security-review",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-15T18:25:37.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383966190",
+      "title": "לא אמר את זה? קודמו של מנסור עבאס בריאיון דרמטי",
+      "summary": "בריאיון שפורסם ברשת אלג'זירה טוען יו\"ר רע\"ם לשעבר שהיו\"ר הנוכחי, מנסור עבאס, לא הגדיר את חמאס כארגון טרור. זאת למרות הראיון המפורש של עבאס וחרף התגובה החד משמעית מצד ארגון הטרור עצמו",
+      "link": "https://www.walla.co.il/news/politics/383966190",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-15T18:17:21.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/bkuzmwy11mx",
+      "title": "הקבינט כונס לראשונה: עסק בכל הזירות",
+      "summary": "ראש הממשלה איזנקוט כינס את חברי הקבינט לישיבה ראשונה. הם נדרשו בין השאר לחתום על מסמכי סודיות",
+      "link": "https://www.ynet.co.il/news/article/bkuzmwy11mx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-15T18:15:28.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22073865",
+      "title": "בלי רגשות אשם: יעל שלביה ולאנס סטרול דביקים מתמיד",
+      "summary": "הדוגמנית ובן זוגה מסרבים להיפרד מהמתוק של חנוכה. בסטורי שפרסמה נראים השניים כשהם יושבים ברכב ומחסלים יחד מגש עמוס בסופגניות מושחתות",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22073865",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-15T18:13:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/22073727",
+      "title": "באיחור אופנתי: יעל שלביה ולאנס סטרול לא עומדים בפיתוי",
+      "summary": "בזמן שכולנו כבר נפרדנו מחנוכה, הדוגמנית ונהג הפורמולה 1 החליטו להשלים פערים • התיעוד הזוגי והמשעשע מתוך הרכב לא השאיר הרבה מקום לדמיון",
+      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22073727",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-15T18:12:07.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/materna-complaints-parents-health-ministry",
       "title": "ההורים מספרים על סיוט בלילות: התלונות נגד מטרנה - וכך הגיב משרד הבריאות",
       "summary": "הורים רבים מתלוננים על הקאות, שלשולים וצרחות ממושכות בקרב תינוקות שצרכו את פורמולת מטרנה \"אקסטרה קר\" שהרכבה שונה לאחרונה • בעקבות הסערה הוגשה בקשה לתביעה ייצוגית בטענה שהחברה לא יידעה כראוי את הציבור על השינוי • משרד הבריאות פתח בבדיקה אך מביע סקפטיות באשר לקשר לתסמינים, ומטרנה מבהירה: \"התהליך היה מבוקר ומאושר\" (חדשות)",
-      "link": "https://www.kikar.co.il/news/materna-complaints-parents-health-ministry",
+      "link": "https://www.kikar.co.il/israel-news/materna-complaints-parents-health-ministry",
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-15T18:08:22.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/weather/article/22072272",
+      "title": "הגשם חוזר, השיא עוד לפנינו - ומתי נוכל שוב ליהנות מהשמש?",
+      "summary": "הגשמים יתחזקו בהדרגה ויתפשטו מהצפון עד לצפון הנגב, כשהשיא צפוי במחצית הראשונה של יום חמישי • במישור החוף ובשרון צפויים לרדת עד 60 מ\"מ של גשם ביממה, וקיים חשש לשיטפונות בנחלי מדבר יהודה • לקראת סוף השבוע צפוי שינוי במגמה ומזג האוויר יהיה נוח לפעילויות בחוץ",
+      "link": "https://www.israelhayom.co.il/weather/article/22072272",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-15T18:01:00.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/kipot-shchorot/black-kippahs-december-15",
@@ -106,7 +178,7 @@
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22073794",
       "title": "מסמך שהודלף: \"טראמפ? יותר 'אנגרי בירד' מברווז צולע\"",
-      "summary": "",
+      "summary": "שגריר בריטניה בוושינגטון כתב לרה\"מ ברנהאם לקראת פסגת ה-G20 שהתבוסה בבחירות האמצע לא ריסנה את טראמפ, ושהבית הלבן \"יחריף את הקו ולא ייסוג\" • במזכר, שחשף ה\"טיימס\", נכתב גם ש\"החברות\" עם פוטין והעוינות כלפי איראן הן מכשולים לפתרון, ושההתעסקות בחנינות נובעת מחשש מתיקי שחיתות • בלונדון פתחו בחקירת הדלפה: לשגריר יש אמון מלא",
       "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22073794",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
@@ -168,6 +240,15 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1399088",
+      "title": "ברק סרי מעריך: דרמה פוליטית בגוש נתניהו ממש בקרוב",
+      "summary": "בכיר בליכוד מעריך כי ש\"ס עשויה להצטרף לממשלת איזנקוט וכי ההצבעות על התקציב יהיו ההזדמנות היחידה של נתניהו להפילה. במקביל, דרעי מבהיר כי ש\"ס תישאר מחוץ לקואליציה, בהתאם להחלטת מועצת חכמי התורה",
+      "link": "https://www.maariv.co.il/news/politics/article-1399088",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-15T17:24:38.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1399088",
       "title": "דרעי מסרב להצטרף לממשלת איזנקוט - בליכוד חוששים מהאיש שיהפוך הכול",
       "summary": "בכיר בליכוד מעריך כי ש\"ס עשויה להצטרף לממשלת איזנקוט וכי ההצבעות על התקציב יהיו ההזדמנות היחידה של נתניהו להפילה. במקביל, דרעי מבהיר כי ש\"ס תישאר מחוץ לקואליציה, בהתאם להחלטת מועצת חכמי התורה",
       "link": "https://www.maariv.co.il/news/politics/article-1399088",
@@ -205,7 +286,7 @@
     {
       "id": "israelhayom:https://www.israelhayom.co.il/health/article/22073399",
       "title": "\"הילדה התחילה להקיא ולשלשל\": ההורים פנו לביהמ\"ש נגד מטרנה",
-      "summary": "12 הורים הגישו בקשה לאישור תביעה ייצוגית נגד אסם-נסטלה, בטענה שלא הוזהרו מפני תופעות הלוואי האפשריות בעקבות השינוי • יותר מ-3,000 הורים דורשים להקים ועדת בדיקה • משרד הבריאות הבהיר כי טרם הוכח קשר סיבתי בין שינוי ההרכב לתופעות המדווחות, וכי אין הנחיה להפסיק את השימוש במוצרים • מטרנה: \"כל המוצרים בטוחים לשימוש\"",
+      "summary": "12 הורים הגישו בקשה לאישור תביעה ייצוגית נגד אסם-נסטלה • יותר מ-3,000 הורים דורשים להקים ועדת בדיקה • משרד הבריאות דורש ממטרנה נתונים נוספים, אך מבהיר כי טרם הוכח קשר סיבתי • מטרנה: \"כל המוצרים בטוחים לשימוש\"",
       "link": "https://www.israelhayom.co.il/health/article/22073399",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
@@ -601,7 +682,7 @@
     {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1399065",
       "title": "סדר היום של אביגדור ליברמן מול רצועת עזה נחשף - וזה מה שידוע כעת",
-      "summary": "שר הביטחון צפוי לפגוש בקרוב מספר גורמים מטעם \"מועצת השלום לעזה\", על רקע כניסתו לתפקיד. כמו כן, הוא יקיים דיון ראשון באוגדת עזה",
+      "summary": "שר הביטחון צפוי לפגוש בקרוב מספר גורמים מטעם \"מועצת השלום לעזה\", על רקע כניסתו לתפקיד. כמו כן, הוא יקיים דיון ראשון עם ראשי הצבא בנושא",
       "link": "https://www.maariv.co.il/news/military/article-1399065",
       "source": "מעריב",
       "sourceKey": "maariv",
@@ -27462,105 +27543,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-10T18:34:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22042329",
-      "title": "בעקבות החלפת הממשלה: חזרת משחקי היורוליג עשויה לקבל תפנית",
-      "summary": "גורמים בכירים בענף מעריכים כי במידה שתהיה יציבות פוליטית והמלחמה תופסק, לצד הרישיון הצפוי של הפועל תל אביב ביורוליג, הדברים עשויים להוביל לחזרת המשחקים לישראל כבר העונה • גל מקל: \"אני חושב שזה אפשרי\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22042329",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T18:28:37.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22042329",
-      "title": "בעקבות החלפת הממשלה: חזרת המשחקים האירופיים לישראל מתקרבת",
-      "summary": "גורמים בכירים בענף מעריכים כי היציבות הפוליטית והפסקת המלחמה, לצד הרישיון הצפוי של הפועל תל אביב ביורוליג, עשויים להוביל לחזרת המשחקים לישראל כבר העונה • גל מקל: \"אני חושב שזה אפשרי\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22042329",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T18:28:37.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22042227",
-      "title": "ממנכ\"ל משרד רה\"מ ועד השגריר בלונדון: רשימת המינויים שמחכים לאיזנקוט",
-      "summary": "במוסד לביטוח לאומי חסר מנכ\"ל קבוע זה יותר מארבע שנים על רקע גירעון אקטוארי של יותר מ-800 מיליארד שקלים, ובלונדון אין לישראל שגריר קבוע לאחר השעייתו של צחי ברוורמן • מנהלת הליטיגציה בתנועה לאיכות השלטון עו\"ד יעל בלוך מזהירה כי ריבוי ממלאי מקום פוגע בעצמאות המקצועית ובאמון הציבור",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22042227",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T18:28:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/magazine/hashavua/article/22041177",
-      "title": "גיוס? האיום שבאמת מפחיד את הנהגת החרדים",
-      "summary": "החיבור בין יהדות התורה לגוש השינוי נראה כמו שידוך פוליטי נטול מכנה אידיאולוגי משותף • אלא שמאחוריו מסתתר מאבק על זהות, שייכות וגבולות החברה החרדית • מול הבדלנות של הרב לנדו ניצב חזונו של הרב עובדיה יוסף, שממשיך לפעום",
-      "link": "https://www.israelhayom.co.il/magazine/hashavua/article/22041177",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T18:27:44.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/knesset-votes-sworn-in-38th-government",
-      "title": "מיד: ח\"כ מאיר פרוש ינאם במליאת הכנסת",
-      "summary": "מליאת הכנסת התכנסה היום לדיון שבסופו תתקיים ההצבעה על השבעת הממשלה ה-38 בראשות גדי איזנקוט | גולדקנופף הבהיר: \"כשזה מגיע לתורת ישראל אין ימין ואין שמאל. נלך עם מי שיסייע לעולם התורה\" | נתניהו תקף: \"הממשלה הזאת נשלטת לחלוטין על ידי תומכי טרור. לא תשרדו שבוע בלי בל\"ד\" (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/knesset-votes-sworn-in-38th-government",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-10T18:27:38.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/knesset-votes-sworn-in-38th-government",
-      "title": "אחמד טיבי צועק בערבית נגד נתניהו וממשלתו",
-      "summary": "מליאת הכנסת התכנסה היום לדיון שבסופו תתקיים ההצבעה על השבעת הממשלה ה-38 בראשות גדי איזנקוט | גולדקנופף הבהיר: \"כשזה מגיע לתורת ישראל אין ימין ואין שמאל. נלך עם מי שיסייע לעולם התורה\" | נתניהו תקף: \"הממשלה הזאת נשלטת לחלוטין על ידי תומכי טרור. לא תשרדו שבוע בלי בל\"ד\" (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/knesset-votes-sworn-in-38th-government",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-10T18:26:24.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22042150",
-      "title": "\"הקברניט חנק את טייס המשנה\": קטטה בקוקפיט באמצע טיסה",
-      "summary": "מטוס עם 187 נוסעים כבר התכונן לנחיתה בבוסאן שבדרום קוריאה, ואז פרצה קטטה בתא הטייס בין הקברניט לטייס המשנה • המטוס סטה ממסלולו ונכנס לסיבובי המתנה באוויר • והצעד שעשה טייס המשנה באמצע העימות הוא שחשף את כל הפרשה",
-      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22042150",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T18:25:55.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/sjcc9polmx",
-      "title": "נקבעה פגישת חפיפה בין איזנקוט לנתניהו, לא צפוי טקס חילופים",
-      "summary": "פגישת החפיפה בין ראש הממשלה הנכנס ליוצא צפויה להיערך מחר. בדומה לחילופים בין נתניהו לבנט ב-2021, לא צפוי להתקיים טקס חילופים רשמי",
-      "link": "https://www.ynet.co.il/news/article/sjcc9polmx",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-10T18:25:39.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/knesset-votes-sworn-in-38th-government",
-      "title": "אחמד טיבי עלה לדוכן וספג קריאות: \"תומך טרור\"",
-      "summary": "מליאת הכנסת התכנסה היום לדיון שבסופו תתקיים ההצבעה על השבעת הממשלה ה-38 בראשות גדי איזנקוט | גולדקנופף הבהיר: \"כשזה מגיע לתורת ישראל אין ימין ואין שמאל. נלך עם מי שיסייע לעולם התורה\" | נתניהו תקף: \"הממשלה הזאת נשלטת לחלוטין על ידי תומכי טרור. לא תשרדו שבוע בלי בל\"ד\" (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/knesset-votes-sworn-in-38th-government",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-10T18:23:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22041960",
-      "title": "עומר מילר על האינטימיות עם אשתו: \"גמישות מחשבתית\"",
-      "summary": "השף שעבר לאחרונה לתאילנד עם משפחתו שיתף בפתיחות כי הלינה המשותפת עם הילדים לא מפריעה לאינטימיות עם בת זוגו שירנקה, והרחיב על הפתרונות היצירתיים: \"יש עוד חדרים בבית\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22041960",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T18:21:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22042196",
-      "title": "שבר שתיקה: ארגין עתמאן התייחס להצעה מהפועל תל אביב",
-      "summary": "המאמן הטורקי הגיב לראשונה לדיווח על פנייתו של עופר ינאי, לא פסל את האפשרות שיאמן בישראל והתייחס למצב הביטחוני: \"כל אירופה נסערת ממה שקרה בשנים האחרונות\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22042196",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T18:18:58.000Z"
     }
   ]
 }
