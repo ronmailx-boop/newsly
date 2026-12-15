@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T05:15:46.576Z",
+  "updatedAt": "2026-12-15T05:31:01.700Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/news/zamir-ofir-oppose-draft-evader-arrest-freeze",
+      "title": "קשיים בדרך: הרמטכ\"ל והפצ\"ר מתנגדים נחרצות להקפאת מעצר תלמידי ישיבות",
+      "summary": "בדיון פנימי בצה\"ל מתחו הרמטכ\"ל והפצ\"ר ביקורת על הכוונה לעצור את האכיפה • הפצ\"ר: \"אין שום דרך לפטור מגזר אחד\" | הרמטכ\"ל: \"מפקדי צה\"ל הם לא שחקנים פוליטיים\" (צבא וביטחון)",
+      "link": "https://www.kikar.co.il/news/zamir-ofir-oppose-draft-evader-arrest-freeze",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-15T05:26:24.000Z"
+    },
+    {
+      "id": "walla:https://finance.walla.co.il/item/3879542",
+      "title": "חתך בבשר החי: ויתר על ג'וב חלומות כדי לחזור לכהן כחבר כנסת",
+      "summary": "חתך בבשר החי: ויתר על ג'וב חלומות כדי לחזור לכהן כחבר כנסת",
+      "link": "https://finance.walla.co.il/item/3879542",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-15T05:25:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/opinions/article/22067131",
+      "title": "סערת \"הרוב היהודי\": האם תאגיד השידור הציבורי הפך לארגון לסתימת פיות?",
+      "summary": "ההנחיה לעובדי התאגיד שלא להשתמש בביטוי עוררה סערה והציתה מחדש את הוויכוח על גבולות חופש הביטוי • מאחורי המהלך מסתתר ניסיון להכתיב לציבור מה מותר לומר ומה אסור לחשוב",
+      "link": "https://www.israelhayom.co.il/opinions/article/22067131",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-15T05:09:03.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/israel-news/jerusalem-fire-rescue-53-trapped",
       "title": "לילה של חילוצים בלב ירושלים: 53 לכודים חולצו מהשריפה במגדל העיר",
       "summary": "השריפה פרצה במפלס התת-קרקעי של מגדל בן 20 קומות והתפשטה דרך פיר החשמל לקומות העליונות • 23 בני אדם פונו לקבלת טיפול רפואי, בהם שניים במצב קשה וארבעה בינוני • שני לוחמי אש נפגעו קל לאחר שהעניקו את מערכות הנשימה שלהם למחולצים • בבדיקת כבאות התברר: למבנה אין אישור כבאות מאז 2016 (חדשות)",
@@ -39,6 +66,24 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-15T05:08:43.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/recipes/article/22036475",
+      "title": "סיר אחד, אפס מאמץ: פתיתים וקציצות עוף עם טוויסט מפתיע",
+      "summary": "קציצות עוף עסיסיות עם עשבי תיבול ופתיתים שסופגים את כל הטעמים בזמן הבישול • כמה תוספות לא שגרתיות הופכות את הארוחה הביתית המוכרת למנה עם אופי אחר לגמרי",
+      "link": "https://www.israelhayom.co.il/food/recipes/article/22036475",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-15T05:08:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/restaurant-reviews/article/22061800",
+      "title": "לא רק מסעדה: בדקנו את מתחם הבילוי החדש של השף גיא פרץ",
+      "summary": "עם 300 מקומות ישיבה, מטבח באש גלויה, חדר סיגרים, יותר מ-100 סוגי יין והופעות חיות, מתחם הבילוי הכשר החדש של גיא וימית פרץ מציע הרבה יותר מארוחה • הגענו לבדוק אם גם האוכל והשירות עומדים בסטנדרט שמציבה האווירה",
+      "link": "https://www.israelhayom.co.il/food/restaurant-reviews/article/22061800",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-15T05:03:00.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/haredim-news/haredi-mks-help-repeal-attorney-general-law",
@@ -426,6 +471,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-15T00:36:21.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/sj1gnapgxg",
+      "title": "עשרות לכודים חולצו ממגדל בוער בירושלים, שניים במצב קשה",
+      "summary": "כוחות הצלה גדולים הוזעקו ל\"מגדל העיר\" בעקבות שריפה שפרצה בו, ואחרי 3 שעות השיגו שליטה על האש וחילצו את כל הלכודים. דיירים נופפו עם פנסים מהחלונות, חולצה משפחה שתועדה קוראת לעזרה עם פעוטה על הידיים. 54 פצועים פונו מהזירה, רובם במצב בינוני וקל. לבניין לא היה אישור כבאות מאז 2016",
+      "link": "https://www.ynet.co.il/news/article/sj1gnapgxg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-15T00:28:04.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/sj1gnapgxg",
@@ -912,6 +966,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-14T21:24:45.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/israel/article-1398764",
+      "title": "מחדל השריפה בירושלים: 10 שנים הבניין ללא אישורים, עשרות כמעט שילמו בחייהם",
+      "summary": "שרפה פרצה בגורד שחקים ברחוב בן יהודה בירושלים, הושגה שליטה על האש. 53 לכודים חולצו, 2 פונו במצב קשה לבית החולים. עשרות צוותי כיבוי לקחו חלק במאמצים להשתלטות על הלהבות",
+      "link": "https://www.maariv.co.il/news/israel/article-1398764",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-14T21:23:55.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/israel/article-1398764",
@@ -27570,60 +27633,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-10T05:35:08.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1397163",
-      "title": "האזהרה שלא עצרה את טראמפ: מה ידע הממשל לפני המלחמה",
-      "summary": "13 ימים לפני המתקפה על איראן, מפקד סנטקום הזהיר את ממשל טראמפ מפני מדינה כושלת ומשטר קיצוני יותר, ודחה את התרחיש שהציגה ישראל. עשרה חודשים אחרי, האזהרה מקבלת משמעות חדשה",
-      "link": "https://www.maariv.co.il/news/world/article-1397163",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-10T05:28:18.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1397163",
-      "title": "בשונה מעמדת ישראל: האזהרה שקיבל טראמפ - שבועיים לפני שתקף באיראן",
-      "summary": "13 ימים לפני המתקפה על איראן, מפקד סנטקום הזהיר את ממשל טראמפ מפני מדינה כושלת ומשטר קיצוני יותר, ודחה את התרחיש שהציגה ישראל. עשרה חודשים אחרי, האזהרה מקבלת משמעות חדשה",
-      "link": "https://www.maariv.co.il/news/world/article-1397163",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-10T05:28:18.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22034070",
-      "title": "58 תומכים ושלושה מתנדנדים: מי יצביע בעד ונגד ממשלת איזנקוט",
-      "summary": "שעות לפני השבעת הממשלה ה-38, תמונת ההצבעה בכנסת מתחילה להתבהר • הרוב הדרוש להקמת הממשלה מסתמן כמובטח, אך שלושה חברי כנסת עדיין עשויים לשנות את מאזן הכוחות • גם בתרחיש המיטבי מבחינת איזנקוט, הממשלה תקום ללא רוב של 61 חברי כנסת מסיעות יהודיות - בניגוד להצהרות שנשמעו בגוש השינוי",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22034070",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T05:27:04.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22034070",
-      "title": "58 תומכים ושלושה מתנדנדים: המבחן של איזנקוט",
-      "summary": "שעות לפני השבעת הממשלה ה-38, תמונת ההצבעה בכנסת מתחילה להתבהר • הרוב הדרוש להקמת הממשלה מסתמן כמובטח, אך שלושה חברי כנסת עדיין עשויים לשנות את מאזן הכוחות • גם בתרחיש המיטבי מבחינת איזנקוט, הממשלה תקום ללא רוב של 61 חברי כנסת מסיעות יהודיות - בניגוד להצהרות שנשמעו בגוש השינוי",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22034070",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T05:27:04.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/healthy/health-news/383963782",
-      "title": "הד\"ר שמתה וחזרה לחיים ראתה את עתיד האנושות - והוא מטריד",
-      "summary": "ד\"ר פונטאה דיאנטי, בעלת דוקטורט בפסיכולוגיה, מספרת שבמהלך אשפוז בטיפול נמרץ ראתה חיזיון מטריד ושמעה קול שזיהתה כקולו של אלוהים. לדבריה, הוא הציב בפניה בחירה",
-      "link": "https://www.walla.co.il/healthy/health-news/383963782",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-10T05:21:00.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383965393",
-      "title": "\"אהרוג סוכן FBI עם דרכון ישראלי”: נעצר חשוד באיומים",
-      "summary": "חאלד חמידאן, תושב פורטו ריקו, חשוד כי איים לרצוח סוכנים פדרליים וטען כי המוסד הישראלי שולט בבולשת הפדרלית האמריקנית. מתצהיר שהוגש עולה כי שלח יותר מ-1,100 הודעות דואר אלקטרוני לקצין בארגון",
-      "link": "https://www.walla.co.il/news/world/383965393",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-10T05:16:00.000Z"
     }
   ]
 }
