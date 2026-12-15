@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T00:15:54.215Z",
+  "updatedAt": "2026-12-15T00:31:10.516Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/sj1gnapgxg",
+      "title": "הושגה שליטה מלאה בשריפה במגדל בי-ם, שני פצועים במצב קשה; 53 לכודים חולצו",
+      "summary": "כוחות גדולים של כבאות והצלה ומד\"א הוזעקו ל\"מגדל העיר\" בבירה, בעקבות שריפה שפרצה בבניין. דיירים נופפו עם פנסים מהחלונות. חולצה המשפחה שתועדה קוראת לעזרה עם פעוטה על הידיים. 21 פצועים פונו מהזירה",
+      "link": "https://www.ynet.co.il/news/article/sj1gnapgxg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-15T00:28:04.000Z"
+    },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22066817",
       "title": "במקביל למכירה לסעודיה: ארדואן מסיר את המכשול בדרך ל-F-35",
@@ -426,6 +435,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-14T21:24:45.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/israel/article-1398764",
+      "title": "הוכרזה \"פקודת אש\": 53 לכודים חולצו בשרפה בגורד השחקים בירושלים",
+      "summary": "שרפה פרצה בגורד שחקים ברחוב בן יהודה בירושלים, הושגה שליטה על האש. 53 לכודים חולצו, 2 פונו במצב קשה לבית החולים",
+      "link": "https://www.maariv.co.il/news/israel/article-1398764",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-14T21:23:55.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/israel/article-1398764",
@@ -27525,15 +27543,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-10T00:36:53.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/article/22034018",
-      "title": "הרופאים נדהמו: הנערה נבהלה מאמה - ובלעה את הטלפון",
-      "summary": "רופאים בבית החולים האוניברסיטאי BRD בעיר גוראכפור שבהודו חילצו בניתוח טלפון נייד מקיבתה של נערה בת 17, ומסרו כי מצבה יציב והיא מתאוששת • לפי הדיווחים בהודו, הנערה בלעה את המכשיר ושתתה מים לאחר שנבהלה כשאמה נכנסה לחדר במהלך שיחה, והזנתה הופסקה בשל נפיחות ונגעים פנימיים",
-      "link": "https://www.israelhayom.co.il/news/world-news/article/22034018",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T00:26:35.000Z"
     }
   ]
 }
