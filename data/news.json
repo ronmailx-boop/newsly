@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T21:46:04.437Z",
+  "updatedAt": "2026-12-15T22:01:20.111Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/israel-news/jerusalem-protest-arab-drivers-attacked",
+      "title": "הפגנת ימין סוערת בירושלים: רוכב אופנוע ערבי איבד שליטה וביצע תאונה, נהג אוטובוס יצא וברח",
+      "summary": "אירועים אלימים וחריגים בכניסה לירושלים ובכביש בגין במהלך הפגנת ימין נגד הממשלה | מפגינים תקפו נהגים ערבים שחלפו במקום, בהם רוכב אופנוע שאיבד שליטה ונפצע, נהגת מבוגרת שרכבה נופץ ונהג אוטובוס שנאלץ להימלט ולנטוש | המשטרה הפעילה כוח ומכת\"זית ועצרו לפחות שלושה (אקטואליה, בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/jerusalem-protest-arab-drivers-attacked",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-15T21:46:16.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/sytvngyzmg",
+      "title": "\"איש המפתח\" של האמריקנים בישראל - ובליץ הפגישות עם בכירים במועצת טראמפ",
+      "summary": "כדי להאיץ את יישום תוכנית \"20 הנקודות\", ולקראת פגישת טראמפ-איזנקוט בפלורידה, ליברמן מקדם סדרת דיונים. על הפרק: מנכ\"ל מועצת השלום, ראש ממשלת בריטניה לשעבר ואוגדת עזה. וגם: קרב הגרסאות על המהלך להוצאת אלפי שוטרים פלסטינים לאימונים במצרים",
+      "link": "https://www.ynet.co.il/news/article/sytvngyzmg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-15T21:45:09.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/pindrus-protest-reservists-jerusalem",
+      "title": "״נלחמנו בשבילך״: מילואימניקים דתיים בהפגנה מול בית פינדרוס",
+      "summary": "מחאה של מילואימניקים דתיים מול ביתו של ח״כ יצחק פינדרוס ברובע היהודי בירושלים נגד הקמת הממשלה: ״אנחנו לא נשתוק, אתה צריך להגיד לא לממשלה הרעה הזו״ • במקביל, ההפגנות נמשכות בכניסה לעיר ובמוקדים נוספים ברחבי הארץ • המשטרה מדווחת על שלושה עצורים (בארץ)",
+      "link": "https://www.kikar.co.il/haredim-news/pindrus-protest-reservists-jerusalem",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-15T21:35:59.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/haredim-news/religious-reservists-protest-outside-pindrus-house",
       "title": "״חודש לא יצאנו מהנמר״: מילואימניקים דתיים בהפגנה מול בית פינדרוס",
       "summary": "מחאה של מילואימניקים דתיים מול ביתו של ח״כ יצחק פינדרוס ברובע היהודי בירושלים נגד הקמת הממשלה: ״אנחנו לא נשתוק, אתה צריך להגיד לא לממשלה הרעה הזו״ • במקביל, ההפגנות נמשכות בכניסה לעיר ובמוקדים נוספים ברחבי הארץ • המשטרה מדווחת על שלושה עצורים (בארץ)",
@@ -43,11 +70,20 @@
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1399152",
       "title": "חברת מפלגתו של גדי איזנקוט: \"לא יודעת אם אצליח לשמור על ערכי הימין\"",
-      "summary": "בשיחה שקיימה עם מפגינים מתחת לביתה, שיתפה חברת הכנסת טל אוחנה ממפלגתו של איזנקוט, בנוגע להתלבטות על ההצבעה בעד הקמת הממשלה: \"לא יודעת להגיד אם אצליח\"",
+      "summary": "בשיחה שקיימה עם מפגינים מתחת לביתה, שיתפה חברת הכנסת טל אוחנה ממפלגתו של איזנקוט, בנוגע להתלבטות על ההצבעה בעד הקמת הממשלה. כמו כן, היא גם התייחסה למפלגתו של מנסור עבאס",
       "link": "https://www.maariv.co.il/news/politics/article-1399152",
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-15T21:35:16.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383966212",
+      "title": "כאוס בירושלים: המפגינים חוסמים כבישים ותוקפים נהגים ערביים",
+      "summary": "שלושה מפגינים נעצרו תחילה בחשד לתקיפת שוטרים ויידוי אבן לעבר משאית, ובהמשך נעצר חשוד נוסף בתקיפת שוטרת. המשטרה החלה לפנות את הצירים תוך שימוש בכוח ובאמצעים לפיזור הפגנות",
+      "link": "https://www.walla.co.il/news/israel/383966212",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-15T21:35:12.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383966212",
@@ -27390,204 +27426,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-10T22:04:04.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra14984808",
-      "title": "יש החמרה ביחס לטרור הגבעות, אבל השינוי עוד לא הגיע ליו\"ש",
-      "summary": "איומי הסנקציות הבינלאומיות, הסיקור העולמי, ההצהרות של מחנה איזנקוט, העתירה התקדימית לבג\"ץ, ההתבטאות של יצחק עמית והמפקדה החדשה של מג\"ב ‑ כל אלה מרמזים סוף–סוף על החמרת היחס לטרור הגבעות | אבל הפלסטינים בכפר המכותר בורקה, מהקורבנות הבולטים של אלימות המתנחלים, לא רואים הבדל בשטח: \"מגרשים אותם והם חוזרים. שום דבר לא מפחיד אותם\"",
-      "link": "https://www.ynet.co.il/news/article/yokra14984808",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-10T22:00:00.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra14975884",
-      "title": "\"התחילו לפקפק בצווי 8 שקיבלתי\" | הם יצאו למלחמה, זה עלה להם במקום העבודה",
-      "summary": "ככל שחרבות ברזל מתארכת, הסבלנות של המעסיקים הישראלים הולכת ומתקצרת. מילואימניקים שפוטרו אחרי מאות ימים של שירות מספרים על זימונים לשימוע בעודם במדים, על הסכמי פרישה שנחתמו בלית ברירה ועל הדילמה שבין הנאמנות לחברים בחזית לבין האחריות לפרנסה ולמשפחה בבית",
-      "link": "https://www.ynet.co.il/news/article/yokra14975884",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-10T22:00:00.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra14983426",
-      "title": "מה יהיה פה. ומה לא / רענן שקד",
-      "summary": "ממשלה חדשה זה יופי, אבל בינינו, כולנו כבר די יודעים למה אפשר לצפות כאן ולמה פחות",
-      "link": "https://www.ynet.co.il/news/article/yokra14983426",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-10T22:00:00.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/z36rgv2dw",
-      "title": "על הכתפיים שלו: להבריא את החברה הישראלית",
-      "summary": "גדי, מטאור: רק שני ראשי ממשלה הגיעו לתפקיד זמן כה קצר אחרי שנבחרו לכנסת. אבל זה נגמר רע | היסטורי: גוש נתניהו–חרדים פורק, דרעי שבור מכך שיהדות התורה במשרד הפנים | האכזבה: מצביעי השינוי העדיפו לפני הבחירות לשבת עם נתניהו, או ללכת שוב לבוחר, על פני ממשלה עם חרדים | בכיר בליכוד: \"המדינה תבער\"",
-      "link": "https://www.ynet.co.il/news/article/z36rgv2dw",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-10T22:00:00.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra14980998",
-      "title": "סמים, שוחד ופינוקים: מפקד יאח\"ס חושף את הקשרים בין אנשי שב\"ס לעולם התחתון",
-      "summary": "מקשרים מיניים אסורים, דרך עבירות אלימות ועד הברחות פלאפונים זעירים לבתי כלא ביטחוניים. סנ\"צ אלישע קוגן, מפקד יאח\"ס ‑ היחידה הארצית לחקירת סוהרים ‑ מדבר לראשונה על האתגרים בפיקוח על אנשי החוק מאחורי הסורגים, איך נלחמים בפיתויים לקבל שוחד, העלייה במספר התיקים שנפתחו מאז 7 באוקטובר ולמה כל תלונה, גם של האסיר המתועב ביותר, זוכה למענה",
-      "link": "https://www.ynet.co.il/news/article/yokra14980998",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-10T22:00:00.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra14985705",
-      "title": "בלי ימי חסד: בעולם הערבי כולם מחכים לגדי",
-      "summary": "באזור מביטים במהפך בישראל בהקלה ובחשדנות, והציפיות מדודות | בטהרן ובביירות מנסים לפענח אם פני רה\"מ הנכנס לתקיפה או לריסון, בזירה הפלסטינית ובדמשק מחכים לשינוי בשטח, השותפות הוותיקות לשלום מצפות לאתחול דיפלומטי, וריאד — לקבלות ברורות | בלי ימי חסד, איזנקוט יצטרך לגבש תפיסת ביטחון חדשה ולחבר כל מהלך צבאי לפעילות מדינית",
-      "link": "https://www.ynet.co.il/news/article/yokra14985705",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-10T22:00:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/pisces/article/22014105",
-      "title": "מזל דגים, תחזית הורוסקופ שבועית, לשבוע של 11.12.2026 - 17.12.2026",
-      "summary": "אתם חשים חוסר ודאות מבחינת המקום שאתם נמצאים בו, ומתעורר בכם צורך להתנתק ממה שמפריע לכם. תנו לזמן לעשות את שלו, ותבינו מה נכון עבורכם",
-      "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/22014105",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T21:50:01.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aquarius/article/22014104",
-      "title": "מזל דלי, תחזית הורוסקופ שבועית, לשבוע של 11.12.2026 - 17.12.2026",
-      "summary": "אתם מרגישים צורך להשקיע בטריטוריה הפרטית ובקרובים אליכם. תמצאו דרך להתרחק מחיי החברה עד שתרגישו שהשגתם את המטרה",
-      "link": "https://www.israelhayom.co.il/horoscopes/aquarius/article/22014104",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T21:50:01.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/capricorn/article/22014101",
-      "title": "מזל גדי, תחזית הורוסקופ שבועית, לשבוע של 11.12.2026 - 17.12.2026",
-      "summary": "תבחרו להתפשר ולהעדיף את ניסיון העבר ואת הידע שכבר הוכיח את עצמו. אתם בוחרים להתרחק ולהיות עם עצמכם",
-      "link": "https://www.israelhayom.co.il/horoscopes/capricorn/article/22014101",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T21:50:01.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/sagittarius/article/22014098",
-      "title": "מזל קשת, תחזית הורוסקופ שבועית, לשבוע של 11.12.2026 - 17.12.2026",
-      "summary": "אתם מרגישים צורך להשתחרר מדברים שכבר לא רלוונטיים לחייכם ולפנות מקום להתפתחויות חדשות. שישי ושבת: אתם בוחרים לפנק את עצמכם, אך שימו לב - אתם עלולים לאבד שליטה על ההוצאות",
-      "link": "https://www.israelhayom.co.il/horoscopes/sagittarius/article/22014098",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T21:50:01.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/leo/article/22014088",
-      "title": "מזל אריה, תחזית הורוסקופ שבועית, לשבוע של 11.12.2026 - 17.12.2026",
-      "summary": "האופטימיות מלווה אתכם בתקופה האחרונה, ואתם מרגישים שאתם מקבלים מתנות חסד שלא חשבתם שיגיעו. שישי ושבת: תתקשו לתמרן, כל דבר ידרוש תכנון מראש",
-      "link": "https://www.israelhayom.co.il/horoscopes/leo/article/22014088",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T21:50:01.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/virgo/article/22014091",
-      "title": "מזל בתולה, תחזית הורוסקופ שבועית, לשבוע של 11.12.2026 - 17.12.2026",
-      "summary": "תבדקו אפשרויות חדשות, אבל ההתנסות עצמה תהיה בעייתית עבורכם, בגלל הצורך שלכם בשלמות. יהיה עליכם לשחרר קצת כדי להגיע לתוצאה המבוקשת",
-      "link": "https://www.israelhayom.co.il/horoscopes/virgo/article/22014091",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T21:50:01.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/libra/article/22014094",
-      "title": "מזל מאזניים, תחזית הורוסקופ שבועית, לשבוע של 11.12.2026 - 17.12.2026",
-      "summary": "הצורך בשקט ובהרמוניה הוא הבסיס לכל בחייכם. תרגישו שעליכם להתפשר על תוכניות כדי להשיג את המטרה בלי לשנות סדרי עולם",
-      "link": "https://www.israelhayom.co.il/horoscopes/libra/article/22014094",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T21:50:01.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/scorpio/article/22014095",
-      "title": "מזל עקרב, תחזית הורוסקופ שבועית, לשבוע של 11.12.2026 - 17.12.2026",
-      "summary": "אתם עייפים ומתקשים להתמקד ולממש תוכניות. קחו פסק זמן כדי לחזור לשליטה שחשובה לכם כל כך",
-      "link": "https://www.israelhayom.co.il/horoscopes/scorpio/article/22014095",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T21:50:01.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/cancer/article/22014085",
-      "title": "מזל סרטן, תחזית הורוסקופ שבועית, לשבוע של 11.12.2026 - 17.12.2026",
-      "summary": "נושא העצמאות יעסיק אתכם. מלווה אתכם תחושה שאם לא תדאגו לעצמכם איש לא ידאג לכם, ותחליטו להתמודד על המרחב האישי בלי לפגוע במסגרות החשובות לכם",
-      "link": "https://www.israelhayom.co.il/horoscopes/cancer/article/22014085",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T21:50:01.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/gemini/article/22014080",
-      "title": "מזל תאומים, תחזית הורוסקופ שבועית, לשבוע של 11.12.2026 - 17.12.2026",
-      "summary": "מפגש עם חבר מהעבר יוביל לשיתוף פעולה לטווח הארוך. נסו לשקול את צעדיכם, לבדוק אם אתם מוכנים לוותר על עצמאותכם עבור הפרויקט החדש",
-      "link": "https://www.israelhayom.co.il/horoscopes/gemini/article/22014080",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T21:50:01.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aries/article/22014076",
-      "title": "מזל טלה, תחזית הורוסקופ שבועית, לשבוע של 11.12.2026 - 17.12.2026",
-      "summary": "אתם מנהלים משבר זמני. עליכם להתגבר על הדחף לסיים את הכל במהרה",
-      "link": "https://www.israelhayom.co.il/horoscopes/aries/article/22014076",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T21:50:01.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/taurus/article/22014077",
-      "title": "מזל שור, תחזית הורוסקופ שבועית, לשבוע של 11.12.2026 - 17.12.2026",
-      "summary": "תיתכן נסיעה לא מתוכננת, אולי במסגרת העבודה. תצטרכו לנהל מו\"מ לגבי פרויקט מאתגר, אולי עם משקיעים מחו\"ל",
-      "link": "https://www.israelhayom.co.il/horoscopes/taurus/article/22014077",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T21:50:01.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/s1vce9ugml",
-      "title": "לראשונה - 10 שרות בבית הנשיא: ממשלת איזנקוט תרים כוסית ורה\"מ יגיע לכותל",
-      "summary": "הממשלה החדשה, בראשות גדי איזנקוט, יצאה לדרך. השרים והשרות הגיעו לבית הנשיא בירושלים, לתמונה המסורתית - והדליקו נרות חנוכה. הם יתכנסו להרמת כוסית, איזנקוט ימשיך גם לכותל. השר שטרן: \"עם ישראל יבין שיש ממשלה חדשה\"",
-      "link": "https://www.ynet.co.il/news/article/s1vce9ugml",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-10T21:47:24.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/s1vce9ugml",
-      "title": "צולמה התמונה המסורתית, ממשלת איזנקוט תרים כוסית ורה\"מ יגיע לכותל",
-      "summary": "הממשלה החדשה, בראשות גדי איזנקוט, יצאה לדרך. השרים הגיעו לבית הנשיא בירושלים, לתמונה המסורתית עם הנשיא - והדליקו נרות חנוכה. השר שטרן: \"עם ישראל יבין שיש ממשלה חדשה\"",
-      "link": "https://www.ynet.co.il/news/article/s1vce9ugml",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-10T21:47:24.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22043013",
-      "title": "המוזיקאי דון מקלין (\"אמריקן פאי\") הלך לעולמו בגיל 81",
-      "summary": "הזמר והיוצר, שנודע בעיקר בזכות השירים \"אמריקן פאי\" ו\"וינסנט\", נפטר בבית חולים לאחר שסבל מדום לב • \"הוא היה יותר מכותב שירים, הוא היה גאון מוזיקלי ונתגעגע אליו מאוד\", אמר מנהלו",
-      "link": "https://www.israelhayom.co.il/culture/music/article/22043013",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T21:46:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22043013",
-      "title": "המוזיקאי דון מקלין הלך לעולמו בגיל 81",
-      "summary": "הזמר והיוצר, שנודע בעיקר בזכות השיר \"אמריקן פאי\", נפטר בבית חולים לאחר שסבל מדום לב • \"הוא היה יותר מכותב שירים, הוא היה גאון מוזיקלי ונתגעגע אליו מאוד\", אמר מנהלו",
-      "link": "https://www.israelhayom.co.il/culture/music/article/22043013",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-10T21:46:22.000Z"
     }
   ]
 }
