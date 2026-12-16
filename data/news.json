@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:00:56.716Z",
+  "updatedAt": "2026-12-16T05:15:45.617Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/world-news/zelensky-trump-peace-deal-resignation",
+      "title": "זלנסקי: \"מוכן לפרוש מהנשיאות למען הסכם שלום\" | טראמפ: \"אז שיפרוש\"",
+      "summary": "נשיא אוקראינה חושף: טראמפ ביקש שייסע למוסקבה לפגוש את פוטין • הנשיא האמריקני תוקף בחריפות: \"הוא איבד 28% מהשטח, זה לא נשיא טוב\" | המתיחות בין וושינגטון לקייב מחריפה (גיאופוליטיקה)",
+      "link": "https://www.kikar.co.il/world-news/zelensky-trump-peace-deal-resignation",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-16T05:11:55.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/security-news/trump-threatens-fordow-strike-iran",
+      "title": "הנשיא טראמפ באיום על איראן: \"אתקוף את מתקן הגרעין בהר המכוש, לאיראנים אין מה לעשות\"",
+      "summary": "נשיא ארה\"ב משגר אזהרה חריפה לעבר טהרן בשולי פסגת ה-G20 במיאמי, חושף כי המודיעין האמריקני עוקב אחר כל כניסה למתקן הגרעין התת-קרקעי ומטיל ספק בכנות כוונותיה של איראן להגיע להסכם • מוקדם יותר השבוע התייחס גם למדיניות ראש הממשלה איזנקוט מול איראן והתבטא כי \"הגישה שלו דומה לזו של ביבי\" (בעולם)",
+      "link": "https://www.kikar.co.il/security-news/trump-threatens-fordow-strike-iran",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-16T05:02:56.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/israel-news/fire-kiryat-motzkin-apartment-11-injured",
       "title": "שריפה פרצה בבניין מגורים בקריית מוצקין: 11 נפגעים, בהם אישה במצב קשה",
       "summary": "כוחות כיבוי, מד\"א ומשטרה פעלו לפנות בוקר בזירת שריפה מפותחת ברחוב יוספטל שבקריית מוצקין | לוחמי האש חילצו לכודים מהדירה הבוערת ומהקומות העליונות, וצוותי ההצלה פינו לבתי החולים נפגעים משאיפת עשן | חוקר דליקות יבדוק את נסיבות האירוע (בארץ)",
@@ -39,6 +57,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-16T04:55:48.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/welfare/article/22075877",
+      "title": "\"בין האזעקות חילקנו חמגשיות\": הפנסיונרים שהגיעו ל\"שנת שירות\" בצפון",
+      "summary": "מרדכי ומינה מרמורשטיין עזבו את פתח תקווה לטובת דירה קטנה במטולה, שם עברו תחת אש במלחמת שאגת הארי והשתלבו בשיקום המושבה, בעוד אלי ומיכל פינטוס מובילים בקריית שמונה מיזמים להפגת בדידות ולליווי כלכלי • מייסד התנועה: \"עשרות המתנדבות והמתנדבים שכבר הצטרפו מוכיחים שהגיל השלישי אינו רק הגדרה כרונולוגית\"",
+      "link": "https://www.israelhayom.co.il/news/welfare/article/22075877",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-16T04:53:13.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22072142",
@@ -132,7 +159,7 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/opinions/article-1399122",
-      "title": "הסיפור החדש | טרי ניומן",
+      "title": "אחרי 80 שנה: הגיע הזמן שישראל תחליף את הסיפור שהיא מוכרת לעולם | טרי ניומן",
       "summary": "הגיעה העת להציע לעולם סיפור של מודרניות מושרשת: היכולת לנוע קדימה בלי להתנתק מהשורשים",
       "link": "https://www.maariv.co.il/news/opinions/article-1399122",
       "source": "מעריב",
@@ -171,6 +198,15 @@
       "title": "המלכודת שהפילה את אהוד ברק – וממנה גדי איזנקוט חייב להיזהר | בועז גולני",
       "summary": "כמו אהוד ברק, גם גדי איזנקוט הגיע ללשכת ראש הממשלה לאחר שניצח את בנימין נתניהו והרכיב קואליציה עתירת ניגודים. ישנם חמישה לקחים שעליו לזכור",
       "link": "https://www.maariv.co.il/news/opinions/article-1399097",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-16T04:00:39.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1399122",
+      "title": "הסיפור החדש | טרי ניומן",
+      "summary": "הגיעה העת להציע לעולם סיפור של מודרניות מושרשת: היכולת לנוע קדימה בלי להתנתק מהשורשים",
+      "link": "https://www.maariv.co.il/news/opinions/article-1399122",
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-16T04:00:39.000Z"
@@ -27534,42 +27570,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-11T05:20:37.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/weather-forecast-shabbat-storm-sunday-monday",
-      "title": "רעמים, שלג בחרמון וחשש להצפות: זה היום שבו הגשם צפוי לחזור",
-      "summary": "גשמים מקומיים צפויים בשבת בעיקר בדרום הארץ • מיום ראשון בלילה צפויה מערכת חורפית נוספת עם סופות רעמים וחשש להצפות | התחזית המלאה (בארץ)",
-      "link": "https://www.kikar.co.il/news/weather-forecast-shabbat-storm-sunday-monday",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-11T05:15:31.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383965538",
-      "title": "סקר חדש: 47% מתנגדים לממשלה, וכמה מעריכים שלא תשרוד?",
-      "summary": "47% מהציבור מתנגדים לממשלה החדשה, לעומת 43% שתומכים בה. 71% לא היו משנים את הצבעתם בעקבות תוצאות הבחירות, אך בקרב מצביעי גוש איזנקוט שיעור מי שהיו משנים את הצבעתם מגיע ל-35%, ובקרב מצביעי ביחד ל-70%",
-      "link": "https://www.walla.co.il/news/israel/383965538",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-11T05:04:05.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383965538",
-      "title": "בלי עתיד? בלי תקווה? בלי רוב? הסקר שצריך להדאיג את איזנקוט",
-      "summary": "47% מהציבור מתנגדים לממשלה החדשה, לעומת 43% שתומכים בה. 71% לא היו משנים את הצבעתם בעקבות תוצאות הבחירות, אך בקרב מצביעי גוש איזנקוט שיעור מי שהיו משנים את הצבעתם מגיע ל-35%, ובקרב מצביעי ביחד ל-70%",
-      "link": "https://www.walla.co.il/news/israel/383965538",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-11T05:04:05.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/restaurant-reviews/article/22040418",
-      "title": "מסושי קצבים ועד דגים על החוף: 4 סיבות מצוינות להגיע לאשדוד",
-      "summary": "מסעדת בשרים ותיקה עם תפריט שלא מפסיק להפתיע, כריכי דגים במקום קטן ונחבא, פוד טראק מול הגלים ומסעדה יפנית-פרואנית מרשימה • מיקה לופו וייס יצאה ליום טעימות באשדוד וחזרה עם ארבע המלצות ששוות את הנסיעה",
-      "link": "https://www.israelhayom.co.il/food/restaurant-reviews/article/22040418",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-11T05:04:00.000Z"
     }
   ]
 }
