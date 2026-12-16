@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:31:11.990Z",
+  "updatedAt": "2026-12-16T20:46:05.775Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/hy11rruxzqg",
+      "title": "הקיפו את האוטובוס, קראו \"מוות לערבים!\": נהג אוטובוס הותקף בידי פעילי ימין | תיעוד",
+      "summary": "",
+      "link": "https://www.ynet.co.il/news/article/hy11rruxzqg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-16T20:40:08.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/military/383966405",
+      "title": "באוגדת יו\"ש מעריכים: ליברמן ידרוש רשימת מועמדים למעצר מנהלים",
+      "summary": "לצד זאת, במערכת הביטחון חלוקים בנוגע ליעילות הכלי: יש הרואים בו אמצעי הרתעה, ואחרים סבורים כי הוא דווקא מעודד טרור בשל התמריצים הכספיים לעצורים. במקביל, נערכים לאפשרות של מחאות מול בית השר",
+      "link": "https://www.walla.co.il/news/military/383966405",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-16T20:32:16.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/israel-news/petah-tikva-suspect-barricaded-grenade-standoff",
       "title": "דרמה בפתח תקווה: חשוד מתבצר בביתו עם רימון, הרחוב נסגר לתנועה",
       "summary": "כוחות ימ\"מ וחבלנים הוזעקו לזירה, דיירי הבניין פונו והרחוב נסגר לתנועה בזמן שצוותי משא ומתן מנסים להביא לסיום האירוע (בארץ)",
@@ -39,6 +57,24 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-16T20:29:05.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22083554",
+      "title": "האזהרה מהנגב לממשלה החדשה: מתקרבים לנקודת האל-חזור",
+      "summary": "ראש מועצת ירוחם נילי אהרון מחתה על היעדר ייצוג לנגב בממשלה, ומנכ\"ל רשות הבדואים הזהיר מפני אובדן השליטה על ההתיישבות באזור • ראש עיריית שדרות אלון דוידי תקף את האפשרות של נסיגה מהקו הצהוב וקרא להכריע את חמאס",
+      "link": "https://www.israelhayom.co.il/news/local/article/22083554",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-16T20:22:56.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22083800",
+      "title": "בתו של חנן בן ארי: \"קשה לי לקבל עזרה\"",
+      "summary": "שיר ציון בן ארי, בתם של הזמר והסופרת הדסה בן ארי, חוזרת לשתף את עוקביה ביצירה מוזיקלית • הפעם בחרה להישאר מחוץ לפריים, לנגן בפסנתר ולתת למילים לדבר במקומה",
+      "link": "https://www.israelhayom.co.il/culture/music/article/22083800",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-16T20:21:44.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383966404",
@@ -718,7 +754,7 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/ryepqbewqg",
       "title": "צעיר מתבצר בדירה בפתח תקווה עם רימון: חבלנים וימ\"מ הוזעקו, הרחוב נסגר",
-      "summary": "לפי שעה הסיבות להתבצרות אינן ברורות, אך נוכח מורכבות האירוע דיירי הבניין פונו, הרחוב נסגר וצוותים מיוחדים מנהלים מו\"מ עם האדם",
+      "summary": "באירוע שהחל סמוך ל-18:00, צעיר שמשרת במילואים החל להתבצר בדירת חברו מסיבות שאינן ידועות. החבר הזעיק את המשטרה, חפ\"ק הוקם במקום, ונוכח המורכבות דיירי הבניין פונו והרחוב נסגר. צוותי מו\"מ מיוחדים מתנהלים מול הצעיר",
       "link": "https://www.ynet.co.il/news/article/ryepqbewqg",
       "source": "ynet",
       "sourceKey": "ynet",
@@ -1227,6 +1263,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-16T16:08:08.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1399427",
+      "title": "ועדת החקירה הממלכתית: שלוש שנות ביקורת מתנקזות למסמך אחד מטריד",
+      "summary": "מהיעדר תפיסת ביטחון לאומית ועד למחדלי פינוי הפצועים, הטיפול במפונים ומיגון העורף: לקראת עבודת ועדת החקירה הממלכתית, מבקר המדינה מרכז את ממצאי שלוש שנות הביקורת",
+      "link": "https://www.maariv.co.il/news/politics/article-1399427",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-16T16:07:44.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1399427",
@@ -1956,6 +2001,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-16T14:31:00.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1399387",
+      "title": "הצעד החריג בחוק שעשוי להעניק לגדי איזנקוט שקט תקציבי",
+      "summary": "היועמ\"שית לכנסת פרסמה את לוחות הזמנים המחייבים לאישור תקציב המדינה והבהירה כי בעקבות הבחירות, ממשלת איזנקוט רשאית להגיש במקביל את תקציבי 2027 ו-2028",
+      "link": "https://www.maariv.co.il/news/politics/article-1399387",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-16T14:30:41.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1399387",
@@ -30657,15 +30711,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-11T20:46:23.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383965627",
-      "title": "ברקע ההסלמה בין סעודיה לחות'ים: שגרירות ארה\"ב מחדשת אזהרתה",
-      "summary": "השגרירות קוראת לאזרחים האמריקנים לגלות ערנות מוגברת, להכיר את מיקומם של המרחבים המוגנים ולהצטייד במזון, במים ובתרופות. עוד מזהירה השגרירות מפני האפשרות של ביטולי טיסות וסגירת מרחבים אוויריים",
-      "link": "https://www.walla.co.il/news/world/383965627",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-11T20:36:20.000Z"
     }
   ]
 }
