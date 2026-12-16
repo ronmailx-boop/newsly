@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T07:45:54.258Z",
+  "updatedAt": "2026-12-16T08:01:16.413Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,51 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/daily-inspiration-rabbi-yigal-cohen-6",
+      "title": "מי אמר שתצליח? • צפו בחיזוק היומי עם הרב יגאל כהן",
+      "summary": "\"חיזוק ב-60 שניות\" ב'כיכר השבת' עם מזכה הרבים הפוסק הגאון רבי יגאל כהן, ראש מוסדות \"יביע אומר\" וחבר מועצת הרבנות הראשית - פינת חיזוק יומית קצרה ואקטואלית מתוך ספר \"חובת הלבבות\" • צפו (חרדים)",
+      "link": "https://www.kikar.co.il/haredim-news/daily-inspiration-rabbi-yigal-cohen-6",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-16T08:00:00.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1399213",
+      "title": "הפגנת הימין בירושלים - יאיר גולן מכנס דיון חירום: \"המוות מול העיניים\"",
+      "summary": "המשטרה הקימה צוות חקירה מיוחד לאיתור המעורבים באלימות בירושלים, איזנקוט וגולן דורשים למצות את הדין עם המתפרעים, בן גביר פנה ליועמ\"שית וג'בארין מזהיר מפני הסלמה נוספת",
+      "link": "https://www.maariv.co.il/news/politics/article-1399213",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-16T07:51:41.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/hyb9oik11xl",
+      "title": "השגרירה היא רק ההתחלה: \"ירח הדבש\" של ישראל ומרוקו - והאינטרסים שמאחוריו",
+      "summary": "6 שנים אחרי חידוש היחסים, הקשרים בין י-ם לרבאט מקבלים תנופה מחודשת: המלך מוחמד השישי בירך בחום על השבעת איזנקוט, הטיסות הישירות למרקש מתחדשות, הסחר בין המדינות מזנק - ושיתוף הפעולה הביטחוני מתהדק. ברקע: היריבות עם אלג'יריה, המאבק על סהרה המערבית והשאיפה להחיות פסגה אזורית. אלא שבזמן שהארמון מתקרב לישראל, רוב מוחלט מתושבי מרוקו כלל לא מכיר בה",
+      "link": "https://www.ynet.co.il/news/article/hyb9oik11xl",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-16T07:50:41.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1399212",
+      "title": "פסגת ה-G20 ננעלה - ארה\"ב עם רוסיה, העולם עם אוקראינה",
+      "summary": "טראמפ חתם את פסגת ה-G20 במיאמי בטענה כי פוטין מעוניין בהסכם לסיום המלחמה באוקראינה, בניגוד לזלנסקי: \"צריך שניים כדי לעשות עסקה\". נשיא אוקראינה בתגובה: \"אמרתי לו שזה לא רציני\"",
+      "link": "https://www.maariv.co.il/news/world/article-1399212",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-16T07:49:25.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1399221",
+      "title": "מזעזע: ולדימיר רצח את בת זוגו - ילדיה התעוררו מזעקותיה",
+      "summary": "ולדימיר דנילוב דקר למוות את בת זוגו בחדר המקלחת בביתה לאחר שאיים עליה שוב ושוב. ילדיה התעוררו מזעקותיה ומצאו אותה מוטלת על הרצפה. הפרקליטות דרשה מאסר עולם, אך בית המשפט גזר עליו 29 שנות מאסר בפועל",
+      "link": "https://www.maariv.co.il/news/law/article-1399221",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-16T07:45:49.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1399217",
       "title": "עידן \"מלחמות הנצח\": איך הכטב\"מים של איראן משנים את פני המלחמה המודרנית",
       "summary": "דוח חדש של ועדת ההצלה הבין-לאומית מצביע על תרומת הכטב\"מים להתמשכות המלחמות בעולם. כיום מתנהלים 65 סכסוכים שבהם מעורבות מדינות, יותר מכפליים ממספרם ב-2010",
@@ -43,11 +88,20 @@
     {
       "id": "kikar:https://www.kikar.co.il/world-news/lifestyle-blogger-pm-documents-trump-hotel-stay",
       "title": "הפך לבלוגר לייף סטייל: התיעוד שהעלה ראש הממשלה ממלון טראמפ",
-      "summary": "בזמן שמנהיגי העולם מתכנסים לפסגה היוקרתית, אחד מהם החליט להכניס את העוקבים שלו עד לחדר השינה. הסרטון הקצר הפך לוויראלי, והגולשים כבר מצאו לו תפקיד חדש (חדשות בעולם)",
+      "summary": "בזמן שמנהיגי העולם מתכנסים לפסגה היוקרתית, אחד מהם החליט להכניס את העוקבים שלו עד לחדר השינה |הסרטון הקצר הפך לוויראלי, והגולשים כבר מצאו לו תפקיד חדש (חדשות בעולם)",
       "link": "https://www.kikar.co.il/world-news/lifestyle-blogger-pm-documents-trump-hotel-stay",
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-16T07:38:29.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/entertainment/tvreview/383966252",
+      "title": "בסדרת הריאליטי הטובה ביותר כרגע אתם בכלל לא צופים",
+      "summary": "בסדרת הריאליטי הטובה ביותר כרגע אתם בכלל לא צופים",
+      "link": "https://www.walla.co.il/entertainment/tvreview/383966252",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-16T07:32:16.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22076535",
@@ -228,6 +282,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-16T06:59:10.000Z"
+    },
+    {
+      "id": "walla:https://finance.walla.co.il/item/3879661",
+      "title": "מחקר חדש מדליק נורת אזהרה מעל עתידו של ההייטק הישראלי",
+      "summary": "מחקר חדש מזהיר מזינוק של 58% ביזמים שהקימו חברות בחו\"ל ומסכנה לקופת המדינה. אלא שבדיקת המספרים מגלה שהמחקר נעצר בשיא המלחמה ב-2024, נשען על מדגם שהתכווץ בחצי - ולא מלווה באף צעד מעשי",
+      "link": "https://finance.walla.co.il/item/3879661",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-16T06:58:39.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22076315",
@@ -1032,7 +1095,7 @@
     },
     {
       "id": "walla:https://www.walla.co.il/tech/tech-news/383966195",
-      "title": "הנשק הסודי נגד מתקפות AI: משחקי מחשב משנות ה-80",
+      "title": "משחק מחשב משנות ה-80 מצליח לנצח מתקפות סייבר מתוכמות",
       "summary": "חוקרי סייבר הציבו בפני כמה ממודלי הבינה המלאכותית המתקדמים בעולם מלכודת בלתי צפויה: משחקי מחשב נוסטלגיים. התוצאה? חלק מהמודלים שכחו את המשימה שהוטלה עליהם, בזבזו זמן וכסף והתקשו להפסיק לשחק",
       "link": "https://www.walla.co.il/tech/tech-news/383966195",
       "source": "וואלה",
@@ -1046,6 +1109,15 @@
       "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22061779",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
+      "pubDate": "2026-12-16T04:00:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/tech/tech-news/383966195",
+      "title": "הנשק הסודי נגד מתקפות AI: משחקי מחשב משנות ה-80",
+      "summary": "חוקרי סייבר הציבו בפני כמה ממודלי הבינה המלאכותית המתקדמים בעולם מלכודת בלתי צפויה: משחקי מחשב נוסטלגיים. התוצאה? חלק מהמודלים שכחו את המשימה שהוטלה עליהם, בזבזו זמן וכסף והתקשו להפסיק לשחק",
+      "link": "https://www.walla.co.il/tech/tech-news/383966195",
+      "source": "וואלה",
+      "sourceKey": "walla",
       "pubDate": "2026-12-16T04:00:00.000Z"
     },
     {
@@ -27696,150 +27768,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-11T08:04:48.000Z"
-    },
-    {
-      "id": "walla:https://finance.walla.co.il/item/3879097",
-      "title": "כולם מנסים לכבוש נתחים מהיבשת השחורה - חוץ מישראל",
-      "summary": "כולם מנסים לכבוש נתחים מהיבשת השחורה - חוץ מישראל",
-      "link": "https://finance.walla.co.il/item/3879097",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-11T08:01:00.000Z"
-    },
-    {
-      "id": "walla:https://finance.walla.co.il/item/3879097",
-      "title": "מתחת לפני השטח: המלחמה השקטה על העולם של מחר",
-      "summary": "מתחת לפני השטח: המלחמה השקטה על העולם של מחר",
-      "link": "https://finance.walla.co.il/item/3879097",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-11T08:01:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/article/22044115",
-      "title": "\"בהסכמה משותפת\": 3 לקוחות סיימו את ההתקשרות עם משרד בן חורין-אלכסנדרוביץ",
-      "summary": "שלושת הלקוחות, בהם בנק מזרחי טפחות וקבוצת שטראוס, סיימו את ההתקשרות עם המשרד בעקבות כניסתה של לירן אבישר בן חורין לתפקיד שרת האוצר • ההחלטה התקבלה מתוך חשש לניגוד עניינים",
-      "link": "https://www.israelhayom.co.il/business/article/22044115",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-11T08:00:59.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/article/22044115",
-      "title": "ענקיות המשק עוזבות את בעלה של שרת האוצר לירן אבישר בן חורין",
-      "summary": "שלושה לקוחות מרכזיים, בהם בנק מזרחי טפחות וקבוצת שטראוס, יסיימו את ההתקשרות עם משרד בן חורין-אלכסנדרוביץ' בעקבות כניסתה של אבישר בן חורין לתפקידה • במשרד מדגישים כי ההחלטה התקבלה מרצונם החופשי ומתוך חשש לניגוד עניינים",
-      "link": "https://www.israelhayom.co.il/business/article/22044115",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-11T08:00:59.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1397610",
-      "title": "הממשלה של איזנקוט יוצאת לדרך: מי שנכנס ומי שיוצא | עושים סדר",
-      "summary": "אחרי השבעת ממשלת איזנקוט בכנסת, ראש הממשלה הגיע לביקור רשמי במקום. בלי תהליך חפיפה מסודר, אביגדור ליברמן הגיע לקריה ונפגש עם הרמטכ\"ל זמיר | פגישת נתניהו-איזנקוט החלה",
-      "link": "https://www.maariv.co.il/news/politics/article-1397610",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-11T07:59:54.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1397610",
-      "title": "לאחר שהגיע לכותל ליום הראשון כראש ממשלה: איזנקוט ונתניהו נפגשים",
-      "summary": "אחרי השבעת ממשלת איזנקוט בכנסת, ראש הממשלה הגיע לביקור רשמי במקום. בלי תהליך חפיפה מסודר, אביגדור ליברמן הגיע לקריה ונפגש עם הרמטכ\"ל זמיר | פגישת נתניהו-איזנקוט החלה",
-      "link": "https://www.maariv.co.il/news/politics/article-1397610",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-11T07:59:54.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1397610",
-      "title": "לאחר שהגיע לכותל ליום הראשו כראש ממשלה: איזנקוט ונתניהו נפגשים",
-      "summary": "אחרי השבעת ממשלת איזנקוט בכנסת, ראש הממשלה הגיע לביקור רשמי במקום. בלי תהליך חפיפה מסודר, אביגדור ליברמן הגיע לקריה ונפגש עם הרמטכ\"ל זמיר | פגישת נתניהו-איזנקוט החלה",
-      "link": "https://www.maariv.co.il/news/politics/article-1397610",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-11T07:59:54.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1397610",
-      "title": "גדי איזנקוט בכותל, ליברמן בקריה: היום הראשון של הממשלה החדשה יצא לדרך",
-      "summary": "אחרי השבעת ממשלת איזנקוט בכנסת, ראש הממשלה הגיע לביקור רשמי במקום. בלי תהליך חפיפה מסודר, אביגדור ליברמן הגיע לקריה ונפגש עם הרמטכ\"ל זמיר",
-      "link": "https://www.maariv.co.il/news/politics/article-1397610",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-11T07:59:54.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/brenze/aki-avni-faith-interview",
-      "title": "אקי אבני מודה: \"אני קודם יהודי ואחר כך ישראלי, אין מקום אחר\"",
-      "summary": "השחקן מדבר על התחזקות האמונה בתקופת המלחמה • חושף: \"הייתי כותב 'לא לפחד'\" | הריאיון המלא (ציצית)",
-      "link": "https://www.kikar.co.il/brenze/aki-avni-faith-interview",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-11T07:58:41.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/jewish-success-secret-yossi-elitov",
-      "title": "אור החיים אקטואלי עם יוסי אליטוב: מהו סוד ההצלחה היהודית? צפו",
-      "summary": "פינתו של עורך עיתון 'משפחה', יוסי אליטוב, ב'כיכר השבת': התורה מכתירה את יוסף בתואר ״איש מצליח״ דווקא בשנות עבדותו. רבותינו מכנים אותו ״גבר קפוז״. כלומר, איש מקפץ וצוהל משמחה | מכוח קרבתו לקב״ה הצליח יוסף להתרומם מעל נסיבות חייו ולהפוך כל ניסיון וצרה לשליחות. בבוא שעת ישועתו זכה למידה כנגד מידה, מבית האסורים הישר למלוכה | (יהדות)",
-      "link": "https://www.kikar.co.il/haredim-news/jewish-success-secret-yossi-elitov",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-11T07:55:49.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1397611",
-      "title": "השרה מירב בן-ארי: \"הם יצאו בניגוד למי שבחר אותם לכנסת\"",
-      "summary": "שרת התיירות והשרה המקשרת מירב בן-ארי ב-103FM על שרון שרעבי, אליסף פרץ ונפתלי בנט, שהצביעו נגד הממשלה: \"כל השלישייה הזאת נבחרה בקולות שרצו שינוי\". וגם: ההשבעה, ולמה הקואליציה תחזיק",
-      "link": "https://www.maariv.co.il/news/politics/article-1397611",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-11T07:55:28.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/trending-online/article/22044137",
-      "title": "צפו: מה לחשה שרת האוצר לבנט? הקטע ששיגע את הרשת",
-      "summary": "יו\"ר \"ביחד\" הצביע נגד ממשלת איזנקוט, בעוד לירן אבישר בן חורין, שהייתה ברשימתו של בנט ופרשה ממנה לפני מינויה לשרת האוצר, נראתה מסננת לעברו כמה מילים בחיוך • ברשת ניסו לפענח את תנועות שפתיה.",
-      "link": "https://www.israelhayom.co.il/news/trending-online/article/22044137",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-11T07:53:14.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim/ozen-resigns-interior-ministry-dg",
-      "title": "ישראל אוזן עוזב את משרד הפנים ונפרד במכתב: זה האיש שהוא בחר להודות לו",
-      "summary": "המנכ\"ל הודיע לראש הממשלה ושר הפנים גדי איזנקוט על סיום תפקידו מיד לאחר השבעת הממשלה. במכתבו כתב על \"תחושת שליחות ואחריות ציבורית\"",
-      "link": "https://www.kikar.co.il/haredim/ozen-resigns-interior-ministry-dg",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-11T07:51:45.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/ryqkbmtxmx",
-      "title": "\"סוף שלטונו של 'המלך'\": כך סיקרו בעולם הערבי את השבעת איזנקוט לראש הממשלה",
-      "summary": "משופר חיזבאללה ועד למסר במדינה הידידותית: תמונותיהם של ראש הממשלה היוצא ומחליפו התנוססו בכותרות ראשיות בעיתונים רבים במדינות ערב. כמה מהם הדגישו כי \"תם עידן נתניהו\", אולם בשורה התחתונה ניכר שאין צפי לשינוי משמעותי. \"איזנקוט לא פחות ניצי\", בחרו לציין בעיתון פרו-מערבי בלבנון",
-      "link": "https://www.ynet.co.il/news/article/ryqkbmtxmx",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-11T07:50:33.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/opinions-sport/article/22043887",
-      "title": "המהלך הנואש של דימיטריס איטודיס - אבל זה כבר מאוחר",
-      "summary": "המאמן ספסל את הכוכב הגדול וסיליה מיציץ', אבל הפור כבר נפל - והסרבי יישאר בעוד שהיווני יעזוב • את ההחלטות הוא היה צריך לקבל עוד הרבה לפני כן, עכשיו הבעיות של הפועל תל אביב כבר שייכות לסרג'יו סקאריולו",
-      "link": "https://www.israelhayom.co.il/sport/opinions-sport/article/22043887",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-11T07:50:10.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22044092",
-      "title": "הפרידה של מיכל מ\"ווארט\": \"אני עדיין בהדחקה\"",
-      "summary": "כוכבת הריאליטי ששודכה ליהודה גרין, כתבה הבוקר סטורי כואב ומתגעגע. \"הייתי נותנת הכל רק לחבק אותך חיבוק אחד\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22044092",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-11T07:46:23.000Z"
     }
   ]
 }
