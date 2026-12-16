@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:16:02.280Z",
+  "updatedAt": "2026-12-16T18:31:07.828Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,60 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/bjwnfll11qx",
+      "title": "לראשונה תחת ממשלת איזנקוט: אושרו כ-3,104 יחידות דיור בהתנחלויות",
+      "summary": "התהליך החל בממשלה הקודמת, אבל לא נעצר על ידי החדשה: מועצת התכנון העליונה של המנהל האזרחי אישרה את קידום הבנייה לשלבים שונים. חלק מיחידות הדיור אושרו בשלוש התנחלויות בצפון השומרון - ליד ג'נין",
+      "link": "https://www.ynet.co.il/news/article/bjwnfll11qx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-16T18:23:32.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/solberg-rejects-haredi-benefits-delay",
+      "title": "\"נטחנו עד דק\": המסר החריף של המשנה לנשיא סולברג על הנחות לחרדים",
+      "summary": "יממה לאחר \"סיבוב הפרסה\" של היועמ\"שית ובקשת הממשלה החדשה להקפיא את שלילת ההנחות לחרדים ב-45 ימים, המשנה לנשיא נעם סולברג דוחה את הבקשה ומקציב ארכה של 30 יום בלבד. סולברג מזהיר כי לא יאפשר דחיות נוספות ומזכיר לשרים החדשים כי עמדות גורמי המקצוע בנושא \"נטחנו עד דק\" (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/solberg-rejects-haredi-benefits-delay",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-16T18:23:21.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/news/flash90-copyright-ruling-nof-hagalil",
+      "title": "כלל מחייב בזכויות יוצרים: אין תמונה חופשית ללא בדיקה",
+      "summary": "בית המשפט בנוף הגליל-נצרת דחה את כל טענות ההגנה • חברת פרסום, מקומון ומנהלו חויבו לשלם לסוכנות פלאש 90 ולשני צלמים | מה אמר השופט על 'שימוש הוגן' (בית המשפט)",
+      "link": "https://www.kikar.co.il/news/flash90-copyright-ruling-nof-hagalil",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-16T18:20:04.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1399467",
+      "title": "ההטבות למשתמטים מגיוס: בג\"ץ מציב לממשלה תאריך יעד",
+      "summary": "הממשלה ביקשה ארכה של 45 יום לעדכון בנוגע להטבות הכלכליות למשתמטים מגיוס, אך בג\"ץ העניק לה 30 יום בלבד. השופט נעם סולברג הדגיש כי עמדות גורמי המקצוע בנושא עקביות וברורות",
+      "link": "https://www.maariv.co.il/news/law/article-1399467",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-16T18:19:50.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22083191",
+      "title": "הרמטכ\"ל על התקרית בסוריה: \"תוקם ועדת חקירה בראשות קצין בכיר\" | התחקיר הראשוני",
+      "summary": "",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22083191",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-16T18:12:13.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/22082794",
+      "title": "עינב בובליל נגד ההצהרה של יאיר גולן: \"צריך לדייק\"",
+      "summary": "המשפיענית הביעה התנגדות לדבריו של השר בנוגע לאסירים הפלסטינים, וחתמה את תגובתה בעקיצה",
+      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22082794",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-16T18:11:32.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/news/netanyahu-kaplan-protest-call-saturday",
       "title": "נתניהו בסרטון סוער למפגיני הימין: \"אני מבקש מכם דבר אחד\" | צפו",
       "summary": "ראש האופוזיציה תוקף את הממשלה בטענה לכניעה ללחצים בינלאומיים • קורא למפגינים לשמור על החוק ולהימנע מאלימות | \"נפיל את ממשלת האסון\" (בארץ)",
@@ -39,6 +93,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-16T18:04:45.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22083018",
+      "title": "לראשונה מול המצלמות: אבי ביטון ובת הזוג צמודים במיוחד",
+      "summary": "השף והדוגמנית לשעבר הגיעו יחד לאירוע השקה בקניון רמת אביב • בין שלל המפורסמים שהגיעו למקום, השניים הצטלמו לראשונה בתמונה זוגית משותפת",
+      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22083018",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-16T18:02:27.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/entertainment/ontheagenda/383966386",
@@ -149,6 +212,15 @@
       "pubDate": "2026-12-16T17:44:06.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22083131",
+      "title": "מדרסים בירושלים 2027: מה השיטה הנכונה להתאמת מדרסים?",
+      "summary": "סריקה תלת-ממדית? יציקת גבס? מדרס שמחממים ומעצבים על הרגל באותו ביקור? ב-2027 כמעט כל מכון מבטיח שדווקא אצלו נמצאת \"השיטה הכי מתקדמת\". אז מה באמת השיטה הנכונה?",
+      "link": "https://www.israelhayom.co.il/mumlazim/article/22083131",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-16T17:42:09.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/interviews/yaakov-asher-change-government-formation-pause",
       "title": "יעקב אשר מודה: \"אין ביטוח; מאוד יכול להיות שלא נצליח בממשלה, אנחנו עושים את ההשתדלות שלנו\"",
       "summary": "בריאיון ראשון ותקיף מאז כניסתו ללשכת שר הפנים, מתייצב יו\"ר יהדות התורה סגן השר ח\"כ יעקב אשר לאחד על אחד עם פרשן 'כיכר' ישי כהן: על המעמד החדש כסגן שר במעמד שר, השיחות הישירות עם גדי איזנקוט, הפגישות האחרונות עם בנימין נתניהו, האולטימטום סביב חוק הגיוס, הערבויות, השותפות עם לפיד, גולן וליברמן, החשש מפסיקת בג\"ץ, הקרע הפנימי בסיעה מול פרוש ושטארק - והאזהרה: \"אין ביטוח שנצליח\" | צפו בריאיון (חרדים)",
@@ -158,6 +230,15 @@
       "pubDate": "2026-12-16T17:41:06.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22083146",
+      "title": "שולחן עמידה חשמלי: מה כדאי לבדוק לפני שקונים",
+      "summary": "",
+      "link": "https://www.israelhayom.co.il/mumlazim/article/22083146",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-16T17:39:43.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/israel-news/petah-tikva-man-barricaded-with-grenade",
       "title": "אירוע חריג: אדם מתבצר עם רימון בביתו במרכז הארץ, כוחות רבים בזירה",
       "summary": "כוחות משטרה רבים הוזעקו לדירת מגורים בפתח תקווה במרכז הארץ, שם מתבצר חשוד כשברשותו רימון רסס ללא נצרה | צוותי משטרה מנהלים עמו משא ומתן כדי שיעזוב את הרימון (בארץ)",
@@ -165,6 +246,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-16T17:38:52.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22083150",
+      "title": "גפן פתרונות מיזוג: קובי בן חיים והמיזוג שנבנה על אמון",
+      "summary": "",
+      "link": "https://www.israelhayom.co.il/mumlazim/article/22083150",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-16T17:37:00.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/ryepqbewqg",
@@ -259,7 +349,7 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/rylwnhebqe",
       "title": "הפגז סטה 1.3 ק\"מ, 4 נפאלים נהרגו בחרמון הסורי: התקרית החריגה, והחשש מלחץ אמריקני לנסיגה",
-      "summary": "ירו ל\"הפגנת נוכחות ושיבוש תוכניות\" - ופגעו במוצב האו\"ם: בצה\"ל בודקים מה הוביל לסטיית הפגז הארטילרי, וגרם לתקרית החמורה ביותר מהשבעת הממשלה. 4 פצועים פונו לישראל, בהם שתי נשים. מזכ\"ל האו\"ם לא גינה את ישראל, שליח ארה\"ב שיבח את תגובת דמשק - אך בירושלים חוששים שיגבר הלחץ לנסיגה",
+      "summary": "ירו ל\"הפגנת נוכחות ושיבוש תוכניות\" - ופגעו במוצב האו\"ם: בצה\"ל בודקים מה הוביל לסטיית הפגז שירו תותחנים במילואים, הרמטכ\"ל הורה על הקמת ועדת חקירה. 4 פצועים פונו לישראל, בהם שתי נשים. מזכ\"ל האו\"ם לא גינה את ישראל, שליח ארה\"ב שיבח את תגובת דמשק - אך בירושלים חוששים שיגבר הלחץ לנסיגה",
       "link": "https://www.ynet.co.il/news/article/rylwnhebqe",
       "source": "ynet",
       "sourceKey": "ynet",
@@ -1032,6 +1122,15 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1399392",
+      "title": "טומי רובינסון התכונן לשנים בכלא - ואז הגיע גזר הדין",
+      "summary": "\"הטלגרף\" הבריטי דיווח כי פעיל הימין הקיצוני הבריטי טומי רובינסון, ששמו האמיתי הוא סטיבן יאקסלי-לנון, ניצל היום מעונש מאסר בפועל לאחר שהורשע בהטרדת שני עיתונאים של העיתון \"דיילי מייל\"",
+      "link": "https://www.maariv.co.il/news/world/article-1399392",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-16T15:00:18.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1399392",
       "title": "איים על עיתונאים וחמק מהכלא: העונש המפתיע שנגזר על פעיל הימין הבריטי",
       "summary": "\"הטלגרף\" הבריטי דיווח כי פעיל הימין הקיצוני הבריטי טומי רובינסון, ששמו האמיתי הוא סטיבן יאקסלי-לנון, ניצל היום מעונש מאסר בפועל לאחר שהורשע בהטרדת שני עיתונאים של העיתון \"דיילי מייל\"",
       "link": "https://www.maariv.co.il/news/world/article-1399392",
@@ -1317,6 +1416,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-16T14:31:45.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3879630",
+      "title": "\"זה נמאס טוטאלית\": הביקורת שחטף אליניב ברדה בציון 3",
+      "summary": "נמרודי כינה את ההופעה של הפועל ת\"א נגד בית\"ר ירושלים \"מבישה\", ושאשו יצא נגד ההתעסקות של המאמן בשיפוט: \"מותר להוציא לך אדום שהיה?\"",
+      "link": "https://sports.walla.co.il/item/3879630",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-16T14:31:00.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1399387",
@@ -30315,60 +30423,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-11T18:36:45.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22046468",
-      "title": "ממדאני: \"אסיר תודה על כל ממשלה שאינה בראשות נתניהו\" | צפו",
-      "summary": "ראש עיריית ניו יורק התייחס לראשונה להשבעת הממשלה החדשה בישראל • \"הדבר החשוב ביותר הוא סיום רצח העם המחריד והמתמשך וציות לחוק הבינלאומי\" אמר",
-      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22046468",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-11T18:23:14.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rkemphtxqx",
-      "title": "פגישה מקצועית, ללא עניינים פרסונליים: איזנקוט נפגש עם זיני וגופמן לראשונה כרה\"מ",
-      "summary": "ראש הממשלה הנכנס ערך פגישות מקצועיות עם ראש השב\"כ וראש המוסד, שמינויים בידי קודמו נתניהו עוררו סערה. מוקדם יותר שיגר מסר חריף, על רקע האפשרות לפיטורי הבכירים: \"המבחן היחיד בפני משרת ציבור - הנאמנות לממלכה\"",
-      "link": "https://www.ynet.co.il/news/article/rkemphtxqx",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-11T18:21:43.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22046294",
-      "title": "\"הפועל תל אביב היא קבוצה שבאים אליה רק בשביל הכסף\"",
-      "summary": "פנטליס ולאחופולוס ותמיס קייסאריס דנו בתוכנית \"Pame Stoixima Pre Game Show\" מבית \"ספורט 24\" היווני במצבם של האדומים והעלו טענות קשות על האווירה במועדון, ההתנהלות והניסיון לבנות מעמד של מועדון פאר ללא בסיס: \"איזו קבוצה באירופה זכתה ביורוליג בלי מורשת, בלי היסטוריה, בלי תשתיות, בלי בסיס, בלי אוהדים, בלי אולם ובלי ביתיות?\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22046294",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-11T18:18:10.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1397737",
-      "title": "3,404 שבויים בדרך הביתה: ההכרזה של דונלד טראמפ",
-      "summary": "טראמפ הודיע כי פוטין הסכים לשתי הפסקות אש לרגל החגים, וכי הושלם הסכם להשבת 3,404 שבויים מרוסיה ומאוקראינה. במקביל נבחנת בקשה להפוגה נוספת, כשהנשיא האמריקאי מקווה להתקדמות לקראת סיום המלחמה",
-      "link": "https://www.maariv.co.il/news/world/article-1397737",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-11T18:16:40.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1397737",
-      "title": "טראמפ שוחח עם פוטין - והכריז על הפסקת אש זמנית",
-      "summary": "טראמפ הודיע כי פוטין הסכים לשתי הפסקות אש לרגל החגים, וכי הושלם הסכם להשבת 3,404 שבויים מרוסיה ומאוקראינה. במקביל נבחנת בקשה להפוגה נוספת, כשהנשיא האמריקאי מקווה להתקדמות לקראת סיום המלחמה",
-      "link": "https://www.maariv.co.il/news/world/article-1397737",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-11T18:16:40.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383965619",
-      "title": "יישארו בתפקידם? איזנקוט נפגש עם זיני וגופמן",
-      "summary": "יממה לאחר השבעת הממשלה ה-38, ראש הממשלה נפגש עם דוד זיני ורומן גופמן, על רקע הדריכות בצמרת מערכת הביטחון סביב המשך כהונתם של השניים בעקבות חילופי השלטון",
-      "link": "https://www.walla.co.il/news/politics/383965619",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-11T18:16:26.000Z"
     }
   ]
 }
