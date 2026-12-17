@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T06:00:57.046Z",
+  "updatedAt": "2026-12-17T06:15:52.320Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,42 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1399574",
+      "title": "איראן מנסה לזעזע את שוק הנפט, אבל כלכלתה היא שנחנקת",
+      "summary": "איראן מרחיבה את התקיפות נגד כלי שיט מאות קילומטרים ממצר הורמוז, בניסיון להכביד על מערך הליווי האמריקאי. אלא שמחירי הנפט יורדים, כלכלתה מתכווצת ומנוף הלחץ שלה נשחק",
+      "link": "https://www.maariv.co.il/news/world/article-1399574",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-17T06:05:53.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1399572",
+      "title": "מינוי מפתיע בצמרת הביטחונית – אביגדור ליברמן בחר באיילת שקד",
+      "summary": "שר הביטחון אביגדור ליברמן בחר בשרת המשפטים והפנים לשעבר לתפקיד מנכ\"לית משרד הביטחון. שקד נענתה בחיוב, ואם הממשלה תאשר את המינוי, היא תהיה האישה הראשונה שתכהן בתפקיד",
+      "link": "https://www.maariv.co.il/news/politics/article-1399572",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-17T06:02:21.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/news/trump-veto-epstein-files-bill",
+      "title": "טראמפ מטיל וטו על חשיפת מסמכים מחקירת אפשטיין | זה ההסבר",
+      "summary": "נשיא ארה\"ב דחה חקיקה שאושרה בקונגרס לחיוב משרד המשפטים לפרסם חומרים נוספים • טען שהחוק יחשוף מסמכים רגישים של נפגעים ולא יגביר שקיפות (בעולם)",
+      "link": "https://www.kikar.co.il/news/trump-veto-epstein-files-bill",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-17T05:59:46.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/military/383966427",
+      "title": "ליברמן מינה את איילת שקד למנכ\"לית משרד הביטחון",
+      "summary": "שר הביטחון מינה את שרת המשפטים לשעבר איילת שקד למנכ\"לית משרדו. שקד תהיה האישה הראשונה בתפקיד. ליברמן: \"האדם המתאים ביותר למשימה\"",
+      "link": "https://www.walla.co.il/news/military/383966427",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-17T05:59:19.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1399569",
       "title": "פרשת ג'פרי אפשטיין תיגנז? המהלך החד צדדי של דונלד טראמפ",
       "summary": "טראמפ הטיל וטו על החוק המחייב חשיפת מסמכים נוספים בפרשת אפשטיין, למרות תמיכה גורפת בשני בתי הקונגרס. המהלך עורר ביקורת גם בקרב הרפובליקנים, ובית הנבחרים נערך לעקיפת הווטו",
@@ -39,6 +75,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-17T05:58:01.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22084583",
+      "title": "ליברמן ממנה את איילת שקד למנכ\"לית משרד הביטחון",
+      "summary": "שר הביטחון אביגדור ליברמן פנה לשרת המשפטים לשעבר, שנענתה בחיוב. המינוי יובא לאישור הממשלה • אם יאושר, שקד תהיה האישה הראשונה בצמרת מערכת הביטחון: שר הביטחון, הרמטכ\"ל ומנכ\"ל המשרד • ליברמן: \"לא חיפשתי אישה לתפקיד. חיפשתי את האדם הראוי ביותר\"",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22084583",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T05:55:13.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/political-news/avigdor-lieberman-appoints-ayelet-shaked-defense",
@@ -50,6 +95,15 @@
       "pubDate": "2026-12-17T05:54:43.000Z"
     },
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/bk00800lwwxe",
+      "title": "ליברמן הפתיע: מנכ\"לית משרד הביטחון - איילת שקד",
+      "summary": "האישה הראשונה: שר הביטחון מינה את השרה לשעבר לתפקיד הרגיש. \"לא חיפשתי אישה. חיפשתי את האדם הראוי ביותר. אני שמח שבחירה זו גם עושה היסטוריה\", אמר ליברמן. שקד: \"לכל ילדה בישראל אני רוצה לומר - אין דלת שסגורה בפנייך\"",
+      "link": "https://www.ynet.co.il/news/article/bk00800lwwxe",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-17T05:54:40.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1399566",
       "title": "שר המסחר האמריקאי יעיד בסנאט בעקבות פרשת אנבידיה: \"יכול היה לעשות יותר\"",
       "summary": "שר המסחר האמריקני לוטניק צפוי להעיד היום בסנאט, על רקע קריאות משתי המפלגות להדחתו. לפי תחקיר \"וול סטריט ג'ורנל\", הוא הוזהר כבר במרץ ששבבי אנבידיה מוברחים לסין, אך עשה מעט כדי לעצור זאת",
@@ -57,6 +111,24 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-17T05:54:27.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/tech/tech-news/article/22084517",
+      "title": "סם אלטמן נחשף: \"אני יהודי, יש דברים שהפיזיקה לא מסבירה\"",
+      "summary": "בראיון נדיר לטאקר קרלסון חשף מנכ\"ל OpenAI את תפיסתו הרוחנית, והסביר כיצד מאמנים מודל AI על \"הקולקטיב של האנושות כולה\" • לצד זאת, בהתבטאות נוספת הדגיש: אסור לתת לחברה או למדינה אחת מונופול על בינה-על",
+      "link": "https://www.israelhayom.co.il/tech/tech-news/article/22084517",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T05:54:07.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22084564",
+      "title": "טראמפ הטיל וטו על חוק תיקי אפשטיין; בקונגרס נערכים לעקוף אותו כבר היום",
+      "summary": "החוק שעבר בסנאט בלי מתנגדים ובבית הנבחרים כמעט פה אחד, נועד לאלץ את הממשל לחשוף מסמכים נוספים מהפרשה • אם הקונגרס יעקוף את הווטו, זו תהיה הפעם הראשונה בכהונתו השנייה של טראמפ • הנשיא: \"חדשות ישנות של אתמול. נוקיתי לחלוטין\"",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22084564",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T05:49:39.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/yokra14992850",
@@ -131,6 +203,15 @@
       "pubDate": "2026-12-17T05:38:34.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22084520",
+      "title": "בגובה 2.11 מ': השינוי המפתיע שהפך את דני וולף לקלע המוביל ב-NBA",
+      "summary": "הישראלי אמריקני, שהגיע לליגה הטובה בעולם כשחקן פנים, סיפר על ההחלטה של מאמן ברוקלין להציב אותו בעמדת הקלע ועל הקשיים שחווה • מאמנו לשעבר, דאסטי מיי, חשף שיחה שקיים עם הצוות המקצועי של הנטס על השיפור בקליעה • וגם: המספרים שממחישים את גודל המהפך",
+      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22084520",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T05:38:20.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/political-news/shin-bet-considers-security-eisenkot-children",
       "title": "בצל האיומים על רה\"מ: בשב\"כ שוקלים להצמיד אבטחה לארבעת ילדיו של איזנקוט",
       "summary": "בדיונים סגורים בשירות הביטחון הכללי עולה דאגה מהשיח המסית ומהאיומים על ראש הממשלה החדש • שתי יחידות עומדות על הפרק לאבטחת הילדים, אך רעייתו חנה דווקא דורשת לצמצם את האבטחה סביבה (חדשות)",
@@ -147,6 +228,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-17T05:36:36.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22084512",
+      "title": "המחאה האלימה בצפון: הנהג שפגע במפגין בכביש 22 נעצר, 18 חשודים במעצר",
+      "summary": "הנהג אותר אחרי שהופץ תיעוד שבו נראה צעיר נופל ממכסה המנוע של רכבו בתום הפגנת ימין • בבית החולים רמב\"ם עדכנו שהנפגע הוא נער, שנשאר להשגחה במחלקת ילדים במצב קל • המשטרה פתחה בחקירה בעקבות תיעודים של אלימות ופגיעה ברכוש, ובהם תקיפת נהג ערבי בקריית אתא",
+      "link": "https://www.israelhayom.co.il/news/local/article/22084512",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T05:36:18.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/yokra14993232",
@@ -183,6 +273,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-17T05:25:26.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/article/22084456",
+      "title": "טרייד גדול ב-NBA: ארון גורדון עוזב את דנבר נאגטס",
+      "summary": "אחד השחקנים המרכזיים בזכייה של דנבר באליפות ב-2023, יעבור לקבוצה מעיר המלאכים",
+      "link": "https://www.israelhayom.co.il/sport/article/22084456",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T05:17:40.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/article/22084456",
@@ -402,7 +501,7 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1399494",
-      "title": "כשהכיסא רעד, נתניהו התקשר למי שלא חלם לשמוע ממנו: \"חשבתי שעובדים עליי\"",
+      "title": "הטלפון המפתיע של נתניהו בניסיון להישאר בשלטון: \"עד סוף השיחה חשבתי שזו מתיחה\"",
       "summary": "לאחר שלא הצליח להגיע לרב דב לנדו, פנה נתניהו אישית לפעילים חרדים בניסיון למנוע את הצטרפות יהדות התורה לממשלת איזנקוט. אחד מהם שחזר את השיחה ממספר חסום: \"בקושי הצלחתי להגיד לו מילה\"",
       "link": "https://www.maariv.co.il/news/politics/article-1399494",
       "source": "מעריב",
@@ -414,6 +513,15 @@
       "title": "פחות משבוע אחרי השבעת הממשלה, נתניהו כבר קיבל החלטה - ויש תאריך יעד",
       "summary": "נתניהו גיבש תוכנית להפלת ממשלת איזנקוט עוד לפני אישור התקציב. בכיר בליכוד חשף כיצד מתכוון ראש האופוזיציה להביא לפרישת יהדות התורה ונקב בשמותיהם של שלושה ח\"כים שסומנו כעריקים פוטנציאליים",
       "link": "https://www.maariv.co.il/news/politics/article-1399493",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-17T04:00:39.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1399494",
+      "title": "כשהכיסא רעד, נתניהו התקשר למי שלא חלם לשמוע ממנו: \"חשבתי שעובדים עליי\"",
+      "summary": "לאחר שלא הצליח להגיע לרב דב לנדו, פנה נתניהו אישית לפעילים חרדים בניסיון למנוע את הצטרפות יהדות התורה לממשלת איזנקוט. אחד מהם שחזר את השיחה ממספר חסום: \"בקושי הצלחתי להגיד לו מילה\"",
+      "link": "https://www.maariv.co.il/news/politics/article-1399494",
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-17T04:00:39.000Z"
@@ -31233,24 +31341,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-12T06:16:41.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rysdwwcgqg",
-      "title": "הפלסטינים: כדורסלן הנבחרת לשעבר נהרג בתקיפה ישראלית בעזה",
-      "summary": "מוסא חאלד מוסא, כדורסלן הקבוצה המקומית חדמאת אל-מראזי, נהרג בתקיפה במחנה הפליטים במרכז הרצועה. לפי הדיווחים, 10 נהרגו בסך הכול בהפצצות ביום הראשון אחרי חילופי הממשלה",
-      "link": "https://www.ynet.co.il/news/article/rysdwwcgqg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-12T06:11:35.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22047133",
-      "title": "אקס מכבי תל אביב פורח לאחר העזיבה - ומכוון לקאמבק מפתיע",
-      "summary": "סטיפה פריצה, שכבש העונה 14 שערים במדי נפטצ'י פרגנה, סיפר בראיון על השאיפה לשוב לאודינזה ונזכר בתקופה לצד אנטוניו די נטאלה",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22047133",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-12T06:02:31.000Z"
     }
   ]
 }
