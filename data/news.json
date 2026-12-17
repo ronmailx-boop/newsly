@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:01:12.192Z",
+  "updatedAt": "2026-12-17T11:16:02.633Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/world-news/yemen-volcano-crater-second-climber-death",
+      "title": "האסון חוזר על עצמו: ספיידרמן התמני נפל אל תוך לוע הר געש",
+      "summary": "חצי שנה לאחר מותו של המטפס שכונה \"ספיידרמן של תימן\", התרחש אסון נוסף באותו מכתש געשי: צעיר שניסה לבצע פעלול מסוכן על קירות הסלע התלולים נפל (חדשות בעולם)",
+      "link": "https://www.kikar.co.il/world-news/yemen-volcano-crater-second-climber-death",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-17T11:07:49.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/rkawgs11b7g",
+      "title": "התיק עובר לפרקליטות: הסתיימה חקירת הח\"כ ומנכ\"ל המפלגה שחשודים בתקיפת שוטרים",
+      "summary": "לפי המשטרה, גובשה לכאורה תשתית ראייתית נגד חבר הכנסת יצחק קרויזר מעוצמה יהודית ונגד מנכ\"ל המפלגה איתיאל ניימן. השניים חשודים במעורבות בתקיפת שוטרים במצפה יריחו",
+      "link": "https://www.ynet.co.il/news/article/rkawgs11b7g",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-17T11:02:44.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/haredim-news/adding-water-to-kiddush-wine-debate",
       "title": "מוסיפים מים ליין או למיץ ענבים בקידוש? יש פתרון אחר",
       "summary": "הגאון רבי נחום נוסבכר, מראשי ישיבת \"שער התלמוד\", בפינת הלכה חדשה ב'כיכר השבת' - \"דקה מבית ההוראה\", על-פי פסקיו של הגאון רבי עמרם פריד | ובפינה היומית: מוסיפים מים ליין או למיץ ענבים בקידוש? יש פתרון אחר • צפו (יהדות)",
@@ -39,6 +57,51 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-17T11:00:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22086719",
+      "title": "לבד, בלי שם: כאב הראש החדש של אייל ברקוביץ",
+      "summary": "בערוץ 15 (i24NEWS) נערכים לעליית תוכניתו החדשה של ברקו, ומנסים לפתור את שאלת ההגשה הזוגית • בין השמות המפתיעים שנשקלו כמועמדים להצטרף אליו: גיא פלג • וגם: למה נוה דרומי ירדה מהפרק?",
+      "link": "https://www.israelhayom.co.il/culture/tv/article/22086719",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T10:59:26.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22087079",
+      "title": "אחרי כ-15 שנה: השינוי הגדול בדרך למלונות בישראל",
+      "summary": "משרד התיירות מתכנן לשנות את דרישות ההקמה של בתי המלון • המטרה: להגדיל את התחרות ולהוזיל את החופשות בארץ",
+      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22087079",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T10:59:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/law/article/22087100",
+      "title": "החקירה נגד הח\"כ מעוצמה יהודית ומנכ\"ל המפלגה: זו ההחלטה של המשטרה",
+      "summary": "ח\"כ יצחק קרויזר ואיתיאל ניימן חשודים במעורבות בתקיפת שוטרים במצפה יריחו • לפי החשד, השניים סייעו למלט חשודים, איימו על שוטרים והיו מעורבים בתקיפתם • המשטרה גיבשה תשתית ראייתית לכאורה והעבירה את התיק לפרקליטות המדינה",
+      "link": "https://www.israelhayom.co.il/news/law/article/22087100",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T10:58:31.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22086641",
+      "title": "צפי לחסימות ופקקים: אלו מוקדי ההפגנות נגד הממשלה ברחבי הארץ",
+      "summary": "הפגנות נגד הממשלה יתקיימו הערב ב-17 מוקדים ברחבי הארץ, החל מהשעה 19:30 • עומסי תנועה ושיבושים צפויים בצירים מרכזיים, בין היתר בתל אביב, בירושלים, בחיפה ובבאר שבע • רשימת מוקדי המחאה המלאה",
+      "link": "https://www.israelhayom.co.il/news/local/article/22086641",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T10:56:06.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383966492",
+      "title": "גובשה תשתית ראייתית: תמה חקירת ח\"כ קרויזר בחשד לתקיפת שוטרים",
+      "summary": "תיק החקירה הועבר למחלקת הסייבר בפרקליטות המדינה. לפי החשד, במהלך האירוע במצפה יריחו באוקטובר נחסמה דרכם של השוטרים ונוקבו צמיגי רכביהם. קרויזר טען בעבר כי השוטרים הפעילו נגדו כוח בלתי סביר",
+      "link": "https://www.walla.co.il/news/israel/383966492",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-17T10:55:53.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/rjxxtewz7x",
@@ -50,6 +113,24 @@
       "pubDate": "2026-12-17T10:54:59.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/recipes/article/22080517",
+      "title": "בלי בישול ובתוך דקות: הסוד לרוטב פיצה בול כמו בפיצרייה",
+      "summary": "גם אם השקעתם בבצק מושלם ובגבינות איכותיות, פרט אחד בהכנה יכול לעשות הבדל משמעותי בתוצאה הסופית • עם כמה מצרכים שכבר יש לכם במזווה ושילוב לא שגרתי של עשבי תיבול, תוכלו להעניק לפיצה הביתית טעם עשיר ומאוזן יותר",
+      "link": "https://www.israelhayom.co.il/food/recipes/article/22080517",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T10:54:41.000Z"
+    },
+    {
+      "id": "walla:https://finance.walla.co.il/item/3879813",
+      "title": "עסקת הייצוא הביטחוני הגדולה בתולדות המדינה בדרך לחתימה",
+      "summary": "ועדת התקציב בבונדסטאג אישרה רכישת רקטות ישראליות, שרובן ייוצרו בגרמניה. עסקת הייצוא הביטחוני הגדולה בתולדות המדינה מתקדמת לקראת חתימה",
+      "link": "https://finance.walla.co.il/item/3879813",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-17T10:53:31.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1399696",
       "title": "ולדימיר בליאק באמירה מפתיעה: \"לא ממשלת חלומות\"",
       "summary": "ח\"כ ולדימיר בליאק מתייחס לפשרות עם יהדות התורה סביב חוק הגיוס, מזכיר את פרישתה של עידית סילמן מממשלת השינוי הקודמת וחושף שיחה מפתיעה עם שותפו החדש לקואליציה, יצחק פינדרוס",
@@ -57,6 +138,24 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-17T10:50:55.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/business/article/22086938",
+      "title": "הכתובית שלא תופיע על המסך: מה היה בחוק השידורים שבוטל הלילה",
+      "summary": "החוק של קרעי נועד, לדברי תומכיו, להתאים את שוק השידורים לעידן הדיגיטלי. לדברי מתנגדיו, הוא פתח דלת להתערבות פוליטית בחדשות • בין הסעיפים: כתובית קבועה עם מספר הצופים ותקרה של 25% לרכישת זמן פרסום בערוץ • הסעיף שהדליק את הוויכוח: מרשם ספקי חדשות שמי שיוצא ממנו לא יוכל עוד לשדר חדשות בישראל",
+      "link": "https://www.israelhayom.co.il/business/article/22086938",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T10:48:21.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/magazine/hashavua/article/22086437",
+      "title": "אחרי שיחות הנימוסין: הדילמה הגדולה של איזנקוט מול טראמפ",
+      "summary": "מה נשיא ארה\"ב יבקש, ואילו החלטות קשות יצטרך לקבל ראש הממשלה • מה הסכנה הטמונה בבליץ המינויים שלו • וגם: שורת המינויים בצמרת צה\"ל שצפויה בימים הקרובים - ועשויה להשפיע גם על זהות הרמטכ\"ל הבא",
+      "link": "https://www.israelhayom.co.il/magazine/hashavua/article/22086437",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T10:48:03.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/world-news/saratov-robot-snow-removal-fall-viral",
@@ -77,6 +176,15 @@
       "pubDate": "2026-12-17T10:46:44.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22086917",
+      "title": "יהודה גרין מ\"ווארט\" שומר על מסתורין: \"עוד הרבה לפנינו\"",
+      "summary": "בסטורי חדש נשאל כוכב \"ווארט\" אם הוא מתארס, וניסה להתחמק מהשאלה בכל דרך אפשרית • לקראת הסוף הציע לשואלת מבחן קטן: \"אם תדעי לענות, זה אומר שאת מושקעת רגשית בסיפור\"",
+      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22086917",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T10:45:11.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/world-news/sofitel-hotel-taiz-iran-command-strike",
       "title": "פיצוצים עזים בתימן: דיווח מודיעיני חושף את היעד האמיתי של התקיפה",
       "summary": "פיצוצים עזים הרעידו את מזרח תעז בתימן • דיווח מודיעיני: היעד היה חדר מבצעים איראני במלון סופיטל הנטוש | הגורל לא ידוע (העולם הערבי)",
@@ -84,6 +192,33 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-17T10:41:42.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22086676",
+      "title": "\"לא אוכל לעמוד על קברו של בני, אם אהיה שותף להחרבת המדינה\"",
+      "summary": "לקראת יום השנה השלישי לנפילתו של יהונתן לובר ז\"ל, אביו חגי מבקר את הממשלה החדשה ואת דרכי המחאה האלימות, וקורא לאחריות לאומית: \"אני לא מוכן שבדרך להשגת המטרות נאבד את הדבר היקר ביותר שלמענו אנחנו נאבקים\"",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22086676",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T10:40:25.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22085827",
+      "title": "נטע אלחמיסטר מסמנת את היעד הבא: \"הרבה חלומות\"",
+      "summary": "אחרי שנה של עבודה, הדוגמנית מספרת מה עומד מאחורי ההתרגשות הגדולה שלה • בריאיון ל-ForReal היא מספרת על מה שלא רואים באינסטגרם, על היחס שקיבלה מנשים בתעשייה ועל התוכניות שלה להרחבת המשפחה",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22085827",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T10:39:43.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/tech/space/article/22086350",
+      "title": "במרחק 11.5 שנות אור: אות רדיו מסתורי זוהה מכוכב סמוך",
+      "summary": "אות רדיו בתדר נמוך במיוחד - מתחת לתדרי שידורי FM - זוהה מ-GJ 725A, ננס אדום שקט הנמצא במרחק 11.5 שנות אור בלבד מאיתנו • לדברי החוקרים, ייתכן שכוכב לכת במערכת יצר את האות המסתורי בעקבות אינטראקציה עם השדה המגנטי של הכוכב",
+      "link": "https://www.israelhayom.co.il/tech/space/article/22086350",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T10:38:26.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1399693",
@@ -111,6 +246,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-17T10:29:29.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22086518",
+      "title": "אלי שרעבי מצא אהבה חדשה – והגיע הזמן שכולנו נניח לו",
+      "summary": "אחרי שחשף את הזוגיות החדשה שלו עם העיתונאית האמריקאית אליסין קמרוטה, אלי שרעבי מצא את עצמו שוב במרכזו של דיון ציבורי הפעם על האישה שבחר לאהוב • בין התגובות המחבקות לעוינות, השאלות על יהדותה והניסיון לבחון את הבחירה שלו נדמה שהציבור שכח דבר פשוט: הסיפור של שרעבי אולי נגע בכולנו אבל החיים שלו לא שייכים לנו",
+      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22086518",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T10:27:07.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22086518",
@@ -249,6 +393,15 @@
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22086427",
+      "title": "חנן בן ארי: \"יום אחד נספר הכל\"",
+      "summary": "חנן בן ארי הודיע על אלבום הופעה חי חדש של מופע ההינדיקים, וצירף בקשה יוצאת דופן מהמעריצים שיאזינו לו • בסוף הפוסט השאיר גם טיזר להמשך: \"בקרוב 2 הודעות משמחות מאד\"",
+      "link": "https://www.israelhayom.co.il/culture/music/article/22086427",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T10:08:15.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22086427",
       "title": "חנן בן ארי: \"החזירו לי את התשוקה\"",
       "summary": "חנן בן ארי הודיע על אלבום הופעה חי חדש של מופע ההינדיקים, וצירף בקשה יוצאת דופן מהמעריצים שיאזינו לו • בסוף הפוסט השאיר גם טיזר להמשך: \"בקרוב 2 הודעות משמחות מאד\"",
       "link": "https://www.israelhayom.co.il/culture/music/article/22086427",
@@ -300,6 +453,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-17T10:04:04.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1399680",
+      "title": "\"אני מצפה ממך...\": בשידור של סרי ואוחנה אף אחד לא הצליח להשלים משפט",
+      "summary": "ח\"כ עמיחי אליהו התעמת עם ברק סרי ב-103fm סביב האלימות בהפגנות הימין, תקף את ועדת החקירה הממלכתית ואת נשיא העליון, והבהיר באילו נסיבות יהיה מוכן לחסום כבישים",
+      "link": "https://www.maariv.co.il/news/politics/article-1399680",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-17T10:03:59.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1399680",
@@ -32619,15 +32781,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-12T11:24:48.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/sy7c6cygxl",
-      "title": "המסר מא-סיסי - וברכת מלך מרוקו לאיזנקוט: \"שמח לשמוע שרה\"מ מרוקאי\"",
-      "summary": "ברשתות המרוקאיות מתלהבים ממוצאו של רה\"מ הנכנס איזנקוט, שר החוץ הנכנס לפיד שוחח עם מקבילו ממרוקו: \"המלך ואני שמחנו לשמוע שראש הממשלה החדש מרוקאי\". בהמשך דיבר עם ראש המודיעין המצרי, וסיכם להיפגש עם מקבילו בקהיר",
-      "link": "https://www.ynet.co.il/news/article/sy7c6cygxl",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-12T11:03:49.000Z"
     }
   ]
 }
