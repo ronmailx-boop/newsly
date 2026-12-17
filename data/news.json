@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T10:30:55.944Z",
+  "updatedAt": "2026-12-17T10:45:54.709Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,42 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/sofitel-hotel-taiz-iran-command-strike",
+      "title": "פיצוצים עזים בתימן: דיווח מודיעיני חושף את היעד האמיתי של התקיפה",
+      "summary": "פיצוצים עזים הרעידו את מזרח תעז בתימן • דיווח מודיעיני: היעד היה חדר מבצעים איראני במלון סופיטל הנטוש | הגורל לא ידוע (העולם הערבי)",
+      "link": "https://www.kikar.co.il/world-news/sofitel-hotel-taiz-iran-command-strike",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-17T10:41:42.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1399693",
+      "title": "הח\"כ מהרשימה המשותפת: הקלף שנשתמש בו מול איזנקוט",
+      "summary": "ח\"כ יוסף עטאונה תקף בריאיון לערוץ אל-משהד את המתיישבים ביהודה ושומרון, נמנע מלהגדיר את חמאס כארגון טרור והבהיר כיצד מתכוונת הרשימה המשותפת להשתמש בכוחה מול ממשלת איזנקוט",
+      "link": "https://www.maariv.co.il/news/politics/article-1399693",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-17T10:37:15.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/stanford-ai-reconstructs-shredded-documents",
+      "title": "המסמכים נגרסו לפיסות קטנות - הבינה המלאכותית הצליחה לשחזר בתוך 20 דקות",
+      "summary": "סטודנט מאוניברסיטת סטנפורד העביר ל־GPT-6.3 Astra תמונות של מאות פיסות נייר ממגרסה משרדית, ללא הסבר על תוכנן או על מספר המסמכים - התוצאה עוררה סערה ברשת (חדשות בעולם)",
+      "link": "https://www.kikar.co.il/world-news/stanford-ai-reconstructs-shredded-documents",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-17T10:34:08.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/b1uhaqwbxg",
+      "title": "המסר של יעקב אשר לשני ה\"מורדים\" - ואזהרתו: \"זה יפגע בנו\"",
+      "summary": "יו\"ר יהדות התורה אמר בישיבת הסיעה לחברי הכנסת פרוש ושטארק שהתנגדו להקמת הממשלה כי ישנו חשש שאם לא יתחילו להצביע עם הקואליציה - הדבר יעמיד בספק את יישום ההסכם הקואליציוני עם ישר. כך נודע ל-ynet. \"אנחנו צריכים לעמוד בסיכומים\", ציין. גם איזנקוט מנסה להכניס את השניים לקואליציה",
+      "link": "https://www.ynet.co.il/news/article/b1uhaqwbxg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-17T10:29:29.000Z"
+    },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22086518",
       "title": "אלי שרעבי מצא אהבה חדשה - והגיע הזמן שהציבור יניח לו",
@@ -86,6 +122,15 @@
       "pubDate": "2026-12-17T10:23:33.000Z"
     },
     {
+      "id": "walla:https://www.walla.co.il/tech/tech-news/383966485",
+      "title": "יתכנן חופשות, ישווה מחירים וינהל את היומן: מטא משיקה את Muse",
+      "summary": "סוכן ה-AI של מטא מגיע לישראל ויכול לתכנן חופשות, להשוות מחירים ולבצע משימות גם כשאתם לא מול המסך. עם חיבור לאינסטגרם, לוואטסאפ ולשירותים ישראליים, מה אפשר לעשות איתו וכמה זה עולה?",
+      "link": "https://www.walla.co.il/tech/tech-news/383966485",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-17T10:23:31.000Z"
+    },
+    {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/other/article/22086557",
       "title": "לאחר שאיימה להתנקש בנשיא: סגנית הנשיא בפיליפינים הודחה",
       "summary": "הסנאט הכריע במשפט ההדחה של שרה דוטרטה, בתו של מנהיג המדינה לשעבר ופוליטיקאית שנויה במחלוקת • למרות שעמדו נגדה שורה של אישומים, היא הורשעה לבסוף בהחזקת נכסים ללא הצהרה",
@@ -102,6 +147,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-17T10:16:10.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383966482",
+      "title": "איזנקוט ייפגש עם טראמפ בשלישי - כך ינהג בניגוד לנתניהו",
+      "summary": "פגישת איזנקוט-טראמפ במאר א-לאגו תתקיים בשלישי בלילה. ראש הממשלה ישוב ארצה בתום הפגישה. בניגוד לחלק מביקוריו של נתניהו בארה\"ב, לשכת איזנקוט בוחנת את צירופם של עיתונאים לטיסה",
+      "link": "https://www.walla.co.il/news/politics/383966482",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-17T10:14:52.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/politics/383966482",
@@ -201,6 +255,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-17T10:03:59.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3879795",
+      "title": "לא רק הפיצוץ עם מיציץ': הסיבות לסיום הקדנציה של איטודיס",
+      "summary": "הרשות לצרף כל שחקן שרצה, הסוכן שהביא את רוב השחקנים וגרר את הפיצוץ עם מיציץ', הכדורסל השבלוני ומחיקת הישראלים. היווני ינעל קדנציה של שנתיים באדום נגד ז'לגיריס - אלו הדברים שהובילו אותו לנקודה הזאת",
+      "link": "https://sports.walla.co.il/item/3879795",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-17T10:00:00.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22086079",
@@ -32547,24 +32610,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-12T10:46:59.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/opinions/383965635",
-      "title": "מרוב ביביסטי לרוב ישראלי: לידתה של ממלכתיות חדשה",
-      "summary": "החיבור בין הקצוות סביב שולחנה של ממשלת איזנקוט הוא הרבה יותר מ\"פשרה מפא\"יניקית\". הדרך לאיחוי השסע תהיה ארוכה ורצופת מהמורות, אבל דווקא השותפות בין המגזרים עשויה לסלול את הדרך לחוזה אזרחי חדש",
-      "link": "https://www.walla.co.il/news/opinions/383965635",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-12T10:42:27.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22047760",
-      "title": "אחרי השבעת איזנקוט: א-סיסי מבהיר - מחויבים להסכם השלום עם ישראל",
-      "summary": "נשיא מצרים בירך על מינויו של ראש הממשלה החדש והדגיש את מחויבות קהיר ליציבות באזור • קרא לקדם פתרון לסוגיה הפלסטינית וליישם את תוכנית טראמפ לרצועת עזה, הכוללת הפסקת אש ושיקום",
-      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22047760",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-12T10:41:44.000Z"
     }
   ]
 }
