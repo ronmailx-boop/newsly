@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:01:03.722Z",
+  "updatedAt": "2026-12-17T19:15:55.422Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/world-news/pakistan-china-j35-stealth-fighter-jets",
+      "title": "פקיסטן מול הודו: המעצמה השנייה בעולם עם החמקן - מלבד סין",
+      "summary": "שר ההגנה הפקיסטני חוואג'ה אסיף מכריז על עסקת ענק מול בייג'ינג • אסלאמאבאד תהפוך למדינה היחידה בעולם - מלבד סין - שמפעילה את מטוס הדור החמישי | המרוץ מול הודו בעיצומו (תקיפה והגנה)",
+      "link": "https://www.kikar.co.il/world-news/pakistan-china-j35-stealth-fighter-jets",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-17T19:11:01.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383966517",
+      "title": "מהומות, חסימות ועצורים מהגליל העליון ועד באר שבע",
+      "summary": "רימוני הלם והפעלת מכתזיות, בערב נוסף של הפגנות נגד הממשלה. מפגינים ניסו לרדת לאיילון, הכניסה לבירה נחסמה. בן גביר לוואלה: \"אנו לא באים להרביץ\"",
+      "link": "https://www.walla.co.il/news/israel/383966517",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-17T19:01:00.000Z"
+    },
+    {
       "id": "walla:https://www.walla.co.il/cars/car-tests/3879780",
       "title": "טווח מוגדל, מחיר מוזל: היריבה האירופית של הסינים בגרסה חדשה",
       "summary": "טווח מוגדל, מחיר מוזל: היריבה האירופית של הסינים בגרסה חדשה",
@@ -39,6 +57,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-17T18:46:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/travel/aviation/article/22091628",
+      "title": "\"יצאו עם שקית ביד\": העדות מתוך טיסת וויז אייר שחזרה לרומא",
+      "summary": "נוסעת בטיסת וויז אייר שחזרה לרומא תיעדה את השעות הדרמטיות מתוך המטוס, מההמראה ועד שהשוטרים האיטלקים עלו לתא הטייס • היא חשפה גם מה בדיוק אמר הקברניט לנוסעים אחרי הנחיתה • ומה הבינה מהשיחה עם הדייל שישב לידה",
+      "link": "https://www.israelhayom.co.il/travel/aviation/article/22091628",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T18:43:30.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/donotmiss/383966503",
@@ -59,6 +86,15 @@
       "pubDate": "2026-12-17T18:40:00.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22091630",
+      "title": "מאות פלסטינים יוכשרו במצרים: כך תיראה המשטרה החדשה בעזה",
+      "summary": "התוכנית תתבצע במוסדות האימונים של משרד הפנים המצרי כחלק מתוכנית טראמפ, ותכלול גם תמיכה של כוח הייצוב הבינלאומי והכשרת שוטרות • במועצת השלום מדגישים כי הכוח החדש יתמקד בשיטור קהילתי, בזכויות אדם ובצמצום ההסלמה",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22091630",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T18:39:35.000Z"
+    },
+    {
       "id": "walla:https://www.walla.co.il/news/israel/383966578",
       "title": "ההתחייבות של נשיא העליון: \"השמועות לא יסיטו אותי\"",
       "summary": "נשיא העליון הודיע כי בכוונתו להשלים בהקדם את הרכב הוועדה לחקר טבח 7 באוקטובר. עמית התייחס גם ליחסים עם הממשלה החדשה: \"ידה של הרשות השופטת מושטת לשיתוף פעולה\"",
@@ -66,6 +102,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-17T18:39:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22091557",
+      "title": "ליברמן הורה: הציגו את רשימת המועמדים למעצר מנהלי ופנו מאחזים",
+      "summary": "שר הביטחון ליברמן הורה לשב\"כ להציג את רשימת החשודים שמערכת הביטחון ממליצה לעצור, והנחה לפנות את המאחזים הבלתי חוקיים בשטחי A ו-B • בשב\"כ יש רשימה של יותר מ-30 חשודים בהשתתפות קבועה בפרעות • ליברמן: \"קומץ פורעים הוא שמוציא את דיבתה של מדינת ישראל\"",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22091557",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T18:33:56.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/interviews/deri-responds-to-asher-government-entry",
@@ -114,6 +159,15 @@
     },
     {
       "id": "walla:https://www.walla.co.il/news/world/383966574",
+      "title": "בהלה באוויר: הקברניט חשד בסגנו, המטוס הוחזר לנתב\"ג",
+      "summary": "מבדיקה ראשונית של האירוע עולה כי הטייס הראשי מצא בתיק של טייס המשנה חפץ לא מזוהה - ככל הנראה פנס. בעקבות זאת החליט הטייס לחזור לשדה התעופה ברומא. חברת Wizz ממשיכה בחקירת האירוע",
+      "link": "https://www.walla.co.il/news/world/383966574",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-17T18:14:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383966574",
       "title": "בגלל חפץ חריג אצל הטייס: המטוס מת\"א לרומא הוחזר לנתב\"ג",
       "summary": "מבדיקה ראשונית של האירוע עולה כי הטייס הראשי מצא בתיק של טייס המשנה חפץ לא מזוהה - ככל הנראה פנס. בעקבות זאת החליט הטייס לחזור לשדה התעופה ברומא. חברת Wizz ממשיכה בחקירת האירוע",
       "link": "https://www.walla.co.il/news/world/383966574",
@@ -138,6 +192,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-17T18:12:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22091590",
+      "title": "המשפחות מיצו את אירופה: לאן טסים ב-2027?",
+      "summary": "",
+      "link": "https://www.israelhayom.co.il/mumlazim/article/22091590",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T18:11:43.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/tech/tech-news/383966561",
@@ -176,6 +239,15 @@
       "pubDate": "2026-12-17T18:07:00.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22091596",
+      "title": "משכנתא למסורבים: מה עושים אחרי שהבנק אמר לא",
+      "summary": "",
+      "link": "https://www.israelhayom.co.il/mumlazim/article/22091596",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T18:05:54.000Z"
+    },
+    {
       "id": "walla:https://www.walla.co.il/news/israel/383966576",
       "title": "\"הוספת שמן למדורה תשרת אתכם\": המכתב שנועד להבעיר את השטח",
       "summary": "בחקירתו הצהיר סלאמה קיטאוי, ששוחרר בעסקת החטופים: ״מי שמחליף את סינוואר זה אני״. כעת נחשפת ״התוכנית הגדולה״ של חמאס בגדה, 13 כלי הנשק שהמתינו ל״יום הפקודה״ והמכתב הסודי מסינוואר לפני הטבח",
@@ -192,6 +264,24 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-17T18:05:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22091600",
+      "title": "הטעויות שעולות לבעלי מסעדות הכי ביוקר בשנה הראשונה",
+      "summary": "",
+      "link": "https://www.israelhayom.co.il/mumlazim/article/22091600",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T18:03:54.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22091605",
+      "title": "אריח נפל מהבניין: מי אחראי, מי משלם ואיך מחזקים את השאר",
+      "summary": "",
+      "link": "https://www.israelhayom.co.il/mumlazim/article/22091605",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T18:01:51.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1399868",
@@ -363,6 +453,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-17T17:35:15.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22089248",
+      "title": "חסימות ברחבי הארץ: לפחות שמונה עצורים במחאת הימין",
+      "summary": "התנועה באיילון חזרה לסדרה לאחר ניסיון חסימה במחלף השלום • בירושלים הופעלה מכת\"זית, שניים חשודים בתקיפת נהגת ושוטר • בן גביר בבאר שבע: \"נעשה לכם קפלן על סטרואידים\"",
+      "link": "https://www.israelhayom.co.il/news/local/article/22089248",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T17:33:14.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22089248",
@@ -33951,60 +34050,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-12T19:22:00.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/bywodzsgxg",
-      "title": "עמית ימנה את חבריה: הממשלה תאשר את ההצעה להקמת ועדת חקירה ממלכתית ל-7/10",
-      "summary": "ביום שני צפויה הממשלה לאשר את ההצעה להקמת ועדת חקירה לאירועי הטבח, המתווה מתבסס על זה שפרסמה ישר במהלך מערכת הבחירות. נשיא העליון צפוי למנות את יו\"ר הוועדה ואת חבריה, הממשלה תמליץ לו להיוועץ במשנה סולברג",
-      "link": "https://www.ynet.co.il/news/article/bywodzsgxg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-12T19:15:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22050085",
-      "title": "בדרך לוועדת חקירה ממלכתית: ההצעה שתעלה להצבעה השבוע",
-      "summary": "ביום שני צפויה הממשלה להצביע על הקמת הוועדה לחקר מחדלי 7 באוקטובר והמלחמה שפרצה בעקבותיו • תקופת החקירה תחל ב-2013 ותכלול גם את שנות כהונתו של איזנקוט כרמטכ\"ל • נשיא העליון יצחק עמית ימנה את חברי הוועדה • בממשלה שוקלים להסתפק בקביעת אחריות אישית, ללא המלצות אישיות נגד בעלי תפקידים",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22050085",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-12T19:14:09.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22050158",
-      "title": "שבורה: הפועל תל אביב הפסידה לקבוצה החלשה בליגת העל",
-      "summary": "סוף המשבר? החבורה של דימיטריס איטודיס הובכה מול הפועל העמק של גיא גודס עם 74:72, ורשמה הפסד שני ברציפות בישראל - דווקא אחרי הניצחון ביורוליג על וילרבאן",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22050158",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-12T19:11:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/opinions/article/22050110",
-      "title": "איזנקוט, אל תפגע בוותיקים!",
-      "summary": "עתודות הביטוח הלאומי צפויות להתרוקן כבר ב־2035, בהיעדר פתרון מימוני • במקביל, הקושי המתמשך בענף הביטוחים הסיעודיים של קופות החולים מטיל צל כבד על עתידו",
-      "link": "https://www.israelhayom.co.il/opinions/article/22050110",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-12T19:08:58.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/paparazzi/article/22050080",
-      "title": "בזמן הפגנת הימין בקפלן: אבנר נתניהו חוגג בתל אביב",
-      "summary": "בעוד אלפי מפגינים נענו הערב לקריאתו של אביו לצאת לרחוב קפלן ולמחות נגד ממשלת איזנקוט, בנו של ראש האופוזיציה בנימין נתניהו תועד מבלה במתחם \"התדר\" בתל אביב",
-      "link": "https://www.israelhayom.co.il/forreal/paparazzi/article/22050080",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-12T19:03:26.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22050092",
-      "title": "מיטש גולדהאר הגיע במיוחד: מכבי תל אביב פישלה מול הפועל ירושלים",
-      "summary": "זה היה אמור להיות ערב חגיגי במיוחד באצטדיון בלומפילד, אלא שלשחקני האורחת היו תוכניות אחרות והיא סחטה 0:0 שסיבך את הצהובים בקרב על המקום הראשון",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22050092",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-12T19:01:18.000Z"
     }
   ]
 }
