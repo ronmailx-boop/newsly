@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T14:15:57.956Z",
+  "updatedAt": "2026-12-17T14:30:59.480Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,78 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1399790",
+      "title": "32 מפגינים נעצרו, בהם 15 קטינים: הימין טוען לאכיפה בררנית",
+      "summary": "ארגוני \"כח התערבות\" ו\"בצלמו\" שיגרו מכתב מיצוי הליכים למפכ\"ל המשטרה וליועץ המשפטי של המשטרה, בדרישה לשנות את מדיניות הטיפול בהפגנות הימין בטענה לאכיפה בררנית כלפי המפגינים ומאיימים לעתור לבג\"ץ",
+      "link": "https://www.maariv.co.il/news/law/article-1399790",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-17T14:27:55.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383966533",
+      "title": "יצליח להרחיב את הקרע? נתניהו נפגש עם הח\"כ המתלבט",
+      "summary": "שבוע לאחר שהתנגד להקמת ממשלת איזנקוט, ח\"כ פרוש נועד עם יו\"ר האופוזיציה. הפגישה מתקיימת בצל הלחצים המופעלים עליו ועל ח\"כ אליקים שטארק להצטרף לקואליציה, חרף המחלוקת סביב חוק הגיוס",
+      "link": "https://www.walla.co.il/news/politics/383966533",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-17T14:26:00.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/israel/article-1399789",
+      "title": "שפת הגוף של סינוואר אמרה הכול: אוהד חמו נכנס לתמונה",
+      "summary": "הקונספציה שלפני שבעה באוקטובר לא הייתה רק טעות בהערכת כוחו או כוונותיו של חמאס. האם הקשבנו רק למילים - או גם להתנהגות שסביבן? כשמחווה נבחנת לצד המילים, המעשים וההקשר, היא עשויה להוסיף מידע חשוב",
+      "link": "https://www.maariv.co.il/news/israel/article-1399789",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-17T14:20:14.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/political-news/zelensky-trump-clash-russia-side",
+      "title": "אחרי ההאשמות: זלנסקי משיב אש לטראמפ במשפט שהוא עלול להתחרט עליו",
+      "summary": "נשיא אוקראינה דחה את טענת טראמפ כי פוטין רוצה הסכם ואילו קייב מסרבת | הזהיר מפני מסרים \"מסוכנים\" שמיטיבים עם מוסקבה | הדברים מגיעים בעקבות פסגת ה-G20 שבה פוטין קיבל במה (גיאופוליטיקה)",
+      "link": "https://www.kikar.co.il/political-news/zelensky-trump-clash-russia-side",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-17T14:18:01.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/celebs/local-news/383966534",
+      "title": "לא תזהו אותו: כך נראה היום כוכב סדרת הנוער האהובה",
+      "summary": "רועי ויינברג, שגילם את איתי לאופר בסדרת הנוער האהובה, כבר בן 36 ואבא. בתמונה שהעלה לחשבון האינסטגרם שלו, חשף השחקן מראה שונה לחלוטין",
+      "link": "https://www.walla.co.il/celebs/local-news/383966534",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-17T14:18:00.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3879820",
+      "title": "בספרד מזהירים את אוריין גורן: אל תהפוך לגיא אסולין",
+      "summary": "ב\"מארקה\" השוו בין שני הישראלים ששיחקו בברצלונה, נזכרו בהבטחה הגדולה שלא התממשה והסבירו מדוע בן ה-17 חייב ללמוד מטעויות העבר",
+      "link": "https://sports.walla.co.il/item/3879820",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-17T14:15:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/magazine/shishabat/article/22070784",
+      "title": "האם דווקא בבני ברק יסתיימו החיפושים?",
+      "summary": "שמתי בוויז \"רבי עקיבא, בני ברק\" ויצאתי למסע אחר השמלה המושלמת להופעה • מה לא עושים כדי להפסיק להיראות כמו מישהי שעובדי הבמה עוצרים בכניסה לאולם כי הם חושבים שהיא באה לגנוב תיונים",
+      "link": "https://www.israelhayom.co.il/magazine/shishabat/article/22070784",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T14:13:26.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/rkud2pzzml",
+      "title": "עוד מכתב לשרת החינוך החדשה",
+      "summary": "הקריאה \"לא עוד זרמים\" אין משמעותה חינוך ציבורי ממלכתי אחד ומאחד, כמו שפירון מציע, כי אם הותרת הפיצול הכרוני על כנו. דהיינו, יש כאלו שימשיכו ליהנות מהשתייכותם לזרמים מוכרים על כל הטוב הנובע מכך, לרבות חינוך ערכי וזהותי נפרד, ויש רבים שלא",
+      "link": "https://www.ynet.co.il/news/article/rkud2pzzml",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-17T14:12:42.000Z"
+    },
+    {
       "id": "walla:https://www.walla.co.il/news/law/383966508",
       "title": "שיטתי ומסוכן: הפרשה שמביכה את העדה הדרוזית - גילויים חדשים",
       "summary": "פרשת ההברחות מסוריה שמטלטלת את העדה הדרוזית בישראל: כתבי אישום נוספים הוגשו נגד מעורבים. הפרשה מתגלה כאירוע שיטתי של הברחות נשק וסמים בהיקף של מאות אלפי שקלים",
@@ -39,6 +111,51 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-17T14:11:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22089089",
+      "title": "עבריין מין נתפס בביתו עם נערה בת 14 ופעוטה בת שנתיים",
+      "summary": "יחיא יאסין, תושב מזרח ירושלים כבן 60, הפר את צו הפיקוח עליו תשע פעמים מאז חודש מרץ • אמש הוא נעצר כשבחדרו שהו שתי קטינות • מעצרו הוארך עד יום ראשון",
+      "link": "https://www.israelhayom.co.il/news/crime/article/22089089",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T14:09:48.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/bygljdbwqx",
+      "title": "סמוטריץ' מאיים: נדיח שופטים שתמנה הממשלה",
+      "summary": "ח\"כ סמוטריץ' טען כי האופוזיציה \"תצטרך\" להדיח שופטים שימונו בתקופת ממשלת איזנקוט, אם תחזור לשלטון - בניגוד להליך הקיים בחוק. \"לא נהיה פרייארים. אני מציע לשופטים לא להתאהב במינויים שיקבלו\", אמר",
+      "link": "https://www.ynet.co.il/news/article/bygljdbwqx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-17T14:09:47.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22088869",
+      "title": "סבתו נישלה אותו מהירושה: 5 דברים שלא ידעתם על יקי רייסנר",
+      "summary": "הסרט ההוליוודי שראה בהתגנבות בגיל 15 הפך אותו לשחקן, ומכרז שהפסיד בהפרש מגוחך לימד אותו לחייך • הצצה אל מאחורי הקלעים של הפנים החרדיות המוכרות ביותר בטלוויזיה",
+      "link": "https://www.israelhayom.co.il/culture/tv/article/22088869",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T14:07:59.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/magazine/hashavua/article/22087194",
+      "title": "להט סובייטי: כך באמת צריך לקרוא ל\"תאגיד השידור הציבורי\"",
+      "summary": "במצע ישר! מדובר על רוב יהודי, הממשלה הוקמה בזכות רוב לא־יהודי, וחברי הכנסת מהמפלגות הערביות מסרבים לגנות את חמאס ולהגדיר אותו ארגון טרור • אבל הקומיסרים של האמת מטעם עצמם, שמקבלים את המשכורת מאיתנו, לא מרשים להגיד זאת",
+      "link": "https://www.israelhayom.co.il/magazine/hashavua/article/22087194",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T14:07:43.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/other/article/22088810",
+      "title": "תיעוד דרמטי: האב תפס והציל את בנו בן השנה שנפל מקומה שנייה",
+      "summary": "מצלמות אבטחה בנפאל תיעדו רגע מצמרר: אב שוחח מחוץ לביתו כשהבחין בבנו בן ה-13 חודשים מאבד שיווי משקל ונופל מהמרפסת • בשבריר שנייה הוא זינק לעברו, פרש ידיים ותפס אותו באוויר • הפעוט יצא ללא פגע, וברשת לא נשארו אדישים: \"אב השנה\"",
+      "link": "https://www.israelhayom.co.il/news/world-news/other/article/22088810",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T14:06:57.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/skuysdbwmx",
@@ -59,6 +176,15 @@
       "pubDate": "2026-12-17T14:06:00.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/opinions-sport/article/22088702",
+      "title": "עודד קטש הוא רק הסימפטום: קריסת המאמן הישראלי",
+      "summary": "בעבר מאמני הכדורסל הישראלים היו מבוקשים במועדוני הפאר של אירופה והגיעו אפילו לגמר ה-NBA • היום, כשאפילו הפועל תל אביב לא רואה בהם אופציה ראויה, קשה להאמין שפעם היינו אימפריית אימון",
+      "link": "https://www.israelhayom.co.il/sport/opinions-sport/article/22088702",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T14:05:22.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/viral/article-1399785",
       "title": "הפעוט צנח מהמרפסת - המצלמה תיעדה את תגובתו המדהימה של האב",
       "summary": "שיחה שגרתית עם עוברי אורח בנפאל הפכה בתוך שניות לרגע דרמטי של הצלת חיים. מצלמת אבטחה סמוכה תיעדה את תגובתו המהירה של האב, שזכה לשבחים רבים ברשת. הפעוט יצא ללא פגע",
@@ -68,6 +194,24 @@
       "pubDate": "2026-12-17T14:05:09.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/business/real-estate/article/22085483",
+      "title": "הגרמנים עושים את זה גם בחורף - ויש להם סיבה טובה",
+      "summary": "כשמגיע החורף, הנטייה הטבעית היא לסגור את החלונות ולשמור על החום בתוך הבית. בגרמניה נוהגים דווקא לפתוח אותם לרווחה כמה פעמים ביום, גם כשהטמפרטורות צונחות. מאחורי ההרגל הפשוט הזה עומדת שיטה להפחתת לחות, למניעת עובש ולשיפור איכות האוויר בבית",
+      "link": "https://www.israelhayom.co.il/business/real-estate/article/22085483",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T14:04:42.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1399783",
+      "title": "נתניהו בלם ולפיד האשים: המהלך בעזה שמעורר דאגה בישראל הפך לרשמי",
+      "summary": "נשיא ארצות הברית טראמפ וממשלת מצרים חתמו באופן רשמי על ההסכם לאימון מה שמוגדר כ\"כוח משטרה\" ברצועת עזה, שיעבור הכשרה במצרים. זאת, לאחר שנתניהו בלם עד כה את המהלך",
+      "link": "https://www.maariv.co.il/news/world/article-1399783",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-17T14:03:24.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1399783",
       "title": "בצל החשש הגדול בישראל: טראמפ ומצרים חתמו רשמית על המהלך",
       "summary": "נשיא ארצות הברית טראמפ וממשלת מצרים חתמו באופן רשמי על ההסכם לאימון מה שמוגדר כ\"כוח משטרה\" ברצועת עזה, שיעבור הכשרה במצרים. זאת, לאחר שנתניהו בלם עד כה את המהלך",
@@ -75,6 +219,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-17T14:03:24.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/22089112",
+      "title": "רום ברסלבסקי עוזב וחוטף אש מאם שכולה: \"יריקה בפרצוף\"",
+      "summary": "אמו של רס\"ל (במיל') עומר סמדג'ה ז\"ל, שנפל ברצועת עזה, תקפה את רום ברסלבסקי אחרי שהודיע שהוא עוזב את ישראל • היא הזכירה מה עשה בנה כדי להחזיר אותו, ותהתה מה עומד מאחורי ההחלטה",
+      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22089112",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T14:03:09.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/rjp7cvb11me",
@@ -102,6 +255,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-17T13:59:37.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22089069",
+      "title": "היישר מערוץ 14: המגישה החדשה לצד אייל ברקוביץ'",
+      "summary": "אחרי החיפושים אחר הפרטנרית החדשה, ערוץ החדשות i24NEWS מודיע רשמית כי נוי בר מצטרפת לשורותיו ותגיש לצד ברקו • בר: \"מצפה לעבוד לצד ברקוביץ', מתוך מחויבות עמוקה לעם ישראל\"",
+      "link": "https://www.israelhayom.co.il/culture/tv/article/22089069",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T13:58:51.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22089069",
@@ -304,7 +466,7 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/bj1p5ubbxg",
       "title": "הסכם \"משטרת עזה\", באישור ישראל: מאות פלסטינים יישלחו לאימונים במצרים",
-      "summary": "\"ניו יורק טיימס\" דיווח כי במסגרת השלב הראשון של הסכם שנחתם בשבוע שעבר, כ-400 עזתים יגיעו למצרים לקורס בן 10 שבועות שבו יתנסו בעבודת המשטרה - ממעצרים עד מילוי דוחות: \"העזתים שישתתפו אושרו ע\"י ממשלת מצרים והמודיעין הישראלי\"",
+      "summary": "\"ניו יורק טיימס\" דיווח כי במסגרת השלב הראשון של ההסכם, כ-400 עזתים יגיעו למצרים לקורס בן 10 שבועות שבו יתנסו בעבודת המשטרה - ממעצרים עד מילוי דוחות: \"העזתים שישתתפו אושרו ע\"י ממשלת מצרים והמודיעין הישראלי\"",
       "link": "https://www.ynet.co.il/news/article/bj1p5ubbxg",
       "source": "ynet",
       "sourceKey": "ynet",
@@ -786,6 +948,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-17T12:31:46.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22088170",
+      "title": "הטרופיות שהכילו שמן מנועים יועדו להברחה לעזה - ובסוף נמכרו לילדים ברהט",
+      "summary": "בדיקות מעבדה אישרו כי במשקה GOLD בטעם ענבים נמצא חומר שאינו מיועד למאכל אדם ועלול לסכן את הבריאות • ילד בן 9 אושפז בסורוקה במצב קל לאחר שצרך 2 שקיות של המוצר • משרד הבריאות מזהיר: אין לצרוך את המשקה באף אחת מהאצוות או מתאריכי התפוגה",
+      "link": "https://www.israelhayom.co.il/news/local/article/22088170",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T12:31:42.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22088170",
@@ -33690,114 +33861,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-12T14:34:56.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/aviation/article/22048394",
-      "title": "אחרי ריינאייר ווויז: מתקפת סייבר על חברת תעופה נוספת",
-      "summary": "ארבע חברות תעופה אירופיות דיווחו בתוך יממה על דליפת מידע, ופרטיהם של יותר מחצי מיליון נוסעים נחשפו • חברת התעופה הפולנית אישרה היום שהאקרים הוציאו נתונים דרך ספק חיצוני • היקף הדליפה עדיין נבדק",
-      "link": "https://www.israelhayom.co.il/travel/aviation/article/22048394",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-12T14:30:36.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22048382",
-      "title": "עם מסר לבן גביר: אוהדי בני סכנין חגגו את נפילת הממשלה",
-      "summary": "במהלך ה-0:0 מול מכבי נתניה באצטדיון דוחא, אוהדי הקבוצה מהמגזר הניפו שלט בעברית ובערבית המופנה לשר לביטחון לאומי היוצא, ובו הכיתוב \"החוצה\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22048382",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-12T14:30:09.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22048382",
-      "title": "ענו לבן גביר? המסר של אוהדי בני סכנין - אחרי נפילת הממשלה",
-      "summary": "במהלך המשחק מול מכבי נתניה באצטדיון דוחא, אוהדי הקבוצה מהמגזר הניפו שלט בעברית ובערבית המופנה לשר לביטחון לאומי היוצא, ובו הכיתוב \"החוצה\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22048382",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-12T14:30:09.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1397861",
-      "title": "הידידה הגדולה של ישראל מציבה אותה כמודל מול האיום של ארדואן",
-      "summary": "שר ההגנה היווני ניקוס דנדיאס הציג את התעשייה הביטחונית הישראלית כמודל לחיקוי: \"למה שגם אנחנו לא נצליח?\" הוא הכריז על הקמת מנהלת רובוטיקה והזהיר מפני האיום הטורקי שמגיע מתוך נאט\"ו",
-      "link": "https://www.maariv.co.il/news/world/article-1397861",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-12T14:27:50.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rkvtpr9l7e",
-      "title": "הניצחון על איראן יהיה לנתק את זרועות התמנון",
-      "summary": "דווקא שילוב בין ההישגים הצבאיים שכבר הושגו לבין אסטרטגיה מדינית שאפתנית עשוי לאפשר לישראל להשיג את מה שמלחמות חוזרות ונשנות באיראן אינן יכולות להבטיח",
-      "link": "https://www.ynet.co.il/news/article/rkvtpr9l7e",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-12T14:26:44.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1397762",
-      "title": "חלום ה-F-35 של ארדואן נתקל במכשול חדש - דווקא מכיוון בלתי צפוי",
-      "summary": "רגע לפני פגישת טראמפ וארדואן, גורמים ביטחוניים בעיראק שוללים את האפשרות לרכוש מטורקיה את מערכות ה-S-400 הרוסיות – אבל מדינה נוספת נכנסת לתמונה ועשויה להציל אותה",
-      "link": "https://www.maariv.co.il/news/world/article-1397762",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-12T14:25:54.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1397762",
-      "title": "המדינה הערבית שעלולה להרוס לארדואן את תוכניות ה-F-35 - וזו שנחלצת לעזרתה",
-      "summary": "רגע לפני פגישת טראמפ וארדואן, גורמים ביטחוניים בעיראק שוללים את האפשרות לרכוש מטורקיה את מערכות ה-S-400 הרוסיות – אבל מדינה נוספת נכנסת לתמונה ועשויה להציל אותה",
-      "link": "https://www.maariv.co.il/news/world/article-1397762",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-12T14:25:54.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22048156",
-      "title": "קייט מידלטון אירחה את טקס חג המולד – והארי ומייגן גנבו את הכותרות",
-      "summary": "נסיכת ויילס הגיעה עם בעלה ושניים מילדיהם לטקס חג המולד השנתי שלה, אלא ששעות קודם לכן משכו הארי ומייגן את תשומת הלב באירוע אחר • כעת טוענים פרשנים מלכותיים כי התזמון עלול לפעול לרעתם",
-      "link": "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22048156",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-12T14:21:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22048156",
-      "title": "הארי ומייגן שוב במוקד הביקורת - והפעם בגלל קייט מידלטון",
-      "summary": "נסיכת ויילס הגיעה עם בעלה ושניים מילדיהם לטקס חג המולד השנתי שלה, אלא ששעות קודם לכן משכו הארי ומייגן את תשומת הלב באירוע אחר • כעת טוענים פרשנים מלכותיים כי התזמון עלול לפעול לרעתם",
-      "link": "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22048156",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-12T14:21:07.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/opinions/383965537",
-      "title": "נתניהו הכיר את השיטה. איזנקוט השתמש בה כדי לפרק לו את הגוש",
-      "summary": "עם 48 מנדטים בלבד ומהלומות פוליטיות בדרך, איזנקוט הצליח להרכיב ממשלה. לשם כך אימץ את השיטות הפוליטיות של נתניהו, שילם מחירים והקיף את עצמו באנשי אמון שסייעו לו להשלים את המהלך",
-      "link": "https://www.walla.co.il/news/opinions/383965537",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-12T14:18:00.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3879242",
-      "title": "לא כל יום מועדון כדורגל בישראל חוגג ככה. אורחי הכבוד הגיעו",
-      "summary": "הצהובים יציינו 120 שנה להיווסדות המועדון במשחק מול הפועל ירושלים (19:00, ספורט3). וארלה ייעדר, לאיוס ויחזקאל צפויים לפתוח",
-      "link": "https://sports.walla.co.il/item/3879242",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-12T14:16:44.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3879242",
-      "title": "לא כל יום מועדון כדורגל בישראל חוגג ככה. ויש אורחי הכבוד",
-      "summary": "הצהובים יציינו 120 שנה להיווסדות המועדון במשחק מול הפועל ירושלים (19:00, ספורט3). וארלה ייעדר, לאיוס ויחזקאל צפויים לפתוח",
-      "link": "https://sports.walla.co.il/item/3879242",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-12T14:16:44.000Z"
     }
   ]
 }
