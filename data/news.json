@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:00:59.565Z",
+  "updatedAt": "2026-12-17T07:16:02.960Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,51 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/hyxqobb117l",
+      "title": "פורעים הציתו מסגד, שרפו משאית - וריססו כתובות בכפר הפלסטיני. צה\"ל: \"פוגעים בישראל\"",
+      "summary": "פורעים יהודים פגעו בכפר כור שבין שכם לטול כרם, וריססו כתובות גרפיטי שבהן נכתב \"נקמה\", ו\"רבנים התרתם את דמה של ארץ ישראל\". צה\"ל: \"פעולה עבריינית\"",
+      "link": "https://www.ynet.co.il/news/article/hyxqobb117l",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-17T07:04:49.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1399588",
+      "title": "משאית הוצתה, מסגד כמעט עלה באש: הטרור היהודי לא עוצר",
+      "summary": "הטרור היהודי ביהודה ושומרון: שעות לפני דיון הערכת מצב אצל שר הביטחון ליברמן שוב אירוע טרור יהודי חמור. אשר מעמיד את צה\"ל, השב\"כ והמשטרה במצב של מבוכה",
+      "link": "https://www.maariv.co.il/news/military/article-1399588",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-17T07:01:23.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/military/383966434",
+      "title": "אחרי תקרית כוח האו\"ם: זו ההחלטה הדרמטית בצה\"ל עד להודעה חדשה",
+      "summary": "בעקבותה התקרית החריגה מול כוח האו\"ם בסוריה, פיקוד צפון הורה לעצור את הירי הארטילרי ואת ירי המרגמות עד לבירור הנסיבות. התחקיר יתמקד בטווחי הבטיחות, בשרשרת הפיקוד ובאפשרות לטעות אנוש או לכשל טכני",
+      "link": "https://www.walla.co.il/news/military/383966434",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-17T07:00:57.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/trending-online/article/22080555",
+      "title": "\"עיסוי אש\": הלהיט המסוכן בטיקטוק - ואזהרת המומחים",
+      "summary": "סרטונים שבהם מטפלים מציתים מגבות ספוגות אלכוהול על גבם של לקוחות בספא צוברים מיליוני צפיות ברשת ומבטיחים שריפת שומן והפגת מתחים • אלא שמומחים לרפואה סינית מזהירים מפני הטרנד: \"עוררות אדרנלין היא לא טיפול רפואי\"",
+      "link": "https://www.israelhayom.co.il/news/trending-online/article/22080555",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T06:57:19.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22084822",
+      "title": "הדוקו שרצה לנקות את שמו של ג'סטין טימברלייק חושף כמה הוא בלתי נסבל",
+      "summary": "הסדרה התיעודית החדשה על כוכב הפופ חושפת צדדים הרבה פחות מחמיאים שלו • הכישרון עדיין שם, אבל מתברר שזה לא מספיק כדי להיות בן אדם",
+      "link": "https://www.israelhayom.co.il/culture/tv/article/22084822",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T06:56:49.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1399584",
       "title": "בארה\"ב מעריכים: חיזבאללה מוכן תוך ימים לפעולה רחבת היקף",
       "summary": "לפי דיווחים בתקשורת הערבית, ישראל העבירה מסר נחרץ לוושינגטון בעקבות פעילות חיזבאללה בלבנון. במקביל, מקורות אמריקניים מזהירים מהסלמה בתוך ימים ומביעים חשש מנאמני הארגון במנגנוני הביטחון",
@@ -48,6 +93,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-17T06:49:48.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383966431",
+      "title": "אבי שמריז נגד נתניהו: \"דאג שיטייחו נתונים ויזייפו\"",
+      "summary": "בריאיון ל-103FM טען אבי שמריז כי התחקיר על מות בנו ושני החטופים הנוספים לא שיקף את מלוא העדויות: \"חיפו על החיילים שירו\". בנוסף תקף את יו\"ר האופוזיציה נתניהו, וקרא לשלב נציג מטעם המשפחות בוועדת החקירה",
+      "link": "https://www.walla.co.il/news/israel/383966431",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-17T06:46:14.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383966431",
@@ -78,6 +132,15 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1399578",
+      "title": "אביו של החטוף שנורה על ידי צה\"ל מאשים: \"נתניהו לקח צוות של 12 אנשים לטייח ולזייף\"",
+      "summary": "אבי שמריז, אביו של אלון ז\"ל, סיפר ב-103fm על העדויות שאספה משפחתו במשך שלוש שנים, העלה טענות קשות נגד הדרג הצבאי והמדיני והציב דרישה בנוגע להרכב ועדת החקירה הממלכתית",
+      "link": "https://www.maariv.co.il/news/military/article-1399578",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-17T06:35:32.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1399578",
       "title": "אביו של אלון שמריז ז\"ל מאשים: \"חיילים רבו ביניהם מי ירה בחטופים\"",
       "summary": "אבי שמריז, אביו של אלון ז\"ל, סיפר ב-103fm על העדויות שאספה משפחתו במשך שלוש שנים, העלה טענות קשות נגד הדרג הצבאי והמדיני והציב דרישה בנוגע להרכב ועדת החקירה הממלכתית",
       "link": "https://www.maariv.co.il/news/military/article-1399578",
@@ -93,6 +156,33 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-17T06:35:32.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22084715",
+      "title": "בנו של אייל ברקוביץ׳ הסביר למה בת הזוג נפרדה ממנו: ״משהו במיטה״",
+      "summary": "ליאור חשף בפודקאסט המשפחתי כי הבחורה שעמה יצא בשבועות האחרונים החליטה להיפרד ממנו • אלא שאביו דווקא צידד בה",
+      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22084715",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T06:34:45.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22084709",
+      "title": "לקראת הפגנות הימין בשבת בקפלן: כך זה ייראה בטלוויזיה",
+      "summary": "רצח עיתונאי, תגובות הפוליטיקאים, ההתנצלויות באולפנים והמרדף אחר הרייטינג • עדי רובינשטיין בתרחיש סאטירי אבל כל כך אפשרי שזה מפחיד - וחושף את האבסורד של המציאות הישראלית",
+      "link": "https://www.israelhayom.co.il/culture/tv/article/22084709",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T06:33:41.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/other-sports/article/22084735",
+      "title": "5 חודשים אחרי הפציעה: ה-UFC בהצהרה דרמטית לגבי קונור מקגרגור",
+      "summary": "דיינה ווייט, מנכ\"ל ארגון ה-MMA הבכיר בעולם, הטיל ספק באפשרות שהלוחם האירי ישוב לאוקטגון: \"ככל שאתה עשיר יותר, זה הרבה יותר קשה\" • גם היריב שמקגרגור סימן לקרב הפרידה שלו הבהיר כי הוא אינו מתכוון להמתין לו • הכוכב בן ה-38 לא ניצח בקרב כמעט 7 שנים",
+      "link": "https://www.israelhayom.co.il/sport/other-sports/article/22084735",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T06:32:54.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/travel/aviation/article/22084599",
@@ -156,6 +246,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-17T06:10:08.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383966428",
+      "title": "מה מסתתר שם? טראמפ בלם את חשיפת מסמכי אפשטיין",
+      "summary": "נשיא ארה\"ב הטיל וטו על החקיקה שאושרה בתמיכה כמעט גורפת בקונגרס, בטענה שהיא אינה חוקתית ועלולה לפגוע בעדים שסייעו לרשויות. לטענת אחד מיוזמי ההצעה, כשלושה מיליון מסמכים טרם פורסמו",
+      "link": "https://www.walla.co.il/news/world/383966428",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-17T06:08:44.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/world/383966428",
@@ -31440,15 +31539,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-12T07:18:11.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/tech/viral/383964395",
-      "title": "אשליית השנה: איזה משני הגלגלים מסתובב מהר יותר?",
-      "summary": "התמקדו בנקודה הלבנה שעל אחד מגלגלי השיניים ועקבו מזווית העין אחרי הגלגל השני. מה קורה כשהשיניים שלהם משתלבות? אפילו החוקרים שיצרו את האשליה חשבו בהתחלה שנפלה טעות במצגת",
-      "link": "https://www.walla.co.il/tech/viral/383964395",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-12T07:06:44.000Z"
     }
   ]
 }
