@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:46:11.991Z",
+  "updatedAt": "2026-12-17T20:00:45.809Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/s10u721111qe",
+      "title": "\"אסור שתהיה חסינות\": הביקורת בעקבות תקרית הפגז - והבכיר הנפאלי שיגיע לארץ",
+      "summary": "שר החוץ של נפאל מתכנן לבוא לישראל מחר, אחרי שארבעה שומרי שלום מארצו נהרגו מפגז של צה\"ל בחרמון הסורי. נפאל דורשת חקירה עצמאית, ובקטמנדו הפגינו נגד ישראל. במועצת הביטחון קראו רוסיה וצרפת לישראל להוציא את כוחותיה מאזור החיץ בסוריה",
+      "link": "https://www.ynet.co.il/news/article/s10u721111qe",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-17T19:49:17.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383966517",
+      "title": "חסימות ועצורים - ותזכורת מהעבר: איזנקוט בכאפייה",
+      "summary": "מפגינים הניפו הערב בב\"ש שלט חריג שהזכיר מחאה נגד רבין - לפני שנרצח. המשטרה הפעילה מכתזיות ורימוני הלם במספר מוקדים. בן גביר: \"לא באנו להרביץ\"",
+      "link": "https://www.walla.co.il/news/israel/383966517",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-17T19:41:00.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/s1cilhbz7l",
+      "title": "כתבת ynet הותקפה בהפגנה בבאר שבע ופונתה בסיוע שוטרים: \"בוגדת, עופי מפה\"",
+      "summary": "תיעוד חריג וחמור: אילנה קוריאל, שהגיעה לסקר את ההפגנה נגד הממשלה שהתקיימה בעיר, פונתה למבנה סמוך עד שחולצה ברכב - אחרי שמפגינים תקפו אותה, ירקו עליה וקיללו אותה",
+      "link": "https://www.ynet.co.il/news/article/s1cilhbz7l",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-17T19:39:33.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/haredim-news/family-estrangement-lesson-two-words-that-change",
       "title": "שתי המילים ששינו הכול: השיעור שיעצור לכם את הנתק המשפחתי הבא",
@@ -33978,60 +34005,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-12T20:03:26.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/bkwnlligml",
-      "title": "עינב צנגאוקר לאלפים בכיכר החטופים: \"איזנקוט, אל תירא\"",
-      "summary": "אלפים התכנסו ב\"עצרת תקווה\" בכיכר, לצד בני משפחות חטופים ושורדי טבח: \"שחר של יום חדש, הבאנו את האור\". אביה של התצפיתנית רוני אשל: \"רונקי, כמה חיכיתי להגיע לכיכר הזאת עם חיוך\". במקביל: אלפי פעילי ימין בקפלן",
-      "link": "https://www.ynet.co.il/news/article/bkwnlligml",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-12T19:58:36.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22050228",
-      "title": "יעל בר זוהר: \"זה גיהינום, אני לא חוזרת לשם בחיים\"",
-      "summary": "שנים אחרי שהציגה לציבור חזית זוהרת, יעל בר זוהר נפתחת בריאיון על רצח אחיינו של בעלה, עילי ברעם בנובה, על השנים שבהן טיפלה באביה החולה ועל ההצגה החדשה עם גיא זוארץ, ומשחזרת את הבוקר בסיישל: \"הגן עדן הופך לך ברגע לגיהינום\"",
-      "link": "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22050228",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-12T19:58:16.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/ayalon-blocked-kaplan-protest-arrests",
-      "title": "המחאה בקפלן גלשה לכביש: איילון נחסם לשני הכיוונים, חמישה נעצרו | תיעודים",
-      "summary": "מאות מפגינים ירדו לנתיבי איילון בתום עצרת הימין בקפלן • הצירים נחסמו בין רוקח לחיל השריון | איתמר בן גביר הצטרף למפגינים | המשטרה עצרה חמישה חשודים (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/news/ayalon-blocked-kaplan-protest-arrests",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-12T19:53:46.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/ayalon-blocked-kaplan-protest-arrests",
-      "title": "המחאה בקפלן גלשה לכביש: איילון נחסם לשני הכיוונים, שלושה נעצרו | תיעודים",
-      "summary": "מאות מפגינים ירדו לנתיבי איילון בתום עצרת הימין בקפלן • הצירים נחסמו בין רוקח לחיל השריון | איתמר בן גביר הצטרף למפגינים | המשטרה עצרה שלושה (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/news/ayalon-blocked-kaplan-protest-arrests",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-12T19:53:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22050397",
-      "title": "החלטה של עונה: הפועל תל אביב הכריעה בנוגע לווסיליה מיציץ'",
-      "summary": "למרות היעדרותו של הסרבי מהמשחקים האחרונים, התוכניות של המועדון לא השתנו והוא צפוי להמשיך בקבוצה גם תחת המאמן הבא - סרג'יו סקאריולו",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22050397",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-12T19:51:23.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22050248",
-      "title": "הווידוי של הזמרת הצעירה שכבשה את הטיקטוק: \"מחלקה סגורה, 29 קילו\"",
-      "summary": "גל ג'ומה שכבשה את הטיקטוק עם הלהיט שלה \"קוקוריקו\", פרסמה הערב פוסט קשה וכואב על המאבק הפרטי שלה. \"קטנה וחלשה מאוד, עור ועצמות\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22050248",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-12T19:48:41.000Z"
     }
   ]
 }
