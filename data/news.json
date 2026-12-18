@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:15:51.698Z",
+  "updatedAt": "2026-12-18T18:30:53.106Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,15 @@
   ],
   "items": [
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22095009",
+      "title": "בארה\"ב בדקו ומצאו: כך פורטלנד תשוב להיות קבוצה מנצחת",
+      "summary": "החיסורים של דמיאן לילארד וג'רו הולידיי תפסו את הטרייל בלייזרס לא מוכנים והפסידו חמישה מששת משחקיהם האחרונים • ב\"בליצ'ר ריפורט\" מצאו את האשם, אך גם איך הוא יוכל לשנות את העונה של הקבוצה גם ללא צמד הגארדים הוותיקים",
+      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22095009",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-18T18:08:34.000Z"
+    },
+    {
       "id": "walla:https://www.walla.co.il/news/world/383966655",
       "title": "מהחזון למציאות: המחלוקות לקראת פסגת איזנקוט-טראמפ",
       "summary": "כוח רב-לאומי, אלפי שוטרים פלסטינים והקמת \"רפיח חדשה ללא טרור\": גורם ביטחוני חושף את שלושת המהלכים שעל הפרק ואת הפסימיות של הרמטכ\"ל",
@@ -48,6 +57,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-18T18:01:51.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/skynle7117x",
+      "title": "מרקיזנו יוחלף לפני הביקור - ויישאר בארץ: החלטת איזנקוט לקראת הנסיעה לטראמפ",
+      "summary": "פרסום ראשון: אחרי שהחליט על החלפתו בתת-אלוף אמיר פרחי, ל-ynet נודע כי רה\"מ החליט שהמזכיר הצבאי מרקיזנו לא יצטרף לביקור הבזק בארה\"ב - ויוחלף כבר בתחילת השבוע. גורמים בצה\"ל הביעו תמיהה מהמהלך, לנוכח ניסיון האלוף בביקורים קודמים. בלשכת רה\"מ הסבירו: נכון שהמזכיר החדש יצבור ניסיון בעצמו",
+      "link": "https://www.ynet.co.il/news/article/skynle7117x",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-18T17:55:33.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/skynle7117x",
@@ -3326,15 +3344,6 @@
       "pubDate": "2026-12-17T21:59:39.000Z"
     },
     {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/cancer/article/22061658",
-      "title": "מזל סרטן, תחזית הורוסקופ שבועית, לשבוע של 18.12.2026 - 24.12.2026",
-      "summary": "אתם מנסים לנהל משברים. הציבו גבולות והבהירו שאינכם מוותרים על רצונכם",
-      "link": "https://www.israelhayom.co.il/horoscopes/cancer/article/22061658",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-17T21:50:39.000Z"
-    },
-    {
       "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/leo/article/22061660",
       "title": "מזל אריה, תחזית הורוסקופ שבועית, לשבוע של 18.12.2026 - 24.12.2026",
       "summary": "תבינו שהגזמתם בקבלת אחריות על עניינים של אחרים, ותמצאו דרך להמשיך לתפקד בלי לחץ. שישי ושבת: יצוץ קושי תקשורתי עם הסובבים",
@@ -3402,6 +3411,15 @@
       "title": "מזל דגים, תחזית הורוסקופ שבועית, לשבוע של 18.12.2026 - 24.12.2026",
       "summary": "אתם חווים קושי לשתף פעולה, או הבנה ששיתופי פעולה שהיו לכם מיצו את עצמם. המתינו לפני שאתם פועלים בכיוון חדש",
       "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/22061670",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T21:50:39.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/cancer/article/22061658",
+      "title": "מזל סרטן, תחזית הורוסקופ שבועית, לשבוע של 18.12.2026 - 24.12.2026",
+      "summary": "אתם מנסים לנהל משברים. הציבו גבולות והבהירו שאינכם מוותרים על רצונכם",
+      "link": "https://www.israelhayom.co.il/horoscopes/cancer/article/22061658",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-17T21:50:39.000Z"
@@ -31944,69 +31962,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-13T18:37:43.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/transportation/article/22057425",
-      "title": "באוצר מסמנים דרך להוזלת מחירי הדירות - והיא עוברת בתחנות האוטובוס",
-      "summary": "פורום התחבורה הציבורית הציג תוכנית חירום לממשלה החדשה • באוצר סבורים כי שיפור התחבורה הציבורית עשוי לצנן את מחירי הנדל\"ן • בין הכשלים שעלו בכנס: מפעילים שמתוגמלים ללא קשר לאיכות השירות וקווי אוטובוס מיותרים",
-      "link": "https://www.israelhayom.co.il/news/transportation/article/22057425",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T18:26:14.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/security-news/iran-drone-syria-eisenkot-swearing-in",
-      "title": "דיווח דרמטי: איראן שיגרה כטב\"ם לעבר ישראל ביום השבעת הממשלה",
-      "summary": "צה\"ל שיגר מיירט לעבר כטב\"ם חשוד בדרום סוריה • בישראל מעריכים שמקורו באיראן, בטהרן מכחישים | החשד שמטריד את הביטחון (תקיפה והגנה)",
-      "link": "https://www.kikar.co.il/security-news/iran-drone-syria-eisenkot-swearing-in",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-13T18:24:53.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383965821",
-      "title": "\"סחר בבני אדם\": מנהיג כת \"לב טהור\" נעצר, דרישה להסגרתו",
-      "summary": "\"סחר בבני אדם\": מנהיג כת \"לב טהור\" נעצר, דרישה להסגרתו",
-      "link": "https://www.walla.co.il/news/world/383965821",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-13T18:24:43.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/22057451",
-      "title": "שתי מדינות מהמפרץ, שלא מקיימות יחסים עם ישראל, שיגרו ברכות לרה\"מ החדש",
-      "summary": "המסרים כללו נכונות לפתוח ערוץ קשר עם איזנקוט, בתיווך אמריקני ואמירתי וגם באופן ישיר • טראמפ מתנה את השלמת הסכם הגרעין האזרחי עם סעודיה בכינון יחסים עם ישראל • בממשל מצפים גם לצעדים ישראליים בסוגיה הפלסטינית, אך עמדותיהם של איזנקוט ולפיד מציבות מגבלות על מרחב התמרון",
-      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22057451",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T18:19:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/22057451",
-      "title": "המסרים החשאיים שהגיעו לאיזנקוט מהמפרץ - והיעד של טראמפ",
-      "summary": "ל\"היום\" נודע כי שתי מדינות ערביות במפרץ, שאינן מקיימות יחסים דיפלומטיים עם ישראל, העבירו ברכות לראש הממשלה הנכנס • המסרים כללו נכונות לפתוח ערוץ קשר עם איזנקוט, בתיווך אמריקני ואמירתי וגם באופן ישיר",
-      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22057451",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T18:19:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22057317",
-      "title": "18 ניצחונות רצופים: 62:71 להפועל ירושלים על עירוני נס ציונה",
-      "summary": "האדומים מהבירה ממשיכים בפתיחת העונה המפלצתית ונותרו מושלמים בכל המסגרות • שייק מילטון הוביל עם 14 נקודות, 18 של ג'וש כריסטופר לא הספיקו לכתומים",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22057317",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T18:19:07.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1398314",
-      "title": "מעבר לגבול: לוחמי הימ\"מ פשטו על שני יעדים בסוריה",
-      "summary": "במסגרת חקירת פרשת הברחות אמצעי הלחימה מסוריה לישראל, לוחמי הימ\"מ והשב\"כ עצרו שני מבוקשים בשטח סוריה בפעילות חשאית שהתבססה על מידע מודיעיני מדויק",
-      "link": "https://www.maariv.co.il/news/military/article-1398314",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-13T18:16:59.000Z"
     }
   ]
 }
