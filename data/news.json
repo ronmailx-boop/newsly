@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:16:08.591Z",
+  "updatedAt": "2026-12-18T21:31:31.306Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,24 @@
     }
   ],
   "items": [
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383966679",
+      "title": "לאחר עשור: מזכ\"ל האו\"ם גוטרש מסיים את תפקידו - אך מי יחליפו?",
+      "summary": "כהונת מזכ״ל האו״ם תסתיים ב-31 בדצמבר, ולמועצת הביטחון עדיין אין מועמדת מוסכמת. רבקה גרינספן מקוסטה ריקה מובילה במספר התומכים, אבל שתי חברות קבועות מתנגדות לה. מועמדת האמירויות נתקלת בהתנגדות אחת",
+      "link": "https://www.walla.co.il/news/world/383966679",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-18T21:27:41.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22095235",
+      "title": "זעם ברמאללה על כוח השיטור בעזה: \"מקימים חלופה לרשות\"",
+      "summary": "בכיר פלסטיני טוען כי ההסכם לאימון שוטרים במצרים מדיר את רמאללה משלטון המעבר ברצועה • לדבריו, ישראל ערכה את הסינון הביטחוני ל-4,000 המועמדים - ומועצת השלום נותרה מחוץ לתמונה • כך מתכננים להקים ישות חדשה בעזה",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22095235",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-18T21:02:23.000Z"
+    },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/rkdthkqbxe",
       "title": "מנהריה ועד ב\"ש: מפת האלימות במהומות וההתפרעויות הגזעניות - והעדויות",
@@ -31449,150 +31467,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-13T21:36:20.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/pisces/article/22040000",
-      "title": "מזל דגים, תחזית הורוסקופ יומית 14.12.2026",
-      "summary": "אנרגיה נפלאה וממוזלת זורמת הישר אל כוכב נפטון השולט בכם. אתם מצליחים לשנות גישה ולנהוג בצורה שונה מהרגיל",
-      "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/22040000",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T21:30:40.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/sagittarius/article/22039997",
-      "title": "מזל קשת, תחזית הורוסקופ יומית 14.12.2026",
-      "summary": "רומנטיקה היא בראש הרשימה.",
-      "link": "https://www.israelhayom.co.il/horoscopes/sagittarius/article/22039997",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T21:30:40.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/capricorn/article/22039998",
-      "title": "מזל גדי, תחזית הורוסקופ יומית 14.12.2026",
-      "summary": "היום אתם מרגישים תחת התקפה ולא מבינים מה קרה לאווירה הנעימה שהייתה אתמול, ונעלמה כאילו בן רגע. חוסר תקשורת ואי הבנות ילוו את היום הזה",
-      "link": "https://www.israelhayom.co.il/horoscopes/capricorn/article/22039998",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T21:30:40.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aquarius/article/22039999",
-      "title": "מזל דלי, תחזית הורוסקופ יומית 14.12.2026",
-      "summary": "יום חלומי. הבוקר מתחיל בעצלתיים אך ככל שהוא מתקדם העניינים מתפתחים לחיוב וצוברים תאוצה",
-      "link": "https://www.israelhayom.co.il/horoscopes/aquarius/article/22039999",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T21:30:40.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/leo/article/22039992",
-      "title": "מזל אריה, תחזית הורוסקופ יומית 14.12.2026",
-      "summary": "מילת המפתח ליום זה היא איזון. חשוב שתלמדו להכניס קצת יותר מודעות גם בפעילות היומיומית האוטומטית שלכם",
-      "link": "https://www.israelhayom.co.il/horoscopes/leo/article/22039992",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T21:30:40.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/virgo/article/22039994",
-      "title": "מזל בתולה, תחזית הורוסקופ יומית 14.12.2026",
-      "summary": "אנשים ינסן לנצל לטובתם את האנרגיה הזורמת אל כוכב חמה שליטכם. מישהו מספר לכם 'שקרים לבנים' במצח נחושה ואתם שמרגישים שמשהו 'לא כשר' ולא מוותרים על ההזדמנות להביע את דעתכם ולומר בדיוק נמרץ מה אתם חושבים",
-      "link": "https://www.israelhayom.co.il/horoscopes/virgo/article/22039994",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T21:30:40.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/libra/article/22039995",
-      "title": "מזל מאזניים, תחזית הורוסקופ יומית 14.12.2026",
-      "summary": "כדאי לכם לשמור על פרופיל נמוך. הרוחות בתחום החברתי נושבות ואין טעם להיקלע לעין הסערה, למרות שהפיתוי גדול מאוד",
-      "link": "https://www.israelhayom.co.il/horoscopes/libra/article/22039995",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T21:30:40.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/scorpio/article/22039996",
-      "title": "מזל עקרב, תחזית הורוסקופ יומית 14.12.2026",
-      "summary": "בני המשפחה [כאלה או אחרים] מהווים מטרה לדאגות שלכם. נסו לתת עצה מבלי להעביר ביקורת",
-      "link": "https://www.israelhayom.co.il/horoscopes/scorpio/article/22039996",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T21:30:40.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aries/article/22039987",
-      "title": "מזל טלה, תחזית הורוסקופ יומית 14.12.2026",
-      "summary": "רגשי אשמה גורמים לכם לחטט בתוך נפשכם. אתם מפעילים המון ביקורת עצמית ובכך גורמים לעצמכם נזק רגשי",
-      "link": "https://www.israelhayom.co.il/horoscopes/aries/article/22039987",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T21:30:40.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/taurus/article/22039988",
-      "title": "מזל שור, תחזית הורוסקופ יומית 14.12.2026",
-      "summary": "היום אתם חוגגים מבוקר ועד ערב. נדמה שכל מי שאתם פוגשים מתפעל מכם וכל אירוע בו אתם משתתפים הופך לכיף",
-      "link": "https://www.israelhayom.co.il/horoscopes/taurus/article/22039988",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T21:30:40.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/gemini/article/22039989",
-      "title": "מזל תאומים, תחזית הורוסקופ יומית 14.12.2026",
-      "summary": "מה שנחוץ לכם זאת הכרה במאמצים שאתם משקיעים בכל התחומים. בתחום הרומנטי אתם מרגישים דחויים",
-      "link": "https://www.israelhayom.co.il/horoscopes/gemini/article/22039989",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T21:30:40.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/cancer/article/22039990",
-      "title": "מזל סרטן, תחזית הורוסקופ יומית 14.12.2026",
-      "summary": "אל תתחייבו לשום דבר שאינכם יכולים לעמוד בו. היום מאופיין בשיבושים מתחילתו ועד סופו ואין לדעת איפה תמצאו את עצמכם מאוחר בלילה",
-      "link": "https://www.israelhayom.co.il/horoscopes/cancer/article/22039990",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T21:30:40.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/mother-of-slain-hostage-slams-eisenkot-appointment",
-      "title": "אם החטוף שנהרג במתקפה חריפה על איזנקוט: \"מינוי של בושה וחרפה\"",
-      "summary": "איריס חיים, אמו של יותם חיים ז\"ל, תוקפת את הכוונה למנות את ניצן אלון לראש המל\"ל, ומאשימה אותו באחריות למחדל שהוביל למות בנה ושני החטופים הנוספים (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/mother-of-slain-hostage-slams-eisenkot-appointment",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-13T21:23:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22058391",
-      "title": "יעד המיליון של הממשלה: האם ישראל ערוכה לקלוט כל כך הרבה עולים?",
-      "summary": "בהסכמים הקואליציוניים הוצב יעד של מיליון עולים בעשור, אך בלי תקציב או מנגנון ביצוע מפורט • בזמן שהממשלה מדברת על עידוד עלייה, העולים שכבר הגיעו מתמודדים עם קיצוץ בשירותי הקליטה, תורים ארוכים לאשרות וקשיי השתלבות",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22058391",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T21:21:48.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/bjivmd3gxx",
-      "title": "נערים הכו למוות את השף הסיני, המחאות בארה\"ב מתרחבות: \"פצצת זמן מתקתקת\"",
-      "summary": "יותר מ-100 ערים השתתפו בסוף השבוע בגל המחאה על מותו של \"ג'קי\" ליאנג, שהותקף באכזריות ברכבת התחתית בניו יורק. בנו בן ה-11, שאותו חלם להביא לארה\"ב, הגיע מסין להלווייתו - ומירר בבכי בעצרת לזכרו. יותר מ-12 מיליון דולר נתרמו למשפחה, טראמפ דורש להחמיר ענישה של עבריינים קטינים: \"הילד הזה הוא חיה, לא אכפת לי אם הוא בן 12 או בן 100\". ממדאני: \"אין ראיות לפשע שנאה\"",
-      "link": "https://www.ynet.co.il/news/article/bjivmd3gxx",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-13T21:17:45.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22058334",
-      "title": "ועדת חקירה ומינויים במיליונים: סדר היום של הממשלה",
-      "summary": "בישיבתה השנייה תעסוק ממשלת איזנקוט בחקירת מחדלי 7 באוקטובר, אך השרים טרם קיבלו את נוסח ההצעה • עוד על הפרק: שינוי שם המשרד לביטחון לאומי בעלות של עד מיליון שקל • שמונה סגני שרים צפויים להתמנות, בהם יוליה מלינובסקי למרות סירובה הראשוני לתפקיד • העלות לקופת המדינה: 3.5 מיליון שקל בשנה",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22058334",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T21:17:13.000Z"
     }
   ]
 }
