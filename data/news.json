@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:45:50.714Z",
+  "updatedAt": "2026-12-18T20:01:08.523Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1400116",
+      "title": "האו\"ם החליט - המנדט של יוניפי\"ל יסתיים סופית בסוף דצמבר",
+      "summary": "מועצת הביטחון אישרה: מנדט יוניפי\"ל בלבנון מסתיים סופית ב-31 בדצמבר. שגריר ישראל באו\"ם דני דנון הבהיר: \"יש לפרק את חיזבאללה מנשקו ולהסיר את האיום על ישראל\"",
+      "link": "https://www.maariv.co.il/news/military/article-1400116",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-18T19:52:32.000Z"
+    },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1400113",
       "title": "גרמניה שולחת מסר ראשון לממשלת איזנקוט: רוצים לראות תוצאות בשטח",
@@ -31737,87 +31746,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-13T20:03:30.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22057987",
-      "title": "מילים של אחדות, צעדים של פילוג",
-      "summary": "איזנקוט הבטיח לחפש את המאחד ולחבק את כל חלקי החברה - אבל ביטול מינהלת ההתיישבות, ההתנהלות סביב ועדת החקירה והחששות לגורל ערוץ 14 מציירים תמונה הפוכה • דווקא מי שהצביעו נגד הממשלה החדשה לא זוכים למחוות של פיוס",
-      "link": "https://www.israelhayom.co.il/news/local/article/22057987",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T19:59:42.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/h16iy003xmg",
-      "title": "\"150 מפרי סדר יידו אבנים לעבר הכוחות\": 9 נעצרו בפינוי 3 מאחזים לא חוקיים ביו\"ש",
-      "summary": "לפי צה\"ל, ליד הכפר בית ליד פינו הכוחות מאחז שהוקם כמה פעמים בשטח צבאי סגור. מפרי הסדר חסמו כבישים, יידו אבנים וניקבו צמיגים של רכבי פלסטינים. לפנות בוקר פונו עוד שני מאחזים ליד בורקא, בלי אירועים חריגים",
-      "link": "https://www.ynet.co.il/news/article/h16iy003xmg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-13T19:59:19.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22057913",
-      "title": "איריס חיים נגד מינוי ניצן אלון לראש המל\"ל: \"הפקיר למוות את בני\"",
-      "summary": "אמו של יותם חיים, שנהרג בשוגג מאש צה\"ל בשבי בעזה, הגיבה ברשת למינוי המיועד של האלוף במילואים לראש המל\"ל • היא האשימה אותו באחריות למותם של שלושת החטופים שיצאו ממבנה השבי עם דגל לבן • \"עד היום לא שמענו את הסליחה שלך ולא הבטת למשפחתנו בעיניים\"",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22057913",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T19:55:09.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22057913",
-      "title": "\"הרצחת וגם ירשת\": האם השכולה מטיחה האשמות נגד מינוי ניצן אלון לראש המל\"ל",
-      "summary": "אמו של יותם חיים, שנהרג בשוגג מאש צה\"ל בשבי בעזה, הגיבה ברשת למינוי המיועד של האלוף במילואים לראש המל\"ל • היא האשימה אותו באחריות למותם של שלושת החטופים שיצאו ממבנה השבי עם דגל לבן • \"עד היום לא שמענו את הסליחה שלך ולא הבטת למשפחתנו בעיניים\"",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22057913",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T19:55:09.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/attempt-block-ayalon-highway-protest-arrests",
-      "title": "ניסו לחסום את איילון: 10 מפגינים נעצרו במחאת הימין בקפלן",
-      "summary": "כמאה מפגיני ימין התאספו הערב בקפלן וניסו לחסום את איילון | לפי הדיווחים, 10 מתוכם נעצרו (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/attempt-block-ayalon-highway-protest-arrests",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-13T19:55:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/other-sports/article/22057646",
-      "title": "סערה ענקית: קבוצתו של לאנס סטרול ביטלה חוזה עתק בגלל צה\"ל",
-      "summary": "אסטון מרטין הודיעה על סיום שיתוף הפעולה עם \"אונדס\" • ההודעה הגיעה אחרי שעובדים בקבוצת הפורמולה 1 התפטרו בטענה שהחברה מייצרת רחפני תקיפה עבור משרד הביטחון • הלוגו שלה הופיע בחזית המכונית והיה אמור להתנוסס גם על חליפות המרוצים",
-      "link": "https://www.israelhayom.co.il/sport/other-sports/article/22057646",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T19:54:43.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/sheva/south-news/383965836",
-      "title": "אומרים שמסוכן באופקים. אבל ל\"פורץ\" הזה מאור לא ציפה",
-      "summary": "מאור אבקסיס מאופקים הבחין בזוחל גדול על המדרכה בדרך לארוחת שבת אצל אמו. הוא אסף אותו מחשש שייפגע, החזיק בו במשך שעה וחצי ובעזרת תושבים נוספים הצליח לאתר את בעליו",
-      "link": "https://www.walla.co.il/sheva/south-news/383965836",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-13T19:50:33.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22057932",
-      "title": "ההסתה נגד איזנקוט - תמצית התחתית המוסרית",
-      "summary": "אף אחד לא היה מעלה על דעתו להשוות יהודי כלשהו לצוררים הנאצי, מי שעושה זאת לא למד דבר על השואה • אם אין לכם סבלנות לתת לגדי 100 ימי חסד - נתחיל עם 100 ימי כבוד אנושי",
-      "link": "https://www.israelhayom.co.il/news/local/article/22057932",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T19:49:23.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/opinions/article/22057873",
-      "title": "העוקץ הפוליטי הישראלי: תסריט שאפילו נטפליקס לא הייתה ממציאה",
-      "summary": "הבטחות השוויון בנטל וההישענות על רוב ציוני עמדו בלב העסקה שהציע גוש השינוי לבוחריו • הפוליטיקאים ויתרו על ההבטחות, האולפנים העניקו לכך הכשר - אבל כל מניפולציה משכללת את יכולתו של הציבור לזהות את הבאה בתור",
-      "link": "https://www.israelhayom.co.il/opinions/article/22057873",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T19:47:51.000Z"
     }
   ]
 }
