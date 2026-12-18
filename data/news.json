@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:16:02.667Z",
+  "updatedAt": "2026-12-18T20:30:57.399Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,24 @@
     }
   ],
   "items": [
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1400120",
+      "title": "הונאת הענק בעולם האמנות: כמעט כל יצירות פיקאסו בתערוכה בצרפת היו מזויפות",
+      "summary": "לפי הודעת פרקליטות ליאז' שפורסמה ביום שישי, מומחים מעריכים כי \"כמעט כל\" הפריטים שנבדקו בתערוכת פיקאסו שנערכה לאחרונה בטירת קרוזרה שבחבל ברטאן במערב צרפת היו מזויפים. החשוד שפעל במספר מדינות, התאבד",
+      "link": "https://www.maariv.co.il/news/world/article-1400120",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-18T20:20:47.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/travel/aviation/article/22095183",
+      "title": "אחרי 38 שנה: חברת התעופה הוותיקה מפסיקה לפעול",
+      "summary": "חברת התעופה הדרום קוריאנית השלימה את המיזוג עם המתחרה הגדולה שלה וביצעה את טיסתה האחרונה בין טוקיו לקוריאה • רק בשנה שעברה עלו על מטוסיה יותר מ-16 מיליון נוסעים",
+      "link": "https://www.israelhayom.co.il/travel/aviation/article/22095183",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-18T20:11:04.000Z"
+    },
     {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1400116",
       "title": "האו\"ם החליט - המנדט של יוניפי\"ל יסתיים סופית בסוף דצמבר",
@@ -3488,15 +3506,6 @@
       "pubDate": "2026-12-17T21:59:39.000Z"
     },
     {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/scorpio/article/22061665",
-      "title": "מזל עקרב, תחזית הורוסקופ שבועית, לשבוע של 18.12.2026 - 24.12.2026",
-      "summary": "תתמודדו עם אתגרים חדשים, מה שיגרום לכם לחשוב מחוץ לקופסה. אל תצפו ליציבות ולהרגשת ביטחון, אלא להתמודדות עם הלא ידוע ועם חוסר שליטה",
-      "link": "https://www.israelhayom.co.il/horoscopes/scorpio/article/22061665",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-17T21:50:39.000Z"
-    },
-    {
       "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/sagittarius/article/22061667",
       "title": "מזל קשת, תחזית הורוסקופ שבועית, לשבוע של 18.12.2026 - 24.12.2026",
       "summary": "השותפים מושכים אתכם להשתחרר מהתחייבויות שחונקות אתכם, מה שישפיע על העצמאות שלכם. שישי ושבת: במפגשים חברתיים, היזהרו מגלישה למעורבות דביקה מדי",
@@ -3528,6 +3537,15 @@
       "title": "מזל דגים, תחזית הורוסקופ שבועית, לשבוע של 18.12.2026 - 24.12.2026",
       "summary": "אתם חווים קושי לשתף פעולה, או הבנה ששיתופי פעולה שהיו לכם מיצו את עצמם. המתינו לפני שאתם פועלים בכיוון חדש",
       "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/22061670",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-17T21:50:39.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/scorpio/article/22061665",
+      "title": "מזל עקרב, תחזית הורוסקופ שבועית, לשבוע של 18.12.2026 - 24.12.2026",
+      "summary": "תתמודדו עם אתגרים חדשים, מה שיגרום לכם לחשוב מחוץ לקופסה. אל תצפו ליציבות ולהרגשת ביטחון, אלא להתמודדות עם הלא ידוע ועם חוסר שליטה",
+      "link": "https://www.israelhayom.co.il/horoscopes/scorpio/article/22061665",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-17T21:50:39.000Z"
@@ -31620,105 +31638,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-13T20:31:34.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/opinions/article/22058117",
-      "title": "זו לא הזהות הערבית, אלא האידיאולוגיה: על השימוש בטענת הגזענות",
-      "summary": "ההתנגדות להישענות הממשלה על מפלגות פרו־פלסטיניות אינה התנגדות לזכויותיהם של ערביי ישראל • דווקא מי שמגדירים את המפלגות הללו רק על פי זהותן האתנית, מתעלמים מתפיסת עולמן ומהאידיאולוגיה שהן מייצגות",
-      "link": "https://www.israelhayom.co.il/opinions/article/22058117",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T20:30:11.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/trump-tough-demand-eisenkot-before-summit",
-      "title": "עוד לפני מפגש הפסגה: הדרישה הקשוחה של טראמפ מאיזנקוט",
-      "summary": "מקורבו של הנשיא נפגש עם לפיד והעביר את דרישות וושינגטון: הכשרת שוטרים פלסטינים, פריסת כוח רב-לאומי ונסיגה הדרגתית של צה\"ל מעזה (בארץ)",
-      "link": "https://www.kikar.co.il/world-news/trump-tough-demand-eisenkot-before-summit",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-13T20:29:28.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22057984",
-      "title": "בפורטלנד מפנטזים על טרייד חלומי - על חשבונו של הכוכב הגדול",
-      "summary": "באורגון מנסים להבין איזה שחקן יצליח לעזור לה להתייצב ולעשות את הצעד לרמה הבאה וסימנו את חברם לשעבר של בן שרף ודני וולף בברוקלין נטס: \"הקבוצה צריכה עוד כוח אש בזמן שדני אבדיה או דמיאן לילארד בחוץ\"",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22057984",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T20:28:33.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22057984",
-      "title": "בפורטלנד מפנטזים על טרייד החלומות - על חשבונו של הכוכב הגדול",
-      "summary": "באורגון מנסים להבין איזה שחקן יצליח לעזור לה להתייצב ולעשות את הצעד לרמה הבאה וסימנו את חברם לשעבר של בן שרף ודני וולף בברוקלין נטס: \"הקבוצה צריכה עוד כוח אש בזמן שדני אבדיה או דמיאן לילארד בחוץ\"",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22057984",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T20:28:33.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/22058136",
-      "title": "כתב חדשות 12 עקץ את ירון אברהם: \"הוא לא\"",
-      "summary": "הפרשן המדיני שיבח את הדובר היוצא של כ\"ץ ותיאר אותו כ\"שחקן נשמה\" • עמיתו מאותה מערכת לא השאיר את הפרגון בלי מענה, ושלח את מי שרוצה לשמוע עוד לשיחה בוואטסאפ",
-      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22058136",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T20:28:11.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22058016",
-      "title": "אבטחת אישים ותקציב השב\"כ: התפקיד החדש של יורם כהן",
-      "summary": "לפי הצעת החלטה שתובא לאישור הממשלה, ראש השב\"כ לשעבר ישמש ממלא מקום יו\"ר ועדת השרים לענייני השירות • לצידו יכהנו ליברמן, פורר וגולן • החלטות הוועדה יקבלו תוקף של החלטות ממשלה ולא ניתן יהיה להגיש עליהן ערר",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22058016",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T20:27:53.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/syi8sunexg",
-      "title": "אחרי המהומות: פעילי ימין ניסו לחסום את איילון, 16 נעצרו | תיעוד",
-      "summary": "אחרי הכאוס והחסימה הממושכת במוצאי שבת, פעילי ימין שוב ניסו לחסום את נתיבי איילון במסגרת מחאה שלא אושרה על ידי המשטרה. \"נאפשר מימוש חופש מחאה, אך לא הפרת סדר\", נמסר מהמשטרה",
-      "link": "https://www.ynet.co.il/news/article/syi8sunexg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-13T20:23:43.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/syi8sunexg",
-      "title": "אחרי המהומות: 16 מפגיני ימין ניסו לחסום את איילון - ונעצרו | תיעוד",
-      "summary": "אחרי הכאוס והחסימה הממושכת במוצאי שבת, פעילי ימין שוב ניסו לחסום את נתיבי איילון במסגרת מחאה שלא אושרה על ידי המשטרה. \"נאפשר מימוש חופש מחאה, אך לא הפרת סדר\", נמסר מהמשטרה",
-      "link": "https://www.ynet.co.il/news/article/syi8sunexg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-13T20:23:43.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1398361",
-      "title": "הרחק מאור הזרקורים: הקלפים שאיזנקוט עשוי לשלוף מול איראן",
-      "summary": "בפייננשל טיימס מעריכים כי ראש הממשלה החדש יזנח את השאיפה להפלת המשטר בטהרן באמצעים צבאיים ויתמקד בסיכול תוכנית הגרעין. על הפרק גם חזרה לשיטות הפעולה החשאיות של ישראל",
-      "link": "https://www.maariv.co.il/news/politics/article-1398361",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-13T20:23:06.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1398361",
-      "title": "לא בדרך של נתניהו: כך צפוי איזנקוט להתמודד עם האיום האיראני",
-      "summary": "בפייננשל טיימס מעריכים כי ראש הממשלה החדש יזנח את השאיפה להפלת המשטר בטהרן באמצעים צבאיים ויתמקד בסיכול תוכנית הגרעין. על הפרק גם חזרה לשיטות הפעולה החשאיות של ישראל",
-      "link": "https://www.maariv.co.il/news/politics/article-1398361",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-13T20:23:06.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22058094",
-      "title": "ניסיון נוסף לחסום את נתיבי איילון: 16 מפגינים נעצרו בתל אביב",
-      "summary": "במהלך מחאה שלטענת המשטרה לא תואמה איתם, החלו מפגינים לחסום צירי תנועה באזור צומת קפלן • במשטרה טענו כי המעשים סיכנו את המפגינים, השוטרים ומשתמשי הדרך",
-      "link": "https://www.israelhayom.co.il/news/crime/article/22058094",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T20:16:48.000Z"
     }
   ]
 }
