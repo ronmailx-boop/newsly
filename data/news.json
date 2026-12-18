@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T14:31:06.103Z",
+  "updatedAt": "2026-12-18T14:45:48.704Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,42 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/skugetmzqx",
+      "title": "שמעתם איילת שקד אז קפצתם? למה בכלל",
+      "summary": "קחו נשימה עמוקה. את שקד נצטרך לשפוט לא לפי השבלונה שהיתה מוכרת עד כה, אלא לפי התוצאות שתביא. ובינינו? יש לי תחושה חזקה שאם מישהו ייתן לה משקפת, היא לגמרי תדע להוריד את המכסים",
+      "link": "https://www.ynet.co.il/news/article/skugetmzqx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-18T14:36:38.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383966652",
+      "title": "הילרי קלינטון מסייעת לקדם את תוכנית טראמפ בעזה",
+      "summary": "לפי CNN, קלינטון נפגשה במשך כמה שעות עם בכירים שעובדים עם המועצה, עוד לפני שקראה בפומבי לתמוך במתווה של טראמפ. מאז שוחח נציג המועצה ניקולאי מלאדנוב עם יותר מתריסר מחוקקים דמוקרטים",
+      "link": "https://www.walla.co.il/news/world/383966652",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-18T14:31:00.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/bkjlztzwmg",
+      "title": "אין ח\"כים שמותר למשטרה להרביץ להם",
+      "summary": "חוסר היכולת של השר יאיר גולן להתייצב בתוקף נגד האלימות כלפי ח\"כ סון הר מלך הוא לא רק צביעות: אם המשטרה רק תחליף בוס ולא די-אן-איי, גם הוא עלול למצוא את עצמו בעתיד הלא-רחוק עם יותר מאשר יד שבורה",
+      "link": "https://www.ynet.co.il/news/article/bkjlztzwmg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-18T14:30:38.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/bk5zyhgzqx",
+      "title": "אני מפחדת מהשנאה שלכם, ולא בפעם הראשונה",
+      "summary": "שנים של הסתה נגד כלי התקשורת הובילו למחשבה שעיתונאים הם אויבים. אם כלי התקשורת אינם מתייצבים לצדך, הרי שהם נגדך",
+      "link": "https://www.ynet.co.il/news/article/bk5zyhgzqx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-18T14:22:21.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/bk5zyhgzqx",
       "title": "אני מפחדת מהשנאה שלהם, ולא בפעם הראשונה",
       "summary": "שנים של הסתה נגד כלי התקשורת הובילו למחשבה שעיתונאים הם אויבים. אם כלי התקשורת אינם מתייצבים לצדך, הרי שהם נגדך",
@@ -48,6 +84,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-18T14:19:41.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22094593",
+      "title": "ליעל שלביה קשה להתאפק: \"לא מצליחה לחכות\"",
+      "summary": "אחרי תקופה עמוסה בנסיעות לחו\"ל עם בן זוגה נהג הפורמולה 1 לאנס סטרול, הדוגמנית הישראלית המצליחה מציגה רגע שחיכתה לו במיוחד",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22094593",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-18T14:17:46.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1400074",
@@ -651,6 +696,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-18T11:06:03.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1400034",
+      "title": "ראש עיריית שדרות בביקורת על איזנקוט: \"לא מקובל עלי לתת שנה וחצי למציאות בה חמאס יושמד\"",
+      "summary": "לקראת פגישתו עם טראמפ, הגיע איזנקוט לראשי הרשויות בעוטף, המבקשים להתנות את המשך יישום הסכמי מועצת השלום בפירוק חמאס מנשקו ובהפסקת שלטונו בעזה. מחוץ לפגישה דרשו מפגינים שיתפטר",
+      "link": "https://www.maariv.co.il/news/politics/article-1400034",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-18T11:03:05.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1400034",
@@ -32835,105 +32889,6 @@
       "source": "הקול היהודי",
       "sourceKey": "hakolhayehudi",
       "pubDate": "2026-12-13T14:46:00.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383965785",
-      "title": "למיקי לוי, השגריר המיועד לממלכה, ברחה מילה באנגלית. תעזרו לו",
-      "summary": "יממה לאחר שנחשף כי לפיד מעוניין למנות את לוי לשגריר, הופץ ברשת תיעוד שבו נראה לוי מתקשה להתבטא באנגלית. המינוי הצפוי מעורר ביקורת הן סביב סוגיית המינויים הפוליטיים והן סביב הדרישות המקצועיות של התפקיד",
-      "link": "https://www.walla.co.il/news/politics/383965785",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-13T14:41:32.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3879378",
-      "title": "איטודיס או סקאריולו: מה יכול לשנות את הדרמה בהפועל ת\"א?",
-      "summary": "האם איטודיס איבד את הקבוצה, מה יכול לשנות את סיפור סקאריולו, מה חסר לצהובים ליד ים מדר ואיך ישפיע הקאמבק על הירושלמים? צפו בפרק חדש של \"דאבל דריבל\"",
-      "link": "https://sports.walla.co.il/item/3879378",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-13T14:40:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/law/article/22055611",
-      "title": "ישראל זקוקה לאמת, לא לראשים ערופים: המבחן של ועדת החקירה הממלכתית",
-      "summary": "אחרי שלוש שנים בהן שכב המטופל על אלונקה במסדרון, גורלו יוכרע בשתי שאלות: מה יכלול הפרוטוקול הניתוחי, ומי יחזיקו באזמל • לישראל נכון ללמוד את הלקח מוועדת אגרנט - שתוצאותיה היכו בנו בבוקר שמחת תורה",
-      "link": "https://www.israelhayom.co.il/news/law/article/22055611",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T14:38:40.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22055623",
-      "title": "דיווח: אזרחית ישראלית נעצרה עם נחיתתה במוסקבה",
-      "summary": "אנה קומץ, פסיכולוגית ופעילה פמיניסטית, עוכבה בביקורת הדרכונים לאחר שבחיפוש בטלפון הנייד שלה נמצא תיעוד להעברה כספית לאדם פרטי באוקראינה • משרד החוץ: \"נמצא בבדיקה\"",
-      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22055623",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T14:37:58.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22048292",
-      "title": "הפרשן היהודי־איראני מפוקס ניוז: \"אם נתניהו יתמודד בבחירות באיראן - הוא ינצח\"",
-      "summary": "בריאיון בלעדי ל\"היום\", הפרשן הפוליטי בנג'י באסיר מספר על התמיכה בישראל בקרב האיראנים, מותח ביקורת על האמריקנים שמתנגדים למלחמה ומדגיש את הברית ההיסטורית בין היהודים לפרסים • הוא מספר כיצד הפך דיכוי המחאות ברפובליקה האסלאמית לנקודת מפנה בחייו, ומסביר מדוע האיראנים, לדבריו, \"אובססיביים לביבי\"",
-      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22048292",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T14:37:49.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/arrest-panic-dozens-rush-save-deserter",
-      "title": "בהלת המעצרים: עשרות הוזעקו להציל \"עריק\" - ואז גילו מה באמת קרה",
-      "summary": "עשרות מוחים הגיעו בצהריים לתחנת המשטרה בעיר העתיקה בירושלים בעקבות עיכובו של צעיר, על רקע חשש כי יוסגר למשטרה הצבאית. בהמשך התברר כי העיכוב קשור ככל הנראה לתקרית עם ערבים (בארץ)",
-      "link": "https://www.kikar.co.il/haredim-news/arrest-panic-dozens-rush-save-deserter",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-13T14:36:39.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22055279",
-      "title": "מנור סולומון חשף בראיון: עברתי תקופה קשה",
-      "summary": "אחרי שני הבישולים בניצחון של ווסטהאם על בריסטול סיטי, הישראלי סיפר על העבודה המנטלית והפיזית, חשף את השיחות האישיות עם המאמן סקוט פארקר והודה: \"אני יודע שההופעות שלי לא היו כפי שהן צריכות להיות\" • וגם: המסר הנחרץ לקראת המשך העונה",
-      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22055279",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T14:36:11.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1398232",
-      "title": "השוטרים רדפו אחרי רכב השטח - ולא האמינו מי ישב בהגה",
-      "summary": "שוטר בלואיזיאנה הבחין ברכב שטח שסוטה בין נתיבי הנסיעה בשעת לילה מאוחרת. האירוע הסתיים בתחנת דלק, הרכב נתפס ושירותי הגנת הילד קיבלו דיווח על המקרה",
-      "link": "https://www.maariv.co.il/news/viral/article-1398232",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-13T14:35:39.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1398232",
-      "title": "האב נרדם, בן ה-9 לקח את רכבו - והמשטרה פתחה במרדף",
-      "summary": "שוטר בלואיזיאנה הבחין ברכב שטח שסוטה בין נתיבי הנסיעה בשעת לילה מאוחרת. האירוע הסתיים בתחנת דלק, הרכב נתפס ושירותי הגנת הילד קיבלו דיווח על המקרה",
-      "link": "https://www.maariv.co.il/news/viral/article-1398232",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-13T14:35:39.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1398227",
-      "title": "בברכה ובביקורת: כך הגיבו אירלנד וספרד למהלך של לפיד",
-      "summary": "הודעתו של שר החוץ החדש יאיר לפיד על הכוונה לפתוח מחדש את שגרירות ישראל בדבלין ולהחזיר את השגריר הישראלי למדריד עוררה הדים נרחבים באירלנד ובספרד",
-      "link": "https://www.maariv.co.il/news/world/article-1398227",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-13T14:35:02.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1398231",
-      "title": "גלי החיסולים ברצועת עזה: סגירת החשבון מטבח ה-7 באוקטובר נמשכת",
-      "summary": "שמונה ממחבלי החמאס חוסלו בתוך כשעתיים ע\"י חיל האוויר ברצועת עזה. במהלך הימים האחרונים, חוסלו מחבלים נוספים שפלשו לישראל ב-7 באוקטובר, ולקחו חלק בטבח הרצחני",
-      "link": "https://www.maariv.co.il/news/military/article-1398231",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-13T14:34:36.000Z"
     }
   ]
 }
