@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:45:43.394Z",
+  "updatedAt": "2026-12-18T13:01:03.535Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,24 @@
     }
   ],
   "items": [
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383966632",
+      "title": "לא אידיאולוגיה או נאמנות: מה באמת הכריע את יעקב אשר?",
+      "summary": "עשר פעמים ניסה נתניהו לשכנע את יו\"ר יהדות התורה שלא לפרק את הגוש האמוני - אך השבוע הם כבר לא החליפו אפילו מבט. אשר סופג ביקורת מימין ומבית, ובכל זאת מרוצה: חוק הפטור מגיוס בדרך, והכסף זורם",
+      "link": "https://www.walla.co.il/news/israel/383966632",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-18T12:57:13.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1400053",
+      "title": "5 שנים ללהקה ו-1,400 מתנדבים: \"הצעירות והצעירים בחרו לקחת אחריות\"",
+      "summary": "אלפי מתנדבי \"גדולים במדים\" המשרתים בצה\"ל צוינו בטקס ההוקרה בבית הנשיא – שם הוענק אות הוקרה על תרומה לתוכנית והוצג מחקר חדש המצביע על שביעות רצון גבוהה בקרב המשתתפים ומשפחותיהם",
+      "link": "https://www.maariv.co.il/news/military/article-1400053",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-18T12:52:02.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/scoop-news/95019",
       "title": "משרד החוץ הפלסטיני מברך על ההסכם להכשרת שוטרים פלסטינים במצרים לקראת כניסתם לעזה",
@@ -84,6 +102,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-18T12:37:04.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/healthy/health-news/383966643",
+      "title": "מנכ\"ל איכילוב חושף - הרופא הותקף בשל היותו ערבי: \"מזעזע\"",
+      "summary": "מנכ\"ל איכילוב חושף כי רופא בית החולים הותקף בשל היותו ערבי. פרופ' שפרכר מזהיר: \"הרוחות הרעות הללו אינן איום על קבוצת אנשים. הן איום על חברתנו כולה\"",
+      "link": "https://www.walla.co.il/healthy/health-news/383966643",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-18T12:34:52.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1400048",
@@ -33267,105 +33294,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-13T13:02:39.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1398192",
-      "title": "הכנסת משנה פנים: שמונה שרים התפטרו מהממשלה - אלו הח\"כים שנכנסו במקומם",
-      "summary": "ימים ספורים לאחר השבעת ממשלת איזנקוט, שרים רבים התפטרו במסגרת החוק הנורווגי. בין הח\"כים שייכנסו במקומם: ממובילי המחאה נגד הרפורמה המשפטית, אלוף במילואים ופעילה חברתית",
-      "link": "https://www.maariv.co.il/news/politics/article-1398192",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-13T12:59:41.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1398192",
-      "title": "שמונה שרים כבר התפטרו: כך משתנה הרכב הכנסת עם כינון ממשלת איזנקוט",
-      "summary": "ימים ספורים לאחר השבעת ממשלת איזנקוט, שרים רבים התפטרו במסגרת החוק הנורווגי. בין הח\"כים שייכנסו במקומם: ממובילי המחאה נגד הרפורמה המשפטית, אלוף במילואים ופעילה חברתית",
-      "link": "https://www.maariv.co.il/news/politics/article-1398192",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-13T12:59:41.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1398194",
-      "title": "במטכ\"ל חששו ממנו: גדי איזנקוט החליט להיפרד מהר - הדרמה באקווריום של רה\"מ",
-      "summary": "ראש הממשלה מבקש למנות את תא\"ל אמיר פרחי, ששימש ראש לשכתו בתקופת כהונתו כרמטכ\"ל, במקומו של האלוף גיא מרקזינו. המינוי אינו צפוי לעורר התנגדות מצד אייל זמיר",
-      "link": "https://www.maariv.co.il/news/military/article-1398194",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-13T12:56:13.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1398194",
-      "title": "ממפקד שייטת 13 ללשכת ראש הממשלה: המינוי שמקדם איזנקוט",
-      "summary": "ראש הממשלה מבקש למנות את תא\"ל אמיר פרחי, ששימש ראש לשכתו בתקופת כהונתו כרמטכ\"ל, במקומו של האלוף גיא מרקזינו. המינוי אינו צפוי לעורר התנגדות מצד אייל זמיר",
-      "link": "https://www.maariv.co.il/news/military/article-1398194",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-13T12:56:13.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22054537",
-      "title": "עידו טאקו מחפש בית לגורה שנמצאה בערד (וידאו)",
-      "summary": "השחקן זוכה פרס אופיר פגש את שירי, גורה בת שלושה חודשים, וסיפר לערן סויסה על המוטו שמלווה אותו בחיים",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22054537",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T12:54:49.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22054501",
-      "title": "יאיר גולן עם כניסתו לתפקיד: \"המשטרה תפעל בנחישות נגד הסתה ותקיפת שוטרים ועיתונאים\"",
-      "summary": "בנאום כניסתו לתפקיד הציב השר החדש לביטחון פנים שלוש משימות מרכזיות: הגנה על ביטחון האזרחים, חיזוק שלטון החוק והגנה על הדמוקרטיה • גולן: \"עידן המשברים חייב להסתיים\"",
-      "link": "https://www.israelhayom.co.il/news/local/article/22054501",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T12:53:37.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/belgium-government-collapse-de-wever",
-      "title": "המלך סירב לפני חודש, הפעם קיבל: טלטלה במדינה האירופית - שעלולה לשבור שיא עגום",
-      "summary": "ראש הממשלה בארט דה ובר הציב לשותפותיו אולטימטום עד סוף השנה, אך השיחות הסתיימו בלי פריצת דרך • ממשלת מעבר תנהל את המדינה, ולא ברור אם תקום קואליציה חלופית (בעולם)",
-      "link": "https://www.kikar.co.il/world-news/belgium-government-collapse-de-wever",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-13T12:51:23.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/skfw7fnx7l",
-      "title": "איזנקוט הודיע רשמית: המזכ\"צ גיא מרקיזנו הודח - והוחלף בתא\"ל אמיר פרחי",
-      "summary": "בצעד לא רגיל, הודיע איזנקוט על הדחת המזכיר הצבאי של ראש הממשלה שירש מתקופת נתניהו - ועל מינוי מחליף - תא\"ל אמיר פרחי. הוא היה ראש לשכתו בעבר, ובהמשך פיקד על שייטת 13. בתפקידו האחרון היה ראש חטיבת ההפעלה באגף המודיעין. הרמטכ\"ל ייפגש עם מרקיזנו, לדון בהמשך דרכו: \"לא הודח מצה\"ל\"",
-      "link": "https://www.ynet.co.il/news/article/skfw7fnx7l",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-13T12:49:12.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383965770",
-      "title": "גולן: נפעל נגד תוקפי שוטרים ועיתונאים, נטפל בפשיעה הלאומנית",
-      "summary": "באירוע הכניסה לתפקידו כשר לביטחון פנים, הדגיש גולן כי על הפרק עומדת שורת אתגרים, בהם הפשיעה במגזר הערבי ומאבק בקטל בכבישים",
-      "link": "https://www.walla.co.il/news/politics/383965770",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-13T12:48:24.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22054562",
-      "title": "ראש הממשלה הודיע: זה המזכיר הצבאי החדש",
-      "summary": "ראש הממשלה גדי איזנקוט הודיע על מינוי תא\"ל אמיר פרחי • הוא יחליף את האלוף גיא מרקיזנו ויכנס לתפקיד באופן מיידי • פרחי הוא מפקד שייטת 13 לשעבר וראש חטיבת ההפעלה באגף המודיעין • בליכוד תקפו: \"הדחתו המבישה - ניסיונו של איזנקוט לבצע פוליטיזציה מסוכנת בביטחון ישראל\" • בצה\"ל מבהירים: \"מרקיזנו לא הודח\"",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22054562",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T12:46:48.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/eisenkot-replaces-military-secretary-parhi",
-      "title": "\"חריג ביותר\": איזנקוט הדיח את מזכירו הצבאי ומינה את ראש לשכתו לשעבר",
-      "summary": "ראש הממשלה גדי איזנקוט החליט להדיח את מזכירו הצבאי גיא מרקזינו, והודיע על מינויו של תת-אלוף אמיר פרחי, מי שהיה ראש לשכתו כרמטכ\"ל, כמזכירו הצבאי (פוליטי)",
-      "link": "https://www.kikar.co.il/israel-news/eisenkot-replaces-military-secretary-parhi",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-13T12:46:31.000Z"
     }
   ]
 }
