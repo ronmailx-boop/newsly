@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:30:58.875Z",
+  "updatedAt": "2026-12-18T17:45:57.071Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,51 @@
     }
   ],
   "items": [
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1400101",
+      "title": "מחאה נגד ישראל בנפאל: מפגינים מול השגרירות בקטמנדו",
+      "summary": "אחד המשתתפים בהפגנה, אמר לרויטרס כי המוחים דורשים לחקור את התקרית, להטיל אחריות ולהעניש את אנשי צה\"ל המעורבים במותם של החיילים. מאז התקרית התקיימו בבירה כמה אירועי מחאה נגד ישראל לצד טקסי זיכרון",
+      "link": "https://www.maariv.co.il/news/politics/article-1400101",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-18T17:41:44.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383966667",
+      "title": "מועצת הביטחון אישרה: מנדט יוניפי\"ל בלבנון יסתיים בסוף החודש",
+      "summary": "כוח האו\"ם יחל בהליך יציאה מדרום לבנון, שיושלם עד סוף 2027. בהחלטה הודגש כי האחריות לפירוק חיזבאללה מנשקו מוטלת על ממשלת לבנון. השגריר דנון בירך: \"האיום על ישראל חייב להיות מוסר\"",
+      "link": "https://www.walla.co.il/news/world/383966667",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-18T17:35:28.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/h1ef0qzwql",
+      "title": "הלבנונים \"הגשימו חלום\": שתו בירה בת\"א עם הקצין הבכיר - והכעיסו את חיזבאללה | תיעוד",
+      "summary": "משלחת אזרחים לבנונים, שאינם גרים במדינה, טיילו בשבוע האחרון ברחבי ישראל. דובר צה\"ל בערבית לשעבר פגש אותם לארוחת צהריים ובירה בתל אביב: \"המשאלה שלהם התגשמה\". גם שופר חיזבאללה לא נותר אדיש, וזעם במיוחד על אחד מהם שהודה לאביחי אדרעי: \"חצוף\"",
+      "link": "https://www.ynet.co.il/news/article/h1ef0qzwql",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-18T17:35:25.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/bkjih6z11xx",
+      "title": "האמריקנים שוקלים: פירוק אונר\"א - כתשורה לאיזנקוט",
+      "summary": "פרסום ראשון: במועצת השלום בוחנים להטיל באמצעות צו נשיאותי סנקציות על אונר\"א ואנשיה באופן שיוביל לפירוקה ולפגוע בזכות הנצחית של כל פלסטיני שנולד ברצועה להיות מוגדר כפליט. בינתיים, בוושינגטון רואים בהתחייבות איזנקוט למוטט את שלטון חמאס תוך 18 חודשים כמנוף לחץ",
+      "link": "https://www.ynet.co.il/news/article/bkjih6z11xx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-18T17:24:06.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22095022",
+      "title": "ירדנה ארזי חושפת את הטרגדיה: \"לא סיפרתי לאף אחד\"",
+      "summary": "הזמרת הוותיקה הופיעה בהיכל התרבות לצד חברים ותיקים, אך מאחורי הקלעים הסתירה מהצוות כולו בשורה קשה • בפוסט נרגש הסבירה מדוע בחרה שלא לבטל: \"באנו לעשות שמח גם כשהלב לגמרי שבור\"",
+      "link": "https://www.israelhayom.co.il/culture/music/article/22095022",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-18T17:23:40.000Z"
+    },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1400098",
       "title": "בין ואנס לתמיכה כספית: דיווח - מרקו רוביו שוקל לוותר על המועמדות לנשיאות",
@@ -75,6 +120,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-18T16:15:32.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1400088",
+      "title": "מצוד העריקים של נתניהו בשיאו: ברק סרי לאיזנקוט - \"ובינתיים שמוליק סילמן..\"",
+      "summary": "ברק סרי כתב לפני השבת עצה לגדי איזנקוט, ובה הציע לו לעסוק ב\"תחזוקה פוליטית שוטפת\", לדבריו. הוא הציע לו לבדוק כל הזמן מה קורה עם טל אוחנה ואליסף פרץ ממפלגתו ועם שרון שרעבי: \"שלא תסיים כמו בנט\"",
+      "link": "https://www.maariv.co.il/news/politics/article-1400088",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-18T16:12:10.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1400088",
@@ -31989,123 +32043,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-13T17:51:53.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22057263",
-      "title": "ההצהרה - והגינוי: העימות הקואליציוני הראשון בין הדמוקרטים ליהדות התורה",
-      "summary": "שלושה ימים בלבד לאחר השבעת ממשלת איזנקוט, מחלוקת בין יהדות התורה לדמוקרטים סביב סוגיית הגיור • השר גלעד קריב הצהיר בפני התנועה הרפורמית בארה”ב כי בכוונת הממשלה לקדם הכרה בגיורים רפורמיים • במפלגה החרדית הבהירו: “עמדתנו הייתה ונותרה ברורה: גיור כהלכה”",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22057263",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T17:44:43.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22057263",
-      "title": "יעקב אשר מזהיר את הקואליציה: \"לא נהסס להשתמש במנגנוני האכיפה\"",
-      "summary": "יו\"ר יהדות התורה התייחס לציוציו של לפיד בשבת והבהיר כי חברי הממשלה מחויבים להסכמות בנושאי דת ומדינה • לדבריו, ההסכם עם מפלגתו גובר על יתר ההסכמים הקואליציוניים • על היחסים עם נתניהו: \"לא נתנו גט כריתות\"",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22057263",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T17:44:43.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/white-house-confirms-eisenkot-meeting-trump",
-      "title": "הבית הלבן מאשר: איזנקוט מוזמן לפגישה עם טראמפ בשבוע הבא",
-      "summary": "ההכנות לביקור ראש הממשלה בארה\"ב בעיצומן: איזנקוט צפוי להמריא למיאמי במטוס כנף ציון ולהיפגש עם נשיא ארה\"ב דונלד טראמפ באחוזתו במאר-א-לאגו | הבית הלבן אישר (חדשות)",
-      "link": "https://www.kikar.co.il/news/white-house-confirms-eisenkot-meeting-trump",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-13T17:44:03.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/political-news/trump-zelensky-moscow-putin-pressure-call",
-      "title": "טראמפ זעם וצעק על זלנסקי בטלפון: \"תיסע למוסקבה ותסגור עסקה עם פוטין!\"",
-      "summary": "שיחת טלפון מתוחה בין הנשיא טראמפ לנשיא אוקראינה נמשכה כ-50 דקות ביום שישי, כך לפי דיווח בפייננשל טיימס | וושינגטון מאותתת שלא יגיעו טילי פטריוט נוספים | רוסיה ממשיכה בתקיפות קטלניות (גיאופוליטיקה)",
-      "link": "https://www.kikar.co.il/political-news/trump-zelensky-moscow-putin-pressure-call",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-13T17:36:27.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/b1ajii3eml",
-      "title": "עם כנף ציון: איזנקוט יטוס בשבוע הבא לפגישה עם טראמפ בפלורידה",
-      "summary": "ימים ספורים אחרי השבעת הממשלה, הושג סיכום לפגישה בין רה\"מ לנשיא ארה\"ב, באחוזתו במאר-א-לאגו. איזנקוט יטוס במטוס ראש הממשלה שהיה מושבת במשך חודשים, ויגיע לארה\"ב במסלול הקצר - כי אין חשש מצווי מעצר",
-      "link": "https://www.ynet.co.il/news/article/b1ajii3eml",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-13T17:35:21.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/b1ajii3eml",
-      "title": "היערכות לשבוע הבא: איזנקוט צפוי לטוס לפגישה עם טראמפ במאר א-לאגו",
-      "summary": "ימים ספורים אחרי השבעת הממשלה, מתנהלים תיאומים לקראת פגישת ראש הממשלה עם נשיא ארה\"ב באחוזתו מאר א-לאגו שבפלורידה. איזנקוט יטוס לארה\"ב במטוס ראש הממשלה \"כנף ציון\"",
-      "link": "https://www.ynet.co.il/news/article/b1ajii3eml",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-13T17:35:21.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/b1ajii3eml",
-      "title": "מסתמן: איזנקוט ייפגש בשבוע הבא עם טראמפ",
-      "summary": "ימים ספורים אחרי השבעת הממשלה, מתנהלים תיאומים לקראת פגישת ראש הממשלה עם נשיא ארה\"ב באחוזתו מאר א-לאגו שבפלורידה. איזנקוט יטוס לארה\"ב במטוס ראש הממשלה \"כנף ציון\"",
-      "link": "https://www.ynet.co.il/news/article/b1ajii3eml",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-13T17:35:21.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383965814",
-      "title": "איזנקוט צפוי לפגוש את טראמפ במאר א-לאגו בשבוע הבא",
-      "summary": "ראש הממשלה נערך לביקור בארצות הברית, ימים ספורים לאחר השבעת ממשלתו. הפגישה עם הנשיא האמריקני צפויה להתקיים במעונו הפרטי",
-      "link": "https://www.walla.co.il/news/politics/383965814",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-13T17:34:32.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22056732",
-      "title": "איומים, צלבי קרס ושאלות על \"רצח עם\": הסטודנטים היהודים באוניברסיטה הבריטית תחת מתקפה",
-      "summary": "סטודנטים באוניברסיטת מנצ'סטר טוענים כי פעילים פרו-פלסטינים \"מאדירים טרור בקמפוס\" • יו\"ר אגודת הסטודנטים היהודים חשף כי צעירים מסתירים את זהותם מחשש לחייהם: \"מפחדים לחבוש כיפה, מקיימים ארוחות שישי במיקומים חשאיים\" • הנתונים מראים: עלייה של פי ארבעה בתקריות האנטישמיות במוסד מאז 2021",
-      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22056732",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T17:33:25.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/94461",
-      "title": "רה\"מ איזנקוט ייפגש עם הנשיא טראמפ בשבוע הבא",
-      "summary": "",
-      "link": "https://www.kikar.co.il/scoop-news/94461",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-13T17:31:55.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/law/article/22057208",
-      "title": "למרות מצבו של אביו: נדחתה בקשת יגאל עמיר לצאת לחופשה כדי לבקרו",
-      "summary": "עמיר ביקש לצאת לחופשה מיוחדת כדי לבקר את אביו בן ה-85, החולה במחלה סופנית • השופטת עיינה בחומרים מודיעיניים חסויים ועדכניים של השב\"כ ודחתה את העתירה • הסיבה - קיים חשש לפעילות של גורמים קיצוניים בהשראתו",
-      "link": "https://www.israelhayom.co.il/news/law/article/22057208",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T17:31:20.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22057441",
-      "title": "מהפכה בתחתונים: הפתרון שמשנה את ההתמודדות עם בריחת שתן",
-      "summary": "עיטוש, צחוק או קימה מהכיסא הופכים אצל נשים רבות לרגע של חשש. במקום להמשיך להסתדר עם תחבושות שזזות ומרשרשות או עם חיתולים שמביך ללבוש, יותר פתרונות מנסים להיראות ולהרגיש כמו בגד רגיל. כך עובדים תחתוני הספיגה הרב־פעמיים של המותג הישראלי NUNKA",
-      "link": "https://www.israelhayom.co.il/mumlazim/article/22057441",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T17:31:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22057226",
-      "title": "עדן הראל: \"אני סבתא\"",
-      "summary": "בגיל 50: המגישה שינתה סטטוס לראשונה בחייה, ושיתפה את העוקבים בחשבון האינסטגרם שלה בתיעוד מרגש מחדר היולדות",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22057226",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T17:31:03.000Z"
     }
   ]
 }
