@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:31:09.028Z",
+  "updatedAt": "2026-12-18T11:45:42.149Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/israel-news/gush-dan-child-abuse-indictment",
+      "title": "\"טרור, אכזריות קיצונית ויוצאת דופן\": סיפור ההתעללות החמור בקטין - שמטלטל את העיר החרדית",
+      "summary": "הפגיעה המיוחסת לנאשם הראשון החלה כשהקטין היה בן שלוש וחצי ונמשכה עד גיל 11 • לנאשם השני מיוחסת השתתפות חוזרת במעשים • הפרקליטות ביקשה לעצור את השניים עד תום ההליכים בשל חומרת המעשים, וההתעללות הקשה והאכזרית בילד הקטן (חדשות)",
+      "link": "https://www.kikar.co.il/israel-news/gush-dan-child-abuse-indictment",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-18T11:39:46.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1400040",
+      "title": "מרד נגד ברקת: ח\"כים בליכוד דורשים להדיחו מהמפלגה",
+      "summary": "לאחר שתקף את נתניהו ונעדר מהצבעת האמון בממשלה החדשה, המאבק נגד ח\"כ ניר ברקת עולה שלב – ושני ח\"כים נוספים מצטרפים כעת לפנייה לבית הדין של המפלגה",
+      "link": "https://www.maariv.co.il/news/politics/article-1400040",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-18T11:36:00.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/israel-news/zamir-no-mass-draft-exemption",
       "title": "זמיר בשיחות סגורות: \"לא אהיה רמטכ\"ל שנותן פטור המוני לאוכלוסייה כלשהי\"",
       "summary": "הרמטכ\"ל הבהיר כי עמדתו בסוגיית הגיוס לא השתנתה • תמך בהמשך החזקת מרחבי ההגנה ובהפחתת העומס על המילואימניקים | מה אמר על עזה ואיראן (חדשות)",
@@ -57,6 +75,24 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-18T11:21:54.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22094079",
+      "title": "דרישה ממנכ\"ל הליכוד: \"הגש בקשה להפסקת חברותו של ברקת\" | המכתב המלא",
+      "summary": "במכתב ששלח ח״כ שלמה קרעי לדוד שרן נטען כי היעדרות ח\"כ ניר ברקת מההצבעה על הקמת הממשלה היא \"סיוע כבד משקל וגלוי לרשימות מתחרות\" • זאת לצד המהלך של ח\"כ דוד פטר להדחתו",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22094079",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-18T11:21:22.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22093966",
+      "title": "אחרי המזכירים הצבאיים שהודחו: המינויים הצפויים בצמרת צה\"ל",
+      "summary": "שר הביטחון אביגדור ליברמן סיכם עם הרמטכ\"ל זמיר על שורת מינויים בצמרת הצבא • במוקד: מינוי מפקד פיקוד דרום חדש, ראש אכ\"א, סגן רמטכ\"ל וראש חדש לאגף המדיני-ביטחוני במשרד הביטחון • אחרי שהודח מתפקיד המזכיר הצבאי של שר הביטחון, צפוי תא\"ל הישאם אבראהים לקבל קידום - ולהתמנות למתאם פעולות הממשלה בשטחים",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22093966",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-18T11:19:30.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22093915",
@@ -33537,114 +33573,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-13T11:46:03.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22053671",
-      "title": "חוסכים בסל המזון - ומוציאים יותר על בגדים? הנתונים המפתיעים על רשתות השיווק",
-      "summary": "נתוני הלמ\"ס מצביעים על ירידה של 0.9% בפדיון רשתות המזון בחודשים אוגוסט-אוקטובר בחישוב שנתי, לצד האטה משמעותית בקצב הצמיחה בענף הקמעונאות • מנגד, ענף הטקסטיל וההלבשה רשם עלייה של 11% בפדיון בתשעת החודשים הראשונים של השנה, והוביל את העליות בענף",
-      "link": "https://www.israelhayom.co.il/news/local/article/22053671",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T11:43:56.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1398156",
-      "title": "חשב שעשה עסקה טובה - אבל הרולס רויס סיבכה אותו בפרשה בינלאומית",
-      "summary": "תושב איחוד האמירויות שילם כ-361 אלף דולר עבור מכונית יוקרה, ורק לאחר שמכר אותה התברר כי היא נגנבה בקנדה. הרכב הוחרם, והוא נדרש להשיב את הכסף לקונה ונקלע למאבק משפטי מול סוכנות הרכב",
-      "link": "https://www.maariv.co.il/news/viral/article-1398156",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-13T11:40:25.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/radio/article/22053889",
-      "title": "אייל ברקוביץ' על מחאת הימין: \"תנו להם להפגין\"",
-      "summary": "כדורגלן העבר התייחס בתוכניתו המשותפת עם אראל סג\"ל להפגנת הימין שהתקיימה אמש בתל אביב • לצד אכזבתו מהרכב הקואליציה החדשה, הביע הזדהות עם שותפו להגשה ומתח ביקורת על המשטרה",
-      "link": "https://www.israelhayom.co.il/culture/radio/article/22053889",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T11:39:40.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/sheva/south-news/383965755",
-      "title": "עם אף ארוך ודגלי ישראל ופלסטין: המסר של האמן לראש הממשלה",
-      "summary": "ביצירה החדשה הציג אמן הגרפיטי דודי שובל את ראש הממשלה גדי איזנקוט עם אף מוארך, לצד דגלי ישראל ופלסטין המתמזגים. בפוסט שצירף הסביר כי הציור מבטא את מחאתו על הפער בין הבטחותיו למהלכיו",
-      "link": "https://www.walla.co.il/sheva/south-news/383965755",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-13T11:39:39.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1398152",
-      "title": "טל אוחנה על ממשלת אחדות: \"צריך לשאול את הצד השני\"",
-      "summary": "ח\"כ טל אוחנה חכמון (ישר!) רצתה מאוד אחדות, אבל זה לא קרה: \"הבנתי בימים האחרונים שהדבר הזה לא באמת התגבש\"",
-      "link": "https://www.maariv.co.il/news/politics/article-1398152",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-13T11:38:41.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383965751",
-      "title": "לפיד מבטיח: \"נשים סוף לטרור היהודי; שר שיקרא להרעיב יפוטר\"",
-      "summary": "בנאום כניסתו לתפקיד הודיע שר החוץ החדש על \"החייאת\" הסכמי אברהם, שיקום מסיבי של תדמית ישראל בארה\"ב ובאירופה, ומאבק בטרור היהודי ביהודה ושומרון",
-      "link": "https://www.walla.co.il/news/politics/383965751",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-13T11:35:03.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383965751",
-      "title": "לפיד: מחויבים לתוכנית השלום בעזה, לא תקום מדינה פלסטינית",
-      "summary": "בנאום כניסתו לתפקיד הודיע שר החוץ החדש על \"החייאת\" הסכמי אברהם, שיקום מסיבי של תדמית ישראל בארה\"ב ובאירופה, ומאבק בטרור היהודי ביהודה ושומרון",
-      "link": "https://www.walla.co.il/news/politics/383965751",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-13T11:35:03.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/tech/tech-news/383965753",
-      "title": "בונקרים ליום הדין: מה מפחיד את עובדי OpenAI ואנתרופיק?",
-      "summary": "מתחמי הישרדות במיליוני דולרים, מקלטים תת-קרקעיים ואפילו מסכות גז של צה\"ל: האנשים שעומדים מאחורי המהפכה הטכנולוגית הגדולה של ימינו נערכים גם לתרחיש האפל ביותר",
-      "link": "https://www.walla.co.il/tech/tech-news/383965753",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-13T11:34:24.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/political-news/bennett-inquiry-committee-amit-solberg",
-      "title": "\"במשותף\": ההצעה הפומבית של נפתלי בנט לממשלה בראשות איזנקוט",
-      "summary": "איזנקוט עדכן את נשיא העליון על הקמת ועדת החקירה לשבעה באוקטובר, בנט בירך ומציע מתווה בחירה משותף לעמית ולסולברג: \"יגביר את אמון הציבור\" | צביקה מור הגיב גם הוא: \"די עם הרמיסה\" (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/political-news/bennett-inquiry-committee-amit-solberg",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-13T11:34:02.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1398153",
-      "title": "רצח וניסיון חיסול של אנשי דומרני: זה העונש שנגזר על השניים",
-      "summary": "לאון רמנטוב וניקיטה זסקו הורשעו ברצח שניר בוחבוט ובניסיון רצח אופיר ברנס, המזוהים עם שלום דומרני. לצד מאסרי העולם נגזרו עליהם 14 ו-13 שנות מאסר נוספות",
-      "link": "https://www.maariv.co.il/news/law/article-1398153",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-13T11:33:43.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22053879",
-      "title": "השתמשו בנשק חם ובגרזן: העונש שנגזר על רוצחי שניר בוחבוט ז\"ל",
-      "summary": "יותר מחמש שנים וחצי אחרי האירוע המזעזע, גזר בית המשפט המחוזי בבאר שבע מאסר עולם על שני הנאשמים, לאון רמנטוב וניקיטה זסקו • כל אחד מהם חויב לשלם פיצוי של 258 אלף שקלים למשפחתו של המנוח",
-      "link": "https://www.israelhayom.co.il/news/crime/article/22053879",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T11:33:16.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22053704",
-      "title": "מירן בוזגלו הובהלה למיון: \"לא נשמע טוב\"",
-      "summary": "כוכבת הריאליטי ואישתו של כדורגלו העבר מאור בוזגלו סיפרה על הלילה הקשה והכואב שעברה בבית החולים. \"לא הפסקתי לבכות\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22053704",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-13T11:31:40.000Z"
     }
   ]
 }
