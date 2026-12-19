@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:01:03.349Z",
+  "updatedAt": "2026-12-19T21:16:08.516Z",
   "sources": [
     {
       "key": "ynet",
@@ -43,7 +43,7 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/hjbp2de11xl",
       "title": "תינוקת נהרגה בתאונת דרכים בגליל המערבי, 3 נפצעו קשה",
-      "summary": "",
+      "summary": "בבית החולים בנהריה נקבע מותה של התינוקת, בת ארבעה חודשים בלבד, שנהרגה בתאונה הקשה ליד מושב יערה. צעיר, צעירה וגבר נוסף נפצעו באורח קשה. המשטרה פתחה בחקירה",
       "link": "https://www.ynet.co.il/news/article/hjbp2de11xl",
       "source": "ynet",
       "sourceKey": "ynet",
@@ -96,6 +96,15 @@
     },
     {
       "id": "walla:https://sports.walla.co.il/item/3880031",
+      "title": "\"אני אהרוג אותך, יהודי ממזר!\" האיומים על אוריין גורן",
+      "summary": "הארגון הספרדי למאבק באנטישמיות פנה לפרקליטות ולהתאחדות בעקבות הקריאות בסראגוסה נגד הישראלי של ברצלונה, ודרש לזהות את האוהדים, להענישם ולהרחיקם מהמגרשים",
+      "link": "https://sports.walla.co.il/item/3880031",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-19T20:42:32.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3880031",
       "title": "בעקבות האיומים על אוריין גורן: הוגשה תלונה פלילית",
       "summary": "הארגון הספרדי למאבק באנטישמיות פנה לפרקליטות ולהתאחדות בעקבות הקריאות בסראגוסה נגד הישראלי של ברצלונה, ודרש לזהות את האוהדים, להענישם ולהרחיקם מהמגרשים",
       "link": "https://sports.walla.co.il/item/3880031",
@@ -122,6 +131,15 @@
       "pubDate": "2026-12-19T20:31:13.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22099255",
+      "title": "לא בורות, צביעות: כשהמחאה מחליפה צד, גם הכללים משתנים",
+      "summary": "גיוס לכולם הפך לפטור גורף, והשר שמנהל את המחאה הוא אותו אחד שדרש שלא יתערבו בה • מי שלא אהבו חסימת צירים בהפגנות קודמות, וקולם לא נשמע - לא יוכלו לזעוק נגדה היום • קל וחומר כשמדובר במוחים עצמם, כמו יאיר גולן",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22099255",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-19T20:31:11.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/scoop-news/95091",
       "title": "ניסיון לחסום את רכבו של השר גולן",
       "summary": "אירע ניסיון לחסום את רכבו של השר גולן.",
@@ -132,12 +150,30 @@
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/article/22099055",
+      "title": "הורשע במסירת מידע לאיראן ומת - ראש עיריית רהט ספד",
+      "summary": "ראש עיריית רהט טלאל אלקרנאווי ספד ליעקוב אבו אל-קיעאן, שמת מדום לב • איש העסקים מחורה הורשע במסגרת הסדר טיעון במגע עם סוכן חוץ ובמסירת ידיעה לאויב, ונשלח לשנת מאסר",
+      "link": "https://www.israelhayom.co.il/news/article/22099055",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-19T20:29:54.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/article/22099055",
       "title": "הורשע במסירת מידע לאיראן ומת - ראש עיריית רהט ספד לו",
       "summary": "ראש עיריית רהט טלאל אלקרנאווי ספד ליעקוב אבו אל-קיעאן, שמת מדום לב • איש העסקים מחורה הורשע במסגרת הסדר טיעון במגע עם סוכן חוץ ובמסירת ידיעה לאויב, ונשלח לשנת מאסר",
       "link": "https://www.israelhayom.co.il/news/article/22099055",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-19T20:29:54.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/hkvidwn11qx",
+      "title": "איזנקוט שוחח עם נשיא האמירויות: \"נרחיב את שיתוף הפעולה הביטחוני\"",
+      "summary": "ראש הממשלה ובן זאיד שוחחו בטלפון ודנו בחיזוק היחסים בין המדינות. נשיא האמירויות בירך את איזנקוט על כניסתו לתפקיד, רה\"מ הביע את הערכתו על \"חזונו והחלטתו ההיסטורית\" של בן זאיד לחתום על הסכמי אברהם: \"מחויב להמשיך ולחזק את היחסים, נרחיב גם את שיתוף הפעולה האזרחי\"",
+      "link": "https://www.ynet.co.il/news/article/hkvidwn11qx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-19T20:29:32.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/hkvidwn11qx",
@@ -160,7 +196,7 @@
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22099080",
       "title": "על קצה הצוק: המומחה שמסביר כיצד ניתן לתקן את היחסים עם ארה\"ב",
-      "summary": "סא\"ל (במ\"יל) אור הורביץ סבור כי יש לגרום לאמריקנים להכיר בערכיה ובערכה של ישראל עבורם • בספר חדש בנושא, הואמ סביר כיצד לדעתו ניתן להשיג זאת",
+      "summary": "סא\"ל (במיל') אור הורביץ סבור כי יש לגרום לאמריקנים להכיר בערכיה ובערכה של ישראל עבורם • בספר חדש בנושא, הוא מסביר כיצד לדעתו ניתן להשיג זאת",
       "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22099080",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
@@ -28677,42 +28713,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-14T21:16:42.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/trump-announces-arms-deal-turkey",
-      "title": "כלי נשק קטלניים: טראמפ הכריז על עסקה מסוכנת עם טורקיה",
-      "summary": "נשיא ארצות הברית דונלד טראמפ הכריז על עסקה למכירת מטוסי F-35 לטורקיה (בעולם)",
-      "link": "https://www.kikar.co.il/world-news/trump-announces-arms-deal-turkey",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-14T21:08:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22066453",
-      "title": "מאות פרצו לדשא: העונש שמאיים על בית\"ר ירושלים",
-      "summary": "מאות אוהדים פרצו לכר הדשא בטדי לאחר שריקת הסיום מול הפועל תל אביב • בגין הפריצה ההמונית והדלקת האבוקות ביציעים, הצהובים-שחורים מסתכנים בקנס מצטבר של 75 אלף שקל • בנסיבות מסוימות יופעל העונש על תנאי של משחק חוץ ללא קהל - אך תקדים מהעבר מעודד את הקבוצה",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22066453",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-14T21:05:44.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1398758",
-      "title": "ארדואן קיבל את הבשורה הגדולה מטראמפ: ההסדר שהוכרז על מטוסי F-35",
-      "summary": "טראמפ הודיע על הסדר למכירת מטוסי F-35 לטורקיה לאחר שלדבריו אנקרה עמדה בתנאי האמריקאי ונפטרה ממערכות ההגנה הרוסיות. עם זאת, הנשיא האמריקאי נמנע מלחשוף לאן הן מועברות",
-      "link": "https://www.maariv.co.il/news/world/article-1398758",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-14T21:01:25.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1398758",
-      "title": "רשמית: דונלד טראמפ הכריז על מכירת מטוסי F-35 לטורקיה",
-      "summary": "טראמפ הודיע על הסדר למכירת מטוסי F-35 לטורקיה לאחר שלדבריו אנקרה עמדה בתנאי האמריקאי ונפטרה ממערכות ההגנה הרוסיות. עם זאת, הנשיא האמריקאי נמנע מלחשוף לאן הן מועברות",
-      "link": "https://www.maariv.co.il/news/world/article-1398758",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-14T21:01:25.000Z"
     }
   ]
 }
