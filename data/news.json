@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T06:00:59.001Z",
+  "updatedAt": "2026-12-19T06:16:00.807Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1400161",
+      "title": "כוחות הוקפצו, תושבים הונחו שלא לצאת: כוננות חריגה בשומרון",
+      "summary": "כוחות הביטחון פועלים מאז הלילה לאיתור חוליית מחבלים שמתכננת, על פי התרעת שב\"כ, לבצע פיגוע בשומרון בזמן הקרוב. צירי תנועה מרכזיים נחסמו, ותושבים בכמה יישובים הונחו שלא לצאת מתחומיהם",
+      "link": "https://www.maariv.co.il/news/military/article-1400161",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-19T06:08:22.000Z"
+    },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/sk93ffmbmg",
       "title": "טראמפ מקדם עסקת נשק עם ישראל ב-7 מיליארד דולר, תוך עקיפת הקונגרס | דיווח",
@@ -75,6 +84,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-19T05:11:12.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/rj6i6kq11me",
+      "title": "התרעה חריגה ביו\"ש, צה\"ל: \"פועלים התקפית לסיכול טרור, אין הנחיות לעורף\"",
+      "summary": "בשל התרעה ביטחונית כוחות גדולים הוקפצו ליו\"ש ומחלקות ביטחון הנחו תושבים בחלק מהיישובים שלא לצאת מהם. הפלסטינים דיווחו על סגר בשכם וסביבתה",
+      "link": "https://www.ynet.co.il/news/article/rj6i6kq11me",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-19T04:57:49.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/rj6i6kq11me",
@@ -30783,51 +30801,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-14T06:19:05.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383965875",
-      "title": "הסלמה במפרץ: איראן תקפה בסיס אמריקני בכווית, אש בהורמוז",
-      "summary": "משמרות המהפכה טוענים שהשמידו בבסיס עלי אל-סאלם מרכז להכוונת כטב\"מים אמריקניים, בתקיפה המדווחת הראשונה בכווית מזה שבועות. צבא איראן הודיע ש-3 מכליות ששטו בהורמוז פגעו במוקשים ונעצרו",
-      "link": "https://www.walla.co.il/news/world/383965875",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-14T06:12:00.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1398417",
-      "title": "\"אפילו בחלומות שלנו\": שנה לטבח שזעזע את אוסטרליה",
-      "summary": "אוסטרליה מציינת שנה לפיגוע האנטישמי בחוף בונדי בשורת טקסי זיכרון ועיטורי גבורה. לצד הסולידריות הציבורית, ניצולי הטבח מתארים את הטראומה המתמשכת והקהילה היהודית חוששת מפיגועים נוספים",
-      "link": "https://www.maariv.co.il/news/world/article-1398417",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-14T06:04:48.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/historic-church-destroyed-fire-britain",
-      "title": "אירוע דרמטי בבריטניה: מאות שנות היסטוריה עלו בלהבות – הכנסייה העתיקה נחרבה בשריפה",
-      "summary": "מבנה בן 756 שנים נהרס בשריפה בכפר קטן באנגליה | הגג והחלל הפנימי נשרפו כליל, לצד פריטים היסטוריים נדירים, בהם עוגב עתיק וגופן אבן שעל פי המסורת המקומית הוענק לכנסייה לפני מאות שנים | המשטרה חוקרת (חדשות)",
-      "link": "https://www.kikar.co.il/world-news/historic-church-destroyed-fire-britain",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-14T06:04:42.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383965874",
-      "title": "שלג על ההריסות: אסון טבע קטלני פקד את סין - תיעוד",
-      "summary": "יותר מ-100 נפצעו. בתיעודים מצפון-מערב המדינה נראים בניינים שקרסו ושלג שכיסה את ההריסות. הנשיא שי השוהה במיאמי הורה \"להעניק לנפגעים חום\"",
-      "link": "https://www.walla.co.il/news/world/383965874",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-14T06:03:00.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/h111jqbtgmg",
-      "title": "מי ישלח את זר הפרחים של איזנקוט?",
-      "summary": "לראש הממשלה הטרי גדי איזנקוט יש קואליציה מסובכת לנהל והשאלה היא מי יהיו האנשים שיתחזקו את הקואליציה השברירית וישמרו על החיבורים בין מרכיביה",
-      "link": "https://www.ynet.co.il/news/article/h111jqbtgmg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-14T06:01:53.000Z"
     }
   ]
 }
