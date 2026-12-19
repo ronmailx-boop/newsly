@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:15:57.229Z",
+  "updatedAt": "2026-12-19T09:31:16.575Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/bjalktmb7e",
+      "title": "לראשונה בהיסטוריה: יותר מהגרים עזבו את ארה\"ב, מאשר הגיעו | כל הנתונים והסיבות",
+      "summary": "על פי נתונים רשמיים מספר התושבים בארה\"ב עלה בכ-507 אלף איש בלבד בתוך שנה, הנתון הנמוך ביותר מאז החלו המדידות בשנת 1900. לראשונה מספר המהגרים מארצות הברית עלה על מספר הנכנסים. אחת הסיבות למהפך השלילי: היחס הנוקשה של ממשל טראמפ למהגרים. הבית הלבן: \"זה ניצחון אדיר לאמריקנים\"",
+      "link": "https://www.ynet.co.il/news/article/bjalktmb7e",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-19T09:18:45.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1400191",
+      "title": "הקונגרס עובר לידי הדמוקרטים - ואחת הדרישות הראשונות נוגעת לאיראן",
+      "summary": "הדמוקרטים מתכננים להקדיש את 100 השעות הראשונות לשליטתם בקונגרס לביטול המכסים וקיצוצי הבריאות ולסיום המלחמה באיראן. אלא שתוכנית החקיקה השאפתנית עלולה להיתקל בווטו של טראמפ ובקשיים בסנאט",
+      "link": "https://www.maariv.co.il/news/world/article-1400191",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-19T09:15:06.000Z"
+    },
+    {
       "id": "walla:https://www.walla.co.il/news/opinions/383966597",
       "title": "האדמה החרוכה שהותיר נתניהו והקרב על עתידה של המדינה",
       "summary": "כיצד בנט סלל את דרכו של איזנקוט לשלטון, מדוע זיני צריך להתפטר ואיך ביקורת של בן לחבר ותיק חשפה את פניו של סער?",
@@ -39,6 +57,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-19T09:06:14.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22095828",
+      "title": "דיווח: בקהיר מעריכים - נסיגת צה\"ל מעזה עד אמצע 2028",
+      "summary": "בקהיר מביעים אופטימיות בנוגע למעבר לשלב הבא של הסכם הפסקת האש ותחילת שיקום הרצועה • במקביל, מצרים נערכת להכשרת כוח שיטור פלסטיני שימנה עד 5,000 שוטרים • אימוני המחזור הראשון צפויים להתחיל באמצע ינואר",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22095828",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-19T09:06:03.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/opinions/article-1400188",
@@ -111,6 +138,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-19T08:25:59.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1400180",
+      "title": "רגע לפני חג המולד: צרפת נערכת לתרחיש שכבר התממש",
+      "summary": "ממשלת צרפת שרדה את הצבעות אי-האמון לאחר שמפלגתה של מארין לה פן נמנעה מתמיכה בהן, וסללה את הדרך לאישור התקציב. בינתיים, 70 אלף אנשי ביטחון יגויסו לקראת גל מחאות נוסף",
+      "link": "https://www.maariv.co.il/news/world/article-1400180",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-19T08:21:54.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1400180",
@@ -29865,159 +29901,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-14T09:34:20.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383965889",
-      "title": "מחקר מקיף מגלה: זה מה שחסר בספרי הלימוד לתלמידים ערבים",
-      "summary": "מחקר שבחן ספרים להוראת ערבית לכיתות א'-ו', מצא ייצוג חסר לכישורים כמו פתיחות לנקודות מבט שונות, זיהוי חוסר צדק והבנה של המציאות החברתית. ד\"ר את'אר חאג' יחיא: \"למידת שפה לא יכולה להיות מנותקת מהמציאות\"",
-      "link": "https://www.walla.co.il/news/israel/383965889",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-14T09:30:00.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1398499",
-      "title": "המנוע עדיין פעל, הנהג נעלם: תעלומת שרידי האדם במשאית הגנובה",
-      "summary": "שוטרים בקליפורניה הוזעקו לסמטה בעקבות דיווח של תושב וגילו ארגזים ובהם 15 גופות במצב ריקבון ו-13 כדים שהכילו אפר של נפטרים. החוקרים מנסים לברר מהיכן הגיעו ולאתר את בני משפחותיהם",
-      "link": "https://www.maariv.co.il/news/viral/article-1398499",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-14T09:29:26.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/dario-amodei-anthropic-ai-black-box",
-      "title": "מנכ\"ל ענקית הבינה המלאכותית התייצב לריאיון - ואמר משהו מטריד במיוחד",
-      "summary": "אחד האנשים המשפיעים ביותר בתעשיית הבינה המלאכותית מתייצב מול המצלמות בריאיון חריג, על רקע חששות הולכים וגוברים מהקצב שבו הטכנולוגיה מתפתחת ומהיכולת של האנושות לשלוט בה | במקביל, החברה שבראשה הוא עומד מעדכנת את הערכת הסיכונים שלה ומציבה סימני שאלה חדשים לגבי העתיד(בעולם)",
-      "link": "https://www.kikar.co.il/world-news/dario-amodei-anthropic-ai-black-box",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-14T09:27:08.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/dario-amodei-anthropic-ai-black-box",
-      "title": "מנכ\"ל ענקית הבינה המלאכותית התייצב לראיון - ואמר משהו מטריד במיוחד",
-      "summary": "אחד האנשים המשפיעים ביותר בתעשיית הבינה המלאכותית מתייצב מול המצלמות בריאיון חריג, על רקע חששות הולכים וגוברים מהקצב שבו הטכנולוגיה מתפתחת ומהיכולת של האנושות לשלוט בה | במקביל, החברה שבראשה הוא עומד מעדכנת את הערכת הסיכונים שלה ומציבה סימני שאלה חדשים לגבי העתיד(בעולם)",
-      "link": "https://www.kikar.co.il/world-news/dario-amodei-anthropic-ai-black-box",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-14T09:27:08.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/police/magab-umm-al-fahm-matador-missile-tube",
-      "title": "מבצע חשאי בלילה באום אל פאחם: זה מה שבלשי מג\"ב חשפו בתוך הבית",
-      "summary": "בלשי ימ\"ר מג\"ב חוף פעלו בהכוונה מודיעינית בעיר • הכוחות מימשו צו חיפוש ואיתרו אמצעי לחימה לאחר שימוש | הממצאים הועברו לבדיקה פורנזית (משטרה)",
-      "link": "https://www.kikar.co.il/police/magab-umm-al-fahm-matador-missile-tube",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-14T09:26:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22059548",
-      "title": "אחרי 20 שנה מאחורי הקלעים: כותב השירים נחשף",
-      "summary": "מאור תיתון משחרר סינגל שני, דואט עם המנטור שהכיר בתוכנית The Voice • \"תחבק אותי\" נכתב לזכר אביו המנוח, מתוך געגוע עמוק וכמיהה לחיבוק אחרון",
-      "link": "https://www.israelhayom.co.il/culture/music/article/22059548",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-14T09:26:47.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22060379",
-      "title": "דודו כהן מעפולה משתף מבית החולים: ''הגוף משלם את המחיר''",
-      "summary": "כוכב \"האח הגדול\" שיתף בעמוד האינסטגרם שלו סרטון מבית החולים לצד פוסט אישי וחשוף על התקופה האחרונה • מה הוא מספר על הנפילות והמאבקים שעבר בגוף ובנפש, למה בחר לשתף דווקא עכשיו, ואיזה מסר ביקש להעביר לעוקביו",
-      "link": "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22060379",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-14T09:25:14.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/political-news/tq110f",
-      "title": "הממשלה אישרה הקמת ועדת חקירה ממלכתית לטבח 7 באוקטובר",
-      "summary": "בישיבתה הראשונה של ממשלת איזנקוט אישרו השרים את הקמתה של ועדת החקירה הממלכתית לחקירת אירועי ה-7 באוקטובר והעשור שקדם להם",
-      "link": "https://www.kikar.co.il/political-news/tq110f",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-14T09:24:16.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/diver-struggles-for-life-on-camera",
-      "title": "אימה במצולות: הצוללן נאבק על חייו לעיני המצלמות",
-      "summary": "שלושה כרישים הקיפו את הצוללן במהלך דיג תת-ימי מול חופי פלורידה, והוא נאלץ להדוף אותם באמצעות רובה הדיג שלו (מעניין)",
-      "link": "https://www.kikar.co.il/world-news/diver-struggles-for-life-on-camera",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-14T09:23:07.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383965904",
-      "title": "מצטרפות לשלו: 3 הח\"כיות שמוותרות על הג'וב השנוי במחלוקת",
-      "summary": "שבעה מינויים לסגני שרים אושרו בישיבת הממשלה. שלוש ח\"כיות הודיעו כי הן מוותרות על המינוי. העלות המשוערת של סגני השרים שמונו - 24.5 מיליון שקלים בשנה | כל השמות",
-      "link": "https://www.walla.co.il/news/politics/383965904",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-14T09:23:00.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/hy4rkzteqg",
-      "title": "1,164 ימים אחרי הטבח: השרים אישרו פה אחד הקמת ועדת חקירה ממלכתית ל-7/10",
-      "summary": "בישיבה הראשונה מהשבעתה, ממשלת איזנקוט אישרה פה אחד להקים ועדת חקירה לחקר אירועי המחדל והמלחמה - שתידרש להגיש דוח מסקנות סופי תוך שנתיים. רה\"מ: \"זו הדרך הבטוחה ביותר ללמוד ולמנוע אסון נוסף\". עשור של מדיניות וקבלת החלטות בדרגים הגבוהים ייבחנו, רה\"מ היוצא והנכנס ייחקרו שניהם. משפחות שכולות הוזמנו לישיבה ובירכו: \"אפשר להתחיל לנשום\"",
-      "link": "https://www.ynet.co.il/news/article/hy4rkzteqg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-14T09:22:32.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22060332",
-      "title": "1,164 ימים אחרי הטבח: הממשלה אישרה פה אחד ועדת חקירה ממלכתית",
-      "summary": "הממשלה אישרה פה אחד את הקמת הוועדה לחקר הטבח והמלחמה שבאה בעקבותיו • הוועדה תשאף להגיש את המלצותיה בתוך שנתיים ודוח ביניים בתוך שנה • חמישה חברים יכהנו בוועדה, שתוכל לגבש המלצות אישיות ומערכתיות • הממשלה המליצה לנשיא העליון יצחק עמית להיוועץ במשנה לנשיא נעם סולברג ובנשיא המדינה",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22060332",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-14T09:22:23.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22060215",
-      "title": "טיילור סוויפט חוגגת 37 - וחושפת תמונת ילדות נדירה",
-      "summary": "כוכבת הפופ ציינה יום הולדת נוסף עם מתנה קטנה למעריצים: תמונת ילדות מתוקה במיוחד, שבה היא נראית עם תלתלים בלונדיניים, ז'קט ורוד וחיוך ענק • וגם: הברכה האישית ששלחה למעריציה והסערה החדשה סביב שמועות ההיריון",
-      "link": "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22060215",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-14T09:20:23.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/security-news/idf-launches-longest-war-debrief-zamir",
-      "title": "5 ימים, כל הצמרת בחדר אחד: צה\"ל פותח בתחקיר המלחמה הארוכה בתולדותיו",
-      "summary": "בראשות הרמטכ\"ל רב-אלוף אייל זמיר ובהשתתפות כל המפקדים בדרגת מח\"ט ומעלה: צה\"ל יוצא למרתון בן חמישה ימים לסיכום שלוש שנות לחימה - מ-8 באוקטובר 2023 ועד להשמדת המנהרות ברכס עלי טאהר בספטמבר האחרון • הרמטכ\"ל: \"מלחמה שהחלה בכישלון גדול והסתיימה בניצחונות גדולים; צה\"ל יישיר מבט ויישא באחריות\" (צבא)",
-      "link": "https://www.kikar.co.il/security-news/idf-launches-longest-war-debrief-zamir",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-14T09:20:23.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1398494",
-      "title": "יעקב אשר מונה לסגן שר הפנים - עם סמכויות מיוחדות",
-      "summary": "הממשלה אישרה שבעה סגני שרים, ובהם יעקב אשר שיכהן במשרד הפנים במעמד שר. שלוש חברות כנסת ויתרו על התפקיד, והעלות השנתית בתוכנית המקורית עמדה על 3.5 מיליון שקל",
-      "link": "https://www.maariv.co.il/news/politics/article-1398494",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-14T09:20:05.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/tech/how-to/article/22059766",
-      "title": "תפסיקו לצלם מסך באייפון - עשו את זה במקום",
-      "summary": "במקום להסתפק בצילום מסך מפוקסל ברזולוציה נמוכה, כלי נסתר ב-iOS 27 שומר כל פריים מהווידאו באיכות מלאה ועם נתוני המיקום והתאריך המקוריים",
-      "link": "https://www.israelhayom.co.il/tech/how-to/article/22059766",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-14T09:19:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22060265",
-      "title": "הקבוצה שרוצה לצרף את דניאל תייס ממכבי תל אביב | פרסום ראשון",
-      "summary": "הסנטר הגרמני צפוי לעזוב בקרוב את אלופת ישראל • בעקבותיו נמצאת אריס סלוניקי, ששואפת להגיע ליורוליג בעונה הבאה • מאמן היוונים, ואסיליס ספאנוליס, מעוניין לשחזר את שיתוף הפעולה ממונאקו",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22060265",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-14T09:16:57.000Z"
     }
   ]
 }
