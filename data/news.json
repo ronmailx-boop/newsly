@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:01:17.885Z",
+  "updatedAt": "2026-12-19T05:15:52.361Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,15 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/rj6i6kq11me",
+      "title": "התרעה חריגה ביו\"ש: תושבים הונחו לא לצאת מהיישובים, כוחות רבים באזור",
+      "summary": "בשל התרעה ביטחונית כוחות גדולים הוקפצו ליו\"ש וצה\"ל הנחה תושבים בחלק מהיישובים שלא לצאת מהם. הפלסטינים דיווחו על סגר בשכם וסביבתה",
+      "link": "https://www.ynet.co.il/news/article/rj6i6kq11me",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-19T04:57:49.000Z"
+    },
+    {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/article/22095408",
       "title": "אליפות היסטורית: ונקובר ניצחה 0:1 את ניו אינגלנד בגמר ה-MLS",
       "summary": "ונקובר עלתה ליתרון בדקה ה-63 משער של מתיאס לבורדה, אחרי בישול של עמנואל סאבי • ניו אינגלנד התקשתה לייצר איומים ממשיים על השער",
@@ -63,6 +72,24 @@
       "title": "נתניהו שפשף את העיניים למראה מה שקרה בלשכת רה\"מ רגע אחרי שעזב: \"בלי שמץ של בושה\"",
       "summary": "לקראת הפגנת הימין במוצאי שבת, הביקורת על האכיפה הבררנית מתחדדת: מחסימות איילון ועד היחס לחברי הכנסת, מה שהיה מותר למפגיני קפלן הפך לאסור תחת ממשלת איזנקוט",
       "link": "https://www.maariv.co.il/news/opinions/article-1400109",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-19T04:00:39.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1400102",
+      "title": "איזנקוט מתכנן מהלך חסר תקדים בשב\"כ - דוד זיני עשוי לשלם את המחיר | פרסום ראשון",
+      "summary": "רוה\"מ מתכוון לקדם חקיקה שתעניק לראש השב\"כ לשעבר סמכויות פיקוח ישירות על שב\"כ, מוסד וגופים חשאיים נוספים. עוד לפני השבעת הממשלה מסרו מקורות שאיזנקוט נחוש להחליף את זיני וגופמן",
+      "link": "https://www.maariv.co.il/news/politics/article-1400102",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-19T04:00:39.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/weather/article-1400092",
+      "title": "החורף לוקח הפסקה – וזה מה שמחכה לנו השבוע | תחזית מזג האוויר",
+      "summary": "מחר, ביום ראשון, תחול עלייה קלה נוספת בטמפרטורות, אך הן עדיין תהיינה נמוכות במעט מהרגיל לעונה. רוחות מזרחיות ערות ינשבו בעיקר בהרי הצפון. השבת - עליה קלה בטמפרטורות, אך עדיין הן יהיו נמוכות מהרגיל",
+      "link": "https://www.maariv.co.il/news/weather/article-1400092",
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-19T04:00:39.000Z"
@@ -156,6 +183,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-19T00:57:08.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22095290",
+      "title": "דיווחים ערביים: פעילות ישראלית חריגה בהיקפה ביו״ש",
+      "summary": "במהלך השבוע האחרון נעצרו יותר מ-200 חשודים שזוהו כמחבלים ונתפסו כלי נשק ואמצעי לחימה • בצה\"ל לא אישרו את הדיווחים על הפעילות הלילית ולא מסרו פרטים על האירוע",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22095290",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-19T00:26:41.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22095290",
@@ -30900,96 +30936,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-14T05:15:54.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/article/22058836",
-      "title": "הראשונה מאז מכבי חיפה: קבוצתו החדשה של גיא צרפתי",
-      "summary": "עוזרו לשעבר של ברק בכר מונה למאמן הפועל ראשון לציון מהליגה הלאומית • ויקטור ומבניאמה קלע 46 נקודות וסחב את סן אנטוניו מפיגור 24 לניצחון על הקליפרס בהארכה • 8 נקודות לדני וולף בהפסד ברוקלין לבוסטון",
-      "link": "https://www.israelhayom.co.il/sport/article/22058836",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-14T05:14:32.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/article/22058836",
-      "title": "46 נקודות לוויקטור ומבניאמה, סן אנטוניו ניצחה בהארכה אחרי פיגור 24",
-      "summary": "הספרס רשמו קאמבק ענק ב-106:111 על הקליפרס, בהובלת הצרפתי • 8 נקודות לדני וולף בהפסד 115:105 של ברוקלין לבוסטון",
-      "link": "https://www.israelhayom.co.il/sport/article/22058836",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-14T05:14:32.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra14989044",
-      "title": "ללכת בדרך שרון ובגין",
-      "summary": "מנהיגות ראש הממשלה תיבחן בהשגת הסכמי שלום ונורמליזציה עם שתי המדינות השכנות, לבנון וסוריה, והתקדמות ברורה ליישוב הסכסוך המדמם עם הפלסטינים",
-      "link": "https://www.ynet.co.il/news/article/yokra14989044",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-14T05:13:43.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/agudah-rift-deepens-stark-frosh-respond",
-      "title": "הקרע ב'אגודה' מעמיק | שטארק ופרוש משיבים למזכיר ה'מועצת': \"רוב גדולי התורה הורו להצביע נגד\"",
-      "summary": "הקרע באגודת ישראל מעמיק הבוקר: יממה לאחר שמזכיר מועצת גדולי התורה, הרב יעקב ולצר, טען במודעה ב'המודיע' כי רוב האדמו\"רים הורו לתמוך בממשלת גדי איזנקוט, מפרסמים חברי הכנסת מאיר פרוש ואליקים שטארק מכתב משותף משלהם | השניים מציגים גרסה הפוכה לחלוטין וטוענים כי רוב חברי המועצת דווקא הורו להצביע נגד כינון ממשלת גדי איזנקוט (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/agudah-rift-deepens-stark-frosh-respond",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-14T05:11:50.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/recipes/article/22031125",
-      "title": "3 גבינות ו-2 טריקים קטנים: מק אנד צ'יז מושלם לחורף",
-      "summary": "רוטב גבינות סמיך וקטיפתי, פסטה קצרה ושכבה עליונה זהובה ומבעבעת • שני שינויים קטנים באופן ההכנה יעשו את ההבדל בין סתם פסטה עם גבינה למנת מק אנד צ'יז מושלמת",
-      "link": "https://www.israelhayom.co.il/food/recipes/article/22031125",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-14T05:07:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/political-news/hamas-condemns-lapid-inaugural-speech",
-      "title": "\"מסתיר את פשעי ישראל בעזה\"; חמאס תוקף את הנאום הראשון של השר לפיד",
-      "summary": "ארגון הטרור תוקף את דברי שר החוץ החדש בטקס הכניסה לתפקיד • זועם במיוחד על ההצהרה שמדינה פלסטינית לא תקום בשנים הקרובות | \"פשעי ישראל לא יתיישנו\" (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/political-news/hamas-condemns-lapid-inaugural-speech",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-14T05:04:26.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra14988953",
-      "title": "קיימת שגיאה בהרכב הוועדה לבדיקת טבח 7 באוקטובר",
-      "summary": "הוועדה לחקר 7 באוקטובר לא תקבל את אמונו של איש - אלא אם כן מסקנותיה יתאמו את מה שחשב קודם לכן",
-      "link": "https://www.ynet.co.il/news/article/yokra14988953",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-14T05:03:12.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra14988953",
-      "title": "קיימת שגיא בהרכב הוועדה לבדיקת טבח 7 באוקטובר",
-      "summary": "ספק אם הוועדה הממלכתית תצליח לזכות באמון. אם המנדט שלה יוגבל לפרק הזמן הסמוך למלחמה, היא אף עשויה להיטיב דווקא עם הדרג המדיני",
-      "link": "https://www.ynet.co.il/news/article/yokra14988953",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-14T05:03:12.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra14988953",
-      "title": "קיימת שגיא בהרב הוועדה לבדיקת טבח באוקטובר",
-      "summary": "ספק אם הוועדה הממלכתית תצליח לזכות באמון. אם המנדט שלה יוגבל לפרק הזמן הסמוך למלחמה, היא אף עשויה להיטיב דווקא עם הדרג המדיני",
-      "link": "https://www.ynet.co.il/news/article/yokra14988953",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-14T05:03:12.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra14989010",
-      "title": "איפה החקירה על ההתערבות בבחירות?",
-      "summary": "הכל מתחיל בטיפול באירוע שנדמה וכבר נשכח בקצב האירועים חסר הרחמים: ההתנהלות השערורייתית של המשטרה ושב\"כ סביב הבחירות",
-      "link": "https://www.ynet.co.il/news/article/yokra14989010",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-14T05:01:31.000Z"
     }
   ]
 }
