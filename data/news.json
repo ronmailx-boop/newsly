@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:15:44.256Z",
+  "updatedAt": "2026-12-19T08:25:30.062Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1400180",
+      "title": "צרפת חמקה ממשבר - אבל 70 אלף שוטרים כבר בכוננות",
+      "summary": "ממשלת צרפת שרדה את הצבעות אי-האמון לאחר שמפלגתה של מארין לה פן נמנעה מתמיכה בהן, וסללה את הדרך לאישור התקציב. בינתיים, 70 אלף אנשי ביטחון יגויסו לקראת גל מחאות נוסף",
+      "link": "https://www.maariv.co.il/news/world/article-1400180",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-19T08:21:54.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1400178",
+      "title": "\"לא השתלבו בחברה\": ארה\"ב במהלך חריג לגירוש אלפי פליטים",
+      "summary": "צו חריג של מרקו רוביו מאפשר לגרש יותר מ־4,400 פליטים סומלים מארה\"ב בטענה שהם מאיימים על ביטחונה. אלא שמאחורי ההחלטה מסתתרת סתירה שמעוררת זעם בקרב ארגוני זכויות המהגרים",
+      "link": "https://www.maariv.co.il/news/world/article-1400178",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-19T08:15:28.000Z"
+    },
+    {
+      "id": "walla:https://finance.walla.co.il/item/3879931",
+      "title": "חיל טילים חדש לצה\"ל? התוכנית של ליברמן והמחיר שלה",
+      "summary": "עסקת המיליארדים של אלביט להקמת חיל טילים גרמני רומזת כמה יעלה חיל הטילים שמתכנן שר הביטחון. למה צריך אותו גם כשחיל האוויר פועל באיראן, איך נערכות החברות הביטחוניות ומה הקשר לאמברגו על מכירת נשק לישראל",
+      "link": "https://finance.walla.co.il/item/3879931",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-19T08:03:49.000Z"
+    },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/syif837wqx",
       "title": "מה באמת מחכה לגדי איזנקוט בפגישה עם טראמפ במאר א-לאגו",
@@ -30252,96 +30279,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-14T08:28:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/law/article/22059215",
-      "title": "\"מוזילים את כאבה\": העליון החמיר את עונשי המורשעים באונס בת ה-17",
-      "summary": "שני הצעירים, שהיו קטינים בעת ביצוע המעשים, ירצו 30 ו-15 חודשי מאסר בפועל במקום שהייה במעון טיפולי • על הבגיר נגזרו חמש שנים וחצי בכלא • השופטים קבעו כי חומרת המעשים מצדיקות מאסר גם לאחר הליך שיקום",
-      "link": "https://www.israelhayom.co.il/news/law/article/22059215",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-14T08:25:22.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/us-officer-abuses-elderly-woman-officers-resign",
-      "title": "קשה לצפייה: שוטר התעלל בקשישה על הכביש - וכל השוטרים התפטרו",
-      "summary": "תיעוד מצלמת הגוף שהופץ ברשת עורר סערה באוקלהומה: שוטר ריסס גז פלפל והפעיל שוב ושוב מכשיר טייזר נגד אישה מבוגרת במהלך עצירת תנועה | בתוך ימים התפטרו כל ארבעת אנשי המשטרה המקומית, והפרשה הועברה לבדיקת ה-FBI | זעזוע באוקלהומה (בעולם)",
-      "link": "https://www.kikar.co.il/world-news/us-officer-abuses-elderly-woman-officers-resign",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-14T08:25:20.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/joseph-tomb-rare-scene-nablus-daylight",
-      "title": "בלב שכם, לאור יום | המחזה הנדיר שנראה בקבר יוסף הצדיק • צפו",
-      "summary": "תיעוד יוצא דופן ממתחם הציון בשכם: בניגוד לכניסות הליליות השגרתיות, עשרות מתפללים נכנסו בעיצומו של יום לשחרית של ראש חודש טבת ולהדלקת נרות חנוכה בדיוק בשבועות שבהם קוראים בתורה את פרשיות יוסף הצדיק • ראש מועצת שומרון יוסי דגן בירך: \"מקווים שבקרוב נוכל להיכנס 24 שעות ביממה ללא פחד ומורא\" (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/joseph-tomb-rare-scene-nablus-daylight",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-14T08:23:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22059591",
-      "title": "מאיה ורטהיימר בחודש התשיעי להיריון: \"אני לא בטוב\"",
-      "summary": "מגישת הטלוויזיה ואושיית הרשת פתחה תיבת שאלות שכללה שלל וידויים על המציאות בביתה והבעיה הרפואית שהקשתה עליה להיכנס להיריון. \"אני פשוט לא מצלמת, רוב הזמן זוועה, הבית ברגרסיה\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22059591",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-14T08:23:09.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1398467",
-      "title": "המזימה הכושלת שחשפה את המלחמה החשאית של איראן נגד המערב",
-      "summary": "לפי גורמים אמריקאים, משמרות המהפכה תכננו לתקוף את בסיס פיירפורד בבריטניה, שבו חנו 12 מפציצי B-1. המזימה סוכלה, אבל ארה\"ב פינתה את המפציצים, ובצמרת האמריקאית הוגברה האבטחה",
-      "link": "https://www.maariv.co.il/news/world/article-1398467",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-14T08:21:40.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1398468",
-      "title": "יצא מהבית בשביל 600 שקל - וסיים עם שבעה חודשי מאסר",
-      "summary": "אהרון טסמה, בן 22 שעזב את אורח החיים החרדי ועבר מנתיבות לאילת, מכר גרם קוקאין תמורת 600 שקלים לאדם שהתברר כסוכן משטרה סמוי. למרות היעדר עבר פלילי והודאתו, נגזרו עליו שבעה חודשי מאסר",
-      "link": "https://www.maariv.co.il/news/law/article-1398468",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-14T08:20:45.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383965894",
-      "title": "ההכרזה של איזנקוט: זה הדדליין לפירוק חמאס מנשקו",
-      "summary": "ראש הממשלה גדי איזנקוט הציב יעד של שנה וחצי לפירוק ארגון הטרור חמאס מנשקו. בנאומו בפתח ישיבת הממשלה להקמת ועדת חקירה ממלכתית הבהיר איזנקוט את מטרותיו",
-      "link": "https://www.walla.co.il/news/politics/383965894",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-14T08:18:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22058967",
-      "title": "\"ווארט\" בשיא עונתי, אבל \"הפטריוטים\" לא פראיירים",
-      "summary": "תוכנית השידוכים של רשת 13 זינקה מהמקום הרביעי לשני עם 9.1% רייטינג, אך ינון מגל משך 244 אלף צופים לעומת 228 אלף ל\"ווארט\" • \"הכוכב הבא לאירוויזיון\" התחזקה ושמרה על ההובלה עם 458 אלף צופים • \"קופה ראשית\" איבדה גובה, וחדשות 14 רשמה זינוק משמעותי",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/22058967",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-14T08:17:56.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/hasidism/satmar-vizhnitz-rebbe-backs-council-secretary",
-      "title": "האדמו\"ר מסערט ויז'ניץ גיבה את מזכיר ה'מועצת'; \"רק אתה מוסמך לדבר בשמי; אל תירא ואל תפחד\"",
-      "summary": "בצל גל הפרסומים סביב עמדות האדמו\"רים על הכניסה לממשלה, חבר מועצת גדולי התורה האדמו\"ר מסערט ויז'ניץ שוחח עם מזכיר המועצת הרב יעקב ולצר וחיזק את ידיו: \"אל תירא ואל תפחד\" • ברקע: העמדות החלוקות במועצת של אגודת ישראל כאשר רוב האדמו\"רים תמכו בהצטרפות לממשלה | פרסום ראשון (חסידים)",
-      "link": "https://www.kikar.co.il/hasidism/satmar-vizhnitz-rebbe-backs-council-secretary",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-14T08:17:17.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/aston-martin-ondas-deal-cancelled",
-      "title": "3 מרוצים והסוף: אסטון מרטין ביטלה את ההסכם עם מפתחת הרחפנים לצה\"ל",
-      "summary": "הלוגו של אונדאס הספיק להופיע בלאס וגאס, בקטאר ובאבו דאבי. לפי הדיווחים, עובדים בקבוצה עזבו במחאה על קידום חברה שמפתחת אמצעי לחימה לישראל (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/aston-martin-ondas-deal-cancelled",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-14T08:16:17.000Z"
     }
   ]
 }
