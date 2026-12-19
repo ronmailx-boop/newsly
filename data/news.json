@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:00:54.025Z",
+  "updatedAt": "2026-12-19T22:15:51.697Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,13 +32,202 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/95105",
+      "title": "שוטר נפצע מאבן שיידו לעברו מפגינים",
+      "summary": "שוטר נפצע מאבן שיידו לעברו מפגינים. במקביל, כוחות הביטחון משליכים רימוני הלם לעבר מפגינים.",
+      "link": "https://www.kikar.co.il/scoop-news/95105",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-19T22:07:29.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/95104",
+      "title": "כהנא ביקש מהמשטרה לא להשתמש בכוח נגד המפגינים, ולכן התעכב חילוצו",
+      "summary": "אחת הסיבות לעיכוב בחילוץ כהנא הערב: הוא ביקש מהמשטרה שלא להשתמש בכוח נגד המפגינים.",
+      "link": "https://www.kikar.co.il/scoop-news/95104",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-19T22:07:20.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/95103",
+      "title": "מחאה אלימה בנתיבי איילון: מעל 10 שוטרים נפצעו, 11 מפרי סדר נעצרו",
+      "summary": "המשטרה ממשיכה לפזר את המחאה האלימה בנתיבי איילון בתל אביב, הכוללת התפרעויות, הדלקת מדורות, השלכת אבנים לעבר שוטרים, ונדליזם וגרימת נזק לרכוש. מעל 10 שוטרים נפצעו, 4 מהם פונו לבית החולים, ו-11 מפרי סדר נעצרו. הכוחות משתמשים באמצעים לפיזור הפרות סדר, בהם פרשים, מכת\"זית ורימוני הלם. המשטרה קוראת לפורעים לחדול מהאלימות והוונדליזם.",
+      "link": "https://www.kikar.co.il/scoop-news/95103",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-19T22:07:16.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/95102",
+      "title": "נשיא קובה: המצור האמריקאי הוא רצח עם, וקובה היא \"מעין עזה שסובלת בשקט\"",
+      "summary": "נשיא קובה, מיגל דיאז קאנל, תקף את ארה\"ב וטען כי המלחמה הכלכלית נגד קובה \"אי אפשר להגדירה אלא כרצח עם\". לדבריו, \"אין זו הגזמה לומר שקובה היא מעין עזה שסובלת בשקט\". בנוגע להיערכות לעימות צבאי אמר: \"הכשרנו את זירת הלחימה כך שתהפוך לגיהינום עלי אדמות עבור כל פולש\". על המחסור במזון אמר: \"נאכל את מה שנוכל לייצר\", משום שקובה אינה יכולה עוד לספק את צורכי המזון כפי שעשתה בעבר.",
+      "link": "https://www.kikar.co.il/scoop-news/95102",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-19T22:07:13.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/95101",
+      "title": "לשכת שרת התחבורה: עומסים ואירועי בטיחות בדרך להפגנה הובילו לעצירת הרכבות",
+      "summary": "לשכת שרת התחבורה קרן טרנר מסרה כי לקראת סוף השבוע עודכנה השרה שרכבת ישראל נערכה לתגבור התנועה לקראת ההפגנה במוצאי השבת. בפועל, כבר בדרך להפגנה נוצרו עומסים בלתי סבירים והתפתחו אירועי בטיחות קשים, שהובילו לעצירת השירות הרכבתי. \"נלמד את האירוע, נתחקר את ההתנהלות ונפיק את הלקחים הנדרשים\", נמסר, במטרה להבטיח את בטיחות הנוסעים לצד שמירה על חופש התנועה והזכות של כלל האזרחים להפגין.",
+      "link": "https://www.kikar.co.il/scoop-news/95101",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-19T22:07:12.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/95100",
+      "title": "תאונת דרכים בעלייה לשד' משה דיין בראשון לציון: גבר כבן 40 במצב קשה",
+      "summary": "בשעה 22:14 התקבל במוקד 101 של מד\"א במרחב איילון דיווח על תאונת דרכים בעלייה לשד' משה דיין בראשון לציון מכביש 20. חובשים ופרמדיקים מעניקים טיפול רפואי ומפנים לבתי החולים וולפסון ושמיר-אסף הרופא שני פצועים: גבר כבן 40 במצב קשה, מחוסר הכרה עם חבלה רב מערכתית, וצעירה בת 18 במצב בינוני עם חבלות בחזה ובגפיים.",
+      "link": "https://www.kikar.co.il/scoop-news/95100",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-19T22:07:09.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/95099",
+      "title": "כביש 40: רוכב אופנוע נפצע בינוני עד קשה בתאונה עצמית",
+      "summary": "רוכב אופנוע כבן 20 נפצע בכביש 40 סמוך לצומת בדק. לדברי עוברי אורח, החליק ונחבל. צוותי איחוד הצלה העניקו לו טיפול רפואי ראשוני בזירה, והוא פונה לבית החולים שיבא-תל השומר. מצבו מוגדר בינוני עד קשה. החובשים המתנדבים יעקב ויעל תעיזי: \"הענקנו לו טיפול רפואי ראשוני בזירה\".",
+      "link": "https://www.kikar.co.il/scoop-news/95099",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-19T22:07:06.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/synpvoe11qx",
       "title": "כאוס ברכבת: \"רק שלא יקרה אסון\"",
-      "summary": "צפיפות אדירה ומפגינים על המסילות: תנועת הרכבות בתל אביב הופסקה בעיצומה של המחאה בקפלן, לפי הרכבת בשל חשש לחיי אדם אחרי שנוסעים לחצו על לחצני החירום וירדו אל הפסים. השרה טרנר הודתה שהיו \"עומסים בלתי סבירים\"",
+      "summary": "צפיפות אדירה ומפגינים על המסילות: תנועת הרכבות בתל אביב הופסקה בעיצומה של המחאה בקפלן, לפי הרכבת בשל חשש לחיי אדם אחרי שנוסעים לחצו על לחצני החירום וירדו אל הפסים. השרה טרנר הודתה שהיו \"עומסים בלתי סבירים\". רק סמוך לחצות חזרה הרכבת לפעילות הדרגתית",
       "link": "https://www.ynet.co.il/news/article/synpvoe11qx",
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-19T21:47:34.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/22099459",
+      "title": "בעקבות סידני סוויני: כוכבת הטניס פתוחה לקמפיין בעירום",
+      "summary": "בניגוד לספורטאיות שיצאו נגד הפרסומת הפרובוקטיבית של השחקנית ההוליוודית, יוג'יני בושאר הביעה בה תמיכה ואף הודתה כי לא תפסול הצעה להשתתף בקמפיין דומה: \"הטלפון שלי פתוח\"",
+      "link": "https://www.israelhayom.co.il/sport/offside/article/22099459",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-19T21:33:07.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22099445",
+      "title": "החרדים סמכו על האדם הנכון, אבל יש מי שעוד עלול לטרפד להם את החגיגה",
+      "summary": "רה\"מ איזנקוט הולך לספק את אחת ההבטחות הבחירות הגדולות של של החרדים - ולהפר את זו שלו • קשה להתעלם מהעובדה שהיועמ\"שית לא יוצאת למאזק חזיתי נגד החלטת הממשלה המתגבשת • גם בצה\"ל נראה שיש שינוי עמדה, אותו צה\"ל שתחת אותו רמטכ\"ל הניף דגל אדום סביב סוגיית האכיפה נגד עריקים ומשתמטים • למרבה המזל יש עדיין פקידים שלא משחקים תפקיד פוליטי: אגף התקציבים, שסיפק ביקורת מקצועית שפשוט אסור להתעלם ממנה • פרשנות",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22099445",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-19T21:30:42.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aries/article/22039933",
+      "title": "מזל טלה, תחזית הורוסקופ יומית 20.12.2026",
+      "summary": "עליכם לבחור מתוך שתי דרכים הנפתחות בפניכם. מה שנראה כבחירה מוצלחת עלול אומנם להשתנות בעתיד אולם אל תייסרו את עצמכם במחשבות עד אין סוף",
+      "link": "https://www.israelhayom.co.il/horoscopes/aries/article/22039933",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-19T21:30:22.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/taurus/article/22039934",
+      "title": "מזל שור, תחזית הורוסקופ יומית 20.12.2026",
+      "summary": "מצפה לכם הפתעה. הרושם החיובי שאתם עושים על אחרים חשוב מאוד אולם אינו צריך לעמוד במקום ראשון",
+      "link": "https://www.israelhayom.co.il/horoscopes/taurus/article/22039934",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-19T21:30:22.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/gemini/article/22039935",
+      "title": "מזל תאומים, תחזית הורוסקופ יומית 20.12.2026",
+      "summary": "הרעיונות שצצים אל פני השטח, הם רק קצה הקרחון של עולמכם היצירתי. כעת זה הזמן המדויק והנכון ביותר להתחיל ולהשלים פרויקט עליו חולמים ומפנטזים זמן ארוך יחסית",
+      "link": "https://www.israelhayom.co.il/horoscopes/gemini/article/22039935",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-19T21:30:22.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/cancer/article/22039937",
+      "title": "מזל סרטן, תחזית הורוסקופ יומית 20.12.2026",
+      "summary": "הגישה שלכם משתפרת והיצירתיות עולה על גדותיה ומביאה אתכם למחוזות שלא חשבתם מעולם להגיע אליהם. מי שמכתיב את הקצב זה אולי מישהו אחר אולם בסופו של דבר אתם אלה שקובעים מה תהיה התוצאה",
+      "link": "https://www.israelhayom.co.il/horoscopes/cancer/article/22039937",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-19T21:30:22.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/leo/article/22039938",
+      "title": "מזל אריה, תחזית הורוסקופ יומית 20.12.2026",
+      "summary": "התמקדו בצד החיובי למרות עיכובים בלוח הזמנים. עשו את המקסימום האפשרי ולאחר מכן תשאירו משהו ליקום",
+      "link": "https://www.israelhayom.co.il/horoscopes/leo/article/22039938",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-19T21:30:22.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/virgo/article/22039939",
+      "title": "מזל בתולה, תחזית הורוסקופ יומית 20.12.2026",
+      "summary": "החלק האומנותי באישיותכם בא לידי ביטוי. שמרו על כיוון מעשי ואל תתפתו לפנטזיות שלא ניתן להגשימן במציאות",
+      "link": "https://www.israelhayom.co.il/horoscopes/virgo/article/22039939",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-19T21:30:22.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/libra/article/22039940",
+      "title": "מזל מאזניים, תחזית הורוסקופ יומית 20.12.2026",
+      "summary": "קודם כול אתם צריכים ללמוד לחיות בשלום עם עצמכם ורק אחר כך- כול השאר. אתם מוצאים זמן לטפח ולעודד כול מי שפונה אליכם ומכריז שהוא/היא זקוקים לעזרה",
+      "link": "https://www.israelhayom.co.il/horoscopes/libra/article/22039940",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-19T21:30:22.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/scorpio/article/22039941",
+      "title": "מזל עקרב, תחזית הורוסקופ יומית 20.12.2026",
+      "summary": "הציניות הנטועה בכם עלולה לגרום לכם לפספס עסקאות כלכליות כמו גם קשרים חברתיים שמבטיחים עניין רב. כדאי לבדוק עד כמה אתם מוכנים להתאמץ וגם לקחת צ'אנס בכול מה שכרוך בסיכון מעמדכם הנוכחי",
+      "link": "https://www.israelhayom.co.il/horoscopes/scorpio/article/22039941",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-19T21:30:22.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/sagittarius/article/22039942",
+      "title": "מזל קשת, תחזית הורוסקופ יומית 20.12.2026",
+      "summary": "אירועים שהתרחשו בעבר עדיין מנהלים אתכם ואם אתם באמת רוצים לפתוח דף חדש, הרי שאתם צריכים 'לרדת מהדרמה' ולהתחיל להתנהג אחרת. יש לכם השפעה רבה במיוחד על בני המשפחה שרואים בכם את עמוד התווך של הבית",
+      "link": "https://www.israelhayom.co.il/horoscopes/sagittarius/article/22039942",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-19T21:30:22.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/capricorn/article/22039943",
+      "title": "מזל גדי, תחזית הורוסקופ יומית 20.12.2026",
+      "summary": "ענייני זוגיות ורומנטיקה מעסיקים אתכם. ה- 'פריצה' הגדולה לה אתם מחכים תתרחש בעקבות מעשה מפתיע",
+      "link": "https://www.israelhayom.co.il/horoscopes/capricorn/article/22039943",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-19T21:30:22.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aquarius/article/22039944",
+      "title": "מזל דלי, תחזית הורוסקופ יומית 20.12.2026",
+      "summary": "ענייני זוגיות ורומנטיקה מעסיקים אתכם. ה- 'פריצה' הגדולה לה אתם מחכים תתרחש בעקבות מעשה מפתיע",
+      "link": "https://www.israelhayom.co.il/horoscopes/aquarius/article/22039944",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-19T21:30:22.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/pisces/article/22039945",
+      "title": "מזל דגים, תחזית הורוסקופ יומית 20.12.2026",
+      "summary": "עניין עקרוני מעסיק אתכם ולמרות הידיעה הברורה שאתם עלולים להיכנס למלכודת, הינכם ממשיכים. אפשר לשפר את המצב, בלי יותר מידי מהפכות אם כי תידרש כמות לא מבוטלת של אנרגיה ומוטיבציה אישית",
+      "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/22039945",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-19T21:30:22.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/news/ben-gvir-thrown-child-shoved-protest",
@@ -28299,69 +28488,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-14T22:25:16.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra14990488",
-      "title": "ואם יש צדק",
-      "summary": "צריך ועדת חקירה ממלכתית, אבל כזאת שלא תפעל כמו קודמותיה. שלא תתנהל כמו בית משפט – אלא תאפשר לעדים לומר את האמת ולקחת אחריות מבלי לחשוש ממסקנות מרשיעות",
-      "link": "https://www.ynet.co.il/news/article/yokra14990488",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-14T22:12:00.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra14990594",
-      "title": "ועדת האמון והפיוס",
-      "summary": "אם ההרכב של ועדת החקירה הממלכתית יכלול אך ורק נציגים של הממסד המשפטי והממסד הביטחוני - התחושה בציבור תהיה שזאת ועדה מטעם, וישראל לא תצא מהסחרור שהוביל אותה למשבר הנוכחי. אם יווצר רושם שהחוקרים הם בני שבט אחד אשר באים לצלוב את בני השבט השני - לא יהיה כאן ניקוי אורוות ולא התחלה של ניקוי רעלים",
-      "link": "https://www.ynet.co.il/news/article/yokra14990594",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-14T22:10:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/jerusalem-high-rise-fire-hundreds-feared-trapped",
-      "title": "4 נפגעים פונו לבית החולים, 3 מהם במצב בינוני",
-      "summary": "שריפה ענקית פרצה ב'מגדל העיר' בירושלים, חשש למספר רב של לכודים | בתיעודים מהזירה נראו כמה מדיירי הבניין מנופפים לעזרה מהחלונות עם פנסים | מספר פצועים פונו לבית החולים (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/jerusalem-high-rise-fire-hundreds-feared-trapped",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-14T22:08:44.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra14990804",
-      "title": "החור השחור של הצפון: ועדת החקירה ששכחה את נסראללה",
-      "summary": "הציבור מתקשה להאמין לוועדות שנקבעות באופן חד צדדי ונגועות בפוליטיקה. כשאין הסכמה, כל צד דואג כנראה שמה שלא נוח לו יישאר מחוץ למנדט. פעם זה נתניהו, והיום זה איזנקוט",
-      "link": "https://www.ynet.co.il/news/article/yokra14990804",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-14T22:08:00.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra14990811",
-      "title": "ועדה במעמד צד אחד",
-      "summary": "כאב ששכל את בנו, אני דורש חקירה יסודית של המחדל הנורא ביותר בתולדות מדינת ישראל. אלא שההתנהלות החפוזה בהקמת הוועדה, תוך התעלמות ממשפחות שכולות רבות, מעידה על קידום מהלך דורסני המשרת צד פוליטי אחד בלבד",
-      "link": "https://www.ynet.co.il/news/article/yokra14990811",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-14T22:06:00.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra14990309",
-      "title": "להקים רשות תודעה לאומית",
-      "summary": "הקמת רשות התודעה הלאומית היא צו השעה. הקטארים ואחרים פועלים בזירה כבר עשרות שנים. וכמו בעולם הפיזי, אם נחליט באמת להיכנס אליה - ננצח גם שם",
-      "link": "https://www.ynet.co.il/news/article/yokra14990309",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-14T22:04:00.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra14990591",
-      "title": "בתקווה שלא נידרש",
-      "summary": "טוב עשה ראש הממשלה איזנקוט שמינה לעצמו ממלא מקום - וכעת יש לחייב זאת גם בחקיקה",
-      "link": "https://www.ynet.co.il/news/article/yokra14990591",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-14T22:02:00.000Z"
     }
   ]
 }
