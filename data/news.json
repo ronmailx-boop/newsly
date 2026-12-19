@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:42:27.610Z",
+  "updatedAt": "2026-12-19T18:46:03.885Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/rj1tasvbqe",
+      "title": "משרד האוצר העביר חוות דעת חריפה נגד מתווה הפטור מגיוס | המסמך המלא",
+      "summary": "",
+      "link": "https://www.ynet.co.il/news/article/rj1tasvbqe",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-19T18:40:22.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/scoop-news/95070",
       "title": "אלפים מפגינים כעת בקפלן נגד ממשלת השמאל",
@@ -366,7 +375,7 @@
     },
     {
       "id": "walla:https://www.walla.co.il/news/politics/383966733",
-      "title": "כוחות משטרה מנסים לחלץ את כהנא, המוחים ממשיכים לחסום את דרכו",
+      "title": "כוחות משטרה מנסים לחלץ את כהנא, המוחים חוסמים את דרכו",
       "summary": "מתפללים בבני דקלים עזבו את התפילה במחאה לאחר שאחד מהם צעק כי אסור להתפלל עם יו\"ר הכנסת. כהנא: \"מצער שגם בעת הזו אנו עדים לתופעות של חרם והדרה\"",
       "link": "https://www.walla.co.il/news/politics/383966733",
       "source": "וואלה",
@@ -375,7 +384,7 @@
     },
     {
       "id": "walla:https://www.walla.co.il/news/politics/383966733",
-      "title": "כוחות משטרה מנסים לחלץ את כהנא, המוחים חוסמים את דרכו",
+      "title": "כוחות משטרה מנסים לחלץ את כהנא, המוחים ממשיכים לחסום את דרכו",
       "summary": "מתפללים בבני דקלים עזבו את התפילה במחאה לאחר שאחד מהם צעק כי אסור להתפלל עם יו\"ר הכנסת. כהנא: \"מצער שגם בעת הזו אנו עדים לתופעות של חרם והדרה\"",
       "link": "https://www.walla.co.il/news/politics/383966733",
       "source": "וואלה",
@@ -28362,42 +28371,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-14T18:52:20.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22065706",
-      "title": "עבאס וסגלוביץ פונים לימין: \"בואו נשב סביב שולחן אחד\"",
-      "summary": "על רקע המתיחות בין הגושים, יו\"ר רע\"מ וח\"כ סגלוביץ \"מושיטים יד\" לציבור הימני • השניים מציעים לקיים שיח משותף ולגבש הסכמות גם לנוכח חילוקי הדעות • עבאס: \"פנינו לרב שי פירון על מנת שיוביל את התהליך וייצור מרחב לשיח מכבד, פתוח ואמיתי בין הצדדים\"",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22065706",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-14T18:45:52.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/opinions/article/22065718",
-      "title": "ביבי מלך ישראל, לא נתניהו",
-      "summary": "מצביעי ליכוד יכולים לבקר את החלטות נתניהו סביב שולחן השבת – אבל ברגע שהשמאל חוגג את לכתו, האינסטינקט המחנאי מתעורר • מילואימניקים שלחצו על הממשלה היוצאת מפנים עכשיו את האש כלפי הממשלה החדשה, ונתניהו נהנה מכל רגע",
-      "link": "https://www.israelhayom.co.il/opinions/article/22065718",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-14T18:45:04.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22065660",
-      "title": "\"למילים יש השלכות\": עינב בובליל תובעת את ניב גלבוע",
-      "summary": "אחרי שהמגיש תקף אותה בשידור בעקבות סרטון שבו נראה בנה בוכה על תוצאות הבחירות, בובליל שיגרה מכתב מעורך דין, עם דרישה להסרת התכנים ופיצוי בסך 200 אלף שקלים",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22065660",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-14T18:44:38.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22065698",
-      "title": "אבוקה מיציע של הפועל תל אביב נזרקה לעבר אוהדי בית\"ר ירושלים",
-      "summary": "האבוקות הרבות שהודלקו בשני מחנות האוהדים בפתיחת המשחק הובילו גם לאירוע מסוכן, כשהאבוקה לא הגיעה ליעדה בזכות ההפרדה • המשטרה עצרה אוהד של הירושלמים שהצית דגל של היריבה",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22065698",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-14T18:42:36.000Z"
     }
   ]
 }
