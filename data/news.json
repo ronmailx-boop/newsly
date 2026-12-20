@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:16:09.907Z",
+  "updatedAt": "2026-12-20T14:31:08.055Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,60 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/israel/article-1400637",
+      "title": "האתגרים של היום - ההזדמנויות של המחר: ועידת קק\"ל 2027",
+      "summary": "מקבלי החלטות, מומחים ומובילי עשייה ייפגשו ב-20.1 בבנייני האומה בירושלים לדיונים על שיקום הצפון והדרום, אקלים, התיישבות, חינוך ומנהיגות, והציבור מוזמן לקחת חלק",
+      "link": "https://www.maariv.co.il/news/israel/article-1400637",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-20T14:25:01.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/h1erxphbxx",
+      "title": "שר החוץ הצרפתי מתח ביקורת על ישראל, לפיד: \"הרווחתם את הזכות שנקשיב לכם\"",
+      "summary": "בהצהרה לצד מקבילו ז'אן-נואל בארו, שר החוץ הבטיח להכניס יותר סיוע הומניטרי לרצועת עזה, אך דרש שלא יגיע לחמאס - ושיסתיים \"מסע ההשמצות נגד החיילים הגיבורים שלנו\". השר הצרפתי קרא לעצור את הרחבת ההתנחלויות - ולסגת מלבנון: \"ממשלת נתניהו קיבלה החלטות שפוגעות בביטחון ישראל\"",
+      "link": "https://www.ynet.co.il/news/article/h1erxphbxx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-20T14:24:49.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/mysterious-object-sky-explosion-destroys-town",
+      "title": "החפץ המסתורי הופיע בשמיים – ואז הגיע הפיצוץ שהחריב עיירה שלמה",
+      "summary": "תיעוד דרמטי מעלה שאלות חדשות סביב הפיצוץ הקטלני במפעל התחמושת בסרביה: מצלמות אבטחה קלטו עצם מאורך שחצה את השמיים זמן קצר לפני שהמפעל הפך לכדור אש. בארצות הברית חושדים במעורבות רוסית, במוסקבה מכחישים בתוקף – וחקירה בינלאומית צפויה להיכנס לתמונה (חדשות)",
+      "link": "https://www.kikar.co.il/world-news/mysterious-object-sky-explosion-destroys-town",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-20T14:22:19.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/95230",
+      "title": "לפיד מארח בירושלים את שר החוץ הצרפתי לאחר המתיחות בין המדינות",
+      "summary": "שר החוץ לפיד מארח בירושלים את שר החוץ של צרפת, זאת לאחר המתיחות שנוצרה בין ישראל לצרפת.",
+      "link": "https://www.kikar.co.il/scoop-news/95230",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-20T14:15:14.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/95229",
+      "title": "ראש האופוזיציה נתניהו מבטיח הצהרה \"חשובה\" בנושא איראן בעוד כשעתיים",
+      "summary": "ראש האופוזיציה בנימין נתניהו הודיע כי בעוד כשעתיים ימסור הצהרה \"חשובה\" בנושא איראן.",
+      "link": "https://www.kikar.co.il/scoop-news/95229",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-20T14:15:11.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/95228",
+      "title": "לפיד לצד שר החוץ הצרפתי: עובדים על הכנסת סיוע הומניטרי נוסף לעזה",
+      "summary": "יאיר לפיד אמר לצד שר החוץ הצרפתי: \"עובדים על להכניס יותר סיוע הומניטרי לעזה\".",
+      "link": "https://www.kikar.co.il/scoop-news/95228",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-20T14:15:07.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/israel-news/netanyahu-statement-iran-6pm",
       "title": "נתניהו מודיע שימסור הצהרה \"חשובה\" בנושא איראן בשעה 18:00",
       "summary": "בהודעה רשמית שפורסמה היום, הודיע ראש הממשלה לשעבר בנימין נתניהו כי ימסור בשעה 18:00 הצהרה \"מדינית-ביטחונית חשובה בנושא איראן\" (בארץ)",
@@ -41,6 +95,15 @@
       "pubDate": "2026-12-20T14:11:27.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/22104106",
+      "title": "טוקיו בדיזנגוף סנטר, מרקים ועוגיות בחינם | חדשות האוכל",
+      "summary": "הראמן של יובל בן נריה חוזר לשני צהריים בלבד • שיתוף פעולה מסקרן בין מחניודה למסעדה כשרה באשדוד • דומינו'ס משיקה פיצת פרימיום אישית • וגם: מרק שלישי במתנה ואיפה תוכלו לקבל הערב עוגיות בחינם • כל מה שטעים השבוע",
+      "link": "https://www.israelhayom.co.il/food/food-news/article/22104106",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-20T14:10:28.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/bk2dvlhzxe",
       "title": "שוטר אחד על 50 מפגינים: נחיתות הכוחות מול המפגינים, והחשש מההמשך",
       "summary": "לקראת אחת המחאות האלימות שידעה ישראל בשנים האחרונות החליטה המשטרה להכפיל את כוחותיה. אלא שגם אחרי התוספת היא נותרה בנחיתות מספרית משמעותית - אלף שוטרים לעומת 50 אלף מפגינים. בכיר במשטרה לשעבר התריע: \"אם לא יבלמו את הפרות הסדר, הן ייצאו משליטה\"",
@@ -48,6 +111,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-20T14:10:10.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22104705",
+      "title": "נעמה קסרי: \"אני מפחדת על אמא שלי ואחותי\"",
+      "summary": "כוכבת \"הישרדות\" החליטה שלא לשמור את מה שהיא חושבת לעצמה, והבהירה לעוקביה שגם לחוסר הסכמה יש מבחינתה גבולות",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22104705",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-20T14:07:45.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/world-news/ukraine-flamingo-hits-putin-bridge-again",
@@ -84,6 +156,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-20T14:05:03.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/22104556",
+      "title": "אחרי 20 שנה: המסעדה המיתולוגית בנמל נסגרת",
+      "summary": "הסניף האחרון של הרשת שנולדה מתוך השכול של מלחמת לבנון השנייה הגיש את הקפה האחרון שלו • במקומו ייפתח בקרוב בית קפה חדש, אך שמו, מועד פתיחתו וזהות מפעיליו טרם נחשפו",
+      "link": "https://www.israelhayom.co.il/food/food-news/article/22104556",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-20T14:04:07.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1400624",
@@ -174,6 +255,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-20T13:53:21.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22104355",
+      "title": "שניר בורגיל על הגירושים: \"אני כבר מיואש\"",
+      "summary": "יוצא \"האח הגדול\" חיפש גרושים בין עוקביו כדי להפנות אליהם שאלה הנוגעת לילד משותף. גרושתו שי לי עופרי לא הגיבה ישירות, אבל העלתה זמן קצר אחר כך סרטון לעוקבות שלה",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22104355",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-20T13:51:03.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22104355",
@@ -294,7 +384,7 @@
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/22104265",
-      "title": "\"את הילדים צריך להציל - את חמאס צריך להשמיד\": לפיד לצד שר החוץ הצרפתי",
+      "title": "\"את הילדים צריך להציל, את חמאס צריך להשמיד\": לפיד לצד שר החוץ הצרפתי",
       "summary": "שר החוץ יאיר לפיד אמר לצד עמיתו הצרפתי, ז'אן-נואל בארו כי ההכרה החד-צדדית במדינה פלסטינית הייתה טעות, אך תקף את מי שמתייחסים לצרפת כאל יריבה • לדבריו, הסיוע לעזה צריך להגיע לילדים ולא לחמאס, וההסכם עם לבנון צריך להיחתם עם הממשלה ולא עם חיזבאללה",
       "link": "https://www.israelhayom.co.il/news/geopolitics/article/22104265",
       "source": "ישראל היום",
@@ -28740,69 +28830,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-15T14:32:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/yaakov-asher-interior-ministry-first-session",
-      "title": "יעקב אשר נכנס לתפקיד סגן שר הפנים | מקורבו של אריה דרעי ערך לו קבלת פנים",
-      "summary": "סגן השר קיים ישיבת עבודה ראשונה עם המנכ\"ל היוצא ישראל אוזן • הוצגו בפניו תוכניות העבודה לשנה הקרובה | כך עבר היום הראשון בתפקיד (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/yaakov-asher-interior-ministry-first-session",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-15T14:28:46.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/israel/article-1399024",
-      "title": "שלוש שנים בלי אלון שמריז - אמו על ההחלטה שהתקבלה בעיתוי מצמרר: \"לא נשכח!\"",
-      "summary": "משפחה, חברים ורבים נוספים הגיעו לבית העלמין בשפיים לציון 3 שנים למותו של אלון שמריז, שנחטף מכפר עזה ונהרג בשוגג מירי צה\"ל. האזכרה מתקיימת יממה לאחר ההכרזה על הקמת ועדת חקירה ממלכתית לאסון 7 באוקטובר",
-      "link": "https://www.maariv.co.il/news/israel/article-1399024",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-15T14:27:39.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/israel/article-1399024",
-      "title": "שלוש שנים לאחר שנורה בשוגג ברצועת עזה: משפחתו של אלון שמריז התכנסה לזכרו",
-      "summary": "משפחה, חברים ורבים נוספים הגיעו לבית העלמין בשפיים לציון 3 שנים למותו של אלון שמריז, שנחטף מכפר עזה ונהרג בשוגג מירי צה\"ל. האזכרה מתקיימת יממה לאחר ההכרזה על הקמת ועדת חקירה ממלכתית לאסון 7 באוקטובר",
-      "link": "https://www.maariv.co.il/news/israel/article-1399024",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-15T14:27:39.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/recommendations/article/22062687",
-      "title": "שלם, קצוץ או כתוש: הטעות שאתם עושים עם השום",
-      "summary": "אותה שן שום יכולה להעניק למנה טעמים שונים לחלוטין, בהתאם לאופן שבו מכינים אותה • תגובה כימית שמתרחשת בתוך השן וטריק קטן לפני הבישול יכולים לעשות הבדל משמעותי בעוצמת הטעם",
-      "link": "https://www.israelhayom.co.il/food/recommendations/article/22062687",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T14:25:40.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/davar-rishon/rabbi-amit-chareidim-not-right-left-center",
-      "title": "ראש הישיבה מסביר באולפן: \"החרדים אף פעם לא היו ימין או שמאל\"; ומה עם הדת\"ל?",
-      "summary": "דבר ראשון בהנחיית ישראל מאיר התחיל עם העימות בן יאיר לפיד לשורדת השבי רומי גונן. המשיך עם ראש מוסדות יד בנימין הרב אברהם עמית שנשאל האם בסיטואציה הנוכחית ישיבה של חרדים בקואליציה זה דבר חיובי. כמה זה יכול להזיק למוסדות הקירוב ועל המצב הנפשי של הבחורי ישיבות בעקבות הרדיפה. ואריק, כבאי שהיה אתמול בשריפה אומר בראיון איך אפשר להימנע מטעויות כאלה בעתיד ומה עושים כשכבר נמצאים בסיטואציה של אש בבניין (דבר ראשון)",
-      "link": "https://www.kikar.co.il/davar-rishon/rabbi-amit-chareidim-not-right-left-center",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-15T14:22:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22071216",
-      "title": "נורה בראשו מחוץ לאולם: הרצח המחריד של שחקן היורוליג",
-      "summary": "האריס ברקיץ', קפטן פרטיזן בלגרד, מת בגיל 26 אחרי תקרית מזעזעת מחוץ לאולם הפיוניר • יותר מרבע מאה לאחר הטרגדיה, זהות היורים והמניע למעשה נותרו בגדר תעלומה • אמו מתחננת: \"רק רוצה לדעת למה הרגו את הבן שלי\", המועדון ממשיך להנציח את זכרו",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22071216",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T14:20:06.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/hjt11tagxl",
-      "title": "\"סירות ההצלה נמסו, רצו לתוך האש\". העדות מהתופת במכלית הענק שאיראן הפציצה",
-      "summary": "איראן ממשיכה לתקוף בלי הרף מכליות בהורמוז, אבל בעידוד אמריקני ותחת הבטחה ל\"תוספות סיכון\" - אנשי צוות רבים ממשיכים להסתכן, והנפט והגז זורמים לעולם. ב\"וול סטריט ג'ורנל\" חושפים עדויות מהתופת במכלית גז שתועדה אפופה בלהבות ענק אחרי שהותקפה פעמיים, בהפרש של 12 שעות: \"כולנו בכינו\", סיפר על הבהלה איש צוות הודי שקפץ יחד עם עמיתיו למים - ולאחר מכן נשדד בדרך לחוף",
-      "link": "https://www.ynet.co.il/news/article/hjt11tagxl",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-15T14:18:44.000Z"
     }
   ]
 }
