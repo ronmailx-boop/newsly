@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:16:01.004Z",
+  "updatedAt": "2026-12-20T16:31:03.072Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,42 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/yeshiva-world/ohel-torah-completes-mosif-vholech-campaign",
+      "title": "סט ש\"ס לכל תלמיד | כך הסתיים מבצע \"מוסיף והולך\" ב'אוהל תורה'",
+      "summary": "במשך חמישה ימים רצופים למדו תלמידי ישיבת 'אוהל תורה' בירושלים ב'שטייגן' אדיר במסגרת מבצע \"מוסיף והולך\" • בסעודת המצווה בליל נר חמישי חולקו 13 חנוכיות כסף ופרסים יוקרתיים לזוכים – ובסיום הפתיע ראש הישיבה הגר\"ש מועלם וחילק סט ש\"ס לכל תלמיד • ראש הישיבה, הגאון רבי משה צדקה שיגר מטבעות לברכה ולשמירה (עולם הישיבות)",
+      "link": "https://www.kikar.co.il/yeshiva-world/ohel-torah-completes-mosif-vholech-campaign",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-20T16:25:55.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1400682",
+      "title": "כשהוא עומד לצד לפיד: הבכיר מצרפת הציב איום מרומז לישראל",
+      "summary": "למרות המסרים מצד צרפת על שינוי ביחסים לאחר החלפת הממשלה בישראל, וביקור שר החוץ הצרפתי ופגישתו עם לפיד, התקוות הגדולות של ישראל בנוגע לצרפת טרם מומשו, והמצב אף עלול להחמיר",
+      "link": "https://www.maariv.co.il/news/politics/article-1400682",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-20T16:25:49.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22106298",
+      "title": "מסתמן: גופמן לא ימריא עם איזנקוט לפסגה עם טראמפ",
+      "summary": "ל\"היום\" נודע שראש המוסד לא יצטרף ככל הנראה לפמליית ראש הממשלה שתמריא מחר בערב למאר א-לאגו • גם מזכירו הצבאי היוצא מרקיזנו לא יצטרף לנסיעה",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22106298",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-20T16:11:55.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22106212",
+      "title": "\"איזנקוט, אל תמכור את הנגב\" - הקמפיין החדש נגד ראש הממשלה",
+      "summary": "תנועת רגבים השיקה קמפיין חוצות בנגב על רקע המאבק סביב חלוקת סמכויות האכיפה וההסדרה • ראשי רשויות בדרום הביעו חשש מהעברת הסמכויות לגורמים פוליטיים",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22106212",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-20T16:11:34.000Z"
+    },
     {
       "id": "maariv:https://www.maariv.co.il/news/opinions/article-1400683",
       "title": "המחסומים קרסו, השוטרים נותרו חסרי אונים | משה כהן",
@@ -84,6 +120,51 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-20T16:07:08.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/22105451",
+      "title": "בשקל אחד בלבד: הרשת שמוכרת קופסת תותים - במחיר חריג",
+      "summary": "לרגל מעבר סניף פתח תקווה למתחם חדש, \"נוי השדה\" מציעה חצי קילו של הפרי האדום בעלות סמלית • המבצע בתוקף עד סוף החודש - בשלושה סניפי OUTLET",
+      "link": "https://www.israelhayom.co.il/food/food-news/article/22105451",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-20T16:04:14.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22105201",
+      "title": "עם תמונות מאפליקציות ההיכרויות: התערוכה נגד חיילי צה\"ל בלונדון",
+      "summary": "גלריה בלונדון מציגה צילומי מסך מפרופילי היכרויות של חיילים שצולמו בעזה ב-2024 • החיילים מוצגים עם מראות ההרס בעזה לצד תכונה חיובית בפרופיל כדי ליצור סלידה • יוצר התערוכה, הצלם האיטלקי פדריקו וספיניאני, טען ל\"מאות הודעות מאיימות\" - אך הפערים בין דבריו לתקשורת הטורקית לבין התקשורת בארצו בולטים",
+      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22105201",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-20T16:04:09.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/travel/israelisabroad/article/22106141",
+      "title": "טרגדיה בהודו: ישראלי חש ברע בטיול - ומת",
+      "summary": "ישראלי שעבד בהודו מת במהלך טיול ביער פולו שבמדינת גוג'ראט • הוא חש כאבים בחזה במהלך הליכה באזור, וחבריו ניסו לבצע בו החייאה • צוות רפואי שהוזעק למקום פינה אותו לבית חולים, אך הרופאים נאלצו לקבוע את מותו",
+      "link": "https://www.israelhayom.co.il/travel/israelisabroad/article/22106141",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-20T16:03:02.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22105533",
+      "title": "\"מורן מאירי המליץ להפועל תל אביב על היו\"ר החדש\"",
+      "summary": "פיני התייחס בפודקאסט \"על הבאזר\" לשינויים בצמרת הניהולית של האדומים, וטען כי בכיר מכבי תל אביב המליץ על מינויו של ניר ענבר",
+      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22105533",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-20T16:02:09.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22106072",
+      "title": "ההפגנה הגדולה בימין: 11 עצורים ישוחררו בתנאים מגבילים",
+      "summary": "החשודים, בין היתר, בהכאת שוטר במקל ובמשיכה בשערה של שוטרת, אך בחלק מהתיקים לא הוצג תיעוד ממצלמות הגוף • מעצרו של חשוד בניסיון הצתת משאית הוארך עד יום שלישי, והשחרורים עוכבו כדי לאפשר למשטרה להגיש עררים",
+      "link": "https://www.israelhayom.co.il/news/crime/article/22106072",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-20T16:01:36.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/world-news/flooded-mine-army-divers-search-50-dead",
@@ -570,6 +651,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-20T14:49:14.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/donotmiss/383966894",
+      "title": "חירש, מפורסם ורועש כמו פאב: הכירו את החתול שקבע שיא",
+      "summary": "דונאט מנוטינגהאם, חתול חירש עם יותר ממיליון עוקבים באינסטגרם, קיבל תואר רשמי מספר השיאים של גינס. רק שמול השופטת הוא דווקא החליט לשתוק",
+      "link": "https://www.walla.co.il/news/donotmiss/383966894",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-20T14:49:02.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22105488",
@@ -28884,96 +28974,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-15T16:34:42.000Z"
-    },
-    {
-      "id": "walla:https://finance.walla.co.il/item/3879561",
-      "title": "מדד המחירים לצרכן ירד בנובמבר ב-0.2%, שכר הדירה ממשיך לעלות",
-      "summary": "האינפלציה השנתית עומדת על 1.4%, ומחירי הדירות ירדו ב-0.7% לעומת אשתקד. במקביל, מחירי השכירות לחידושי חוזים עלו ב-2.6%, מדד תשומות הבנייה עלה ב-0.4% והפירות הטריים הוזלו ב-4.6%",
-      "link": "https://finance.walla.co.il/item/3879561",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-15T16:30:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/article/22073194",
-      "title": "מדד המחירים רשם ירידה קלה, אך מחירי השכירות עולים | זו המשמעות לכיס של כולנו",
-      "summary": "מדד נובמבר ירד ב־0.2%, אך האינפלציה השנתית עלתה ל־1.4% • מחירי הפירות הטריים הוזלו ב־4.6%, ומחירי הדירות עלו ב־0.2% • במקביל, הירידות בוול סטריט הובילו לזינוק בדולר לשיא של יותר משנה • נוטלי המשכנתאות במסלולים צמודי המדד עשויים ליהנות מהקלה בהחזרים, אך התחזקות המטבע האמריקני עלולה להגביר את הלחצים האינפלציוניים ולהרחיק את הפחתת הריבית הבאה",
-      "link": "https://www.israelhayom.co.il/business/article/22073194",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T16:28:35.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/article/22073194",
-      "title": "הדולר מזנק ל־3.38 שקלים - שיא של יותר משנה",
-      "summary": "הירידות בוול סטריט מחייבות את הגופים המוסדיים להגדיל את הביטחונות הדולריים שלהם ומגבירות את הביקוש למטבע האמריקני • שער הדולר הגיע לרמה שלא נרשמה מאז ספטמבר 2025 • התחזקותו עלולה להגביר את הלחצים האינפלציוניים ולהקשות על בנק ישראל להפחית את הריבית",
-      "link": "https://www.israelhayom.co.il/business/article/22073194",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T16:28:35.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/beauty/article/22073113",
-      "title": "משי קלינשטיין מודה: \"מכיתה ג' סובלת\"",
-      "summary": "מתמודדת \"הכוכב הבא לאירוויזיון\" חשפה את הרגלי ההיגיינה שמלווים אותה ביום-יום, וסיפרה על ההתמודדות האישית שהובילה אותה לאמץ אותם עוד בילדותה",
-      "link": "https://www.israelhayom.co.il/lifestyle/beauty/article/22073113",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T16:27:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/beauty/article/22073113",
-      "title": "משי קלינשטיין מודה: \"מכיתה ג' סובלת מאקנה\"",
-      "summary": "מתמודדת \"הכוכב הבא לאירוויזיון\" חשפה את הרגלי ההיגיינה שמלווים אותה ביום-יום, וסיפרה על ההתמודדות האישית שהובילה אותה לאמץ אותם עוד בילדותה",
-      "link": "https://www.israelhayom.co.il/lifestyle/beauty/article/22073113",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T16:27:00.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/b1tvv1kbxl",
-      "title": "מול המצלמות: מרפסת קרסה בבית שמש, גבר נפצע קשה | תיעוד",
-      "summary": "בבניין התקיימו עבודות תיקונים, ופועל נפצע כתוצאה מהקריסה. בתום פעולות החייאה צוות מד\"א פינה אותו לבית החולים הדסה כשמצבו קשה",
-      "link": "https://www.ynet.co.il/news/article/b1tvv1kbxl",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-15T16:25:15.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/byncjhcgme",
-      "title": "\"אין כדוגמתו בארץ\": האזהרה מתסריט לונדון בירושלים, הכשלים ומפת הלכודים",
-      "summary": "\"למרבה המזל זה הסתיים ללא הרוגים\": כך חתם גורם במערך הכיבוי וההצלה את אירוע השריפה במגדל העיר בירושלים שנמשך שעות. שיחות עם גורמים במערך הכיבוי ועדויות של צוותי החירום שפעלו בשטח העלו שורת כשלים שגזלה דקות יקרות: מרשת הקשר - ועד מחסור בברזי כיבוי ומכליות אוויר. שירותי הכבאות: \"לא ניתן להתייחס לפרטים מבצעיים טרם השלמת התחקיר\"",
-      "link": "https://www.ynet.co.il/news/article/byncjhcgme",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-15T16:23:41.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/byncjhcgme",
-      "title": "כבר ב-2024 הזהירו מ\"מלכודת אש\" במגדל, ואז פרצה השריפה | מפת הלכודים ושרשרת הכשלים",
-      "summary": "\"למרבה המזל זה הסתיים ללא הרוגים\": כך חתם גורם במערך הכיבוי וההצלה את אירוע השריפה במגדל העיר בירושלים שנמשך שעות. שיחות עם גורמים במערך הכיבוי ועדויות של צוותי החירום שפעלו בשטח העלו שורת כשלים שגזלה דקות יקרות: מרשת הקשר - ועד מחסור בברזי כיבוי ומכליות אוויר. שירותי הכבאות: \"לא ניתן להתייחס לפרטים מבצעיים טרם השלמת התחקיר\"",
-      "link": "https://www.ynet.co.il/news/article/byncjhcgme",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-15T16:23:41.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/law/article/22073111",
-      "title": "באמצעות היועמ\"שית: הממשלה ביקשה מבג\"ץ ארכה בסוגיית הסנקציות על עריקים",
-      "summary": "המדינה נדרשה לעדכן היום את בג\"ץ על צעדי האכיפה הפליליים נגד משתמטים ועל האפשרות לשלול מהם הנחות בארנונה ובתחבורה הציבורית • הארכה המבוקשת, בת 45 ימים, נועדה לאפשר לשרי הממשלה החדשה לגבש את עמדתם • שר הביטחון מתכוון למנות בימים הקרובים ועדה לבחינת סוגיית השירות",
-      "link": "https://www.israelhayom.co.il/news/law/article/22073111",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T16:20:09.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/law/article/22073111",
-      "title": "באמצעות היועמ\"שית: הממשלה תבקש מבג\"ץ ארכה בסוגיית הסנקציות על עריקים",
-      "summary": "המדינה נדרשה לעדכן היום את בג\"ץ על צעדי האכיפה הפליליים נגד משתמטים ועל האפשרות לשלול מהם הנחות בארנונה ובתחבורה הציבורית • הארכה המבוקשת, בת 45 ימים, נועדה לאפשר לשרי הממשלה החדשה לגבש את עמדתם • שר הביטחון מתכוון למנות בימים הקרובים ועדה לבחינת סוגיית השירות",
-      "link": "https://www.israelhayom.co.il/news/law/article/22073111",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T16:20:09.000Z"
     }
   ]
 }
