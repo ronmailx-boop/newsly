@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:15:51.428Z",
+  "updatedAt": "2026-12-20T12:31:20.809Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/hko9jeszqg",
+      "title": "הרב שגייס חרדים לחיל האוויר, והיועץ שנחקר בתיק 4000: אלו חברי ועדת מתווה הפטור מגיוס",
+      "summary": "הצבא פרוס בחזיתות הפתוחות, ויידרש להמשיך לשחוק מילואימניקים כדי לעמוד לאורך זמן במשימותיו המתרחבות והולכות. הארכת שירות הסדיר לגברים בארבעה חודשים אמורה להקל על הפטור שמעניקה הממשלה לצעירים החרדים",
+      "link": "https://www.ynet.co.il/news/article/hko9jeszqg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-20T12:19:00.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3880113",
+      "title": "בחדר הלבשה מיוזע בפ\"ת, לאחר המשחק: השחקן מגאנה שריגש את כולם",
+      "summary": "דקות אחרי ה-2:2 מול סכנין, סמואל אווסו כרע ברך בפני בת זוגו: \"אני לא יכול להבטיח מסע מושלם, אבל אני מבטיח לאהוב אותך\"",
+      "link": "https://sports.walla.co.il/item/3880113",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-20T12:17:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/security-news/idf-vacuum-packed-legumes-mehadrin-kashrut",
+      "title": "לראשונה בתולדות הצבא: צה\"ל מכניס לשטח מוצר שישנה את התפריט של אלפי חיילים",
+      "summary": "חומוס, שעועית ועדשים יונפקו באריזות וואקום בכשרות מוקפדת לכלל היחידות • המהלך מוביל הרבנות הצבאית יחד עם ענף הכשרות במקל\"ר | מענה הלכתי ומבצעי גם לגזרות הבט\"ש (צבא וביטחון)",
+      "link": "https://www.kikar.co.il/security-news/idf-vacuum-packed-legumes-mehadrin-kashrut",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-20T12:14:55.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1400579",
       "title": "שר החוץ הטורקי על ישראל: \"חסימת הסיוע לעזה לא תסיים את הבידוד הבינלאומי\"",
       "summary": "שר החוץ הטורקי הקאן פידאן הקדיש חלק מרכזי בנאומו מול כנס שגרירים במדינה למדיניותה של ישראל ולמצב ברצועת עזה: \"אנו קוראים לישראל לחזור בה מדרכה השגויה ולנקוט צעדים קונקרטיים לסיום הטרגדיה ההומניטרית\"",
@@ -43,11 +70,20 @@
     {
       "id": "kikar:https://www.kikar.co.il/israel-news/eisenkot-conscription-law-committee-members",
       "title": "אלו חברי הוועדה שתגבש את חוק הגיוס | איזנקוט: \"זה לא יהיה פשוט, וזה לא יקרה בשבוע\"",
-      "summary": "נחשף הרכב \"ועדת שקדי\" שתגבש את מתווה הפטור מגיוס לתלמידי הישיבות | הוועדה, הכוללת נציגי ציבור לצד בכירים ממשרדי הממשלה, המשפטים וצה\"ל, תפעל בלוח זמנים מואץ ותידרש להגיש את המלצותיה ואת תיקוני החקיקה הנדרשים לשר הביטחון בהקדם | לדברי שקדי, הצוות יפעל בהתנדבות ומתוך כבוד הדדי ורגישות במטרה להגיע לפתרון תכליתי, ואף יפרסם \"קול קורא\" לשמיעת עמדות מהציבור הרחב (אקטואליה, חרדים)",
+      "summary": "נחשף הרכב \"ועדת שקדי\" שתגבש את מתווה הפטור מגיוס. הוועדה כוללת נציגי ציבור לצד בכירים ממשרדי הממשלה, המשפטים וצה\"ל, ותפעל בלוח זמנים מואץ ותידרש להגיש את המלצותיה ואת תיקוני החקיקה הנדרשים בהקדם | לדברי שקדי, הצוות יפעל בהתנדבות ומתוך כבוד הדדי ורגישות במטרה להגיע לפתרון תכליתי, ויפרסם \"קול קורא\" לשמיעת עמדות מהציבור הרחב (אקטואלי, חרדים)",
       "link": "https://www.kikar.co.il/israel-news/eisenkot-conscription-law-committee-members",
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-20T12:13:42.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/celebs/local-news/383966857",
+      "title": "נאור ציון יפצה את אופירה אסייג ב-230 אלף שקלים - זו הסיבה",
+      "summary": "בית המשפט קיבל את תביעתה של המגישה נגד הקומיקאי, קבע כי הסרטונים שפרסם נגדה ברשתות החברתיות מהווים הטרדה מינית והורה על הסרתם המיידית: \"מסכת עקבית ומודעת של הטרדה מינית חוזרת\"",
+      "link": "https://www.walla.co.il/celebs/local-news/383966857",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-20T12:10:00.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/bymlzbbbml",
@@ -169,7 +205,7 @@
     {
       "id": "kikar:https://www.kikar.co.il/news/segalovitz-bus-traffic-protests",
       "title": "\"לא הייתה קסדה\": חבר הכנסת סגלוביץ בתחבורה הציבורית בתל אביב",
-      "summary": "על רקע הפקקים הבוקר בצל אביב אחרי הפגנות הימין: חבר הכנסת יואב סגלוביץ תועד נוסע בתחבורה הציבורית | הוא ביקש לנסוע באופנוע עם הדובר, אבל המחסור בקסדה נוספת הובילה אותו לאוטובוס (אנשים)",
+      "summary": "על רקע הפקקים הבוקר בתל אביב אחרי הפגנות הימין: חבר הכנסת יואב סגלוביץ תועד נוסע בתחבורה הציבורית | הוא ביקש לנסוע באופנוע עם הדובר, אבל המחסור בקסדה נוספת הובילה אותו לאוטובוס (אנשים)",
       "link": "https://www.kikar.co.il/news/segalovitz-bus-traffic-protests",
       "source": "כיכר השבת",
       "sourceKey": "kikar",
@@ -507,6 +543,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-20T11:11:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim/yaakov-asher-draft-law-government-approval",
+      "title": "יעקב אשר מוביל את ההישג החרדי, ומה המשמעות האמיתית? | סקירה",
+      "summary": "הממשלה אישרה פה אחד את עקרונות הסדר הגיוס שגיבש יעקב אשר • על פי המתווה החדש, אין מכסות ללומדי תורה והיועמ\"שית גם בירכה על הדרך | ההישג הפוליטי המרשים ביותר של אשר נמצא דווקא בסעיף 4 להחלטת הממשלה, על ההימור הפוליטי של אשר עוד יתווכחו רבות. על גודל המהפך שחולל, כבר הבוקר קשה להתווכח | התגובה המלאה והפרשנות מאחוריה (חדשות חרדים)",
+      "link": "https://www.kikar.co.il/haredim/yaakov-asher-draft-law-government-approval",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-20T11:10:49.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/haredim/yaakov-asher-draft-law-government-approval",
@@ -1400,21 +1445,21 @@
       "pubDate": "2026-12-20T09:30:11.000Z"
     },
     {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1400511",
-      "title": "יומיים אחרי שנחנך: הכדור הפורח עלה באש - התושבים נמלטו מחשש שיתרסק",
-      "summary": "האטרקציה התיירותית החדשה בג'קרטה שבאינדונזיה נישאה ברוח למרחק של כשניים וחצי קילומטרים, עד שנפלה לתעלת מים. מפעיל הכדור פונה לבית החולים עם כוויות",
-      "link": "https://www.maariv.co.il/news/viral/article-1400511",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-20T09:30:07.000Z"
-    },
-    {
       "id": "kikar:https://www.kikar.co.il/scoop-news/95164",
       "title": "תאונה בין שני כלי רכב באשדוד, שני גברים נפצעו קל",
       "summary": "תאונה בין שני כלי רכב אירעה ברחוב ראשון לציון באשדוד. צוותי הרפואה של איחוד הצלה טיפלו בשני גברים, כבני 35-40, שנפצעו באורח קל.",
       "link": "https://www.kikar.co.il/scoop-news/95164",
       "source": "כיכר השבת",
       "sourceKey": "kikar",
+      "pubDate": "2026-12-20T09:30:07.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/viral/article-1400511",
+      "title": "יומיים אחרי שנחנך: הכדור הפורח עלה באש - התושבים נמלטו מחשש שיתרסק",
+      "summary": "האטרקציה התיירותית החדשה בג'קרטה שבאינדונזיה נישאה ברוח למרחק של כשניים וחצי קילומטרים, עד שנפלה לתעלת מים. מפעיל הכדור פונה לבית החולים עם כוויות",
+      "link": "https://www.maariv.co.il/news/viral/article-1400511",
+      "source": "מעריב",
+      "sourceKey": "maariv",
       "pubDate": "2026-12-20T09:30:07.000Z"
     },
     {
@@ -28803,123 +28848,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-15T12:31:41.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22059776",
-      "title": "כן, השתמשתי בזריקות הרזיה – וזה לא הופך אותי לפחות טוב",
-      "summary": "משום מה, יש אנשים שחושבים שמי שהולך לחדר כושר בלי זריקות כדי לשמור על הגזרה עדיף על מי שנעזר בהן כדי לעשות בערך את אותו דבר • הגיע הזמן לשים סוף לסטיגמה",
-      "link": "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22059776",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T12:30:35.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/recommendations/article/22061238",
-      "title": "לא רק כדי לשמור על הטריות: 10 מאכלים שכדאי לכם להקפיא",
-      "summary": "המקפיא הביתי יכול לעשות הרבה יותר מאשר להאריך את חיי המדף של המזון • שימוש נכון בו יכול לחסוך לכם כסף, לקצר את זמן הבישול ובמקרים מסוימים אפילו לשפר את המרקם של האוכל",
-      "link": "https://www.israelhayom.co.il/food/recommendations/article/22061238",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T12:28:55.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/real-estate/article/22069284",
-      "title": "עשרה חרוטים על שפת המפרץ - המוזיאון של פרנק גרי נפתח שנה אחרי מותו",
-      "summary": "חודשים לפני מותו טס פרנק גרי לאבו דאבי כדי לראות שוב את המוזיאון שתכנן על שפת המפרץ • כעת גוגנהיים אבו דאבי פתוח לקהל, עם עשרה חרוטים שמתנשאים לגובה של עד 88 מטר, גשרים מזכוכית ושכנים כמו הלובר",
-      "link": "https://www.israelhayom.co.il/business/real-estate/article/22069284",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T12:27:43.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/political-news/eizenkot-government-state-budget-battle",
-      "title": "145 ימים להכרעה: העימות הראשון בין האוצר לליברמן כבר נפתח",
-      "summary": "145 יום עד לדד-ליין החוקי להעברת התקציב • שרת האוצר לליברמן: תקציב לא אחראי עלול לסכן את הכלכלה | המירוץ נגד השעון בכנסת (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/political-news/eizenkot-government-state-budget-battle",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-15T12:24:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22064375",
-      "title": "חצי שנה אחרי מותה הטרגי: בעלה של ניב חיה אביטן בראיון",
-      "summary": "\"הנפש שלי הייתה גמורה, היו רגעים שלא רציתי להיות בעולם הזה יותר\" • אחרי שלוש שנים של מלחמה על החיים, טיפולים בארה\"ב וחתונה שבה הכלה קרסה דקות אחרי החופה - ים אביטן חוזר לרגעים הקשים, למילים האחרונות שאמרה לו בבית החולים ולהבטחה להמשיך ולהנציח אותה",
-      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22064375",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T12:24:18.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22064375",
-      "title": "חצי שנה אחרי מותה הטרגי: בעלה של ניב חיה חזן אביטן בראיון",
-      "summary": "\"הנפש שלי הייתה גמורה, היו רגעים שלא רציתי להיות בעולם הזה יותר\" • אחרי שלוש שנים של מלחמה על החיים, טיפולים בארה\"ב וחתונה שבה הכלה קרסה דקות אחרי החופה - ים אביטן חוזר לרגעים הקשים, למילים האחרונות שאמרה לו בבית החולים ולהבטחה להמשיך ולהנציח אותה",
-      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22064375",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T12:24:18.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22064375",
-      "title": "חצי שנה אחרי מותה הטרגי: בעלה של ניב חיה חזן בראיון",
-      "summary": "\"הנפש שלי הייתה גמורה, היו רגעים שלא רציתי להיות בעולם הזה יותר\" • אחרי שלוש שנים של מלחמה על החיים, טיפולים בארה\"ב וחתונה שבה הכלה קרסה דקות אחרי החופה - ים אביטן חוזר לרגעים הקשים, למילים האחרונות שאמרה לו בבית החולים ולהבטחה להמשיך ולהנציח אותה",
-      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22064375",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T12:24:18.000Z"
-    },
-    {
-      "id": "hakolhayehudi:https://www.hakolhayehudi.co.il/item/security/%D7%9E%D7%91%D7%97%D7%9F_%D7%97%D7%9E%D7%90%D7%A1_%D7%94%D7%A8%D7%90%D7%A9%D7%95%D7%9F_%D7%A9%D7%9C_%D7%99%D7%90%D7%99%D7%A8_%D7%92%D7%95%D7%9C%D7%9F__%D7%94%D7%A2%D7%9E%D7%95%D7%AA%D7%94_%D7%94%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%9E%D7%99%D7%AA_%D7%A2%D7%AA%D7%A8%D7%94_%D7%9C%D7%91%D7%92_%D7%A5",
-      "title": "מבחן חמאס הראשון של יאיר גולן: העמותה הירושלמית עתרה לבג\"ץ",
-      "summary": "עם חילופי הממשלה עתרה לבג\"ץ עמותה מזוהת חמאס ורש\"פ כנגד החלטות השר בן גביר לסגור את פעילותה. האם גולן יאפשר לחמאס להחזיר את שליטתו בירושלים?",
-      "link": "https://www.hakolhayehudi.co.il/item/security/%D7%9E%D7%91%D7%97%D7%9F_%D7%97%D7%9E%D7%90%D7%A1_%D7%94%D7%A8%D7%90%D7%A9%D7%95%D7%9F_%D7%A9%D7%9C_%D7%99%D7%90%D7%99%D7%A8_%D7%92%D7%95%D7%9C%D7%9F__%D7%94%D7%A2%D7%9E%D7%95%D7%AA%D7%94_%D7%94%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%9E%D7%99%D7%AA_%D7%A2%D7%AA%D7%A8%D7%94_%D7%9C%D7%91%D7%92_%D7%A5",
-      "source": "הקול היהודי",
-      "sourceKey": "hakolhayehudi",
-      "pubDate": "2026-12-15T12:24:00.000Z"
-    },
-    {
-      "id": "walla:https://food.walla.co.il/item/3879589",
-      "title": "תכניסו ליומן: מלכת המאפים מניו יורק מגיעה לפופ אפ כשר בישראל",
-      "summary": "תכניסו ליומן: מלכת המאפים מניו יורק מגיעה לפופ אפ כשר בישראל",
-      "link": "https://food.walla.co.il/item/3879589",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-15T12:23:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/benefit-every-parent-child-medical-condition",
-      "title": "\"שגרת הבית השתנתה\": הקצבה שכל הורה לילד עם בעיה רפואית צריך להכיר",
-      "summary": "בין ביקורים אצל רופאים, טיפולים קבועים, היעדרויות מהעבודה וניהול חיי המשפחה – הורים לילדים המתמודדים עם מצבים רפואיים עשויים להיות זכאים לסיוע כספי משמעותי מביטוח לאומי. ולא מדובר רק בילדים עם מוגבלות קשה (בריאות)",
-      "link": "https://www.kikar.co.il/haredim-news/benefit-every-parent-child-medical-condition",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-15T12:21:03.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22070520",
-      "title": "בהנחיית עידו רוזנבלום: הפורמט הבינלאומי הענק שמגיע לישראל",
-      "summary": "רוזנבלום ינחה את הגרסה הישראלית של \"המאסטרו\", פורמט מצליח של ה-BBC • המשתתפים יתחרו בניצוח על תזמורת קלאסית עם עשרות נגנים, בליווי מוזיקאים ומנצחים מהשורה הראשונה",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/22070520",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T12:19:09.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/la-truck-28-bodies-mystery",
-      "title": "זוועה בלוס אנג'לס: משאית גנובה נמצאה עמוסה ב־28 גופות – וזה לא מה שחשבו",
-      "summary": "משאית הובלה גנובה נמצאה בסמטה שקטה כשמנועה פועל | בתוכה התגלו למרבה הזוועה 15 גופות ו-13 מכלים עם שרידי אפר | התעלומה שמסעירה את קליפורניה (בעולם)",
-      "link": "https://www.kikar.co.il/world-news/la-truck-28-bodies-mystery",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-15T12:18:17.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22070401",
-      "title": "כבר הספידו אותו: לורנזו בראון הפך להברקה של הפועל ירושלים",
-      "summary": "אחרי שתי עונות קשות ותשעה חודשים ללא כדורסל, הרכז בן ה-36 הגיע כמחליף זמני לג'ארד הארפר • הניסיון, חוכמת המשחק וההבנה שהוא כבר לא צריך להיות הכוכב הגדול הפכו אותו לבורג מרכזי בקבוצה שטרם הפסידה העונה",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22070401",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T12:17:15.000Z"
     }
   ]
 }
