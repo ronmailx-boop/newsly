@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T10:46:16.887Z",
+  "updatedAt": "2026-12-20T11:00:59.378Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,51 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/syfgifh117g",
+      "title": "ההתפרעויות שזלגו לרחובות ת\"א: \"בן אדם עמד בתוך המרפסת שלי ותלש דגל גאווה\"",
+      "summary": "בזמן שהמשטרה טיפלה בהפרות הסדר באיילון, תושב שדרות יהודית הסמוכה סיפר ל-ynet כי בני נוער, חלקם רעולי פנים, הגיעו גם לבניין מגוריו, והדליקו פחי אשפה. באיזשהו שלב, שחזר, ראה אדם שעומד על סולם בתוך מרפסת ביתו: \"זה היה טראומטי\". תושבת אחרת שיתפה: \"הרכב שלי כמעט התלקח\"",
+      "link": "https://www.ynet.co.il/news/article/syfgifh117g",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-20T10:53:03.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/health/article-1400548",
+      "title": "זאבה תקפה זוג בחצר ביתו בקיבוץ בית קשת, יו\"ר הוועד: \"סרט אימה וסיפור גבורה\"",
+      "summary": "שלושת ילדי המשפחה היו בבית כשאביהם שמע את צעקות אמם ויצא לעזרתה. שכן מיהר לחצר, והשניים ריתקו את הזאבה לקרקע בידיים חשופות עד שתושבים נוספים החליפו אותם",
+      "link": "https://www.maariv.co.il/news/health/article-1400548",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-20T10:50:07.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/security-news/italy-navy-ags-intelligence-ships",
+      "title": "שדרוג עוצמתי: המדינה שמשקיעה 1.1 מיליארד אירו באוניות ריגול ימיות",
+      "summary": "שתי אוניות AGS חדשות ייבנו במספנת קסטלמארה עבור הצי האיטלקי • הן יכללו יכולות SIGINT, תיאום כלי שיט אוטונומיים והגנה על תשתיות תת-ימיות | העסקה בשווי 1.1 מיליארד אירו (תקיפה והגנה)",
+      "link": "https://www.kikar.co.il/security-news/italy-navy-ags-intelligence-ships",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-20T10:49:55.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/viral/article-1400542",
+      "title": "66 מיליון שנה אחרי היום הנורא בהיסטוריה: התגלית ששופכת אור על האסון",
+      "summary": "אלפי מחילות, קינים ועקבות מאובנות שנחקרו בקולורדו חושפים כיצד בעלי החיים ששרדו את פגיעת האסטרואיד שהכחידה את הדינוזאורים הצליחו להסתגל למציאות החדשה",
+      "link": "https://www.maariv.co.il/news/viral/article-1400542",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-20T10:44:32.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/travel/news-travel/383966812",
+      "title": "הטיסות עדיין יקרות והתיירים לא חוזרים: היא תביא את השינוי?",
+      "summary": "אחרי שנים של משברים ביטחוניים וצניחה במספר המבקרים, הממשלה החדשה ושרת התיירות מירב בן ארי יצטרכו להתמודד עם אתגר גדול: להחזיר את האמון בישראל, להרחיב את התעופה ולהפוך את התיירות למנוע צמיחה לאומי. דעה",
+      "link": "https://www.walla.co.il/travel/news-travel/383966812",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-20T10:44:00.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/political-news/tibi-eisenkot-government-not-peace",
       "title": "טיבי תוקף: \"בגלל ליברמן והחרדים לא תהיה ממשלת שלום\"",
       "summary": "ח\"כ אחמד טיבי: ליברמן והמפלגה החרדית מונעים ממשלת שלום אמיתית • משבח את החלפת בן גביר בגולן | \"נשאיר את נתניהו במדבר הפוליטי\" (פוליטי מדיני)",
@@ -39,6 +84,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-20T10:43:28.000Z"
+    },
+    {
+      "id": "walla:https://finance.walla.co.il/item/3880097",
+      "title": "המכתב שחושף: כך הוחזר ג'נסן הואנג לאנבידיה",
+      "summary": "מכתב שנשלח לקונגרס חושף כי דירקטוריון החברה שוחח עם שר האוצר וראש המודיעין הלאומי לפני החזרת הואנג לתפקיד המנכ\"ל. למרות זאת, הדירקטוריון מתעלם לחלוטין מטענתו של טראמפ כי שוחח עמו. בסנאט דורשים הסברים",
+      "link": "https://finance.walla.co.il/item/3880097",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-20T10:39:00.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/haredim-news/kisse-rahamim-hillula-approaches",
@@ -84,6 +138,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-20T10:37:21.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1400544",
+      "title": "שרת החינוך, חינוך לחיים משותפים הוא צו השעה | תמי חי שגיב ודניאל בילד",
+      "summary": "דווקא כשהצורך במפגשים בין תלמידים יהודים וערבים גובר, מנהלי בתי ספר חוששים לקיימם. גל האלימות הגזענית מחייב את שרת החינוך עדי אלטשולר להוביל כבר השנה תוכנית לאומית לחיים משותפים",
+      "link": "https://www.maariv.co.il/news/opinions/article-1400544",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-20T10:33:15.000Z"
     },
     {
       "id": "walla:https://finance.walla.co.il/item/3880095",
@@ -255,6 +318,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-20T10:08:16.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1400528",
+      "title": "תוך שבעה ימים: הממשלה אישרה את עקרונות מתווה הפטור מגיוס",
+      "summary": "הממשלה אישרה את ההחלטה להסדרת השירות, שעיקרה - הקמת ועדה שתגבש את חוק הגיוס. ההחלטה אינה משנה את חובת הגיוס או את מדיניות המעצרים, אולם הבוקר אושרה הצעת החלטה הנוגעת למדיניות האכיפה",
+      "link": "https://www.maariv.co.il/news/politics/article-1400528",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-20T10:08:14.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1400528",
@@ -590,21 +662,21 @@
       "pubDate": "2026-12-20T09:30:11.000Z"
     },
     {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/95164",
-      "title": "תאונה בין שני כלי רכב באשדוד, שני גברים נפצעו קל",
-      "summary": "תאונה בין שני כלי רכב אירעה ברחוב ראשון לציון באשדוד. צוותי הרפואה של איחוד הצלה טיפלו בשני גברים, כבני 35-40, שנפצעו באורח קל.",
-      "link": "https://www.kikar.co.il/scoop-news/95164",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T09:30:07.000Z"
-    },
-    {
       "id": "maariv:https://www.maariv.co.il/news/viral/article-1400511",
       "title": "יומיים אחרי שנחנך: הכדור הפורח עלה באש - התושבים נמלטו מחשש שיתרסק",
       "summary": "האטרקציה התיירותית החדשה בג'קרטה שבאינדונזיה נישאה ברוח למרחק של כשניים וחצי קילומטרים, עד שנפלה לתעלת מים. מפעיל הכדור פונה לבית החולים עם כוויות",
       "link": "https://www.maariv.co.il/news/viral/article-1400511",
       "source": "מעריב",
       "sourceKey": "maariv",
+      "pubDate": "2026-12-20T09:30:07.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/95164",
+      "title": "תאונה בין שני כלי רכב באשדוד, שני גברים נפצעו קל",
+      "summary": "תאונה בין שני כלי רכב אירעה ברחוב ראשון לציון באשדוד. צוותי הרפואה של איחוד הצלה טיפלו בשני גברים, כבני 35-40, שנפצעו באורח קל.",
+      "link": "https://www.kikar.co.il/scoop-news/95164",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
       "pubDate": "2026-12-20T09:30:07.000Z"
     },
     {
@@ -669,6 +741,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-20T09:26:34.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/israel/article-1400508",
+      "title": "הוא מסקר פיגועים ונכנס לעזה - ופחד להסתובב בתל אביב: \"רעולי פנים לא אפשרו לנו לשדר\"",
+      "summary": "כתב חדשות 13 אופק צח סיפר ברדיו 103fm על האלימות שחווה בהפגנת הימין בתל אביב, ההוראה שקיבל ממערכת החדשות, העימות עם רעולי הפנים והמראות הקשים שנחשף אליהם לאחר פינוי איילון",
+      "link": "https://www.maariv.co.il/news/israel/article-1400508",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-20T09:23:37.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/israel/article-1400508",
@@ -885,6 +966,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-20T08:55:59.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/entertainment/tvreview/383966809",
+      "title": "\"מוות לערבים\"? כולם רואים את הגיבנת של אילה חסון",
+      "summary": "בין מפגינים שמבטיחים לא לקרוא \"מוות לערבים\", כתבים שמגלים את נפלאות המילה מוגזם ומגישה שמבקשת שנישאר איתה בבית, קיבלנו עוד מוצ\"ש שבו סיקור החדשות מתחרה בסאטירה",
+      "link": "https://www.walla.co.il/entertainment/tvreview/383966809",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-20T08:55:00.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/entertainment/tvreview/383966809",
@@ -28587,114 +28677,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-15T11:01:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22069839",
-      "title": "מרפסת קרסה בבית שמש: גבר כבן 30 נפצע קשה",
-      "summary": "הצעיר שהה על המרפסת במהלך עבודתו, כאשר היא קרסה • הוא פונה לבית החולים במצב קשה • צוותי הביטחון וההנדסה של העירייה הגיעו לזירה",
-      "link": "https://www.israelhayom.co.il/news/local/article/22069839",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T11:00:59.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/security-news/idf-strikes-hezbollah-bekaa-valley-residents-tip",
-      "title": "70 ק\"מ מהגבול: צה\"ל תקף אתרי חיזבאללה – בסיוע דיווחים מקומיים",
-      "summary": "חיל האוויר תקף אתרי טילים בעומק 70 ק\"מ מהגבול • תושבים מקומיים דיווחו על הפעילות המחודשת במתחמים | הפעולה הראשונה מאז כניסת ממשלת איזנקוט (תקיפה והגנה)",
-      "link": "https://www.kikar.co.il/security-news/idf-strikes-hezbollah-bekaa-valley-residents-tip",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-15T10:59:34.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22069652",
-      "title": "עדן הראל הורסת את הבית: \"תפילות שהכל יסתדר\"",
-      "summary": "ימים ספורים אחרי שהודיעה על עזיבה ומעבר למקום חדש, מגישת ערוץ 14 הורסת את הנכס ששכרה יחד עם בעלה עודד מנשה . \"הדבר הראשון היה לשבור הכל\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22069652",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T10:59:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22069794",
-      "title": "מברית הצללים ועד למינוי השגרירה: הדרמה ביחסי ישראל-מרוקו",
-      "summary": "מרוקו מינתה את זיינב בנתהילה לשגרירה הראשונה שלה בישראל • היחסים בין המדינות נעים בין קשרים חשאיים מאז שנות ה־60 לבין ניתוק בשנות ה־2000, חידוש בממשלת נתניהו ושדרוג לדרג שגרירות • לצד שיתופי הפעולה הביטחוניים, בממלכה יש מי שמתנגדים לנורמליזציה",
-      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22069794",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T10:58:00.000Z"
-    },
-    {
-      "id": "walla:https://finance.walla.co.il/item/3879574",
-      "title": "280 אלף איש יקבלו היום מהמדינה אלפי שקלים: האם אתם ביניהם?",
-      "summary": "רשות המסים תעביר היום 647 מיליון שקלים לכ-280,247 זכאים למענק עבודה עבור שנת 2025. מי זכאי למענק, מתי נסגרת ההגשה לשנת 2024 ואיך נשים שכירות יכולות לקבל מקדמה לשנת 2026?",
-      "link": "https://finance.walla.co.il/item/3879574",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-15T10:57:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22069641",
-      "title": "פער של עשרות מיליארדים: האוצר לא יעמוד בהסכם עם ליברמן",
-      "summary": "גורמים המעורים בפרטים אמרו ל\"היום\" כי תקציב הביטחון צפוי להיות קרוב יותר ל-120 מיליארד שקל, לעומת 185 מיליארד שהובטחו לליברמן • נגיד בנק ישראל הזהיר כי עמידה בהתחייבות תחייב העלאת המע\"מ ל-25% • איזנקוט יידרש להכריע",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22069641",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T10:55:32.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22069641",
-      "title": "\"מע\"מ של 25%\": תקציב הביטחון העצום – והאזהרה",
-      "summary": "נגיד בנק ישראל הזהיר מההשלכות הכלכליות של תקציב הביטחון בסך 185 מיליארד שקל שהובטח לליברמן • גורמים המעורים בפרטים אמרו ל\"היום\" כי התקציב צפוי להיות קרוב יותר ל-120 מיליארד שקל, וכי איזנקוט ייאלץ להכריע בסוגיה",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22069641",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T10:55:32.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/security-news/liberman-dismisses-military-secretary-habraham",
-      "title": "גל ההדחות בצמרת נמשך: ליברמן הדיח את מזכירו הצבאי",
-      "summary": "יומיים לאחר שראש הממשלה איזנקוט ביצע חילופי גברי בלשכתו ובמל\"ל, גם שר הביטחון הנכנס אביגדור ליברמן מסיים את תפקידו של תא\"ל הישאם אבראהים – חודשים ספורים בלבד לאחר שמונה לתפקיד (ביטחון)",
-      "link": "https://www.kikar.co.il/security-news/liberman-dismisses-military-secretary-habraham",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-15T10:53:30.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/environment/article/22069510",
-      "title": "\"אנחנו מדינה מזוהמת\": 125 ראשי רשויות דורשים תוכנית חירום למשבר הפסולת",
-      "summary": "ראשי הרשויות דורשים מראש הממשלה תוכנית לאומית בתוך 100 ימים • יו\"ר חירייה מזהיר: אתרי ההטמנה עלולים להגיע לקצה בתוך חודשים, והפסולת עלולה להיערם ברחובות • השר להגנת הסביבה נעם תיבון התחייב לקדם הקמת רשות פסולת לאומית",
-      "link": "https://www.israelhayom.co.il/news/environment/article/22069510",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T10:51:29.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/article/22068771",
-      "title": "האזהרה של מנכ\"ל משרד השיכון: המחסור בעובדים מעכב את הבנייה",
-      "summary": "מנכ\"ל משרד הבינוי והשיכון מזהיר כי העיכוב בהבאת עובדים זרים עלול לפגוע בהתחלות הבנייה • כ-4,000 עובדים ממתינים להגעתם לישראל, ובענף דורשים תוספת של 40 אלף עובדים כדי להאיץ את קצב הבנייה",
-      "link": "https://www.israelhayom.co.il/news/article/22068771",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T10:50:23.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1398931",
-      "title": "בן כספית הטיח בינון מגל: \"חיקוי עלוב של בן גביר מעלי אקספרס\"",
-      "summary": "בן כספית שיתף ברגעי החרדה שחווה בעקבות פריצת האוהדים לכר הדשא בטדי, שם נכחה בתו. ינון מגל תהה מדוע אינו מאשים את השר יאיר גולן, וכספית לא נשאר חייב: \"נעמוד עם סטופר על המספרים ונחכה\"",
-      "link": "https://www.maariv.co.il/news/politics/article-1398931",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-15T10:49:32.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22069678",
-      "title": "לא רק קריוקי: למה פיליפינים שרים כל כך טוב?",
-      "summary": "מסרטוני קריוקי שהופכים לוויראליים ברשתות החברתיות ועד לביצועים מרשימים בתוכניות ריאליטי מוזיקליות – הפיליפינים זכו למוניטין של זמרים מוכשרים במיוחד • האם מדובר בכישרון מולד, או בתוצאה של מאות שנים של תרבות מוזיקלית?",
-      "link": "https://www.israelhayom.co.il/culture/music/article/22069678",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T10:48:53.000Z"
     }
   ]
 }
