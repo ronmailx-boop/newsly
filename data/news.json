@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T07:46:01.949Z",
+  "updatedAt": "2026-12-20T08:01:20.821Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,51 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/political-news/yair-golan-netanyahu-intifada-comment",
+      "title": "יאיר גולן בהתבטאות מסעירה: \"אינתיפאדת נתניהו לא תקום ולא תהיה\"",
+      "summary": "השר לביטחון הפנים יאיר גולן מאשים כי 43 שוטרים נפצעו בהפגנות בגלל הסתה של ראש האופוזיציה בנימין נתניהו - \"רואה בו אחראי לכל פגיעה\", ומנפק התבטאות בעייתית: \"אינתיפאדת נתניהו\" (חדשות)",
+      "link": "https://www.kikar.co.il/political-news/yair-golan-netanyahu-intifada-comment",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-20T07:50:31.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/law/383966783",
+      "title": "רצח בצפון: מנהל שירות פסיכולוגי נורה למוות בקטטה",
+      "summary": "ד\"ר מחמוד כסאב הוא הקורבן ה-222 בחברה הערבית מתחילת השנה. המשטרה פתחה בחקירת האירוע, שהרקע לו ככל הנראה פלילי. העירייה: \"פשע מחריד, הוא הותיר חותם מובהק בעבודתו\"",
+      "link": "https://www.walla.co.il/news/law/383966783",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-20T07:50:00.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/skj6i11szxx",
+      "title": "איזנקוט: \"הכול שקרים כדי להדליק את ההמון\"; גולן: \"אינתיפאדת נתניהו\"",
+      "summary": "",
+      "link": "https://www.ynet.co.il/news/article/skj6i11szxx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-20T07:49:30.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1400449",
+      "title": "ד\"ר מחמוד כסאב הוא הנרצח באירוע האלימות באום אל פחם",
+      "summary": "מנהל מחלקת השירות הפסיכולוגי בעיריית אום אל פחם, ד\"ר מחמוד כסאב, נורה הבוקר למוות בעיר בדרכו לעבודה. צוותי מד\"א שהגיעו לזירה נאלצו לקבוע את מותו במקום",
+      "link": "https://www.maariv.co.il/news/law/article-1400449",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-20T07:48:10.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/viral/article-1400447",
+      "title": "גנב טלפון ונמלט - ובטעות שידר את עצמו לכל המדינה",
+      "summary": "כתבת טלוויזיה בברזיל עמדה לדווח על פעילותו של ארגון פשיעה מקומי, כשרוכב אופנוע הפתיע אותה וחטף את המכשיר ששימש אותה להעברת השידור. כעת המשטרה מנסה לאתר אותו",
+      "link": "https://www.maariv.co.il/news/viral/article-1400447",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-20T07:47:57.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/political-news/israel-katz-eisenkot-iran-operation-leak",
       "title": "סערת המבצע שבוטל באיראן: חשיפת הסודות \"מסכנת יכולות עתידיות\"",
@@ -68,15 +113,6 @@
       "pubDate": "2026-12-20T07:36:00.000Z"
     },
     {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/95144",
-      "title": "השר גולן: \"אינתיפאדת נתניהו לא תקום ולא תהיה\"",
-      "summary": "השר גולן אמר בכניסתו לישיבת הממשלה: \"אינתיפאדת נתניהו לא תקום ולא תהיה\".",
-      "link": "https://www.kikar.co.il/scoop-news/95144",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T07:34:08.000Z"
-    },
-    {
       "id": "kikar:https://www.kikar.co.il/haredim/haredi-yeshiva-arrests-freeze-removed",
       "title": "גורם חרדי על הקפאת מעצרי תלמידי הישיבות: \"העיקרון שקבענו - נשמר\"",
       "summary": "בניגוד להבטחות בכירי המפלגות החרדיות ולתדרוכים שנמסרו עוד הלילה, הממשלה תאשר היום החלטה הצהרתית בלבד שאינה כוללת הקפאה של מעצרי בחורי הישיבות | היועמ\"שית תגבש בתוך 21 יום נוהל לשינוי סדרי האכיפה | גורם חרדי מסביר: \"\"החלטת הממשלה הוא שייקבעו סדרי אכיפה לתקופת הביניים, עד גיבוש ההסדר החקיקתי החדש\" (חדשות, חרדים)",
@@ -102,6 +138,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-20T07:31:55.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/law/383966797",
+      "title": "\"נפלתי מסוס\": הלינץ' המחריד בצפון תועד - המותקף נעצר",
+      "summary": "מוחמד סעדי מטירת הכרמל נעצר בבית חולים בנצרת לאחר שהגיע לקבלת טיפול. סניגורו טען שעבר לינץ', אך השופט האריך את מעצרו והבהיר שגם תקיפתו צריכה להיחקר",
+      "link": "https://www.walla.co.il/news/law/383966797",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-20T07:30:24.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/viral/article-1400438",
@@ -294,6 +339,15 @@
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383966782",
+      "title": "השר גולן: \"אינתיפאדת נתניהו לא תקום ולא תהיה\"",
+      "summary": "45 נעצרו, רעולי פנים שרפו ניידת והעלו באש את גשר יהודית. איילון נחסם ל-6 שעות ו-13 שוטרים נפצעו. האלימות הסלימה במחאות ימין נוספות ברחבי הארץ",
+      "link": "https://www.walla.co.il/news/israel/383966782",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-20T06:53:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383966782",
       "title": "השר גולן מאשים את נתניהו במהומות: \"מסכן את השוטרים\"",
       "summary": "45 נעצרו, רעולי פנים שרפו ניידת והעלו באש את גשר יהודית. איילון נחסם ל-6 שעות ו-13 שוטרים נפצעו. האלימות הסלימה במחאות ימין נוספות ברחבי הארץ",
       "link": "https://www.walla.co.il/news/israel/383966782",
@@ -381,6 +435,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-20T06:37:29.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/hyjfnehwmx",
+      "title": "בדרכו לעבודה בעירייה: פסיכולוג נרצח ביריות",
+      "summary": "ד\"ר מחמוד כסאב, האחראי על מחלקת השירות הפסיכולוגי בעיריית אום אל פחם, נורה למוות על ידי אלמונים. לפני כמעט שנתיים הוא דיבר בכנסת על הפשיעה הגוברת: \"ילדים לא מגיעים לבית הספר בגלל שהמשפחות שלהם מאוימות. רק בערב היה אירוע ירי ממש קרוב לבית שלי. זה הפך לשגרה\"",
+      "link": "https://www.ynet.co.il/news/article/hyjfnehwmx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-20T06:30:26.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/hyjfnehwmx",
@@ -28524,69 +28587,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-15T08:06:42.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/god-loves-those-who-trust-rabbi-yigal-cohen",
-      "title": "הקדוש ברוך הוא אוהב את מי שסומך עליו • צפו בחיזוק היומי עם הרב יגאל כהן",
-      "summary": "\"חיזוק ב-60 שניות\" ב'כיכר השבת' עם מזכה הרבים הפוסק הגאון רבי יגאל כהן, ראש מוסדות \"יביע אומר\" וחבר מועצת הרבנות הראשית - פינת חיזוק יומית קצרה ואקטואלית מתוך ספר \"חובת הלבבות\" • צפו (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/god-loves-those-who-trust-rabbi-yigal-cohen",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-15T08:00:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22067567",
-      "title": "12 שעות של אימה בלב הורמוז: מכלית הגז שהפכה למלכודת אש תחת מתקפה איראנית כפולה",
-      "summary": "תחקירים של ה\"וול סטריט ג'ורנל\" ו־CNN חושפים את מחיר הדמים של המלחמה במי המפרץ • תיעוד דרמטי מהמכלית \"טרה גז\" שהופצצה פעמיים תוך חצי יממה: סירות ההצלה נמסו, אנשי הצוות קפצו למים הבוערים ונשדדו על ידי פיראטים • בקשר הימי נשמע נציג איראני: \"איש לא יבוא לחלץ אתכם\" • הנתונים המדאיגים: יותר ימאים אזרחיים נהרגו במערכה מאשר חיילים אמריקנים",
-      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22067567",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T07:57:05.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/uss-gerald-ford-vertrep-helicopter-resupply",
-      "title": "בלי נמל ובלי עגינה: כך מאכילים עיר צפה של 4,500 לוחמים בלב ים",
-      "summary": "בלי רציף, בלי עגינה ובלי לעצור את ההפלגה: כך מתבצעת אחת הפעולות הלוגיסטיות המורכבות של הצי האמריקאי (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/uss-gerald-ford-vertrep-helicopter-resupply",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-15T07:57:04.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/uss-gerald-ford-vertrep-helicopter-resupply",
-      "title": "אספקה ל-4,500 אנשי צוות: כך מקבלת נושאת המטוסים מזון וציוד בלב ים",
-      "summary": "בלי רציף, בלי עגינה ובלי לעצור את ההפלגה: כך מתבצעת אחת הפעולות הלוגיסטיות המורכבות של הצי האמריקאי (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/uss-gerald-ford-vertrep-helicopter-resupply",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-15T07:57:04.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22067934",
-      "title": "הקהל נעמד בתשואות: נגה ארז הופיעה בתוכנית ג'ימי פאלון",
-      "summary": "המוזיקאית הישראלית נגה ארז הופיעה הלילה לראשונה בתוכנית האירוח הפופולרית של רשת NBC, לצד דוויין ג'ונסון וכוכבי \"הארי פוטר\" החדשים • ההופעה חותמת שנה שכללה בכורה בפסטיבל קואצ'לה ובפסטיבל הסרטים טרייבקה • צפו בהופעה המרשימה",
-      "link": "https://www.israelhayom.co.il/culture/music/article/22067934",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-15T07:54:55.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/yeshiva-world/spanish-students-study-175000-talmud-pages",
-      "title": "הבחורים הספרדים קיבלו על עצמם ללמוד 175 אלף דפי גמרא",
-      "summary": "במעמד רב רושם בהיכל הישיבה הגדולה 'רכסים' קיבלו על עצמם המוני בחורים לחזור ארבע פעמים על מסכת בבא בתרא במסגרת מכירת הנרות • תיעוד וסיקור (עולם הישיבות)",
-      "link": "https://www.kikar.co.il/yeshiva-world/spanish-students-study-175000-talmud-pages",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-15T07:54:26.000Z"
-    },
-    {
-      "id": "walla:https://finance.walla.co.il/item/3879553",
-      "title": "כמעט 9 מיליארד דולר נגנבו השנה בקריפטו. רובם בשוד אחד",
-      "summary": "כמעט 9 מיליארד דולר נגנבו השנה בקריפטו. רובם בשוד אחד",
-      "link": "https://finance.walla.co.il/item/3879553",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-15T07:49:00.000Z"
     }
   ]
 }
