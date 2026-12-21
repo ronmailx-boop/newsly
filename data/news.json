@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T05:15:51.485Z",
+  "updatedAt": "2026-12-21T05:30:56.271Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "walla:https://www.walla.co.il/tech/tech-news/383966940",
+      "title": "הבינה המלאכותית צמאה לחשמל - והשבטים באמזונס משלמים את המחיר",
+      "summary": "משבר מים בברזיל חושף את המחיר הסביבתי של מהפכת הבינה המלאכותית. בעוד מרכזי הנתונים זקוקים לכמויות הולכות וגדלות של חשמל, הקהילות הילידיות באמזונס נאבקות על המים שמאפשרים להן להתקיים",
+      "link": "https://www.walla.co.il/tech/tech-news/383966940",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-21T05:26:00.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3880165",
+      "title": "ב\"ש הושפלה בביתה מול העולה החדשה: \"הכי גרוע של קוז'וך\"",
+      "summary": "האלופה מתקשה לעכל את ה-3:1 מול הפועל רמת גן - עוד איבוד נקודות בבית: \"המשחק הכי גרוע של רן כאן, ככה לא ניקח אליפות\". וגם: דאגה ממצב ונטורה, ומה צפוי בינואר?",
+      "link": "https://sports.walla.co.il/item/3880165",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-21T05:25:00.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3880164",
+      "title": "ההנהלה תדון בזעזוע, השחקנים עם קטש: \"הוא לא הבעיה\"",
+      "summary": "אחרי ההפסד בעמק והמשבר המתמשך, הצהובים עשויים לסיים את ההתקשרות עם המאמן, כשגם האופציה לפרידה מוקדמת מקולדבלה או קיטון וואלאס על הפרק. וגם: החשש מכל אחד מהמהלכים",
+      "link": "https://sports.walla.co.il/item/3880164",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-21T05:21:00.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/political-news/kushner-liberman-gaza-disarmament",
       "title": "קושנר: \"היעד ברור - רצועת עזה מפורזת לחלוטין, ללא שלטון חמאס\"",
       "summary": "חתנו של טראמפ הצטרף לקריאה לסיום שלטון חמאס ופירוז מלא של עזה • הדברים הגיעו יממה אחרי שליברמן הקציב שלושה חודשים והזהיר מפעולה צבאית (חדשות)",
@@ -48,6 +75,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-21T05:04:29.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/recipes/article/22105475",
+      "title": "לא רק מחממים: 3 מרקים שמחזקים את מערכת החיסון",
+      "summary": "ויטמינים, מינרלים, נוגדי חמצון וחלבון צמחי בקערה אחת • דיאטנית מציעה שלושה מתכונים פשוטים למרקים שמשלבים בין אוכל מנחם לתזונה חורפית מאוזנת",
+      "link": "https://www.israelhayom.co.il/food/recipes/article/22105475",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-21T05:03:00.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/political-news/trump-eisenkot-first-meeting-mar-a-lago",
@@ -138,6 +174,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-21T04:09:06.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383966863",
+      "title": "נגד נתניהו חסמו כבישים. מול איזנקוט? המחאה נראית אחרת",
+      "summary": "הפגנות מול בתי שרים, שיירות בכבישים, מאהלי מחאה ועתירות לבג\"ץ - כך נאבקו ארגוני המילואים בפטור מגיוס בתקופת הממשלה הקודמת. גם ההסדר החדש ספג ביקורת, אך עד כה לא פרצה מחאה בהיקף דומה",
+      "link": "https://www.walla.co.il/news/israel/383966863",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-21T04:06:34.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383966863",
@@ -282,6 +327,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-21T03:31:13.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/22107649",
+      "title": "אתגר כפול: הציפיות של טראמפ מאיזנקוט - ומה ראש הממשלה יכול להרוויח",
+      "summary": "בביקורו הראשון בארה\"ב צפוי איזנקוט להתמודד עם דרישות לוויתורים מצד הבית הלבן והקונגרס • שילוב של גמישות ועוצמה עשוי לסייע לו לשקם את היחסים עם וושינגטון מבלי לוותר על האינטרסים של ישראל",
+      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22107649",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-21T03:20:00.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/22107649",
@@ -28983,150 +29037,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-16T05:32:34.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/law/article/22075959",
-      "title": "מילה אחת יכולה להפוך את ועדת החקירה הממלכתית למסמך שכל העם יאמין בו",
-      "summary": "חוק ועדות חקירה מ-1968 מעניק לנשיא בית המשפט העליון את סמכות המינוי אך אינו מספק לבדו את האמון הציבורי הנדרש לדוח בעל משקל • מינוי בהסכמה מלאה עם המשנה לנשיא עשוי להסיר את הספק מהממצאים ולהבטיח שגרסת בכירי המערכת תישמע במקום להפוך לחיסרון ציבורי ומשפטי",
-      "link": "https://www.israelhayom.co.il/news/law/article/22075959",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T05:30:04.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/israel/article-1399184",
-      "title": "טרגדיה בשרון: שני בני אדם נספו בשריפה במבנה חקלאי",
-      "summary": "לוחמי האש שהוזנקו למושב עין ורד בעקבות דיווח על שריפה במבנה חקלאי איתרו שני לכודים, ככל הנראה עובדים זרים, ללא סימני חיים. חוקר דליקות בודק את נסיבות פרוץ השריפה",
-      "link": "https://www.maariv.co.il/news/israel/article-1399184",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-16T05:29:38.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1399185",
-      "title": "אירופה מתכנסת להכרעה: תעשיית הרכב של ארדואן עלולה לספוג מכה קשה",
-      "summary": "מדינות האיחוד האירופי יתכנסו היום לגיבוש עמדה בנוגע לחקיקה המעניקה הטבות ליצרני רכב, ומותירה את טורקיה בחוץ. על הכף עומדת תעשייה שהיקף הסחר שלה עם אירופה חצה אשתקד את רף 50 מיליארד האירו",
-      "link": "https://www.maariv.co.il/news/world/article-1399185",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-16T05:29:37.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/peace-council-statement-eisenkot-likud-gaza",
-      "title": "ההבהרה הלילית מארה\"ב: נתניהו התחייב לתוכנית בעזה - איזנקוט רק ממשיך",
-      "summary": "בעקבות חילופי ההאשמות החריפים בין הליכוד למפלגתו של ראש הממשלה גדי איזנקוט סביב הכנסת שוטרים פלסטינים לרצועה, מפרסמת מועצת השלום הבהרה רשמית • בהודעה נטען כי ההסכמות גובשו תחת ממשלת נתניהו, תוך הדגשה: \"פירוק חמאס מנשקו נותר דרישה יסודית\" (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/news/peace-council-statement-eisenkot-likud-gaza",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-16T05:24:38.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22075979",
-      "title": "כמה באמת עולה דלת פנים? המחירים, הסוגים ומה חשוב לבדוק לפני שמזמינים",
-      "summary": "",
-      "link": "https://www.israelhayom.co.il/mumlazim/article/22075979",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T05:24:33.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22075982",
-      "title": "מסירת דירה חדשה מקבלן: המדריך המקוצר לכל רוכש דירה",
-      "summary": "קיבלתם זימון למסירת דירה מקבלן? מומחי רום בדק בית מסבירים את כל מה שחייבים לדעת לפני קבלת המפתח, במהלך המסירה ולאחריה.",
-      "link": "https://www.israelhayom.co.il/mumlazim/article/22075982",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T05:22:17.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383966213",
-      "title": "נבחנים מחדש סידורי האבטחה של משפחת נתניהו",
-      "summary": "מקורות המעורים בפרטים מאשרים בשיחה עם וואלה כי סידורי האבטחה של נתניהו ומשפחתו ייבחנו מחדש. כמו כן, תוקם וועדה חדשה שתייעץ לשב\"כ בענייני אבטחת אישים",
-      "link": "https://www.walla.co.il/news/politics/383966213",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-16T05:22:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22075935",
-      "title": "אחרי הדיווח הרפואי המדאיג: דמיאן לילארד שבר שתיקה",
-      "summary": "כוכב פורטלנד התייחס לחשש כי הוא סובל מקריש דם ברגלו, הכחיש זאת וחשף את סדרת הבדיקות שעבר • הגארד הבהיר כי אינו זקוק להגנה מפני עצמו, אך עדיין ממתין לאישור ה-NBA לחזור למגרשים",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22075935",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T05:18:02.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1399181",
-      "title": "קנדה נערכת לתרחיש קיצון - וקוראת לתושבים להצטייד במזומן",
-      "summary": "המרכז הקנדי לאבטחת סייבר מזהיר מפני שיבושים אפשריים במערכות הבנקאות, החשמל והתקשורת על רקע התפתחות איומי הסייבר והבינה המלאכותית, וממליץ לאזרחים להחזיק מזומן ולהכין חלופות לשירותים דיגיטליים",
-      "link": "https://www.maariv.co.il/news/world/article-1399181",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-16T05:17:49.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1399181",
-      "title": "הבינה המלאכותית תשתק את הבנקים: בקנדה כבר נערכים למתקפה הבאה",
-      "summary": "המרכז הקנדי לאבטחת סייבר מזהיר מפני שיבושים אפשריים במערכות הבנקאות, החשמל והתקשורת על רקע התפתחות איומי הסייבר והבינה המלאכותית, וממליץ לאזרחים להחזיק מזומן ולהכין חלופות לשירותים דיגיטליים",
-      "link": "https://www.maariv.co.il/news/world/article-1399181",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-16T05:17:49.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1399180",
-      "title": "הקולונל האמריקאי מזהיר: לא איראן - זה האיום הקיומי על ישראל",
-      "summary": "דאגלס מקגרגור, לשעבר יועץ בכיר בפנטגון, טוען כי עסקת מטוסי ה-F-35 נועדה למנוע מלחמה בין ישראל לטורקיה, מזהיר מפני כוחו הצבאי של ארדואן ומטיל ספק ביכולתו של טראמפ למנוע הסלמה אזורית",
-      "link": "https://www.maariv.co.il/news/world/article-1399180",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-16T05:17:28.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1399180",
-      "title": "עסקת מטוס ה-F-35 - בכיר אמריקאי מזהיר: \"טורקיה יכולה לפלוש לישראל\"",
-      "summary": "דאגלס מקגרגור, לשעבר יועץ בכיר בפנטגון, טוען כי עסקת מטוסי ה-F-35 נועדה למנוע מלחמה בין ישראל לטורקיה, מזהיר מפני כוחו הצבאי של ארדואן ומטיל ספק ביכולתו של טראמפ למנוע הסלמה אזורית",
-      "link": "https://www.maariv.co.il/news/world/article-1399180",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-16T05:17:28.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/winter-returns-rain-storms-flood-fears",
-      "title": "החורף חוזר לגיחה קצרה: גשמים, סופות רעמים וחשש להצפות ושיטפונות",
-      "summary": "מערכת חורפית קצרה תפקוד את ישראל החל מהיום (רביעי) ותלווה בגשמים, סופות רעמים וירידה בטמפרטורות • במהלך הלילה ומחר בבוקר יגיעו הגשמים לשיאם עם חשש להצפות במישור החוף ושיטפונות במדבר יהודה וים המלח • ביום שישי: הפוגה בגשמים ועלייה קלה בטמפרטורות לקראת שבת |התחזית המלאה (מזג האוויר)",
-      "link": "https://www.kikar.co.il/israel-news/winter-returns-rain-storms-flood-fears",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-16T05:16:03.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3879619",
-      "title": "גורן אחרי הבכורה בברצלונה: \"מדהים שמשווים אותי לשמות האלה\"",
-      "summary": "הקשר בן ה-17 נכנס בפתיחת המחצית השנייה והפך לישראלי השני ששיחק בקבוצה, אחרי גיא אסולין",
-      "link": "https://sports.walla.co.il/item/3879619",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-16T05:16:00.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3879619",
-      "title": "הישראלי שיחק לראשונה במדי ברצלונה שהביסה את סראגוסה",
-      "summary": "הקשר בן ה-17 נכנס בפתיחת המחצית השנייה והפך לישראלי השני ששיחק בקבוצה, אחרי גיא אסולין",
-      "link": "https://sports.walla.co.il/item/3879619",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-16T05:16:00.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra14991430",
-      "title": "השר לשעבר המקורב ללפיד מסמן את היעד הבא: \"אשמח מאוד להיות שגריר במרוקו\"",
-      "summary": "ברקע ההתחממות ביחסים עם מרוקו, העיניים מופנות לשגרירות ברבאט. השגריר המכהן צפוי לסיים את תפקידו בעוד מספר חודשים - ומי שמכוון להחליפו הוא ח\"כ לשעבר מאיר כהן, יליד המדינה. \"יש מה לקדם ביחסים\", הוא אומר ל-ynet ו\"ידיעות אחרונות\"",
-      "link": "https://www.ynet.co.il/news/article/yokra14991430",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-16T05:15:59.000Z"
     }
   ]
 }
