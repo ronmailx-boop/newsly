@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T06:45:58.545Z",
+  "updatedAt": "2026-12-21T07:01:13.719Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,24 @@
     }
   ],
   "items": [
+    {
+      "id": "maariv:https://www.maariv.co.il/news/health/article-1400833",
+      "title": "לא לשכוח להיבדק: בינה מלאכותית שמזהה תוך דקה סימני אלצהיימר",
+      "summary": "חוקרים מאוניברסיטת פן סטייט פיתחו מערכת בינה מלאכותית שמנתחת את הדיבור ומזהה בפחות מדקה סימנים מוקדמים לאלצהיימר ולדמנציה, אולי שנים לפני שהבדיקות המקובלות מגלות אותם",
+      "link": "https://www.maariv.co.il/news/health/article-1400833",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-21T06:54:28.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/iran-basij-commander-warns-scientists-tehran-blast",
+      "title": "אחרי החיסול המסתורי ליד טהרן: מפקד הבסיג' מאיים בנחישות",
+      "summary": "פיצוץ מסתורי הרג מומחה טכנולוגי בכיר ונהגו בפרברי טהרן • מפקד כוח הבסיג' חוסיין טאיב: התקפות לא יעצרו את המדענים | הזהות עדיין שנויה במחלוקת (בעולם)",
+      "link": "https://www.kikar.co.il/world-news/iran-basij-commander-warns-scientists-tehran-blast",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-21T06:53:53.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/scoop-news/95334",
       "title": "הפסקת חשמל באמצע נאום של סגן מפקד משמרות המהפכה באיראן",
@@ -285,6 +303,15 @@
     },
     {
       "id": "walla:https://www.walla.co.il/news/world/383966969",
+      "title": "75 ימים בשבי, בגן העדן התאילנדי: מחנה הזוועות נחשף",
+      "summary": "184 מהגרים ממיאנמר ומבנגלדש אותרו באזור האיים הסמוכים לקראבי, אחד ממוקדי התיירות הפופולריים בתאילנד. עדויות הניצולים חושפות חשדות לתעשיית חטיפות, סחיטת משפחות, התעללות והרג בלב הג'ונגל",
+      "link": "https://www.walla.co.il/news/world/383966969",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-21T05:38:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383966969",
       "title": "75 ימים בשבי, בלב גן העדן התאילנדי: מחנה הזוועות נחשף",
       "summary": "184 מהגרים ממיאנמר ומבנגלדש אותרו באזור האיים הסמוכים לקראבי, אחד ממוקדי התיירות הפופולריים בתאילנד. עדויות הניצולים חושפות חשדות לתעשיית חטיפות, סחיטת משפחות, התעללות והרג בלב הג'ונגל",
       "link": "https://www.walla.co.il/news/world/383966969",
@@ -480,6 +507,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-21T04:09:06.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383966863",
+      "title": "נגד נתניהו חסמו כבישים. מול איזנקוט? זה נראה אחרת",
+      "summary": "הפגנות מול בתי שרים, שיירות בכבישים, מאהלי מחאה ועתירות לבג\"ץ - כך נאבקו ארגוני המילואים בפטור מגיוס בתקופת הממשלה הקודמת. גם ההסדר החדש ספג ביקורת, אך עד כה לא פרצה מחאה בהיקף דומה",
+      "link": "https://www.walla.co.il/news/israel/383966863",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-21T04:06:34.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383966863",
@@ -28965,78 +29001,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-16T07:03:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22076319",
-      "title": "\"הניסיון לרסק את התקשורת החופשית נכשל\": הסוף לחוק של קרעי יגיע היום?",
-      "summary": "החוק שהוקפא בבג\"ץ בעקבות עתירה שהגישה אפרת רייטן עצמה בכנסת הקודמת מובא לאישור ביטולו במליאה, לאחר שעמד במוקד סערה ציבורית ומשפטית על עצמאות העיתונות • שרת התקשורת הבהירה לקראת הדיון כי המשרד בראשותה יפעל \"לחיזוק השידור הציבורי ולקביעת כללים שווים לכולם ללא נאמנות פוליטית\"",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22076319",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T06:59:19.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/european-leaders-slam-putin-embarrass-trump",
-      "title": "מבוכה לטראמפ: החרים את זלנסקי - וקיבל מרד של מנהיגי אירופה נגד פוטין",
-      "summary": "ראש ממשלת איטליה השיבה לטראמפ בעקיצה שהפכה למסר מדיני חריף, אבל היא לא הייתה היחידה: מקרון, מרץ ופון דר ליין הטיחו בפוטין האשמות ישירות מול מנהיגי העולם (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/european-leaders-slam-putin-embarrass-trump",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-16T06:59:10.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/european-leaders-slam-putin-embarrass-trump",
-      "title": "לעיני המצלמות: מנהיגי אירופה התפוצצו על פוטין בווידאו והביכו את טראמפ",
-      "summary": "ראש ממשלת איטליה השיבה לטראמפ בעקיצה שהפכה למסר מדיני חריף, אבל היא לא הייתה היחידה: מקרון, מרץ ופון דר ליין הטיחו בפוטין האשמות ישירות מול מנהיגי העולם (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/european-leaders-slam-putin-embarrass-trump",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-16T06:59:10.000Z"
-    },
-    {
-      "id": "walla:https://finance.walla.co.il/item/3879661",
-      "title": "מחקר חדש מדליק נורת אזהרה מעל עתידו של ההייטק הישראלי",
-      "summary": "מחקר חדש מזהיר מזינוק של 58% ביזמים שהקימו חברות בחו\"ל ומסכנה לקופת המדינה. אלא שבדיקת המספרים מגלה שהמחקר נעצר בשיא המלחמה ב-2024, נשען על מדגם שהתכווץ בחצי - ולא מלווה באף צעד מעשי",
-      "link": "https://finance.walla.co.il/item/3879661",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-16T06:58:39.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22076315",
-      "title": "למרות 25 נקודות של דני אבדיה: פורטלנד הפסידה גם לדנבר",
-      "summary": "הטרייל בלייזרס ספגו הפסד רביעי ברציפות ונכנעו לניקולה יוקיץ' וחבריו 120:111 • הישראלי בלט, אבל זה לא הספיק • קטטה חריגה בין הסרבי לג'ה מוראנט",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22076315",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T06:56:03.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra14992046",
-      "title": "בין התייעלות, לפגיעה בשירותים: המחלוקת על סגירת המשרד לשוויון חברתי",
-      "summary": "במסגרת צמצום משרדי הממשלה, ייסגר המשרד לשוויון חברתי, והטיפול באזרחים הוותיקים יועבר למשרד הרווחה. דווקא כששיעור בני ה-65 ומעלה בישראל גדל, מומחים ובכירים לשעבר מזהירים שהם יוזנחו. במשרד הרווחה דווקא סבורים שהמהלך ישפר את השירותים - וגם הדוח שקבע: \"לריבוי המשרדים השלכות שליליות ממשיות על השירות הציבורי\"",
-      "link": "https://www.ynet.co.il/news/article/yokra14992046",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-16T06:50:42.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/massive-explosion-40-trapped-underground",
-      "title": "אחרי פיצוץ אדיר: 40 עדיין לכודים מתחת לאדמה - והסיכוי להציל אותם הולך וקטן",
-      "summary": "פיצוץ עז במכרה פחם במזרח המדינה הוביל ללכידתם של עשרות עובדים בעומק האדמה | כוחות החילוץ מתקשים להגיע אליהם בשל גזים רעילים, חום קיצוני ונזק למערכות האוורור | הצבא גויס למבצע, ובמקביל נעצרו שניים מאנשי החברה שהפעילה את המכרה (בעולם)",
-      "link": "https://www.kikar.co.il/world-news/massive-explosion-40-trapped-underground",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-16T06:50:31.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/travel/news-travel/383966247",
-      "title": "תעלומה בת 160 שנה נפתרה מתחת לירושלים: מה הסתירו אבני האבן?",
-      "summary": "תעלומה בת 160 שנה נפתרה מתחת לירושלים: מה הסתירו אבני האבן?",
-      "link": "https://www.walla.co.il/travel/news-travel/383966247",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-16T06:48:39.000Z"
     }
   ]
 }
