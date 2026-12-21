@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:31:09.808Z",
+  "updatedAt": "2026-12-21T12:46:10.248Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,105 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1401015",
+      "title": "הבכיר באיראן טוען: הצעד הבא מול המצור הימי של ארה\"ב",
+      "summary": "דובר משמרות המהפכה האיראניים, טוען כי ישנה תוכנית \"להסרת המצור האמריקאי על איראן\". כמו כן, הוא זלזל באיומים האחרונים מצד וושינגטון וטען כי יכולתה הצבאית של ארצות הברית פחתה משמעותית",
+      "link": "https://www.maariv.co.il/news/world/article-1401015",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-21T12:40:23.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim/liberman-draft-law-interview-kikar",
+      "title": "אביגדור ליברמן מפתיע: מתווה חוק גיוס, תוכנית חמש הנקודות ועקיצה לישי כהן",
+      "summary": "שבוע וחצי לאחר כניסתו לתפקיד, התייחס שר הביטחון אביגדור ליברמן בריאיון לישי כהן למגעים סביב חוק הגיוס ודחה טענות על התנגדות צה\"ל והיועץ המשפטי • \"מדברים על אחדות העם – הלגיטימציה של הרבנים קריטית\" | צפו בריאיון המלא (חדשות חרדים)",
+      "link": "https://www.kikar.co.il/haredim/liberman-draft-law-interview-kikar",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-21T12:39:28.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/health/article-1401017",
+      "title": "משרד הבריאות ממליץ על חיסון לתינוקות - אבל ההורים צריכים לממן מכיסם",
+      "summary": "היכולת הכלכלית של ההורים עלולה לקבוע אם התינוק שלהם בגיל חודשיים יקבל חיסון חשוב שמשרד הבריאות עצמו ממליץ עליו. מדובר בחיסון נגד מנינגוקוק B שאינו נכלל בתוכנית חיסוני השגרה, מלבד קבוצות סיכון מוגדרות",
+      "link": "https://www.maariv.co.il/news/health/article-1401017",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-21T12:38:46.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/political-news/mk-gattas-archive-occupation-cancer",
+      "title": "\"כמו סרטן\": הבכיר הערבי בתיעוד תוקפני נגד הכיבוש הישראלי",
+      "summary": "המנחה בתוכנית טלוויזיה ערבית השווה את ה'כיבוש הישראלי' למחלת הסרטן • ח\"כ גטאס הביע תקווה לסיומו | עוד חשיפה בסדרת הריאיונות הערביים (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/political-news/mk-gattas-archive-occupation-cancer",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-21T12:37:18.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/b1kxyqiw7e",
+      "title": "מעריצים את הנאצים ודאעש: שני נערים תכננו פיגוע נגד מפלגת השמאל בצרפת",
+      "summary": "ה-FBI התריע בפני שירותי הביטחון בצרפת על השניים, בני 17 ו-18 שמעולם לא נפגשו - ולפי החשד תכננו פיגוע במטה מפלגתו של ז'אן-לוק מלנשון בפריז. לפי דיווחים הם דנו גם בפגיעה ביהודים ובערבים, ואיימו לרצוח פוליטיקאים מימין ומשמאל - בהם מרין לה פן ורימא חסן, שהשתתפה במשט לעזה. שר הפנים הזהיר מפני תופעת ה\"ניהיליזם האלים\": \"מזדהים עם אלימות בלי קשר לאידיאולוגיה\"",
+      "link": "https://www.ynet.co.il/news/article/b1kxyqiw7e",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-21T12:37:15.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/swiss-rabbi-honors-jerusalem-dayan-hillula",
+      "title": "משווייץ להילולא | הרב שהגיע במיוחד לזכר הדיין הנודע מירושלים",
+      "summary": "במלאות עשור להסתלקותו של חבר בד\"צ 'העדה החרדית' וגאב\"ד חוג חתם סופר ירושלים, הגה\"צ רבי נפתלי הירצקא פרנקל זצ\"ל, נערכה בירושלים סעודת הילולא בהשתתפות אדמו\"רים ורבנים | את המשא המרכזי נשא אורח הכבוד שהגיע במיוחד משווייץ (חרדים)",
+      "link": "https://www.kikar.co.il/haredim-news/swiss-rabbi-honors-jerusalem-dayan-hillula",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-21T12:36:47.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/hj7xrhuzmg",
+      "title": "יאיר גולן נגד נתניהו: \"הצגת המשטרה ככוח איראני - חציית קו אדום\"",
+      "summary": "יו\"ר הדמוקרטים כינה שוב את המחאות נגד הממשלה \"אינתיפאדת נתניהו\", ותקף את ראש האופוזיציה: \"הוא מתיר את דמם של השוטרים. נתניהו לא יוכל לטעון שלא ידע ולא ראה את פירות ההסתה שלו\"",
+      "link": "https://www.ynet.co.il/news/article/hj7xrhuzmg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-21T12:36:08.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383967038",
+      "title": "ליברמן: \"זו אינתיפאדת נתניהו, ורצח הוא עניין של זמן\"",
+      "summary": "שר הביטחון חושף ממסמכים סודיים: \"נתניהו חתם על כל הפעולות שלנו כעת בעזה. לבדוק איזה כדור כ\"ץ לוקח\". השר גולן: \"נתניהו מתיר את דם השוטרים\"",
+      "link": "https://www.walla.co.il/news/politics/383967038",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-21T12:35:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/cars/car-news/3880081",
+      "title": "על הקלקה אחת שלכם הם שילמו 246 שקלים: טרפת חיפושי הביטוח",
+      "summary": "לקראת עונת שיא חידוש הפוליסות בינואר: בדיקה מקיפה של 1,706 ביטויי חיפוש חושפת כמה משלמות חברות הביטוח על כל הקלקה - ומדוע דווקא החיפושים הקטנים והייחודיים, כמו ביטוח לטסלה, הם היקרים ביותר",
+      "link": "https://www.walla.co.il/cars/car-news/3880081",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-21T12:31:00.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/viral/article-1401008",
+      "title": "303 שנה אחרי: פתחה ארגז מכוסה עובש - וגילתה פריט נדיר בשווי 36 אלף שקל",
+      "summary": "מנהלת חנות יד שנייה בוויילס לא תיארה לעצמה שתיתקל באחד ממסמכי היסוד של הבונים החופשיים. הספר, שפורסם בשנת 1723, חושף גם את הזיקה ההיסטורית של המסדר לירושלים ולבית המקדש",
+      "link": "https://www.maariv.co.il/news/viral/article-1401008",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-21T12:30:55.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22110767",
+      "title": "חברות קש והברחות: כך איראן הצליחה למכור נפט למרות הסנקציות | דיווח",
+      "summary": "ניתוח כלכלי שמפרסם היום ה\"ניו יורק טיימס\" חושף כיצד העבירה הממשלה בטהרן לידי הצבא ומשמרות המהפכה את השליטה במכירות הנפט • באמצעות רשת הברחות, קריפטו וחברות קש, כוחות הביטחון צוברים מיליארדים המופנים לכטב\"מים, לבסיג' ולתעמולה • ומתי המשטר ייפול? \"כלכלת איראן תצטרך לעבור משבר עמוק הרבה יותר\"",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22110767",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-21T12:27:42.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1401012",
       "title": "הוועדה המסדרת החלה לדון בהצעה להרכב ועדות הכנסת הקבועות וביושבי הראש שלהן",
       "summary": "יו\"ר הוועדה המסדרת, ח\"כ רועי פולקמן, פתח את הדיון הבוקר (שני) בהצעה להרכב ועדות הכנסת ה-26 הקבועות ולחלוקת ראשות הוועדות. הדיון נפתח על רקע מתחים פנימיים בקואליציה סביב חלוקת הוועדות",
@@ -48,6 +147,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-21T12:21:27.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22111080",
+      "title": "בלי סמלי הרשות ובאישור ישראלי: כוח השיטור החדש שמדאיג את רמאללה",
+      "summary": "כוח השיטור החדש צפוי למנות עד 5,000 שוטרים שיעברו בדיקה ביטחונית ישראלית ולא יישאו את סמלי הרשות הפלסטינית • מחזור האימונים הראשון במצרים יחל באמצע ינואר, בעוד חמאס ממשיך להחזיק באלפי חמושים ברצועה • בכיר פלסטיני מזהיר מפני הקמת ישות פלסטינית נפרדת בעזה",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22111080",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-21T12:18:19.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/israel-news/old-city-jerusalem-baby-rescued-border-police",
@@ -70,11 +178,20 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/hkguatubqx",
       "title": "ליברמן: מיישמים את דברי שרה נתניהו - אם ביבי לא רה\"מ שהמדינה תישרף",
-      "summary": "שר הביטחון האשים את ראש האופוזיציה: \"הוא רוצה לראות דם ברחובות, זו אינתיפאדת נתניהו\". לדבריו, מצא מזכר סודי שבו נתניהו אישר אימון כוח פלסטיני לעזה במצרים",
+      "summary": "שר הביטחון האשים את ראש האופוזיציה: \"הוא רוצה לראות דם ברחובות, מוביל למלחמת אזרחים. זו אינתיפאדת נתניהו\". לדבריו, מצא מזכר סודי שבו נתניהו אישר אימון כוח פלסטיני לעזה במצרים",
       "link": "https://www.ynet.co.il/news/article/hkguatubqx",
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-21T12:16:34.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/celebs/only-fan/383967039",
+      "title": "לא רק הכסף: ההפסד האמיתי של נאור ציון מול אופירה אסייג",
+      "summary": "השבוע באונלי פאן: ביהמ\"ש דחה את טענת הסאטירה של נאור ציון - כמעט כמו להתרסק בסטנדאפ. וגם: החלות של משפחת איזנקוט שהציתו ריב פוליטי, סלט הלובסטר של ניקי הילטון והדוקו הבלתי נסלח של ג'סטין טימברלייק",
+      "link": "https://www.walla.co.il/celebs/only-fan/383967039",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-21T12:13:42.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/travel/aviation/article/22110931",
@@ -111,6 +228,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-21T12:09:54.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22110879",
+      "title": "ליברמן: \"נתניהו רוצה לראות דם ברחובות, הוא מוביל למלחמת אזרחים\"",
+      "summary": "יאיר גולן, יו\"ר הדמוקרטים: \"נתניהו מתיר את דמם של השוטרים\" • הליכוד, באמצעות ח\"כ אופיר כץ, יציג בשעה 16:00 הצעת אי אמון תחת הכותרת \"ממשלת שקר, מרמה והפרת אמונים\", ואילו עוצמה יהודית בהובלת איתמר בן גביר תעשה זאת תחת הכותרת \"ממשלה הנשענת על תומכי טרור\"",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22110879",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-21T12:07:29.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22110879",
@@ -29055,69 +29181,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-16T12:46:23.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/political-news/yair-golan-security-prisoners-conditions-review",
-      "title": "בן גביר הזהיר אותו בחפיפה, יאיר גולן התחייב לבחון את המדיניות בבתי הכלא; \"יריקה בפרצוף\"",
-      "summary": "בהצהרה שמסר לעיתון הבריטי \"הגרדיאן\", הכריז השר לביטחון לאומי החדש כי יבצע הערכה מחודשת של מדיניות הכליאה ויחקור טענות להפרות זכויות: \"מדינה שאינה מגינה על זכויות אדם אינה יכולה לקרוא לעצמה דמוקרטיה\" | בן גביר מיהר להגיב לדיווח (ארץ)",
-      "link": "https://www.kikar.co.il/political-news/yair-golan-security-prisoners-conditions-review",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-16T12:46:09.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/political-news/yair-golan-security-prisoners-conditions-review",
-      "title": "בן גביר הזהיר אותו בחפיפה, יאיר גולן התחייב לעשות את זה בכל זאת; \"יריקה בפרצוף\"",
-      "summary": "בהצהרה שמסר לעיתון הבריטי \"הגרדיאן\", הכריז השר לביטחון לאומי החדש כי יבצע הערכה מחודשת של מדיניות הכליאה ויחקור טענות להפרות זכויות: \"מדינה שאינה מגינה על זכויות אדם אינה יכולה לקרוא לעצמה דמוקרטיה\" | בן גביר מיהר להגיב לדיווח (חדשות בארץ)",
-      "link": "https://www.kikar.co.il/political-news/yair-golan-security-prisoners-conditions-review",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-16T12:46:09.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22079833",
-      "title": "המבחן של עיראק: ראש הממשלה הורה לפרק יחידות ב\"כתאיב חיזבאללה\"",
-      "summary": "עלי א-זיידי הנחה לשלב את פעילי המיליציה בארגון חשד א-שעבי, שמהווה חלק ממנגנוני הביטחון • במיליציה מצידם לא התרגשו והגיבו: \"הוא אמוציונאלי, סיכמנו עם הסיעה השיעית בפרלמנט על הקמת ועדה בנושא\"",
-      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22079833",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T12:45:39.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/hasidism/elad-celebration-rabbis-attend-teitelbaum-event",
-      "title": "שמחה באלעד | כל צמרת העיר והרבנים נהרו לשמחת בית טעמשוואר",
-      "summary": "המוני חסידים, אדמו\"רים, רבנים ואישי ציבור השתתפו השבוע בשמחת בר המצווה לנכדו של האדמו\"ר מטעמשוואר אלעד ונכד הגה\"צ רבי משה קאהן, ראש ישיבת תולדות אהרן, בן להרה\"צ רבי איתמר לייפער • במהלך השמחה נשא חתן המצוות פלפול בדרוש ואגדה לשמחת לב המשתתפים (חסידים)",
-      "link": "https://www.kikar.co.il/hasidism/elad-celebration-rabbis-attend-teitelbaum-event",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-16T12:44:08.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/recommendations/article/22077718",
-      "title": "הסוד לביצה קשה מושלמת: השלב שאסור לכם לדלג עליו",
-      "summary": "ארבע מומחיות קולינריה מסכימות שיש פעולה אחת פשוטה שיכולה לעשות הבדל משמעותי במרקם הביצה, במראה החלמון ובקלות הקילוף • הסוד נמצא דווקא בדקות שאחרי הבישול",
-      "link": "https://www.israelhayom.co.il/food/recommendations/article/22077718",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T12:42:12.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/cinema/383966311",
-      "title": "היסטוריה באוסקר? ניית'ן פילדר בדרך לשבור תקרת זכוכית",
-      "summary": "כריסטופר נולאן מתקרב לשחזור ההצלחה של \"אופנהיימר\", סרט ספרדי מאיים לקלקל לו את החגיגה וניית'ן פילדר עשוי להשיג את מה שאף יוצר דוקומנטרי לא הצליח לעשות לפניו",
-      "link": "https://www.walla.co.il/entertainment/cinema/383966311",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-16T12:41:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/health/article/22079588",
-      "title": "הרופא הבכיר הכה רוכב אופנוע ללא סיבה - ויקבל נזיפה בלבד",
-      "summary": "ועדת המשמעת של משרד הבריאות והשופט בדימוס אמנון סטרשנוב החליטו להקל בעונשו של כירורג שתקף באלימות רוכב אופנוע במהלך פקק תנועה בתל אביב • הרופא, שכבר הורשע בהליך פלילי בתקיפה הגורמת חבלה לאחר שהיכה את הקורבן פעמיים בקסדה ובפניו, ניצל מהשעיה וטען כי נקלע למצוקה נפשית קשה",
-      "link": "https://www.israelhayom.co.il/health/article/22079588",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T12:31:26.000Z"
     }
   ]
 }
