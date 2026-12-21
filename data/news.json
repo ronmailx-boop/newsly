@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T08:15:59.826Z",
+  "updatedAt": "2026-12-21T08:31:02.533Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,51 @@
     }
   ],
   "items": [
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/h1umgdubxl",
+      "title": "גופה שרופה של גבר נמצאה במגדל העמק, הנסיבות בבדיקה",
+      "summary": "כוחות הצלה שהוזעקו לזירה בעיר קבעו מוות במקום. המשטרה פתחה בחקירה",
+      "link": "https://www.ynet.co.il/news/article/h1umgdubxl",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-21T08:26:19.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/political-news/katz-warns-eisenkot-trump-meeting-iran",
+      "title": "ישראל כ\"ץ מזהיר לקראת מפגש איזנקוט-טראמפ: \"איום קיומי מתמיד על מדינת ישראל\"",
+      "summary": "לקראת הפגישה הראשונה של ראש הממשלה גדי איזנקוט עם הנשיא טראמפ במאר-א-לאגו, תוקף שר הביטחון לשעבר ישראל כ\"ץ בחריפות וטוען כי איזנקוט \"שבוי בתפיסת ההכלה וההסדרים\"; כ\"ץ מזהיר כי הימנעות מתקיפה באיראן ונסיגה מאזורי הביטחון יובילו ל\"סכנות חמורות יותר מה-7 באוקטובר\" (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/political-news/katz-warns-eisenkot-trump-meeting-iran",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-21T08:26:13.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1400873",
+      "title": "\"מלחמת אזרחים, שומר חומות 2\": האזהרה הדרמטית בעקבות ההפגנות",
+      "summary": "המפכ\"ל לשעבר משה קראדי התייחס ב-103fm לאלימות בהפגנות, טען כי המשטרה לא נערכה כראוי להיקף האירועים, קרא לנקוט יד קשה נגד הקבוצות הקיצוניות והתייחס גם לטענות על מימון המחאות",
+      "link": "https://www.maariv.co.il/news/politics/article-1400873",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-21T08:22:23.000Z"
+    },
+    {
+      "id": "walla:https://food.walla.co.il/item/3880136",
+      "title": "סחתיין עליכם בורגראנץ', לשוקופאי הזה חיכינו כל חיינו",
+      "summary": "סחתיין עליכם בורגראנץ', לשוקופאי הזה חיכינו כל חיינו",
+      "link": "https://food.walla.co.il/item/3880136",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-21T08:21:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/man-rescued-after-9-hours-trapped-in-sand",
+      "title": "9 שעות של חרדת מוות: טבע בחול דק עד הסנטר - וחולץ ברגע האחרון",
+      "summary": "גבר באוהיו נלכד בתחתית סילו תעשייתי בגובה של כ־24 מטרים, כשהחומר דמוי החול הדק סוגר עליו עד הסנטר ורק ראשו וידו מבצבצים החוצה | במשך תשע שעות הוא נשאר בהכרה מלאה, בעוד המחלצים חוששים שכל תנועה לא נכונה תשקיע אותו עמוק יותר | בסוף הוא חולץ והובהל לבית החולים - אך עד כה לא ברור אפילו איך נכנס לשם (חדשות)",
+      "link": "https://www.kikar.co.il/world-news/man-rescued-after-9-hours-trapped-in-sand",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-21T08:14:59.000Z"
+    },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22108867",
       "title": "דני אבדיה התגייס: התוכנית השאפתנית של פורטלנד",
@@ -219,6 +264,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-21T07:44:53.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383966979",
+      "title": "התפקיד החדש של טיבי יאושר; בן גביר יציע לפזר את הכנסת",
+      "summary": "לאחר המחלוקות בקואליציה, חלוקת מוקדי הכוח תובא לאישור: רע\"ם תקבל את ועדת הכלכלה, יהדות התורה את ועדת הכספים והמשותפת שתי ועדות. במקביל, עוצמה יהודית תעלה הצעת אי-אמון בממשלה",
+      "link": "https://www.walla.co.il/news/politics/383966979",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-21T07:37:00.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/politics/383966979",
@@ -28974,105 +29028,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-16T08:31:33.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22076756",
-      "title": "אימה במילאנו: חמושים פרצו לביתה של משפיענית כושר ושדדו מיליון אירו",
-      "summary": "מריה סולה ברביירי ובעלה, איש העסקים אנדראה רושיצ'ה נכפתו באזיקונים בביתם • ילדיהם הסתתרו בקומה אחרת עם השמרטפית שהזעיקה עזרה • השודדים נמלטו עם מזומנים, תכשיטים ושעונים יקרי ערך, ונטשו את רכבם לאחר מרדף משטרתי • ברביירי פרסמה את התיעוד: \"התאמנתי והם כבר ארבו לי\"",
-      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22076756",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T08:30:37.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/health/article/22077004",
-      "title": "הגוף זוכר, גם כשהוא כבר רזה: הסכנה ב\"דיאטת יו-יו\"",
-      "summary": "הבדיקה המולקולרית ב-56 נשים שבהן נבחנו ניתוחים בריאטריים ראשונים וחוזרים הצביעה על פעילות-יתר של מסלולי דלקת ותגובת מערכת החיסון ברקמת השומן התת-עורית • החוקרים מסבירים כי הרקמה הפרישה רמות גבוהות יותר של החלבונים הדלקתיים IL-6 ו-IL-8 שהשפיעו על תאים המייצגים מיקרוגליה במוח",
-      "link": "https://www.israelhayom.co.il/health/article/22077004",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T08:30:01.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/healthy/nutritionanddiet/383966263",
-      "title": "אם תאכלו אותם, תפחיתו את הסיכוי לדמנציה ב-44%",
-      "summary": "אם תאכלו אותם, תפחיתו את הסיכוי לדמנציה ב-44%",
-      "link": "https://www.walla.co.il/healthy/nutritionanddiet/383966263",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-16T08:28:20.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/films/article/22076714",
-      "title": "נוקם בכולם: רוברט דאוני ג'וניור קיבל כוכב בשדרת הכוכבים בהוליווד",
-      "summary": "כוכב מארוול קיבל את הכוכב ה-2,866 בשדרה המפורסמת בהוליווד • בין האורחים בטקס: כריס המסוורת', כריס אוונס, פדרו פסקל ואנתוני מאקי",
-      "link": "https://www.israelhayom.co.il/culture/films/article/22076714",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T08:27:52.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22076967",
-      "title": "לולולמון רוצה להחזיר את הקסם לטייצים: המהלך החדש של מותג",
-      "summary": "אחרי ירידה של 20% במכירות הטייצים, ניסיונות התרחבות שלא הצליחו לייצר את הבאזז המצופה ותחרות גוברת, מותג בגדי הספורט היוקרתי מבין שהוא צריך לחזור למקורות • התוכנית החדשה כוללת צמצום קולקציות, יציאה מתחום ההנעלה והתמקדות מחודשת בפריטי הדגל שהפכו אותו לאחד השמות המזוהים ביותר בעולם האקטיבוור",
-      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/22076967",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T08:27:00.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/celebs/reality/383966264",
-      "title": "אחרי הפרידה על המסך: כוכבי \"ווארט\" מאורסים",
-      "summary": "אחרי שהשידוך בין יוסף אלמקייס לליאל כהן לא צלח והם החליטו להיפרד, כעת אפשר לספר שהשניים מאורסים - לבני זוג אחרים אותם הכירו אחרי התוכנית | כל הפרטים",
-      "link": "https://www.walla.co.il/celebs/reality/383966264",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-16T08:26:49.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/celebs/worldwide/383966262",
-      "title": "בגלל חוב של מיליוני דולרים: קייטי פרי שוב מסתבכת",
-      "summary": "ימים ספורים אחרי שנסגרה החקירה נגד הזמרת בחשד לתקיפה מינית, שמה שוב עולה לכותרות באור שלילי. והפעם: איש עסקים שמכר לה אחוזת פאר טוען כי היא עדיין חייבת לו מיליוני דולרים",
-      "link": "https://www.walla.co.il/celebs/worldwide/383966262",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-16T08:22:16.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/health/article/22076827",
-      "title": "מהפכה בריאותית - גם בישראל: אושרה בדיקת דם שתסייע בגילוי מוקדם של סרטן",
-      "summary": "ה-FDA אישר להשתמש בבדיקת \"גאלרי\" שמסוגלת לזהות סימנים ל-50 סוגי סרטן, בהם גידולים אגרסיביים כמו סרטן הלבלב, השחלות והקיבה, שעבורם אין כיום בדיקות סקר שגרתיות • הבדיקה, שכבר זמינה בישראל, יכולה גם להצביע על מקור הגידול האפשרי ולכוון את המשך הבירור הרפואי",
-      "link": "https://www.israelhayom.co.il/health/article/22076827",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T08:20:35.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/health/article/22076827",
-      "title": "אושרה בדיקת דם שתסייע לגלות סרטן בשלב מוקדם - כמה היא עולה בישראל?",
-      "summary": "ה-FDA אישר להשתמש בבדיקת \"גאלרי\" שמסוגלת לזהות סימנים ל-50 סוגי סרטן, בהם גידולים אגרסיביים כמו סרטן הלבלב, השחלות והקיבה, שעבורם אין כיום בדיקות סקר שגרתיות • הבדיקה, שכבר זמינה בישראל, יכולה גם להצביע על מקור הגידול האפשרי ולכוון את המשך הבירור הרפואי",
-      "link": "https://www.israelhayom.co.il/health/article/22076827",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T08:20:35.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22075572",
-      "title": "\"וסיליה מיציץ' מפריע באימונים, אין שחקן שהוא מעל המועדון\"",
-      "summary": "בפרק החדש של פודקאסט \"על הבאזר\", פיני גרשון חשף התנהלות בעייתית של כוכב הפועל תל אביב עוד מהעונה שעברה: \"לשחקנים אסור לגעת בו, הוא קצת פרימדונה\" • הוא תיאר את ההחלטה להזיזו מאיטודיס כ\"הפרד ומשול\", עפר \"ג'ובה\" גרוס הגיב: \"הפרד ומשול על חשבון התוצאות זה סיכון גדול מדי\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22075572",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T08:19:18.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/hasidism/hasidim-gather-for-admor-of-sanzs-wick-burning",
-      "title": "החסידים הקיפו כחומה | מעמד שריפת הפתילות אצל האדמו\"ר מצאנז",
-      "summary": "בתום עבודת הקודש של ימי החנוכה המאירים, יצא השבוע האדמו\"ר מצאנז אל חצר ביתו נאווה קודש בקריית צאנז בנתניה, למעמד שריפת הפתילות והשמנים הנותרים | במעמד רווי ההוד שרף האדמו\"ר את הפתילות והשמנים כאשר מאות חסידים מקיפים אותו כחומה בצורה ועוקבים מקרוב ובדריכות אחר כל שלב בעבודת הקודש (חסידים)",
-      "link": "https://www.kikar.co.il/hasidism/hasidim-gather-for-admor-of-sanzs-wick-burning",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-16T08:18:34.000Z"
     }
   ]
 }
