@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:31:06.297Z",
+  "updatedAt": "2026-12-21T15:46:09.083Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,42 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/malchieli-letter-solberg-yesh-party-name",
+      "title": "הח\"כ החרדי בהטרלה משובחת על 'ישר': \"מדובר בהטעיית ציבור בוטה\"",
+      "summary": "סגן יו\"ר הכנסת פונה לשופט סולברג על רקע הפרת הבטחת בחירות ביחס לרע\"מ • נסמך על סעיף 8 לחוק המפלגות | \"ודאות קרובה להטעיית הציבור\" (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/haredim-news/malchieli-letter-solberg-yesh-party-name",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-21T15:41:11.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1401074",
+      "title": "14 מיליון שקלים עבור הסכמים קואליציוניים - וזה לא הכל",
+      "summary": "ועדת הכספים הזמנית של הכנסת בראשות ח\"כ יצחק פינדרוס המשיכה בחלוקת תקציב המדינה לקראת סוף שנת 2026. בין הנושאים, מטוס \"כנף ציון\", הכותל ויישום המלצות ועדת מור יוסף",
+      "link": "https://www.maariv.co.il/news/politics/article-1401074",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-21T15:40:04.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/herzog-nepal-foreign-minister-meeting",
+      "title": "הרצוג לשר החוץ הנפאלי: \"ישראל לוקחת אחריות מלאה על מות ארבעת החיילים\"",
+      "summary": "נשיא המדינה נפגש היום בבית הנשיא עם שר החוץ הנפאלי • הרצוג: \"זה לא היה צריך לקרות, האירוע בחקירה מעמיקה\" | פגישה על רקע מות ארבעה מכוחות שמירת השלום בסוריה (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/herzog-nepal-foreign-minister-meeting",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-21T15:30:41.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/95472",
+      "title": "טראמפ: הדמוקרטים חסמו את חוק ההסמכה לענייני הגנה, איראן תוכל \"תעודת תקווה\"",
+      "summary": "הנשיא טראמפ כתב כי איראן סופגת תבוסה קשה ומשוועת להיכנע או להגיע להסכם, והדמוקרטים העניקו לה \"תעודת תקווה\" כשחסמו באופן בלתי נתפס את העברת חוק ההסמכה השנתי לענייני הגנה. לדבריו, המהלך יעלה בזמן ובחיי אדם, \"אבל אל חשש, אנחנו ננצח למרות ניסיונות ההכשלה של הדמוקרטים. לאיראן לעולם לא יהיה נשק גרעיני!!!\"",
+      "link": "https://www.kikar.co.il/scoop-news/95472",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-21T15:30:06.000Z"
+    },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22112922",
       "title": "ליאת הר לב על הנישואים לכוכב \"פאודה\": \"מוזר לי לחיות עם מישהו שלא\"",
@@ -705,6 +741,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-21T14:07:19.000Z"
+    },
+    {
+      "id": "walla:https://food.walla.co.il/item/3880250",
+      "title": "הטעות הקשה שכולנו עושים והופכת את הטחינה שלנו ליציקה כבדה",
+      "summary": "כולנו נופלים בדבר הבסיסי הזה: אנחנו שופכים טחינה גולמית לקערה, מוסיפים מים, סוחטים קצת לימון ומקווים לטוב. כאן מתחילה הטעות, שבסופה טחינה מפורקת שיום למחרת הופכת ליציקה דחוסה. החדשות הטובות הן ששינוי",
+      "link": "https://food.walla.co.il/item/3880250",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-21T14:03:00.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/sederhalacha/synagogue-rule-kissing-relatives-prime-minister",
@@ -29406,150 +29451,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-16T15:47:14.000Z"
-    },
-    {
-      "id": "walla:https://career.walla.co.il/item/3879721",
-      "title": "גוגל ניתחה 60 מיליון שיחות עם AI: על מה אנחנו מדברים איתו?",
-      "summary": "מחקר חדש של ענקית הטכנולוגיה, המבוסס על נתוני שימוש מ-151 מדינות, חושף כיצד השתלב ה-AI בשגרת העבודה שלנו, מה מחפשים בו חשמלאים ומכונאים, ומדוע דווקא הרחק מהמשרד מתרחש רוב השימוש בבינה מלאכותית",
-      "link": "https://career.walla.co.il/item/3879721",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-16T15:43:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22081571",
-      "title": "הטרגדיה במשגב עם והפגיעה בארגון הסיוע בעזה: תקריות התותחנים במלחמה",
-      "summary": "לצד ההישגים הכבירים במלחמה, ירי הפגזים שפגע היום בשוגג במתקן האו\"ם בשטח סוריה והביא למותם של שני חיילים נפאלים מצטרף לשורה של כשלים מבצעיים כואבים במלחמה עבור התותחנים • אלו התקריות הקשות",
-      "link": "https://www.israelhayom.co.il/news/defense/article/22081571",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T15:42:14.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22081870",
-      "title": "איך בוחרים ספק חשמל? המדריך למסלולים ולמונה החכם",
-      "summary": "חשבון החשמל מגיע באופן קבוע, אבל הדרך לשלם עליו כבר לא חייבת להישאר קבועה. פתיחת השוק לתחרות מאפשרת למשקי בית לבחור בין הצעות שונות, ובהן הנחה אחידה או הטבה בשעות מסוימות. הבחירה המוצלחת תלויה פחות בסיסמה בפרסומת ויותר בשאלה פשוטה: מתי וכמה חשמל נצרך בבית?",
-      "link": "https://www.israelhayom.co.il/mumlazim/article/22081870",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T15:41:24.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/zvika-mor-eitan-arabic-security-cooperation",
-      "title": "צביקה מור חשף במליאה: הצעד המפתיע של בנו איתן שורד השבי",
-      "summary": "חבר הכנסת צביקה מור השיב היום בנאום במליאה לשאלת השר נעם תיבון - וחשף כי בנו משקיע שעות ביום בשיפור הערבית שלו ומתכנן לסייע לביטחון ישראל: \"אי אפשר לזהות שהוא יהודי\" (בכנסת)",
-      "link": "https://www.kikar.co.il/news/zvika-mor-eitan-arabic-security-cooperation",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-16T15:40:50.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/zvika-mor-eitan-arabic-security-cooperation",
-      "title": "אביו של שורד השבי חשף במליאה: כך איתן מור מתכונן לחזור לזירת עזה",
-      "summary": "חבר הכנסת צביקה מור השיב היום בנאום במליאה לשאלת השר נעם תיבון - וחשף כי בנו משקיע שעות ביום בשיפור הערבית שלו ומתכנן לסייע לביטחון ישראל: \"אי אפשר לזהות שהוא יהודי\" (בכנסת)",
-      "link": "https://www.kikar.co.il/news/zvika-mor-eitan-arabic-security-cooperation",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-16T15:40:50.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22081629",
-      "title": "\"מכבי תל אביב עשתה את כל הטעויות האפשריות מול מיטש גולדהאר\"",
-      "summary": "בצל חגיגות 120 השנים להקמת המועדון והגעתו של הבעלים הקנדי לישראל, מיקי קופל מתח ביקורת חריפה על הצהובים בעקבות ה-0:0 מול הפועל ירושלים • גם קני מילר ספג ביקורת על החלטותיו המקצועיות: \"הכתובת הייתה על הקיר\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22081629",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T15:40:40.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/22081549",
-      "title": "אילנית לוי על הגמילה: \"אני עדיין שם\"",
-      "summary": "חמישה חודשים אחרי שנפרדה מהסיגריות, מגישת הטלוויזיה החליטה להצטרף לסדנת גמילה וחשפה את הסיבה לכך",
-      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22081549",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T15:39:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/22081549",
-      "title": "אילנית לוי על הגמילה מעישון: \"אני עדיין שם\"",
-      "summary": "חמישה חודשים אחרי שנפרדה מהסיגריות, מגישת הטלוויזיה החליטה להצטרף לסדנת גמילה וחשפה את הסיבה לכך",
-      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22081549",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T15:39:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22081631",
-      "title": "הפחד הקיומי של סמוטריץ' | דעה",
-      "summary": "אין תקומה לישראל כדמוקרטיה בלי שותפות ערבית במערכת השלטונית • ולא, הדבר לא צריך לפגוע כהוא זה בהיותה של ישראל מדינה יהודית-דמוקרטית",
-      "link": "https://www.israelhayom.co.il/news/local/article/22081631",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T15:38:33.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22081878",
-      "title": "איך לבחור טבעת אירוסין במידה הנכונה בלי להרוס את ההפתעה?",
-      "summary": "",
-      "link": "https://www.israelhayom.co.il/mumlazim/article/22081878",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T15:38:12.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383966359",
-      "title": "״זה ערבי״: נהג האוטובוס שהותקף בהפגנת הימין משחזר לראשונה",
-      "summary": "כ-70 נוסעים היו באוטובוס כשמפגיני ימין זיהו כי הנהג ערבי, ואחד מהם השליך אבן לעברו. רסיסי השמשה המנופצת חדרו לעיניו ופגעו בראייתו. הילדים באוטובוס פרצו בבכי, ורק במזל נמנע אסון | צפו בתיעודים",
-      "link": "https://www.walla.co.il/news/israel/383966359",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-16T15:35:40.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383966359",
-      "title": "״זה ערבי, זה ערבי״: נהג האוטובוס שהותקף בהפגנת הימין משחזר",
-      "summary": "כ-70 נוסעים היו באוטובוס כשמפגיני ימין זיהו כי הנהג ערבי, ואחד מהם השליך אבן לעברו. רסיסי השמשה המנופצת חדרו לעיניו ופגעו בראייתו. הילדים באוטובוס פרצו בבכי, ורק במזל נמנע אסון | צפו בתיעודים",
-      "link": "https://www.walla.co.il/news/israel/383966359",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-16T15:35:40.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1399410",
-      "title": "גולן נערך לטיפול באלימות - בן גביר מציב לו גבול משפטי",
-      "summary": "בית משפט השלום הורה לשחרר בתנאים מגבילים את ארבעת החשודים באלימות במחאה בירושלים. המשטרה הודיעה כי תגיש ערר, ובמקביל יאיר גולן יכנס דיון דחוף עם המפכ\"ל",
-      "link": "https://www.maariv.co.il/news/law/article-1399410",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-16T15:35:23.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1399410",
-      "title": "בן גביר נגד גולן - ודורש להחיל עליו את המגבלות שהוטלו עליו",
-      "summary": "בית משפט השלום הורה לשחרר בתנאים מגבילים את ארבעת החשודים באלימות במחאה בירושלים. המשטרה הודיעה כי תגיש ערר, ובמקביל יאיר גולן יכנס דיון דחוף עם המפכ\"ל",
-      "link": "https://www.maariv.co.il/news/law/article-1399410",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-16T15:35:23.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22081885",
-      "title": "הנדסה יפנית מדויקת דורשת יד שמכירה כל פרט: הסוד מאחורי אחזקת מעליות מיצובישי בישראל",
-      "summary": "",
-      "link": "https://www.israelhayom.co.il/mumlazim/article/22081885",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T15:35:21.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383966358",
-      "title": "בעקבות \"פליי דובאי\": האחריות לאבטחת הטיסות הזרות עוברת ידיים",
-      "summary": "שרת התחבורה קרן טרנר הודיעה על העברת האחריות לאבטחת הטיסות הזרות לרת\"א בעקבות מחדל פליי דובאי. מירי רגב טענה כי כבר הורתה על המהלך אף שבעבר התנגדה לו, ורק ימים לפני סיום כהונתה שלחה לטענתה מכתב בנושא",
-      "link": "https://www.walla.co.il/news/israel/383966358",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-16T15:32:00.000Z"
     }
   ]
 }
