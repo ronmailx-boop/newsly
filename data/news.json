@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T20:01:18.353Z",
+  "updatedAt": "2026-12-21T20:16:06.243Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/protesters-block-jerusalem-entrance",
+      "title": "מפגינים ריססו שוטרים במטף כיבוי, המשטרה: \"קוראים להורים לקחת אחריות\"",
+      "summary": "מאות מפגינים נגד הממשלה חסמו לסירוגין הערב את הכניסה לירושלים, וגרמו לעומסי תנועה באזור | המשטרה הכריזה על המחאה כבלתי חוקית ועצרה מספר מפגינים (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/protesters-block-jerusalem-entrance",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-21T20:13:41.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/other-sports/article/22114753",
+      "title": "האלופה האולימפית חשפה: הרקטה שקטעה את הקריירה בישראל",
+      "summary": "ליה אובריאן-אמיקו, שזכתה בשלוש מדליות זהב אולימפיות ואימנה את נבחרת הנערות של ישראל בסופטבול, סיפרה כי אחת משחקניותיה נפצעה מפגיעת רקטה ולא תוכל עוד לשחק: \"היא הייתה מאושפזת במשך חודשים\"",
+      "link": "https://www.israelhayom.co.il/sport/other-sports/article/22114753",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-21T20:12:28.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22114609",
+      "title": "שינוי בקסטרו: הדוגמנית והזמר שיהיו הפנים החדשות של המותג",
+      "summary": "מותג האופנה קסטרו צירף לנבחרת הפרזנטורים שלו את השחקנית והדוגמנית רומי פרנקל ואת הזמר נדב חנציס • המהלך הוא חלק מהתחדשות המותג וממאמץ להתחבר לדור הצעיר",
+      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/22114609",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-21T20:00:04.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/death-notices/rabbi-shmuel-katz-chabad-chicago-dies",
       "title": "טרגדיה כואבת בחב״ד: השליח בן ה-64 נפטר לאחר מחלה קשה",
@@ -267,6 +294,15 @@
     },
     {
       "id": "walla:https://www.walla.co.il/news/politics/383967112",
+      "title": "לאחר שהשפיל הלום קרב בכנסת: התשובה של רם בן ברק",
+      "summary": "יו\"ר ועדת החוץ והביטחון הבהיר כי דבריו לא התייחסו לפציעתו של הלום הקרב. ח\"כ נפתלי בנט תקף את יחס הממשלה למשרתים בעקבות התקרית: \"הממשלה אומרת לציבור המשרת שקורס תחת הנטל: קחו אקמול\"",
+      "link": "https://www.walla.co.il/news/politics/383967112",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-21T19:08:02.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383967112",
       "title": "רם בן ברק השפיל הלום קרב בכנסת: \"כואב לך? תיקח אקמול\"",
       "summary": "יו\"ר ועדת החוץ והביטחון הבהיר כי דבריו לא התייחסו לפציעתו של הלום הקרב. ח\"כ נפתלי בנט תקף את יחס הממשלה למשרתים בעקבות התקרית: \"הממשלה אומרת לציבור המשרת שקורס תחת הנטל: קחו אקמול\"",
       "link": "https://www.walla.co.il/news/politics/383967112",
@@ -417,6 +453,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-21T18:30:14.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/opinions/383967027",
+      "title": "טבילת האש של איזנקוט: ההסכמה על איראן - ועזה",
+      "summary": "פחות משבועיים לאחר כניסתו לתפקיד, ראש הממשלה ניצב בפני המבחן המדיני הראשון שלו. טראמפ מבקש לקדם סדר אזורי חדש, אך המחלוקת על פירוז הרצועה ועיתוי שיקומה עלולה לצמצם את מרחב התמרון הישראלי",
+      "link": "https://www.walla.co.il/news/opinions/383967027",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-21T18:30:00.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/military/383967029",
@@ -29901,33 +29946,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-16T20:21:44.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383966404",
-      "title": "דריסה, \"מוות לערבים\" ו-10 עצורים: מחאת הימין יצאה משליטה",
-      "summary": "נהג אוטובוס ערבי סיפר כי ספג יריקות וגז מדמיע סמוך להפגנה בקריית אתא. נער שנדרס פונה לרמב\"ם עם חבלות קלות. \"טרור יהודי\", אמר יאיר גולן",
-      "link": "https://www.walla.co.il/news/israel/383966404",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-16T20:11:27.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383966404",
-      "title": "אלימות קשה בהפגנת הימין בקריית אתא: נער נדרס, 10 נעצרו",
-      "summary": "כ-200 תומכי ימין בהפגנה. במהלך המחאה נשמעו קריאות \"מוות לערבים\". בתיעוד נראה הנער נשמט ממכסה המנוע של רכב שניסה להיחלץ מהמקום",
-      "link": "https://www.walla.co.il/news/israel/383966404",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-16T20:11:27.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383966404",
-      "title": "אלימות קשה בהפגנת הימין בקריית אתא: נער נדרס ונגרר על הכביש",
-      "summary": "כ-200 תומכי ימין הפגינו בצומת, ובמהלך המחאה נשמעו קריאות \"מוות לערבים\". בתיעוד נראה הנער נשמט ממכסה המנוע של רכב שניסה להיחלץ מהמקום. המשטרה פתחה בחקירה וטרם איתרה את הנער והנהג",
-      "link": "https://www.walla.co.il/news/israel/383966404",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-16T20:11:27.000Z"
     }
   ]
 }
