@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T06:01:01.606Z",
+  "updatedAt": "2026-12-21T06:16:00.035Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/bkugfvibql",
+      "title": "זעם בצה\"ל על החלק במתווה הפטור: \"כבר יש מסלולים לחרדים, לא צריך עוד דיונים\"",
+      "summary": "גורמים שעסקו בגיוס חרדים יוצאים נגד חלק מסעיפי המתווה שמקדמת הממשלה החדשה: \"יש מסגרות, יש מסלולים, יש חטיבה מהדרין. הצבא מוכן\", אמרו מי שפעלו לקידום הגיוס. הם גם מתחו ביקורת על ההחלטה להקים ועדה שתמשיך בדיונים: \"הצבא עשה בשנתיים האחרונות עבודה יסודית\"",
+      "link": "https://www.ynet.co.il/news/article/bkugfvibql",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-21T06:08:36.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/opinions/383966958",
+      "title": "בין עזה לאיראן: המוקשים שמחכים לאיזנקוט אצל טראמפ",
+      "summary": "הפערים סביב עתיד עזה, איראן וההסדרה עם סוריה ולבנון צפויים להציב את ראש הממשלה בפני מבחן מורכב. עליו לבסס את היחסים עם הנשיא האמריקני, בלי להיקלע לעימות פומבי או למלכודת דיפלומטית",
+      "link": "https://www.walla.co.il/news/opinions/383966958",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-21T06:01:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/maariv-lanoar/21-under-21/article/22108172",
+      "title": "הבחירה שלכם: מי חייב לככב בנבחרת ״21 עד 21״ השנה?",
+      "summary": "רגע לפני חשיפת נבחרת ״21 עד 21״ של מעריב לנוער, שלחנו את ברבוריתה למשאל רחוב כדי לגלות מי לדעתכם חייב להיות בנבחרת השנה",
+      "link": "https://www.israelhayom.co.il/maariv-lanoar/21-under-21/article/22108172",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-21T06:00:10.000Z"
+    },
+    {
       "id": "walla:https://www.walla.co.il/healthy/nutritionanddiet/383966897",
       "title": "בלי זריקות ובלי לספור קלוריות: המכשיר שגרם לאנשים לאכול פחות",
       "summary": "בזמן ש-24 משתתפים נשנשו מול המסך, החוקרים הצמידו לצווארם מכשיר שהעביר פולסים חשמליים עדינים. הם אכלו כמעט 10% פחות והרגישו שבעים באותה מידה. מה שהפתיע את החוקרים היה דווקא משך הנשנוש",
@@ -39,6 +66,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-21T05:55:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/article/22108144",
+      "title": "ג'ייסון טייטום התפוצץ ברבע האחרון: ניצחון תשיעי ברציפות לבוסטון",
+      "summary": "כוכב הסלטיקס קלע 14 נקודות רצופות ברבע האחרון בדרך ל-115:118 על דטרויט • הופעות מוצלחות גם לוויקטור ומבניאמה וסטף קרי • ניצחון ו-5 נקודות לדני וולף, הפסד ו-2 נקודות לעמנואל שארפ",
+      "link": "https://www.israelhayom.co.il/sport/article/22108144",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-21T05:53:54.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/israel-news/winter-steps-back-warming-strong-winds-north",
@@ -66,6 +102,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-21T05:38:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22108086",
+      "title": "שוב בתמונה: הפועל ירושלים בשיחות לקבלת רישיון ביורוליג",
+      "summary": "האדומים אופטימיים שההחלטה בשבוע שעבר לא לתת רישיון לאף קבוצה, כולל להפועל תל אביב, יצרה פתח לערבוב הקלפים מחדש • ההערכות הן שרק ישראלית אחת תקבל את הרישיון, אלו היתרונות של המועדון מהבירה",
+      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22108086",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-21T05:36:29.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/tech/tech-news/383966940",
@@ -28920,96 +28965,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-16T06:17:49.000Z"
-    },
-    {
-      "id": "walla:https://food.walla.co.il/item/3879662",
-      "title": "הכול באותו סיר - וביי: שלושה פינוקים חורפיים וזריזים",
-      "summary": "סיר עם עוף ותפוחי אדמה שנמסים מרכות, תבשיל חורפי מחמם של אורז עם עוף ופטריות, או תבנית מלאה בכל טוב שילדים אוהבים | 3 תבשילים מהירים שמכינים בסיר אחד, בלי לעמוד שעות במטבח או למלא את הכיור בכלים",
-      "link": "https://food.walla.co.il/item/3879662",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-16T06:12:00.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1399193",
-      "title": "לקראת פגישת איזנקוט וטראמפ: \"זו יכולה להיות המבוכה באירוע הזה\"",
-      "summary": "לצד הסוגיה האיראנית, הממשל האמריקאי מצפה להתקדמות גם בסוריה, בלבנון ובעזה. העיתונאי עמיחי שטיין התייחס להיערכות בישראל לפגישה ולחשש מהפתעות מצד הנשיא האמריקאי",
-      "link": "https://www.maariv.co.il/news/politics/article-1399193",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-16T06:11:49.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1399193",
-      "title": "רגע לפני הפגישה עם טראמפ: התרחיש שעלול להביך את איזנקוט",
-      "summary": "לצד הסוגיה האיראנית, הממשל האמריקאי מצפה להתקדמות גם בסוריה, בלבנון ובעזה. העיתונאי עמיחי שטיין התייחס להיערכות בישראל לפגישה ולחשש מהפתעות מצד הנשיא האמריקאי",
-      "link": "https://www.maariv.co.il/news/politics/article-1399193",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-16T06:11:49.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22076069",
-      "title": "אוריין גורן הרשים את הקטלאנים - ולא רק בזכות הכדורגל",
-      "summary": "בטלוויזיה הקטלאנית הקדישו כתבה לקשר הישראלי בעקבות הופעת הבכורה במדי ברצלונה, והתלהבו במיוחד מהשליטה שלו בשפה המקומית • גם אלופת ספרד פרסמה סרטון שלו והחמיאה • על כר הדשא: 20 מסירות מוצלחות מתוך 21",
-      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22076069",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T06:11:17.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/skyzvckz7x",
-      "title": "בניסיון לעודד מרד בליכוד: החוק שעשוי לשנות את כללי המשחק בכנסת",
-      "summary": "פרסום ראשון: בצל קריאות ליברמן למרד בליכוד, 5 חברי כנסת מישראל ביתנו יזמו תיקון לחוק שיאפשר התפצלות של שני חברי כנסת ממפלגה - גם אם אינם מהווים שליש מהסיעה. המטרה: להשיג מורד נוסף מלבד ברקת. עם זאת, החוק עלול לסכן גם את הקואליציה ולהקל גם על המורדים משורותיה. בליכוד עקצו: \"אולי נתמוך\"",
-      "link": "https://www.ynet.co.il/news/article/skyzvckz7x",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-16T06:10:50.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/skyzvckz7x",
-      "title": "בניסיון לעודד מרד בליכוד: החוק שישנה את כללי המשחק בכנסת",
-      "summary": "פרסום ראשון: בצל קריאותיו של ליברמן למרד בליכוד, 5 חברי כנסת מישראל ביתנו יזמו תיקון לחוק שיאפשר התפצלות של שני חברי כנסת ממפלגה - גם אם אינם מהווים שליש מהסיעה. המטרה: להשיג מורד נוסף מלבד ברקת. עם זאת, החוק עלול לסכן גם את הקואליציה. וגם: הסעיף שנועד להקל על הח\"כים שעזבו את בנט",
-      "link": "https://www.ynet.co.il/news/article/skyzvckz7x",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-16T06:10:50.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3879654",
-      "title": "הופעת בכורה אחת, שלל מחמאות: אוריין גורן כובש את קטלוניה",
-      "summary": "אחרי הבכורה מול סראגוסה, בקטלוניה מתלהבים מהישראלי בן ה-17: \"שם שעוד ידברו עליו בהווה ובעתיד הקרוב של ברצלונה\"",
-      "link": "https://sports.walla.co.il/item/3879654",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-16T06:08:00.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3879654",
-      "title": "\"תכשיט, פנינה, יהלום\". בברצלונה מתמוגגים מאוריין גורן",
-      "summary": "אחרי הבכורה מול סראגוסה, בקטלוניה מתלהבים מהישראלי בן ה-17: \"שם שעוד ידברו עליו בהווה ובעתיד הקרוב של ברצלונה\"",
-      "link": "https://sports.walla.co.il/item/3879654",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-16T06:08:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22076200",
-      "title": "דרמלוסופי (Dermalosophy): מה חשוב לדעת על המותג, איך בונים שגרת טיפוח ואיפה קונים",
-      "summary": "",
-      "link": "https://www.israelhayom.co.il/mumlazim/article/22076200",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-16T06:05:49.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1399191",
-      "title": "המתקפה של הליכוד עומדת במבחן: מועצת השלום מציגה גרסה אחרת - ומזכירה את נתניהו",
-      "summary": "בעקבות מתקפת הליכוד על ממשלת איזנקוט והאשמתה בכניעה ללחצים בין-לאומיים, הבהירה מועצת השלום כי המהלכים המקודמים כעת בעזה תואמים את ההסכמות שהושגו עוד בתקופת ממשלת נתניהו",
-      "link": "https://www.maariv.co.il/news/politics/article-1399191",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-16T06:03:21.000Z"
     }
   ]
 }
