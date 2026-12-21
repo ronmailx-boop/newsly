@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T23:16:17.112Z",
+  "updatedAt": "2026-12-21T23:30:55.603Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,15 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/israel-news/eisenkot-flies-for-visit-with-trump",
+      "title": "כך המריא איזנקוט הלילה בכנף ציון- לביקור בזק אצל הנשיא טראמפ",
+      "summary": "ראש הממשלה גדי איזנקוט המריא הלילה לפלורידה, לביקור בזק בארצות הברית במסגרתו יפגש עם הנשיא דונלד טראמפ | צפו בתיעוד מהגעתו למטוס ומהדברים שאמר בטרם ההמראה (מדיני)",
+      "link": "https://www.kikar.co.il/israel-news/eisenkot-flies-for-visit-with-trump",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-21T23:26:48.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/scoop-news/95552",
       "title": "רוכב אופנוע נפגע מרכב בכביש 55 סמוך לצומת צופים, 3 פצועים",
       "summary": "בשעה 23:33 התקבל דיווח במוקד 101 של מד\"א במרחב ירקון על רוכב אופנוע שנפגע מרכב בכביש 55 בסמוך לצומת צופים. חובשים ופרמדיקים מעניקים טיפול רפואי ומפנים לבתי החולים מאיר ובילינסון 3 פצועים: גבר כבן 50 במצב קשה, מורדם ומונשם עם חבלת ראש, ו-2 פצועים נוספים במצב קל.",
@@ -57,6 +66,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-21T23:03:18.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22114974",
+      "title": "תאונה קשה בכביש 55: רוכב אופנוע נפצע באורח קשה",
+      "summary": "רוכב האופנוע, כבן 50, נמצא מוטל בתעלה בצד הדרך כשהוא מחוסר הכרה וסובל מחבלת ראש קשה • שני פצועים נוספים נפגעו באורח קל ופונו לבתי החולים מאיר ובילינסון",
+      "link": "https://www.israelhayom.co.il/news/local/article/22114974",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-21T22:45:05.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/world/383967130",
@@ -120,6 +138,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-21T21:39:10.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1401160",
+      "title": "חקירת הפיצוץ בנמל ביירות בהתפתחות גדולה: צווי מעצר נגד עשרות בכירים",
+      "summary": "לאחר שנים של לחצים פוליטיים ואיומים מצד חיזבאללה, הושלמה חקירת האסון בנמל ביירות. ממצאי החקירה מצביעים על שורת כשלים ומחדלים, שבהם היו מעורבים בכירים בצמרת השלטון והביטחון",
+      "link": "https://www.maariv.co.il/news/world/article-1401160",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-21T21:32:58.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1401160",
@@ -1722,6 +1749,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-21T16:57:10.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1401093",
+      "title": "גדי איזנקוט המריא לארה\"ב: \"לחזק את ביטחון מדינת ישראל\"",
+      "summary": "ראש הממשלה גדי איזנקוט המריא לפלורידה במטוס כנף ציון | שעות לפני כן, תקפו בלשכת ראש הממשלה את ראש האופוזיציה בנימין נתניהו ועקצו: \"אנחנו פחות בעניין ספרטה\"",
+      "link": "https://www.maariv.co.il/news/politics/article-1401093",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-21T16:55:39.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1401093",
@@ -30090,24 +30126,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-16T23:49:13.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383966411",
-      "title": "הכנסת אישרה סופית את ביטול חוק התקשורת",
-      "summary": "בהצעה לביטול החוק שהוגשה על ידי ח״כ אחמד טיבי, נטען כי אף שהחוק המקורי נועד לחולל רפורמה מקיפה בשוק התקשורת בישראל, הליך החקיקה שלו התאפיין בשורה של קשיים, תקלות ופגמים",
-      "link": "https://www.walla.co.il/news/politics/383966411",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-16T23:22:01.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1399508",
-      "title": "סופית: הכנסת ביטלה את חוק השידורים של שלמה קרעי",
-      "summary": "בתום פיליבסטר של כ-14 שעות אישרה הכנסת בקריאה שנייה ושלישית את ביטול חוק השידורים של שר התקשורת היוצא שלמה קרעי. בעקבות ההחלטה, הרשות השנייה ומועצת הכבלים והלוויין ימשיכו לפעול במתכונתן הנוכחית",
-      "link": "https://www.maariv.co.il/news/politics/article-1399508",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-16T23:21:29.000Z"
     }
   ]
 }
