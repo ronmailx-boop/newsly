@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T10:15:49.546Z",
+  "updatedAt": "2026-12-22T10:31:15.662Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,51 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/yeshiva-graduate-secret-security-role",
+      "title": "בלי רקע בתכנות: כך הגיע בוגר ישיבה לתפקיד ביטחוני חשאי",
+      "summary": "איך בוגר ישיבה בלי שום רקע במחשבים מוצא את עצמו בלב העשייה הטכנולוגית של מערכת הביטחון, וכל זאת תוך כדי שמירה על אורח חיים חרדי? וכמה תלמידים כבר עברו את המסלול הזה? (חרדים)",
+      "link": "https://www.kikar.co.il/haredim-news/yeshiva-graduate-secret-security-role",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-22T10:28:51.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/security-news/idf-shin-bet-gaza-weapons-sites-destroyed",
+      "title": "2 אתרי ייצור אמל\"ח של חמאס הושמדו כליל בעזה: זו המטרה שמאחורי התקיפה",
+      "summary": "הכוחות תקפו אמש שני אתרים לייצור אמצעי לחימה בנוצאירת ובעיר עזה • הפעולה בוצעה לאחר שזוהתה פעילות של מחבלי חמאס במקום (תקיפה והגנה)",
+      "link": "https://www.kikar.co.il/security-news/idf-shin-bet-gaza-weapons-sites-destroyed",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-22T10:21:23.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/95625",
+      "title": "שריפה במבנה מגורים בביתר עילית, שלוש נפגעות שאפו עשן",
+      "summary": "צוותי איחוד הצלה הוזעקו לרחוב דברי חיים בביתר עילית עקב שריפה במבנה מגורים. סיוע רפואי ראשוני ניתן לאישה בת 40, לצעירה כבת 30 ולנערה כבת 15, שנפגעו באורח קל לאחר ששאפו עשן.",
+      "link": "https://www.kikar.co.il/scoop-news/95625",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-22T10:19:05.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/political-news/zelensky-fp7-ballistic-missile-first-strike",
+      "title": "זלנסקי חשף: תקפנו לראשונה מטרה רוסית באמצעות טיל בליסטי אוקראיני",
+      "summary": "נשיא אוקראינה חושף: הטיל הבליסטי מתוצרת מקומית פגע במטרה צבאית רוסית • מדובר בדגם FP-7, התקיפה הראשונה מסוגה | המטרה עצמה לא נחשפה (בעולם)",
+      "link": "https://www.kikar.co.il/political-news/zelensky-fp7-ballistic-missile-first-strike",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-22T10:18:03.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/95623",
+      "title": "צה\"ל ושב\"כ השמידו שני אתרים לייצור אמצעי לחימה של חמאס ברצועת עזה",
+      "summary": "צה\"ל ושב\"כ תקפו אמש (ב') במרחבים נוציראת והעיר עזה והשמידו שני אתרים לייצור אמצעי לחימה. התקיפות בוצעו לאחר שזוהתה באתרים פעילות של מחבלי חמאס, ונועדו למנוע את שיקום יכולות הייצור של הארגון. כוחות הביטחון בפיקוד הדרום פרוסים במרחב בהתאם להסכם וימשיכו לפעול להסרת כל איום מיידי.",
+      "link": "https://www.kikar.co.il/scoop-news/95623",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-22T10:17:04.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/haredim-news/yeshiva-graduate-code-reaches-secret-defense",
       "title": "בוגר ישיבה מעיד: \"לא האמנתי שקוד שלי יגיע למערכת ביטחונית סודית\"",
@@ -286,7 +331,7 @@
     {
       "id": "walla:https://www.walla.co.il/news/politics/383967188",
       "title": "השליח של נתניהו: כ\"ץ הציג לרב הירש את תוכניות התקיפה באיראן",
-      "summary": "לוואלה נודע כי שר הביטחון לשעבר נפגש בחשאי עם מנהיג דגל התורה והציג בפניו מידע ביטחוני רגיש, בניסיון למנוע את הקמת ממשלת איזנקוט",
+      "summary": "שר הביטחון לשעבר נפגש בחשאי עם מנהיג דגל התורה והציג בפניו מידע ביטחוני רגיש, בניסיון למנוע את הקמת ממשלת איזנקוט",
       "link": "https://www.walla.co.il/news/politics/383967188",
       "source": "וואלה",
       "sourceKey": "walla",
@@ -1686,6 +1731,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-22T06:55:17.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/travel/news-travel/383967153",
+      "title": "שני דובי קוטב, אם וגור, נורו למוות כשהגיעו לאיסלנד על קרח צף",
+      "summary": "החיפושים אחרי הדובים נמשכו שעות ועוררו חשש בקרב תושבי חצי האי סקאגי שבצפון המדינה. ההחלטה לירות בהם התקבלה משום שמדובר בטורפים בלתי צפויים, שהימצאותם בקרבת בני אדם מהווה סכנה",
+      "link": "https://www.walla.co.il/travel/news-travel/383967153",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-22T06:50:38.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22115352",
@@ -30315,114 +30369,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-17T10:34:08.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/b1uhaqwbxg",
-      "title": "המסר של יעקב אשר לשני ה\"מורדים\" - ואזהרתו: \"זה יפגע בנו\"",
-      "summary": "יו\"ר יהדות התורה אמר בישיבת הסיעה לחברי הכנסת פרוש ושטארק שהתנגדו להקמת הממשלה כי ישנו חשש שאם לא יתחילו להצביע עם הקואליציה - הדבר יעמיד בספק את יישום ההסכם הקואליציוני עם ישר. כך נודע ל-ynet. \"אנחנו צריכים לעמוד בסיכומים\", ציין. גם איזנקוט מנסה להכניס את השניים לקואליציה",
-      "link": "https://www.ynet.co.il/news/article/b1uhaqwbxg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-17T10:29:29.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22086518",
-      "title": "אלי שרעבי מצא אהבה חדשה – והגיע הזמן שכולנו נניח לו",
-      "summary": "אחרי שחשף את הזוגיות החדשה שלו עם העיתונאית האמריקאית אליסין קמרוטה, אלי שרעבי מצא את עצמו שוב במרכזו של דיון ציבורי הפעם על האישה שבחר לאהוב • בין התגובות המחבקות לעוינות, השאלות על יהדותה והניסיון לבחון את הבחירה שלו נדמה שהציבור שכח דבר פשוט: הסיפור של שרעבי אולי נגע בכולנו אבל החיים שלו לא שייכים לנו",
-      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22086518",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-17T10:27:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22086518",
-      "title": "אלי שרעבי מצא אהבה חדשה - והגיע הזמן שהציבור יניח לו",
-      "summary": "אחרי שחשף את הזוגיות החדשה שלו עם העיתונאית האמריקאית אליסין קמרוטה, אלי שרעבי מצא את עצמו שוב במרכזו של דיון ציבורי הפעם על האישה שבחר לאהוב • בין התגובות המחבקות לעוינות, השאלות על יהדותה והניסיון לבחון את הבחירה שלו נדמה שהציבור שכח דבר פשוט: הסיפור של שרעבי אולי נגע בכולנו אבל החיים שלו לא שייכים לנו",
-      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22086518",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-17T10:27:07.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1399687",
-      "title": "\"זה גזר דין מוות\": האיום של איזנקוט שהכניס את החרדים לממשלה",
-      "summary": "בפאנל הפרשנים ב-103FM, יענקי פרבר ואבי סולומון ניתחו מדוע יהדות התורה הצטרפה לממשלת איזנקוט ומה יכריע את פרוש ושטארק. פרבר: \"אם אתם לא בממשלה, אין תקציב לחינוך החרדי\"",
-      "link": "https://www.maariv.co.il/news/politics/article-1399687",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-17T10:26:16.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1399690",
-      "title": "צעדים אחרונים אל מטוס הF-35: טורקיה תתחיל בהעברת הנשק הרוסי",
-      "summary": "משרד ההגנה הטורקי הודיע כי לאחר השלמת העברת מערכות ה-S-400 הרוסיות ניתן יהיה לקדם במקביל את הסרת הסנקציות האמריקאיות ואת רכש מטוסי החמקן. המכשול המשפטי בקונגרס עדיין נותר בעינו",
-      "link": "https://www.maariv.co.il/news/world/article-1399690",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-17T10:26:06.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22086468",
-      "title": "\"אני לא בטוח שסקאריולו יותר טוב מאיטודיס בכדורסל\"",
-      "summary": "בפרק החדש של פודקאסט \"על הבאזר\" התייחס פיני גרשון למשבר בהפועל תל אביב, ביקר את ההתנהלות סביב חילופי המאמנים ומיציץ', והטיל ספק במאמן החדש • \"מי שניהל את הסיטואציה הזאת, ניהל אותה רע\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22086468",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-17T10:25:36.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/films/article/22086127",
-      "title": "\"חולית 3\": סרט ענק ומרהיב - אבל השאלה אם הוא מעניין",
-      "summary": "דני וילנב חותם את הטרילוגיה עם עוד מפגן קולנועי גרנדיוזי, מוזיקה מונומנטלית ודימויים עוצרי נשימה • אלא שמתחת לכל הפאר הזה מסתתר סרט קר, מנוכר וחסר ריגוש, שמתקשה לספק תמורה לצופים",
-      "link": "https://www.israelhayom.co.il/culture/films/article/22086127",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-17T10:24:08.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22086693",
-      "title": "\"הם הפסידו בכוונה\": שער האליפות המפורסם בעולם מעורר סערה",
-      "summary": "יותר מ-14 שנה אחרי אחד הרגעים הגדולים בתולדות הפרמייר ליג, כוכב העבר של מנצ'סטר יונייטד פטריס אברה טוען כי שחקני קווינס פארק ריינג'רס אפשרו במכוון למנצ'סטר סיטי לזכות באליפות ב-2012 • נדום אונואה, ששיחק באותו משחק היסטורי, הגיב בחריפות: \"טענה מגוחכת\"",
-      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22086693",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-17T10:23:33.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/tech/tech-news/383966485",
-      "title": "יחסוך לכם זמן וכסף: העוזר החדש של מטא נחת בישראל",
-      "summary": "סוכן ה-AI של מטא מגיע לישראל ויכול לתכנן חופשות, להשוות מחירים ולבצע משימות גם כשאתם לא מול המסך. עם חיבור לאינסטגרם, לוואטסאפ ולשירותים ישראליים, מה אפשר לעשות איתו וכמה זה עולה?",
-      "link": "https://www.walla.co.il/tech/tech-news/383966485",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-17T10:23:31.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/tech/tech-news/383966485",
-      "title": "יתכנן חופשות, ישווה מחירים וינהל את היומן: מטא משיקה את Muse",
-      "summary": "סוכן ה-AI של מטא מגיע לישראל ויכול לתכנן חופשות, להשוות מחירים ולבצע משימות גם כשאתם לא מול המסך. עם חיבור לאינסטגרם, לוואטסאפ ולשירותים ישראליים, מה אפשר לעשות איתו וכמה זה עולה?",
-      "link": "https://www.walla.co.il/tech/tech-news/383966485",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-17T10:23:31.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/other/article/22086557",
-      "title": "לאחר שאיימה להתנקש בנשיא: סגנית הנשיא בפיליפינים הודחה",
-      "summary": "הסנאט הכריע במשפט ההדחה של שרה דוטרטה, בתו של מנהיג המדינה לשעבר ופוליטיקאית שנויה במחלוקת • למרות שעמדו נגדה שורה של אישומים, היא הורשעה לבסוף בהחזקת נכסים ללא הצהרה",
-      "link": "https://www.israelhayom.co.il/news/world-news/other/article/22086557",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-17T10:19:01.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/transportation/article/22086420",
-      "title": "אחרי המשחק האלים בטדי: נהגי סופרבוס בירושלים מאיימים בשביתה",
-      "summary": "בעקבות תקיפת נהגים לאחר משחק הכדורגל בין בית\"ר ירושלים להפועל תל אביב, איגוד ועדי התחבורה בכוח לעובדים מאיים להשבית את קווי סופרבוס בירושלים • דרישות הנהגים כוללות הצבת מאבטחים ושינוי מסלולי האוטובוסים בסמוך לאצטדיון",
-      "link": "https://www.israelhayom.co.il/news/transportation/article/22086420",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-17T10:16:10.000Z"
     }
   ]
 }
