@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T20:16:00.366Z",
+  "updatedAt": "2026-12-22T20:31:18.626Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,42 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/news/ashdod-protest-riot-arson-arrests",
+      "title": "הפגנה סוערת במיוחד באשדוד: 12 חשודים נעצרו - רובם קטינים",
+      "summary": "מחאה באשדוד הידרדרה להתפרעות אלימה עם הצתות ונזק לרכוש • משטרה ומג\"ב פעלו להשבת הסדר ועצרו 12 חשודים, רובם קטינים | אין נפגעים (משטרה)",
+      "link": "https://www.kikar.co.il/news/ashdod-protest-riot-arson-arrests",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-22T20:23:15.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/hkdfv8u117e",
+      "title": "גבר נרצח ביריות ביפו",
+      "summary": "מוחמד סאלח מחאמיד בן ה-34 נורה למוות ברחוב ניסים איסקוב, 9 שנים אחרי אחיו מוסא. 222 קורבנות בחברה הערבית ב-2026, 12 מהם ביפו",
+      "link": "https://www.ynet.co.il/news/article/hkdfv8u117e",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-22T20:14:11.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/celebs/worldwide/383967237",
+      "title": "בריטני ספירס יוצאת להגנת האקס: \"תעזבו את ג'סטין בשקט\"",
+      "summary": "שלוש שנים אחרי שחשפה בספרה את ההפלה שעברה במהלך הזוגיות עם ג'סטין טימברלייק, נסיכת הפופ יוצאת להגנתו ומתחרטת על חשיפת הפרטים האינטימיים",
+      "link": "https://www.walla.co.il/celebs/worldwide/383967237",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-22T20:14:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383967311",
+      "title": "הפגנות הימין: הצתות, עצורים ואלימות במספר מוקדים",
+      "summary": "אשדוד: מפגינים פגעו ברכוש והציתו אש ליד בתי עסק | חיפה: נהג אוטובוס ערבי הותקף ונחבל בראשו | ירושלים: שוטרים פועלים לפיזור הפרת סדר",
+      "link": "https://www.walla.co.il/news/israel/383967311",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-22T20:12:00.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/hasidism/zvhill-marks-or-avraham-hilula-grandson-leads",
       "title": "בצל נכדו ממלא מקומו; כך ציינו בזוועהיל את הילולת ה'אור אברהם'",
@@ -122,6 +158,15 @@
       "pubDate": "2026-12-22T20:10:05.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22121429",
+      "title": "האלימות לא עוצרת: נהג ערבי נוסף הותקף בחיפה",
+      "summary": "גבר ערבי בשנות ה-50 לחייו פונה לרמב\"ם עם פציעה בראשו לאחר שלדבריו הותקף בידי נערים בחיפה • רק הבוקר פורסם תיעוד מירושלים שבו נוסעת יהודייה פעלה למנוע את תקיפתו של נהג מונית ערבי במהלך הפגנה",
+      "link": "https://www.israelhayom.co.il/news/crime/article/22121429",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-22T20:06:27.000Z"
+    },
+    {
       "id": "walla:https://www.walla.co.il/news/world/383967309",
       "title": "שעתיים לפגישה: טראמפ יבקש לזרז את דילול כוחות צה״ל בלבנון",
       "summary": "נשיא ארה\"ב מבקש לקדם את יישום ההסכם שנחתם ביוני ולהעביר בהדרגה את האחריות הביטחונית בדרום לבנון לידי צבא המדינה. בלשכת רה\"מ מבהירים כי כל החלטה ביטחונית בגזרה תיגזר מהתקדמות פירוק חיזבאללה מנשקו",
@@ -141,12 +186,30 @@
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22121400",
+      "title": "דיווח בארה\"ב: הפיצוץ במפעל חומרי הנפץ בסרביה - מתקפת כטב\"מים רוסית",
+      "summary": "ה\"ניו יורק טיימס\" דיווח מפי מקורות מודיעין מערביים כי החשד הוא שהקרמלין הורה על פעולת חבלה שעלתה בחייהם של 20 בני אדם וגרמה למאות פצועים • בבלגרד טרם הגיבו לחשדות",
+      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22121400",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-22T19:56:50.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22121400",
       "title": "דיווח בארה\"ב: הפיצוץ מפעל חומרי הנפץ בסרביה - מתקפת כטב\"מים רוסית",
       "summary": "ה\"ניו יורק טיימס\" דיווח מפי מקורות מודיעין מערביים כי החשד הוא שהקרמלין הורה על פעולת חבלה שעלתה בחייהם של 20 בני אדם וגרמה למאות פצועים • בבלגרד טרם הגיבו לחשדות",
       "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22121400",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-22T19:56:50.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/syjvzlu117g",
+      "title": "נערים תקפו נהג אוטובוס דרוזי בחיפה, ונמלטו: \"המצב הפך לבלתי נסבל\"",
+      "summary": "נהג האוטובוס הותקף במהלך עבודתו, ופונה לבית החולים. המשטרה פתחה בחקירה ומחפשת אחר הנערים. תושבים שיתפו: \"יש לפעול מיידית כדי לעצור את גל התקיפות הגזעניות\"",
+      "link": "https://www.ynet.co.il/news/article/syjvzlu117g",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-22T19:53:24.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/syjvzlu117g",
@@ -30378,33 +30441,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-17T20:31:43.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/stage/383966463",
-      "title": "ביקש שיר, העיף את הזמר מהבמה - ושלח אותו לניתוח",
-      "summary": "הלהקה דווקא נענתה לבקשה, אבל האורח השיכור התעקש על ההקדשה. לטענת הנגנים, אורחים נוספים תקפו אותם כשניסו לעכב אותו. המשטרה ליוותה אותם החוצה ומי שהזמין את ההופעה שילם גם על האשפוז",
-      "link": "https://www.walla.co.il/entertainment/stage/383966463",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-17T20:27:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/lubavitcher-rebbe-aftermath-court-victory",
-      "title": "מה שראיתי אצל הרבי מליובאוויטש בימים שאחרי הניצחון בבית המשפט",
-      "summary": "הוא נסע אז עם בני הישיבה במונטריאול ישר אל הרבי מליובאוויטש, היה בשיחה שנאמרה אחרי מנחה ובהתוועדות של שבת פרשת ויגש, ומשחזר אותן | שיעורו של המשפיע הרב אשר פרקש בעקבות ה' בטבת (חסידות)",
-      "link": "https://www.kikar.co.il/haredim-news/lubavitcher-rebbe-aftermath-court-victory",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-17T20:22:47.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/22091940",
-      "title": "ישראל צריכה להבהיר שהיא מתמקדת באתגרי העתיד ולא במלחמות העבר",
-      "summary": "איזנקוט צריך להגיע לפגישה עם נשיא ארה\"ב עם עמדה סדורה בנוגע לעזה, איו\"ש, סוריה, לבנון ואיראן • על רה\"מ לגבש אסטרטגיה חדשה מול ציר האחים המוסלמים: פקיסטן-טורקיה-קטאר • האתגר הגדול טמון גם בסוריה, כשבינתיים ישראל מתעלמת מהצהרות א־שרע בקשר לשליטה בגולן כפי שהתעלמה מדברי הרהב של סינוואר",
-      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22091940",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-17T20:19:30.000Z"
     }
   ]
 }
