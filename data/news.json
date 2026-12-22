@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:41:32.297Z",
+  "updatedAt": "2026-12-22T11:45:56.178Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/dayan-haamet/mari-miriam-hadida-obituary",
+      "title": "פעמיים \"אם השנה\": העדויות שנחשפו בשבעה ריגשו את כל המשפחה",
+      "summary": "גידלה תשעה ילדים, שלושה אחים וילדה עם מוגבלות שכלית • זכתה פעמיים בתואר 'אם השנה' | הסתלקותה של אישה שביתה היה פתוח לכל (חרדים)",
+      "link": "https://www.kikar.co.il/dayan-haamet/mari-miriam-hadida-obituary",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-22T11:43:55.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1401346",
+      "title": "ינון מגל מצא חבר חדש בגוש האמוני – דווקא מיש עתיד",
+      "summary": "ח\"כ ולדימיר בליאק התייחס להבטחות הבחירות של גוש השינוי, הודה כי טרם ברור כיצד ייראה חוק הגיוס החדש וסיפק הצצה ללוח הזמנים הצפוף של העברת תקציב המדינה",
+      "link": "https://www.maariv.co.il/news/politics/article-1401346",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-22T11:40:11.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/haredim-news/rosh-yeshiva-kitchen-story-beer-yehuda-event",
       "title": "מה עשה ראש הישיבה במטבח? הסיפור המרגש שנחשף בכנס החירום ב'באר יהודה'",
       "summary": "בימים שלאחר השריפה שפגעה בבניין הישיבה בסנהדריה בירושלים, התכנסו הורים, בוגרים ותלמידים לכינוס מרגש ומאחד • הרגע המטלטל: דמעותיו של ראש הישיבה, הגאון רבי יצחק טופיק, על הבניין השומם, וסיפור המסירות הטלפונית של ראש הישיבה הגאון רבי אליהו טופיק לבחורי הישיבה (חרדים)",
@@ -39,6 +57,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-22T11:35:43.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1401343",
+      "title": "נתניהו ואיזנקוט מציגים גרסאות הפוכות על איראן - עד שמגיעים לתשובה של הרמטכ\"ל",
+      "summary": "בלשכת נתניהו טוענים כי מועדי התקיפה באיראן הוצגו לאיזנקוט בחפיפה. בלשכתו מתעקשים כי נודע להם על ההנחיה רק כעבור עשרה ימים. שלוש המחלוקות המרכזיות בין הלשכות – גרסה מול גרסה",
+      "link": "https://www.maariv.co.il/news/politics/article-1401343",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-22T11:34:45.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/bjrt60d117g",
@@ -219,6 +246,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-22T11:12:37.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/israel/article-1401333",
+      "title": "36.5 קמ\"ש בלבד: איילון, כביש 4 וכביש 6 - מפת הפקקים של ישראל",
+      "summary": "נתוני ווייז לשנת 2026 חושפים עלייה של כ-15% במספר הנסיעות לצד ירידה במהירות הממוצעת בכבישים. באילו שעות נרשמים עומסי השיא ובאילו כבישים התקבלו הכי הרבה דיווחים על תאונות",
+      "link": "https://www.maariv.co.il/news/israel/article-1401333",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-22T11:12:04.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/israel/article-1401333",
@@ -30468,42 +30504,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-17T11:48:11.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22087329",
-      "title": "מלחמת אחים היא מודל עסקי גלובלי, מי מרוויח ממנה? התשובה המפתיעה",
-      "summary": "מאמריקה ועד שוודיה, מפרו ועד בריטניה – מערכות הבחירות מוכרעות על חודו של אחוז • זה לא באג, זה פיצ'ר: לרשתות החברתיות יש אינטרס שהקרב הפוליטי יהיה אכזרי, צמוד ודוחה כל אחדות • וגם: מי נמצא ב\"גוש הנייד\"? המפה הפוליטית החדשה של ישראל",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22087329",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-17T11:45:38.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22087404",
-      "title": "סם אונס, 270 אלף שקלים ורכב יוקרה: תושב רמת גן נעצר בחשד להברחה מצ'כיה",
-      "summary": "החשוד, בשנות ה-40 לחייו, נעצר כשהגיע לאסוף מכולה שבה לפי החשד הוסתרו כ-1,500 ליטרים של GBL • את החקירה הסמויה ניהלו המשטרה ויחידות האכיפה של בית מכס חיפה, והרכב נתפס לצורך בחינת הליכי חילוט",
-      "link": "https://www.israelhayom.co.il/news/crime/article/22087404",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-17T11:43:50.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/eilat-royal-beach-car-crash-glass-wall",
-      "title": "תיעוד דרמטי מאילת: הנהג התבלבל בין גז לברקס - וצנח דרך זגוגית לקומה התחתונה",
-      "summary": "אירוע חריג התרחש הבוקר באילת כאשר רכב שסטה בכניסה למלון פרץ את מחיצת הזכוכית וצנח | הרכב נחת במפלס התחתון ופגע ברכב חונה בחניון | למרבה הנס, שני בני זוג נפצעו באורח קל (בארץ)",
-      "link": "https://www.kikar.co.il/news/eilat-royal-beach-car-crash-glass-wall",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-17T11:43:03.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/magazine/shishabat/article/22087374",
-      "title": "ייתכן וזו התשובה למה יש כל כך הרבה קומיקאים יהודיים",
-      "summary": "‏בעקבות \"הבדחן\" - סרטם המדובר של גידי דר ושולי רנד - יוצא קובי אריאלי, בדחן יהודי בעצמו, לסיור במקורות החידוד והשנינה היהודיים שהפכו לשפה שהיא הרבה יותר מקומדיה • בין וודי אלן לשלום עליכם הוא מוצא את המנוע שרואה בהומור את מה שהוא אמור להיות: שפה הישרדותית",
-      "link": "https://www.israelhayom.co.il/magazine/shishabat/article/22087374",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-17T11:42:57.000Z"
     }
   ]
 }
