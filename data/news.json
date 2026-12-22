@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T20:46:05.718Z",
+  "updatedAt": "2026-12-22T21:01:07.059Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "walla:https://www.walla.co.il/tech/tech-news/383967302",
+      "title": "אחרי החסימה: אינסטינקט חזר לפעילות בוואטסאפ בישראל",
+      "summary": "מטא החלה להשיב את הגישה לסוכן הבינה המלאכותית, לאחר התערבות רשות התחרות וצו המניעה שהוציא בית הדין. במקביל, בדיקת התנהלותה של ענקית הטכנולוגיה צפויה להימשך",
+      "link": "https://www.walla.co.il/tech/tech-news/383967302",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-22T20:53:00.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/scoop-news/95760",
       "title": "שבעה פצועים קל בתאונת דרכים בכביש 35 סמוך לברכיה",
@@ -87,6 +96,15 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1401518",
+      "title": "ירו על רוכב האופנוע שאיבד שליטה - החשד לחיסול ביפו",
+      "summary": "צוותי מד\"א שהוזעקו לזירת הירי ברחוב איסקוב ביצעו בגבר פעולות החייאה ופינו אותו לבית החולים במצב אנוש, שם נקבע מותו. המשטרה פתחה בחקירה ובודקת את החשד לחיסול ממוקד",
+      "link": "https://www.maariv.co.il/news/law/article-1401518",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-22T20:20:09.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1401518",
       "title": "חשד לחיסול ביפו: גבר כבן 40 נורה למוות ברחוב איסקוב",
       "summary": "צוותי מד\"א שהוזעקו לזירת הירי ברחוב איסקוב ביצעו בגבר פעולות החייאה ופינו אותו לבית החולים במצב אנוש, שם נקבע מותו. המשטרה פתחה בחקירה ובודקת את החשד לחיסול ממוקד",
       "link": "https://www.maariv.co.il/news/law/article-1401518",
@@ -102,6 +120,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-22T20:17:30.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383967309",
+      "title": "שעתיים לפגישה: הדרישה של טראמפ בזירה הצפונית",
+      "summary": "נשיא ארה\"ב מבקש לקדם את יישום ההסכם מיוני ולהעביר את האחריות הביטחונית בדרום לבנון לידי הצבא המקומי. זה התנאי שמציב מנגד ראש הממשלה איזנקוט",
+      "link": "https://www.walla.co.il/news/world/383967309",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-22T20:16:00.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/hkdfv8u117e",
@@ -30423,15 +30450,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-17T21:03:30.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22092102",
-      "title": "מכבי תל אביב נגד פנרבחצ'ה: פיני גרשון ועפר \"ג'ובה\" גרוס מסכמים",
-      "summary": "פרק 20: מאמן העבר והפרשן מסכמים את המשחקים בין מכבי תל אביב לפנרבחצ'ה ובין הפועל תל אביב לז'לגיריס",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22092102",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-17T20:51:04.000Z"
     }
   ]
 }
