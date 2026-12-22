@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:45:54.797Z",
+  "updatedAt": "2026-12-22T15:01:04.490Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/news/bir-hadaj-buggy-rollover-accident",
+      "title": "תאונה קטלנית בנגב: הבאגי התהפך, גבר בן 30 נהרג, בן 20 נפצע קשה",
+      "summary": "באגי התהפך בשטח פתוח בסמוך לביר הדאג' בנגב • גבר כבן 30 נהרג במקום, צעיר כבן 20 פונה במצב קשה ויציב (חדשות בארץ)",
+      "link": "https://www.kikar.co.il/news/bir-hadaj-buggy-rollover-accident",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-22T14:55:41.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/seattle-snowstorm-cuts-power-hundreds-thousands",
+      "title": "לילה בלי אור למאות אלפים: סופת שלג מפתיעה שיתקה את סיאטל | כך זה נראה",
+      "summary": "כ־350 אלף לקוחות במערב ארצות הברית נשארו בלי חשמל ביום שני אחר הצהריים, וחברות החשמל לא ידעו מתי תושלם ההחזרה | בסיאטל ירדו 13 סנטימטרים של שלג ביום אחד, כמעט הכמות של שנה שלמה, ומאות טיסות בוטלו | המערכת זזה מזרחה וצפויה להביא גשם, רוחות חזקות ושלג נוסף למדינות רבות (חדשות)",
+      "link": "https://www.kikar.co.il/world-news/seattle-snowstorm-cuts-power-hundreds-thousands",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-22T14:51:55.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/entertainment/cinema/383967253",
+      "title": "בלעדי: הסצנה הסודית של \"הנוקמים\" מגיעה לישראל",
+      "summary": "אחרי שעוררה את זעמם של מעריצי מארוול, סצנת האפטר-קרדיט שנשמרה להקרנות נבחרות תגיע רשמית לכל אולמות הקולנוע בישראל, כך אישרה מפיצת הסרט לוואלה תרבות",
+      "link": "https://www.walla.co.il/entertainment/cinema/383967253",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-22T14:51:00.000Z"
+    },
     {
       "id": "walla:https://sports.walla.co.il/item/3880343",
       "title": "הישראלים שניפה, והדרישה לפטרו: \"כולם צריכים לעשות חשבון נפש\"",
@@ -246,6 +273,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-22T14:10:30.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1401399",
+      "title": "בלשכת איזנקוט חששו שנתניהו יחבל בביקור - אז הוא הכין הפתעה: \"רימה אותם\"",
+      "summary": "עם נחיתת איזנקוט בפלורידה, בסביבתו חששו שנתניהו יחבל בביקור. במקביל, בריאיון לפוקס ניוז שטראמפ לא ידע על קיומו, חשף יו\"ר האופוזיציה את הצעת האחדות וטען שהורה להיערך לתקיפה באיראן",
+      "link": "https://www.maariv.co.il/news/politics/article-1401399",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-22T14:09:05.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1401399",
@@ -894,6 +930,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-22T12:30:17.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/cars/car-news/3880346",
+      "title": "ראש בראש: ישראל או אירופה - היכן פקוק יותר?",
+      "summary": "הכישלון של מירי רגב, האתגר של קרן טרנר: נתוני Waze מגלים שהמהירות הממוצעת בכבישים ירדה ב-2% השנה. ומהם היום והשעה הכי עמוסים בדרכים?",
+      "link": "https://www.walla.co.il/cars/car-news/3880346",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-22T12:28:54.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/scoop-news/95668",
@@ -30468,60 +30513,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-17T15:02:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/likud-attacks-eisenkot-amit-oct7-committee",
-      "title": "מתקפה חריפה על עמית ואיזנקוט: \"הוועדה הפוליטית לסיכול נתניהו יצאה לדרך\"",
-      "summary": "מפלגת הליכוד תקפה בחריפות את הקמת ועדת החקירה לאירועי ה-7 באוקטובר וכינתה אותה \"ועדה פוליטית לסיכול נתניהו\" | נטען כי נשיא בית המשפט העליון דחה הצעות של השופט נעם סולברג למנות מועמדים המקובלים על כלל הציבור, וכי איזנקוט דחה את הצעתו של נתניהו להקים ועדת חקירה שוויונית (אקטואליה)",
-      "link": "https://www.kikar.co.il/israel-news/likud-attacks-eisenkot-amit-oct7-committee",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-17T15:00:11.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/r1scnuwbqx",
-      "title": "\"הפצצה\" של ר\"מ בריטניה: בית הלורדים יבוטל אחרי 700 שנה",
-      "summary": "אנדי ברנהאם הכריז על תוכנית ל\"שינוי מהיסוד\" של הממלכה תוך עשור, והפתיע כשכלל בה הבטחה לבטל את בית הלורדים, הבית העליון של הפרלמנט שחבריו ממונים ברובם לכל חייהם, אך סמכויותיהם מוגבלות ביחס לבית הנבחרים: \"הוא לא מייצג את המדינה, האזרחים חשים שקולם לא נשמע\", אמר רה\"מ, שמציע להקים במקומו סנאט ייצוגי. בבית הלורדים נדהמו: \"זה הרסני, יביא לשיתוק כמו בארה\"ב\"",
-      "link": "https://www.ynet.co.il/news/article/r1scnuwbqx",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-17T14:55:23.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/sygaf00wzme",
-      "title": "אחרי הברכות החמות, בצרפת מזהירים: מודאגים מהבנייה בהתנחלויות, נשפוט לפי מעשים",
-      "summary": "דובר משרד החוץ בפריז גינה את המהלך שהחל עוד בממשלה הקודמת, אך לא נבלם בידי איזנקוט ושריו. \"אנחנו מצפים לשינוי כיוון\", הבהיר בהצהרה - וסירב להשיב על שאלות בעניין ביקור שר החוץ הצרפתי בישראל, שנדחה בינתיים",
-      "link": "https://www.ynet.co.il/news/article/sygaf00wzme",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-17T14:53:23.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/article/22089609",
-      "title": "בעקבות הצתת הכנסיות בטייבה ובעבוד: הקריאה החריגה של הפרלמנט האירופי",
-      "summary": "הפרלמנט קרא לנציבות האירופית לקדם חקיקה שתאסור יבוא מוצרים מהיישובים ביהודה ושומרון • בנוסף הומלץ להטיל הקפאת נכסים ואיסורי כניסה על השרים לשעבר סמוטריץ' ובן גביר • ההחלטה התקבלה ברוב של 462 תומכים מול 24 מתנגדים, אך אינה מחייבת",
-      "link": "https://www.israelhayom.co.il/news/world-news/article/22089609",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-17T14:52:04.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/tech/science/383966540",
-      "title": "תכינו את המצלמות: סופרמון שלא נראה כמותו מאז 2018",
-      "summary": "בשבוע הבא יופיע בשמיים הירח המלא הקרוב ביותר לכדור הארץ מאז 2018. הוא ייראה גדול ובהיר מהרגיל ועשוי לקבל גוון אדמדם. מתי כדאי להביט לשמיים ואיך תצלמו אותו בסמארטפון?",
-      "link": "https://www.walla.co.il/tech/science/383966540",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-17T14:49:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22089757",
-      "title": "בספרד חשפו: הפרת ההנחיות בצל \"כוננות טרור\" מול הפועל תל אביב",
-      "summary": "דו\"ח שהוגש לפרלמנט של חבל הבאסקים חשף את הנסיבות שהובילו לאיסור הנפת דגלי פלסטין במשחק מול האדומים • באסקוניה עומדת בפני קנס של 20 אלף יורו בגין הפרת הנחיות המשטרה",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22089757",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-17T14:46:40.000Z"
     }
   ]
 }
