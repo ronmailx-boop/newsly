@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:15:26.311Z",
+  "updatedAt": "2026-12-22T23:30:59.289Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/rk1ixfuzql",
+      "title": "מפגינים חרדים חוסמים את כביש 4 והציתו עץ בגלל מעצר עריק",
+      "summary": "הכביש המרכזי נחסם במפתיע, באמצע הלילה, באזור מחלף גבעת שמואל. המפגינים הציתו עץ ולא אפשרו לנהגים לעבור. שוטרים הוזעקו למקום: \"פועלים להשבת הסדר הציבורי\"",
+      "link": "https://www.ynet.co.il/news/article/rk1ixfuzql",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-22T23:22:34.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383967331",
+      "title": "מפגינים מהפלג הירושלמי חוסמים את הכביש",
+      "summary": "עשרות מפגינים כעת ביציאה מבני ברק במחאה על מעצר העריק בגבעת שמואל. הכביש חסום לתנועה בשני הכיוונים באזור מחלף גהה",
+      "link": "https://www.walla.co.il/news/israel/383967331",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-22T23:15:54.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22122040",
+      "title": "מחאה על מעצר עריק: מפגינים הציתו עץ וחסמו את כביש 4",
+      "summary": "התנועה באזור מחלף גבעת שמואל נעצרה לשני הכיוונים בעקבות הפגנת החרדים במקום • הציר המרכזי נסגר לחלוטין בזמן שהמוחים מבעירים אש בצד הדרך",
+      "link": "https://www.israelhayom.co.il/news/local/article/22122040",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-22T23:10:10.000Z"
+    },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/h1tl1kdzml",
       "title": "לחיצת יד מוזרה וסלפי שגרירים באחוזה: התמונות מפגישת טראמפ-איזנקוט",
@@ -1434,6 +1461,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-22T17:50:23.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1401474",
+      "title": "פסגת איזנקוט-טראמפ: הסתיימה פגישת ארבע העיניים - הצוותים המצומצמים הצטרפו | שידור ישיר",
+      "summary": "החלה פסגת טראמפ איזנקוט: טראמפ קיבל את פניו של איזנקוט בכניסה לאחוזתו ואמר לעיתונאים: \"אני אסתדר עם איזנקוט מעולה, הוא בחור קשוח. הוא נראה בחור נחמד, ושמעתי שהוא גם קשוח מאוד\"",
+      "link": "https://www.maariv.co.il/news/politics/article-1401474",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-22T17:49:38.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1401474",
