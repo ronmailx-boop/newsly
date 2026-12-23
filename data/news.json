@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:01:04.277Z",
+  "updatedAt": "2026-12-23T08:15:54.997Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/kazakhstan-doctor-collapses-during-cpr-saves",
+      "title": "מלאכים בכחול: הרופא התמוטט שוב ושוב באמצע החייאה - ולא ויתר",
+      "summary": "תיעוד ממצלמות האבטחה בבית חולים בקזחסטן מציג רגעים דרמטיים: הרופא איבד את הכרתו במהלך מאמצי ההחייאה, התעשת, שאל מה מצבו של החולה וחזר מיד להילחם על חייו (חדשות בעולם)",
+      "link": "https://www.kikar.co.il/world-news/kazakhstan-doctor-collapses-during-cpr-saves",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-23T08:11:01.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1401617",
+      "title": "\"מה שמך?\": דאעש איבד את המזרח התיכון - ומצא מוקד חדש",
+      "summary": "שנים לאחר שאיבד את שטחי הח'ליפות במזרח התיכון, דאעש מעמיק את פעילותו באפריקה. ארגוני צדקה מדווחים על מאות נוצרים שנרצחו השנה, וכומר מקומי מספר על הפחד לחשוף את הזהות הדתית",
+      "link": "https://www.maariv.co.il/news/world/article-1401617",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-23T08:10:43.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/hjc9egt11ql",
+      "title": "קזינו בגבול סוריה? הטרייד של טראמפ בפגישה עם איזנקוט",
+      "summary": "החזון בקוניטרה והתקווה לשלום עם סעודיה, במקביל לסוף עידן הסיוע הביטחוני: טראמפ דיבר במאר-א-לאגו על \"שיחות נהדרות על טרייד\" - והכימיה במפגש אפשרה להניח על השולחן דילים כלכליים ענקיים שכאלה. וגם: הגבולות שהציב נשיא ארה\"ב, מרחב התמרון בעזה והמתנה המדויקת שהביא רה\"מ | פרשנות",
+      "link": "https://www.ynet.co.il/news/article/hjc9egt11ql",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-23T08:05:44.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/scoop-news/95803",
       "title": "שלושה הרוגים בשלוש תקיפות ישראליות במרכז רצועת עזה",
@@ -79,7 +106,7 @@
     {
       "id": "kikar:https://www.kikar.co.il/world-news/guinea-president-doumbouya-security",
       "title": "2,000 חיילים ומאות שומרים רעולי פנים: זה האיש הפחדן בעולם",
-      "summary": "הוא מוקף באנשים חמושים כמעט בכל הופעה פומבית, מגיע לאירועים בליווי כוחות מיוחדים וממעט להיחשף לציבור - הכירו את נשיא גינאה",
+      "summary": "הוא מוקף באנשים חמושים כמעט בכל הופעה פומבית, מגיע לאירועים בליווי כוחות מיוחדים וממעט להיחשף לציבור - הכירו את נשיא גינאה (חדשות בעולם)",
       "link": "https://www.kikar.co.il/world-news/guinea-president-doumbouya-security",
       "source": "כיכר השבת",
       "sourceKey": "kikar",
@@ -113,6 +140,15 @@
       "pubDate": "2026-12-23T07:50:51.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22123701",
+      "title": "רימוני הלם וקטינים כפותים: הטענות שהונחו על שולחן המפכ\"ל",
+      "summary": "בצל גל מחאות הימין, תנועת \"זו ארצנו\" דורשת מדני לוי להוציא את רימוני ההלם מההפגנות ולבדוק טענות לאלימות נגד קטינים עצורים • במכתב ששיגר, יו״ר התנועה טוען גם לאכיפה בררנית כלפי מפגיני ימין",
+      "link": "https://www.israelhayom.co.il/news/local/article/22123701",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-23T07:48:32.000Z"
+    },
+    {
       "id": "walla:https://food.walla.co.il/item/3880420",
       "title": "שוק אירופי בת\"א ושעת תה: ארוחות כריסמס ונובי גוד ברחבי הארץ",
       "summary": "שוק אוכל אירופי בתל אביב, שעת תה במלון היסטורי בירושלים, סעודות כריסמס בנצרת וערב נובי גוד עמוס מטעמים מסורתיים ויין גאורגי | 7 ארוחות חג ושווקים באווירת חו\"ל שלא תרצו לפספס",
@@ -120,6 +156,51 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-23T07:48:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/opinions/383967345",
+      "title": "טראמפ הציג לאמריקנים את רה\"מ החדש מישראל",
+      "summary": "פחות פוליטיקה, יותר עבודה ובלי קרב על עוד תמונה מוצלחת: ההתרגשות מהביקור ההיסטורי טשטשה פער מדאיג בין שני המנהיגים. המבחן הגדול יחכה בישראל",
+      "link": "https://www.walla.co.il/news/opinions/383967345",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-23T07:45:53.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22123610",
+      "title": "גופו התנפח, הצמיד שקע בעור: כך הופקר דייגו מראדונה למותו",
+      "summary": "גופו התנפח, הוא התקשה לקום מהמיטה והדופק שלו היה גבוה באופן חריג, אך הבדיקות הרפואיות נדחו • רופאו האישי חשש שבתו מנסה להחליף אותו, הפסיכיאטרית זיהתה הידרדרות במצבו ובבית לא היה ציוד חירום בסיסי • שש שנים אחרי, בית המשפט בארגנטינה קבע: ניתן היה למנוע את הטרגדיה",
+      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22123610",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-23T07:45:42.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/education/article/22123303",
+      "title": "*",
+      "summary": "*",
+      "link": "https://www.israelhayom.co.il/news/education/article/22123303",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-23T07:45:41.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22123652",
+      "title": "עוקץ הארנונה בירושלים: 18 חשודים נעצרו בחשד להונאת מיליונים",
+      "summary": "בתום שמונה חודשי חקירה סמויה חשפה המשטרה רשת שעל פי החשד הנפיקה מאות בקשות כוזבות להנחות בארנונה, תוך זיוף מסמכים ובסיוע עובדי עירייה • הנזק המוערך לקופה העירונית: כחמישה מיליון שקלים • במהלך המעצרים נתפסו חמישה רכבי יוקרה ועשרות אלפי שקלים במזומן",
+      "link": "https://www.israelhayom.co.il/news/crime/article/22123652",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-23T07:43:12.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/business/article/22123602",
+      "title": "קרנית פלוג לממשלה החדשה: להעלות מסים, לבטל פטורים ולרסן את תקציב הביטחון",
+      "summary": "נגידת בנק ישראל לשעבר ממליצה להעלות את נטל המס בישראל מ־33% מהתוצר ל־37% בתוך שלוש שנים • בין ההמלצות: ביטול הפטור ממע”מ על פירות וירקות ובאילת, הטלת מס רכוש וצמצום הטבות המס לחיסכון ארוך טווח • התוצר העסקי איבד יותר מ־190 מיליארד שקל בשנות המלחמה ותשלומי הריבית כבר תופסים 12% מתקציב המדינה",
+      "link": "https://www.israelhayom.co.il/business/article/22123602",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-23T07:40:36.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1401601",
@@ -165,6 +246,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-23T07:36:40.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/transportation/article/22123153",
+      "title": "השרים התחלפו, ההבטחות נערמו: יותר מ-100 ק\"מ ב\"כביש המוות\" עדיין לא שודרגו",
+      "summary": "במשך שנים התריעו הגורמים המקצועיים מפני הסכנות בכביש הערבה, אך החלטות ממשלה, הבטחות ותקציבים לא הביאו להשלמת הרחבתו • עשרות בני אדם שילמו בחייהם, והעבודות מתקדמות בקצב איטי • מכץ וסמוטריץ' ועד מיכאלי ורגב: כך נמשך המחדל התחבורתי בדרום",
+      "link": "https://www.israelhayom.co.il/news/transportation/article/22123153",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-23T07:30:01.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22123193",
@@ -318,6 +408,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-23T07:07:46.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/films/article/22122918",
+      "title": "\"היה הגיבור שלי והפך לחבר שלי\": הוליווד נפרדת מקלינט איסטווד",
+      "summary": "ארנולד שוורצנגר סיפר כיצד חלם להיות איסטווד עוד כנער באוסטריה, ולימים גלש איתו בסקי עד גיל 90 • סטיבן ספילברג נזכר בשיטת הבימוי הייחודית של חברו במשך 55 שנה • שחקנים ובמאים נוספים חשפו את הצד הרך של האיש הקשוח ביותר בהוליווד",
+      "link": "https://www.israelhayom.co.il/culture/films/article/22122918",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-23T07:07:41.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/culture/films/article/22122918",
@@ -30747,69 +30846,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-18T08:17:06.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/dayan-haamet/masha-rachel-rochvorker-ashlag-dies",
-      "title": "אבל באשלג; הרבנית הצדקנית ע\"ה הלכה לעולמה",
-      "summary": "ברוך דיין האמת: אמש בליל שישי השיבה את נשמתה ליוצרה הרבנית הצדקנית מרת מאשה רחל רוכוורקר (בעק) ע\"ה, בתו של האדמו\"ר רבי שלמה בנימין אשלג זצ\"ל ונכדת בעל ה'סולם' זי\"ע | הלווייתה תצא הבוקר מבני ברק לירושלים (דיין האמת)",
-      "link": "https://www.kikar.co.il/dayan-haamet/masha-rachel-rochvorker-ashlag-dies",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-18T08:14:25.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/skzupwfb7l",
-      "title": "שב\"כ מעורב בחקירה: מטען הושלך מחוץ לבית משפחה ערבית בחדרה",
-      "summary": "בתיעוד שהגיע לידי ynet נראים החשודים שהשליכו את המטען נמלטים לאחר הפיצוץ. במשטרה אמרו כי \"כלל כיווני החקירה נבדקים\". בני המשפחה: \"הם שמעו לפתע פיצוץ, אין שום אויבים או סכסוך\". לא היו נפגעים",
-      "link": "https://www.ynet.co.il/news/article/skzupwfb7l",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-18T08:11:04.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1399990",
-      "title": "המבחן הדיפלומטי הראשון של איזנקוט: בריטניה דורשת לבטל את החלטת נתניהו",
-      "summary": "לפי \"ניו יורק טיימס\", בריטניה פועלת בשקט מול הממשלה החדשה להשבת הקונסוליה במזרח ירושלים לפעילות מלאה. במקביל, באירופה דורשים מהלכים מעשיים",
-      "link": "https://www.maariv.co.il/news/politics/article-1399990",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-18T08:09:23.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1399990",
-      "title": "לונדון מנצלת את חילופי השלטון – ומפעילה לחץ שקט על ממשלת איזנקוט",
-      "summary": "לפי \"ניו יורק טיימס\", בריטניה פועלת בשקט מול הממשלה החדשה להשבת הקונסוליה במזרח ירושלים לפעילות מלאה. במקביל, באירופה דורשים מהלכים מעשיים",
-      "link": "https://www.maariv.co.il/news/politics/article-1399990",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-18T08:09:23.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1399989",
-      "title": "מתנה עגומה ליום הולדתה ה־250: קצב הגידול של ארה\"ב שובר שיא שלילי",
-      "summary": "נתוני מפקד האוכלוסין לשנת 2026 חושפים קיפאון היסטורי בעקבות צניחת הילודה ומדיניות ההגירה של טראמפ. פרשנות ב\"ניו יורק טיימס\" מזהירה: ללא שינוי כיוון, ארה\"ב בדרך להתכווצות ולמשבר כלכלי וזהותי",
-      "link": "https://www.maariv.co.il/news/world/article-1399989",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-18T08:06:46.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/tvreview/383966616",
-      "title": "התגלית הגדולה של \"עובדה\" על איזנקוט היא בכלל לא איזנקוט",
-      "summary": "התגלית הגדולה של \"עובדה\" על איזנקוט היא בכלל לא איזנקוט",
-      "link": "https://www.walla.co.il/entertainment/tvreview/383966616",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-18T08:03:49.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/opinions-sport/article/22092387",
-      "title": "הטעויות של דימיטריס איטודיס שהובילו לפיטוריו מהפועל תל אביב",
-      "summary": "ניהול סגל בצורה לא נכונה, לא למידה מכישלונות העבר, יחס מזלזל לשחקנים ישראלים, סכסוך עם הכוכב הגדול וקיבעון בהחלטות שהוביל לכאוס • המאמן היווני סיים את דרכו באדום ובדרך עשה לא מעט שגיאות, שהובילו לתוצאה בלתי נמנעת",
-      "link": "https://www.israelhayom.co.il/sport/opinions-sport/article/22092387",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-18T08:03:45.000Z"
     }
   ]
 }
