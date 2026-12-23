@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:16:10.547Z",
+  "updatedAt": "2026-12-23T17:30:33.851Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,12 +32,93 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1401803",
+      "title": "צ'ייני מרום מזהיר מתרחיש האימים שעלול להתממש במדבר האיראני | האזינו",
+      "summary": "מפקד חיל הים לשעבר אליעזר צ'ייני מרום ניתח את פסגת טראמפ ואיזנקוט, התעמת עם גיא פלג והזהיר מפני ניסוי גרעיני באיראן, התבססות טורקית בסוריה והגבלת חופש הפעולה הישראלי בעזה",
+      "link": "https://www.maariv.co.il/news/military/article-1401803",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-23T17:26:10.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/political-news/kahana-judicial-reform-consensus-committee",
+      "title": "מתן כהנא מפתיע את הוועדה: \"כולם מבינים שנדרשת רפורמה משפטית\"",
+      "summary": "יו\"ר הכנסת ברך את ח\"כ יאיא פינק בכניסתו לראשות ועדת החוקה • הביע תמיכה בקריאות רוטמן ופטר לגיבוש הסכמות | \"חוקי המשחק צריכים להיות ברורים\" (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/political-news/kahana-judicial-reform-consensus-committee",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-23T17:24:54.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1401804",
+      "title": "נאום המרפסת של נתניהו: עזריאלי בלמו את המהלך ועוררו סערה",
+      "summary": "מנכ\"ל חברת הסייבר אישר את נאומו של נתניהו במפרסת, במהלך הפגנת הימין בקפלן ביום שבת הקרוב. עם זאת, הוא ביקר בחריפות את עזריאלי, שמסרבים לאפשר את הדבר",
+      "link": "https://www.maariv.co.il/news/politics/article-1401804",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-23T17:20:45.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/israel/article-1401805",
+      "title": "חשש להשבתת התחבורה הציבורית: הנהגים דורשים הגנה מאלימות",
+      "summary": "בעקבות גל התקיפות נגד נהגי אוטובוסים, הוכרז סכסוך עבודה שעלול להוביל לשביתה מ-10 בינואר. במקביל, נהג דרוזי הותקף באבנים בחיפה והנהגים דורשים הגנה: \"ביטחונם אינו הפקר\"",
+      "link": "https://www.maariv.co.il/news/israel/article-1401805",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-23T17:17:34.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383967474",
+      "title": "ליברמן: \"חקירה פלילית נגד נתניהו בגלל תוכנית התקיפה באיראן\"",
+      "summary": "שר הביטחון טען בריאיון ל\"ג'רוזלם פוסט\" כי רה\"מ לשעבר היה מוכן להקריב מאות חיילים ואזרחים כדי להישאר בשלטון. לשכת נתניהו השיבה: \"ליברמן מודה שהוא ביטל תקיפה באיראן בהינף יד\"",
+      "link": "https://www.walla.co.il/news/israel/383967474",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-23T17:14:49.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/art/article/22129176",
+      "title": "ללילה אחד בלבד: המקום שבו משלמים ארנונה - הופך למסיבה",
+      "summary": "המשרדים שבהם אתם בדרך כלל מחכים בתור ייפתחו מחר בערב למאות יוצרים, עם הופעות, תערוכות ומיצגים בכל פינה • מי הזמר שישיק שם מופע חדש, מה מתכננים באולם מועצת העיר, ואיפה ימשיכו לרקוד אחרי שהבניין ייסגר",
+      "link": "https://www.israelhayom.co.il/culture/art/article/22129176",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-23T17:09:46.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/22129143",
+      "title": "כתב ומגיש ערוץ 14 לעג לכדורגלן העבר: \"הדביל הזה\"",
+      "summary": "נועם אמיר שיתף ציוץ עם קטע מתוך הפודקאסט \"קיק טוק\" ותקף שוב את גילי ורמוט, ימים אחרי העימות הקודם ביניהם ברשת: \"מסתבר שהוא עושה עליי טראפיק בימים האחרונים\"",
+      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22129143",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-23T17:08:09.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22129150",
+      "title": "לפני הדרבי התל אביבי: שני קטינים נעצרו עם יותר מ-50 אבוקות",
+      "summary": "מספר ימים לפני המשחק בגביע המדינה, שוטרים שהתחפשו ללקוחות עצרו ביפו שני נערים בחשד למכירת אמצעי פירוטכניקה אסורים • השניים הועברו לחקירה והאבוקות יושמדו",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22129150",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-23T17:03:42.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1401792",
       "title": "המומחה לארצות הברית על עצירת הסיוע האמריקאי: \"נוצר לנו בור תקציבי\"",
       "summary": "דוקטור אבישי בן ששון גורדיס, ראש תחום ארצות הברית, חוקר בכיר במכון למחקרי ביטחון לאומי (INSS) ואוניברסיטת תל אביב, שוחח עם ענת דוידוב בתוכניתה ב-103FM על מחיר עצירת הסיוע האמריקאי",
       "link": "https://www.maariv.co.il/news/military/article-1401792",
       "source": "מעריב",
       "sourceKey": "maariv",
+      "pubDate": "2026-12-23T17:00:23.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22120675",
+      "title": "כבר בינואר הקרוב: עידן טוקלומטי בדרך למעבר יוקרתי",
+      "summary": "החלוץ מחוזר בצ'מפיונשיפ האנגלית וסוכנו בודק אפשרויות נוספות • הדרישות של שארלוט עלולות להוות מכשול, כשהוא חתום עד 2030 ללא סעיף שחרור • זו ההערכה בנוגע לסכום שיידרש עבורו - והרווח האדיר של אבי לוזון ומכבי פתח תקוה",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22120675",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
       "pubDate": "2026-12-23T17:00:23.000Z"
     },
     {
@@ -1807,7 +1888,7 @@
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22126534",
       "title": "\"הפועל תל אביב ביקשה שאקצץ 30%, בית\"ר ירושלים הציעה פי 2.5\"",
-      "summary": "שמעון גרשון לא ישכח איך שבר לאדומים את הלב כשעבר לבית\"ר ירושלים • גם לא את טראומת \"משחק השרוכים\": \"היינו שחקנים צעירים, תמימים, נכנסנו להלם\" • ואחרי שפרש גילה אהבה חדשה: \"התשוקה לכתיבה החליפה את הכדורגל\"",
+      "summary": "שמעון גרשון לא ישכח איך שבר לאדומים את הלב כשעבר לבית\"ר • גם לא את טראומת \"משחק השרוכים\": \"היינו שחקנים צעירים, תמימים, נכנסנו להלם\" • ואת כל הדרך הוא עובר לצד אשתו, מלי לוי: \"שבועיים לפני שנפגשנו ראיתי אותה על שער מגזין ואמרתי: 'תן לי אותה ואני לא צריך יותר כלום'\"",
       "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22126534",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
@@ -33177,24 +33258,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-18T17:30:43.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/bkjih6z11xx",
-      "title": "האמריקנים שוקלים: פירוק אונר\"א - כתשורה לאיזנקוט",
-      "summary": "פרסום ראשון: במועצת השלום בוחנים להטיל באמצעות צו נשיאותי סנקציות על אונר\"א ואנשיה באופן שיוביל לפירוקה ולפגוע בזכות הנצחית של כל פלסטיני שנולד ברצועה להיות מוגדר כפליט. בינתיים, בוושינגטון רואים בהתחייבות איזנקוט למוטט את שלטון חמאס תוך 18 חודשים כמנוף לחץ. הטור המלא - ב\"ידיעות אחרונות\"",
-      "link": "https://www.ynet.co.il/news/article/bkjih6z11xx",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-18T17:24:06.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22095022",
-      "title": "ירדנה ארזי חושפת את הטרגדיה: \"לא סיפרתי לאף אחד\"",
-      "summary": "הזמרת הוותיקה הופיעה בהיכל התרבות לצד חברים ותיקים, אך מאחורי הקלעים הסתירה מהצוות כולו בשורה קשה • בפוסט נרגש הסבירה מדוע בחרה שלא לבטל: \"באנו לעשות שמח גם כשהלב לגמרי שבור\"",
-      "link": "https://www.israelhayom.co.il/culture/music/article/22095022",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-18T17:23:40.000Z"
     }
   ]
 }
