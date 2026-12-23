@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T19:31:16.165Z",
+  "updatedAt": "2026-12-23T19:45:57.222Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,51 @@
     }
   ],
   "items": [
+    {
+      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1401836",
+      "title": "מתחת לחגורה: ארדואן חטף מדונלד טראמפ אכזבה מפתיעה",
+      "summary": "שני בתי הקונגרס אישרו חוק דו-מפלגתי המעגן את מעמדן של ישראל, יוון, קפריסין ומצרים בציר הסחר והאנרגיה בין אסיה לאירופה. טורקיה נותרה מחוץ לחוק, שאינו מקצה מימון להקמת התשתיות",
+      "link": "https://www.maariv.co.il/news/opinions/article-1401836",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-23T19:42:31.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/mayriv/markowitz-ponevezh-payment-delay",
+      "title": "הגר\"ש מרקוביץ' מפגר בתשלום המיליונים: \"לא הצלחתי לגייס את הכסף\" | מעייריב",
+      "summary": "הפרגון של רבי שמואל מרקוביץ' לנשיא ישיבת פוניבז' | מי יהיה המזכיר החדש למועצת חכמי התורה של ש\"ס | אש בכביש גהה ואבדן עשתונות של המשטרה | הקמפיין על ינון מגל | קריית ספר מתבגרת | המרגל האיראני מבית שמש מסתבך (מעייריב)",
+      "link": "https://www.kikar.co.il/mayriv/markowitz-ponevezh-payment-delay",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-23T19:40:45.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/news14-reporter-exposes-police-assault-footage",
+      "title": "כתב חדשות 14 חשף תיעוד: \"שוטר תקף אותי וניפץ לי את הטלפון\"",
+      "summary": "התיעוד ששרד את הנזק למכשיר נחשף, ובו נראה בין השאר נער סופג מכות ובעיטות במהלך מעצר במחאה (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/news14-reporter-exposes-police-assault-footage",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-23T19:38:08.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/other/article/22129837",
+      "title": "בגלל \"אל ניניו\": עשרות כורים נלכדו בבוליביה, פרגוואי הכריזה על \"אסון אקלים\"",
+      "summary": "עשרות עובדים נלכדו במכרה מצפון ללה פאס • עשרות אלפי משפחות בפרגוואי נעקרו מבתיהן",
+      "link": "https://www.israelhayom.co.il/news/world-news/other/article/22129837",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-23T19:22:15.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/films/article/22129956",
+      "title": "בגיל 98: הסופר האמריקני המפורסם הלך לעולמו",
+      "summary": "הספר שלו נדחה שוב ושוב, עד שמכתב אחד שינה הכול והוביל אותו לפרס יוקרתי ולסרט עם שניים מכוכבי הוליווד הגדולים • וגם: הבניין המצמרר שהוא קנה כדי לכתוב בו",
+      "link": "https://www.israelhayom.co.il/culture/films/article/22129956",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-23T19:18:46.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/israel-news/netanyahu-ex-chief-of-staff-drops-ambassador-post",
       "title": "בהסכמה עם לפיד: ראש הסגל לשעבר של נתניהו מוותר על השגרירות",
@@ -183,6 +228,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-23T19:11:28.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383967494",
+      "title": "ברוורמן הודיע ללפיד: מסרב למינוי לשגריר בלונדון - אלו הסיבות",
+      "summary": "ראש הסגל לשעבר של נתניהו היה אמור להיכנס לתפקידו בינואר האחרון, אך מינויו הוקפא בעקבות חקירת פרשת הפגישה הלילית. כפי שפורסם בוואלה, שר החוץ מעוניין למנות במקומו את מיקי לוי",
+      "link": "https://www.walla.co.il/news/israel/383967494",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-23T19:09:53.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22129942",
@@ -678,6 +732,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-23T17:19:33.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/israel/article-1401805",
+      "title": "האוטובוסים בדרך לעצירה: האיום החדש על התחבורה הציבורית",
+      "summary": "בעקבות גל התקיפות נגד נהגי אוטובוסים, הוכרז סכסוך עבודה שעלול להוביל לשביתה מ-10 בינואר. במקביל, נהג דרוזי הותקף באבנים בחיפה והנהגים דורשים הגנה: \"ביטחונם אינו הפקר\"",
+      "link": "https://www.maariv.co.il/news/israel/article-1401805",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-23T17:17:34.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/israel/article-1401805",
@@ -1366,7 +1429,7 @@
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22128037",
       "title": "\"כל שחקני מכבי תל אביב תומכים בעודד קטש, לא ויתרנו על העונה\"",
-      "summary": "בשיחה עם \"היום\", טי. ג'יי ליף מדבר על הקשיים של הצהובים וגם על החזרה הלא פשוטה שלו מפציעה ממושכת: \"אני עדיין לא כשיר ברמה הפיזית והנפשית כמו שהייתי רוצה\" • על אי ההתייצבות לנבחרת ישראל: \"אי הבנה שנגרמה מהפציעה, אשמח לשחק עבורה בעתיד\"",
+      "summary": "בשיחה עם \"היום\", טי. ג'יי ליף מדבר על הקשיים של מכבי תל אביב וגם על החזרה הלא פשוטה שלו מפציעה ממושכת: \"החזרה לגרסה הישנה שלי לוקחת יותר זמן משחשבתי\" • על אי ההתייצבות לנבחרת ישראל: \"אי הבנה שנגרמה מהפציעה, אשמח לשחק עבורה בעתיד\"",
       "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22128037",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
@@ -1659,6 +1722,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-23T14:28:31.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/branja/branja-news/383967448",
+      "title": "קרב באולפן: ינון מגל עקץ את איזנקוט – וחטף מקרן אש",
+      "summary": "בשידור משותף ב-103FM, ינון מגל לגלג על האנגלית של איזנקוט. קרן אשכנזי יצאה להגנתו ושיבחה את פגישתו עם טראמפ",
+      "link": "https://www.walla.co.il/branja/branja-news/383967448",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-23T14:26:02.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/branja/branja-news/383967448",
