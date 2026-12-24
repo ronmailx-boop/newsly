@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:45:57.262Z",
+  "updatedAt": "2026-12-24T23:01:11.977Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,24 @@
     }
   ],
   "items": [
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/health/article/22138660",
+      "title": "\"תמחק, הוא נראה מפחיד\": הילד אובחן עם סרטן נדיר לאחר צפייה בתמונות משפחתיות",
+      "summary": "רטינובלסטומה היא סרטן נדיר המתפתח ברשתית ופוגע בעיקר בילדים מתחת לגיל חמש, כאשר סימן בולט לה הוא השתקפות לבנה באישון בצילומי פלאש • לאחר שטיפולי כימותרפיה מרובים ולוחית רדיואקטיבית לא מנעו את הישנות המחלה, הרופאים נאלצו להסיר את עינו השמאלית",
+      "link": "https://www.israelhayom.co.il/health/article/22138660",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T22:28:28.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/article/22138652",
+      "title": "\"שילם בחייו למען התינוק\": הכלב הקטן הגן על בטנה של ההריונית לאחר פיצוץ בכביש",
+      "summary": "ברגע אחד של כאוס, כלב פומרניאן בן ארבע שכב על בטנה של בת 17 ושילם בחייו כדי לשמור על החיים שטרם נולדו • בעוד הנערה נאבקת בכוויות קשות, בנה כבר יצא מכלל סכנה והרשויות חוקרות כיצד הסתיים מסע ההלוויה באסון",
+      "link": "https://www.israelhayom.co.il/news/world-news/article/22138652",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T22:15:18.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/scoop-news/96183",
       "title": "קרית אתא: רכב פגע ברוכבי אופניים וקורקינטים, שלושה פצועים אנוש",
@@ -320,21 +338,21 @@
       "pubDate": "2026-12-24T21:37:11.000Z"
     },
     {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/jacob-last-request-secret-vayechi-chassidut",
-      "title": "סוד הבקשה האחרונה של יעקב אבינו | פרשת ויחי לאור החסידות",
-      "summary": "בשיעור לפרשת ויחי מציג הרב אשר פרקש לאור תורת החסידות את שני הכוחות שמלווים אותנו בגלות: בקשתו של יעקב להתרומם מעליה, והוויתור של רחל אמנו להישאר בדרך לצד בניה – כדי שאף יהודי לא ירגיש לבד (חסידות)",
-      "link": "https://www.kikar.co.il/haredim-news/jacob-last-request-secret-vayechi-chassidut",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-24T21:36:51.000Z"
-    },
-    {
       "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22138553",
       "title": "אסור לשדר ואסור לחקור: כך משרטטים לנו מחדש את האמת",
       "summary": "המתקפה בקואליציה נגד ערוץ 14 והשמטת סוגיות ליבה מכתב המינוי של ועדת החקירה הם שני צדדים של אותו מהלך • מה עומד מאחורי הוצאת המלחמה בצפון, עסקת שליט והסרבנות מהבדיקה • וגם: למה הפרעה לסדר התקשורתי היא הכרחית",
       "link": "https://www.israelhayom.co.il/news/politics/article/22138553",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T21:36:51.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/jacob-last-request-secret-vayechi-chassidut",
+      "title": "סוד הבקשה האחרונה של יעקב אבינו | פרשת ויחי לאור החסידות",
+      "summary": "בשיעור לפרשת ויחי מציג הרב אשר פרקש לאור תורת החסידות את שני הכוחות שמלווים אותנו בגלות: בקשתו של יעקב להתרומם מעליה, והוויתור של רחל אמנו להישאר בדרך לצד בניה – כדי שאף יהודי לא ירגיש לבד (חסידות)",
+      "link": "https://www.kikar.co.il/haredim-news/jacob-last-request-secret-vayechi-chassidut",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
       "pubDate": "2026-12-24T21:36:51.000Z"
     },
     {
@@ -1515,6 +1533,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-24T17:33:54.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1402202",
+      "title": "המטה החדש פעל נגד ערוץ 14 - ולמחרת גם רייטן פנתה לרגולטור",
+      "summary": "המטה החדש גייס יותר מ־342 אלף שקל והגיש תלונות נגד ערוץ 14 ואישי ציבור. הקשר למערך עוטף עצורים, סמיכות פניית שרת התקשורת לרשות השנייה וזהות המקימים שטרם פורסמה מעוררים שאלות",
+      "link": "https://www.maariv.co.il/news/politics/article-1402202",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-24T17:32:57.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1402202",
@@ -38010,24 +38037,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-19T23:12:06.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22099726",
-      "title": "קריאות \"רק לא ואנס\" ויציאה מהאולם: ההשפלה של סגן הנשיא בכנס הימין | צפו",
-      "summary": "קבוצות של צעירים קטעו את נאומו של ואנס באריזונה ומערכת ההגברה אף השמיעה הקלטות של עידוד • פעיל הימין הקיצוני ניק פואנטס קרא לחסידיו להגיע לכנס ולהפריע לסגן הנשיא במטרה לבלום את מועמדותו ב-2028",
-      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22099726",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-19T22:54:49.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22099689",
-      "title": "באופוזיציה מאשימים את שרת התחבורה: מנעה ממפגינים להגיע",
-      "summary": "הכאוס בהפגנה התרחש לא רק באיילון, אלא גם בדרך לצומת קפלן • הרכבת לא תוגברה, המונים נדחקו ונדחסו גם בדרך להפגנה וגם בדרך חזרה הביתה, ושרת התחבורה הבטיחה \"להפיק לקחים\" • ח\"כ משה סעדה מהליכוד: \"לא נשתוק ולא ניתן לחרפה הזו לעבור בשקט\" • שרת התחבורה לשעבר ח\"כ רגב: \"הרכבת היא לא כלי פוליטי\"",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22099689",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-19T22:48:08.000Z"
     }
   ]
 }
