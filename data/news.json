@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:45:56.281Z",
+  "updatedAt": "2026-12-24T07:01:00.558Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/police/lawyer-arrested-drugs-car-way-to-court",
+      "title": "\"בדרך לדיון בבית המשפט\": עורך דין נעצר כשברכבו סמים - זה מה שחשפו השוטרים",
+      "summary": "תושב חיפה שהציג עצמו כעורך דין בדרכו לבית המשפט בנוף הגליל, נעצר לאחר שביצע עבירת תנועה. בחיפוש ברכבו אותר חומר חשוד כסם, ובבדיקה עלתה אינדיקציה לשימוש בסמים | רישיונו נפסל ל-30 ימים (חדשות)",
+      "link": "https://www.kikar.co.il/police/lawyer-arrested-drugs-car-way-to-court",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-24T06:56:28.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1401914",
+      "title": "אזהרה מהגולן: הם מחכים לפקודה של אל ג'ולאני - הכוחות הסורים כבר פרוסים ומוכנים לתקוף",
+      "summary": "ראש המועצה האזורית גולן שוחח עם ניסים משעל וענת דוידוב בנוגע למצב של ישראל מול המשטר החדש בסוריה, ולמצב הכוחות הישראלים שכרגע נמצאים בקו קדמי - אך גם לכוחות הסורים שכבר פרוסים",
+      "link": "https://www.maariv.co.il/news/military/article-1401914",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-24T06:46:32.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1401913",
+      "title": "\"הייתה פריצת דרך מרשימה\": המומחה לארה\"ב על הפגישה של איזנקוט וטראמפ",
+      "summary": "בריאיון ל-103FM, ד\"ר קובי ברדה, מומחה לארה\"ב, מעריך שטראמפ עשוי לקדם בסוריה \"אזור חופשי\" על שמו כגורם מייצב, ושאיזנקוט יצטרך בביקור הבא להתניע את תיקון היחסים עם המפלגה הדמוקרטית",
+      "link": "https://www.maariv.co.il/news/world/article-1401913",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-24T06:46:23.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/scoop-news/95982",
       "title": "טראמפ: איראן הגיעה לסוף הדרך",
@@ -75,6 +102,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-24T06:34:00.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3880518",
+      "title": "\"מההופעות השלמות ביותר של אבדיה\", אך הנתון המדאיג נמשך",
+      "summary": "\"מההופעות השלמות ביותר של אבדיה\", אך הנתון המדאיג נמשך",
+      "link": "https://sports.walla.co.il/item/3880518",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-24T06:30:00.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/article/22131259",
@@ -174,6 +210,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-24T05:49:16.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/travel/travelsinisrael/383967406",
+      "title": "זה קורה רק כמה חודשים בשנה בישראל. עכשיו זה השיא",
+      "summary": "האורניות, האחלמיות ושאר פטריות הבר מתחילות לבצבץ בין העלים, וחובבי הטבע יוצאים לחפש אותן ברחבי הארץ. אלא שברשות הטבע והגנים מזכירים: הפטריות הן חלק חיוני מהמערכת האקולוגית, ובשמורות הטבע ובגנים הלאומי",
+      "link": "https://www.walla.co.il/travel/travelsinisrael/383967406",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-24T05:46:08.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/haredim-news/yahadut-hatorah-official-draft-law-bagatz-warning",
@@ -401,21 +446,21 @@
       "pubDate": "2026-12-24T04:51:54.000Z"
     },
     {
-      "id": "walla:https://sports.walla.co.il/item/3880508",
-      "title": "דני אבדיה התאושש עם 27 נק', פורטלנד פספסה ניצחון בבוסטון",
-      "summary": "אחרי הופעתו החלשה ביותר העונה מול הנטס, הישראלי סיפק גם 12 ריב' ו-9 אס', אך הבלייזרס, שחסרו את מוראנט ולילארד, קפאו במאני טיים, שמטו יתרון שש נק' בדקה האחרונה של הזמן החוקי ונכנעו 107:104 בהארכה",
-      "link": "https://sports.walla.co.il/item/3880508",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-24T04:30:00.000Z"
-    },
-    {
       "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22127351",
       "title": "אחת הסדרות האהובות של נטפליקס חוזרת בפעם האחרונה",
       "summary": "\"אמילי בפריז\" מגיעה לעונתה השישית והאחרונה, שבה לילי קולינס תצטרך להכריע בין אהבה לקריירה • יו ג'קמן מככב ב\"בלשי צמרת\", סרט על כבשים שמנסות לפענח רצח • הנרי קאוויל וג'ייק ג'ילנהול במותחן האקשן של גאי ריצ'י • \"הסודות של מרלו\" חוזרת לעונה שלישית ועוד תכנים שעולים היום (חמישי) בטלוויזיה בישראל",
       "link": "https://www.israelhayom.co.il/culture/tv/article/22127351",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T04:30:00.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3880508",
+      "title": "דני אבדיה התאושש עם 27 נק', פורטלנד פספסה ניצחון בבוסטון",
+      "summary": "אחרי הופעתו החלשה ביותר העונה מול הנטס, הישראלי סיפק גם 12 ריב' ו-9 אס', אך הבלייזרס, שחסרו את מוראנט ולילארד, קפאו במאני טיים, שמטו יתרון שש נק' בדקה האחרונה של הזמן החוקי ונכנעו 107:104 בהארכה",
+      "link": "https://sports.walla.co.il/item/3880508",
+      "source": "וואלה",
+      "sourceKey": "walla",
       "pubDate": "2026-12-24T04:30:00.000Z"
     },
     {
@@ -34941,24 +34986,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-19T07:03:37.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383966654",
-      "title": "האיש שהאזין למופתי: הסוד שנשכח מדפי ההיסטוריה",
-      "summary": "הוא צותת למופתי, הסתנן להר הבית וניהל לבדו רשת סוכנים ענפה, אך נדחק הצידה בגיל 33 בלבד. כעת, כמעט 65 שנים לאחר מותו, ירושלים מנציחה ברחוב את אהרן חיים כהן, מניח היסודות של המודיעין הישראלי",
-      "link": "https://www.walla.co.il/news/israel/383966654",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-19T06:54:06.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/tech/tech-news/article/22095529",
-      "title": "מהיר פי שניים וזול יותר: גוגל משיקה את המודל הבא של ג'מיני",
-      "summary": "כחמישה שבועות בלבד לאחר שהשיקה את Gemini 4 Hydrogen, גוגל חושפת את מחליפו המהיר והיעיל יותר - Gemini Helium - ומשמיטה את מספר הדור משם המודל • המודל החדש עומד באותו תעריף, אך צורך כ-40% פחות טוקנים וזמין כבר עכשיו בעולם",
-      "link": "https://www.israelhayom.co.il/tech/tech-news/article/22095529",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-19T06:52:38.000Z"
     }
   ]
 }
