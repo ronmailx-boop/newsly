@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T14:31:01.031Z",
+  "updatedAt": "2026-12-24T14:46:19.166Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/grand-rabbis-honor-siyum-betar-illit",
+      "title": "האדמו\"רים כיבדו את המסיימים: סיום מסכת נדה בכולל \"תורת יוסף\" בביתר עילית",
+      "summary": "מעמד מרומם של כבוד התורה נערך בכולל \"תורת יוסף\" בביתר עילית, בראשות ראש הכולל הרה\"ג ר' חיים שמעון רביע, לרגל סיום מסכת נדה | אל המעמד הגיעו רבני ואדמו\"רי העיר ביתר עילית כדי לכבד את האברכים המסיימים, לחזק את לומדי התורה ולשמוח בשמחתה של תורה (חרדים)",
+      "link": "https://www.kikar.co.il/haredim-news/grand-rabbis-honor-siyum-betar-illit",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-24T14:35:02.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383967661",
+      "title": "שרת התחבורה החליטה: זה יהיה יו\"ר רכבת ישראל החדש",
+      "summary": "טרנר הודיע היום לפלור - המזוהה עם השרה הקודמת רגב - על סיום תפקידו. מדובר בצעד ראשון לשיקום הרכבת, שמצויה במשבר ניהולי ותקלות אקוטיות רבות בשנים האחרונות",
+      "link": "https://www.walla.co.il/news/israel/383967661",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-24T14:30:53.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1402142",
       "title": "יאיר גולן רצה להדיח את דובר המשטרה - בארגון מגבים: \"לא יכול להתערב\"",
       "summary": "אחרי שיאיר גולן הצהיר בחדשות 12 כי אריה דורון לא יוכל להמשיך בתפקידו, קצינים בכירים במשטרה הביעו בו תמיכה. גורמים מייחסים לו מסר תקיף בשיחות סגורות, אך הוא מכחיש את הדברים",
@@ -48,6 +66,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-24T14:28:06.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/films/article/22135217",
+      "title": "במאי \"הנוקמים\" מסביר את הכישלון - וזה מביך",
+      "summary": "המבקרים קטלו את \"הנוקמים: עלייתו של ד\"ר דום\" וג'ו רוסו, שביים את הסרט לצד אחיו, ניסה לספק הסבר לחוסר שביעות הרצון • אלא שבניגוד למצופה, הוא הודה בלי למצמץ בטעות הגדולה שהם עשו",
+      "link": "https://www.israelhayom.co.il/culture/films/article/22135217",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T14:27:41.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/yeshiva-world/ramat-eshkol-yeshiva-marks-20-years-new-building",
@@ -77,6 +104,51 @@
       "pubDate": "2026-12-24T14:22:38.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22135035",
+      "title": "גבר על תאילנד וסיישל: גן העדן האירופי שהוכתר ליעד החופים הטוב בעולם",
+      "summary": "לגונות בצבע טורקיז, רצועות חול שנראות כאילו נלקחו מהקריביים, מערות ימיות ומעיינות חמים בלב ההרים • בפעם השלישית ברציפות, יעד בדרום אירופה קטף את התואר הנחשק • עם חזרתה הצפויה של חברת תעופה זרה לישראל, גם הדרך אליו צפויה להפוך לנוחה יותר",
+      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22135035",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T14:19:53.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22135288",
+      "title": "ליאל כהן: \"זה ההזרקות, לא אני\"",
+      "summary": "אחרי שהביעה רק אתמול זעזוע ממראה פניה בעקבות ההזרקות האינטנסיביות שערכה, כוכבת \"ווארט\" התייחסה להערה שנכתבה לה בפרטי",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22135288",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T14:19:26.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22135392",
+      "title": "בגלל חריגות של חומרי הדברה: התבלין האהוב יורד מהמדפים",
+      "summary": "בדיקת שירות המזון מחוז מרכז מצאה חריגות בשאריות חומרי הדברה בזעתר אסלי באריזת 100 גרם • החברה אוספת את המוצר מדרכי השיווק בתיאום עם משרד הבריאות • \"הציבור מתבקש שלא לצרוך את המוצר\", נמסר בהודעה, ומי שמחזיק באריזה כזו בבית צריך לבדוק את פרטיה",
+      "link": "https://www.israelhayom.co.il/news/local/article/22135392",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T14:18:48.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/finance/consumption/383967657",
+      "title": "כל מה שיתייקר ב-1 בינואר - והדרך להציל מאות שקלים",
+      "summary": "בדיוק בעוד שבוע ייכנסו לתוקף עדכוני התעריפים בחשמל, במים ובארנונה, ובמקביל תימשך השחיקה בתלוש השכר. וואלה עושה סדר בגל ההתייקרויות של 2027 - וגם נותנת לכם את המהלכים הפשוטים שיקזזו את הנזק לכיס",
+      "link": "https://www.walla.co.il/finance/consumption/383967657",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-24T14:17:41.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22134932",
+      "title": "באופן מיידי: השחקן שעוזב את מכבי תל אביב",
+      "summary": "הצהובים הודיעו כי עמית עבו יעזוב את הקבוצה בהחלטה משותפת • הרכז מיעט לקבל דקות מעודד קטש",
+      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22134932",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T14:17:11.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/hasidism/great-miracle-four-years-rabbi-schechter-family",
       "title": "ארבע שנים לנס הגדול | הגרי\"מ שכטר ומשפחתו הודו לבורא עולם",
       "summary": "ברוב עם ובהתרגשות רבה ערך הגה\"צ רבי יעקב מאיר שכטר, זקן רבני ברסלב, את סעודת ההילולא המרכזית לזכרו של הרה\"ק רבי נתן מברסלב זי\"ע, בהיכל קהילת \"נועם השם\" בירושלים. יחד עם קהל עדתו אשר הודו להשי\"ת על כל הטוב והחסד, כאשר השנה מציינים ארבע שנים מאז שב הגרי\"מ לחיק משפחתו בבריאות איתנה ובחסדי הבורא יתברך (חסידים)",
@@ -93,6 +165,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-24T14:15:04.000Z"
+    },
+    {
+      "id": "walla:https://food.walla.co.il/item/3880570",
+      "title": "מכה לחובבי המפרום: אחרי 22 שנה, מוסד הקוסקוס המיתולוגי נסגר",
+      "summary": "עוד מוסד קולינרי ותיק סוגר את שעריו: סניף \"בכור את שושי\" ביד חרוצים יקיים את המשמרת האחרונה שלו בשבוע הבא, והסיבה? הפעם לא מדובר בירידה בביקוש",
+      "link": "https://food.walla.co.il/item/3880570",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-24T14:13:00.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22135265",
@@ -151,11 +232,20 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/sjkos5q11xe",
       "title": "שוטרי מג\"ב הצטלמו מחויכים עם אישה ערבייה מעולפת",
-      "summary": "תיעוד של שני שוטרי משמר הגבול עושים סלפי עם אישה ערבייה חולה שאינה בהכרה מעורר סערה ברשתות, אחרי שפורסם בידי ח\"כ טיבי. על רקע טענות לזיוף, במשטרה אישרו כי התמונה אותנטית. בנה של האישה ל-ynet: \"ידענו שהם היו בבית ושברו דברים, נפעל במסגרת החוק\". הלוחם הסיר את חשבונו באינסטגרם",
+      "summary": "תיעוד של שני שוטרי משמר הגבול עושים סלפי עם אישה ערבייה חולה שאינה בהכרה מעורר סערה ברשתות, אחרי שפורסם בידי ח\"כ טיבי. בנה של האישה ל-ynet: \"ידענו שהם היו בבית ושברו דברים, נפעל במסגרת החוק\". הלוחם הסיר את חשבונו באינסטגרם. מג\"ב: \"אירוע חמור. אחד הלוחמים כבר לא משרת בחיל, נבדוק ונטפל ביסודיות\"",
       "link": "https://www.ynet.co.il/news/article/sjkos5q11xe",
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-24T14:07:25.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/magazine/hashavua/article/22128674",
+      "title": "\"המוח של פוטין\" מתכנן למחוק את ישראל - ומבחינתו זו רק ההתחלה",
+      "summary": "הוא לוחש על אוזנם של בכירים בקרמלין ומתווה את הכיוון שבו צועדת רוסיה • אבל חזונו המסוכן של הפילוסוף האנטישמי אלכסנדר דוגין חוצה גבולות גיאוגרפיים, ושואף לכונן סדר עולמי חדש • עד לאן יגיע האיש שהכריז: \"ירושלים של רוסיה\"?",
+      "link": "https://www.israelhayom.co.il/magazine/hashavua/article/22128674",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T14:07:11.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/magazine/hashavua/article/22128674",
@@ -174,6 +264,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-24T14:06:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383967654",
+      "title": "אחרי שכינה את השר \"עוכר ישראל\": דובר המשטרה עולה למתקפה",
+      "summary": "נצ\"מ אריה דורון התייחס לראשונה לכוונת השר לביטחון הפנים לסיים את תפקידו. בשיחה עם אנשי חטיבת הדוברות, במסגרת ההיערכות למחאות בסוף השבוע, הבהיר: \"אני כאן ובאתי לעבוד\".",
+      "link": "https://www.walla.co.il/news/politics/383967654",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-24T14:04:55.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/politics/383967654",
@@ -37704,33 +37803,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-19T14:54:11.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22096897",
-      "title": "מנהל קבוצה ממעצר בית: אקס הפועל חיפה לא עוצר",
-      "summary": "מעצר הבית של גבריאל תאמאש, החשוד בתקיפת שני גברים ברומניה, הוארך ב-30 ימים נוספים • מאמן קבוצתו חשף כיצד השניים ממשיכים לעבוד מרחוק: \"מדברים כמה פעמים ביום\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22096897",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-19T14:44:48.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/22096809",
-      "title": "לקראת פסגת טראמפ-איזנקוט: בישראל שוקלים לצמצם תקיפות בעזה",
-      "summary": "הפגישה במאר-א-לאגו הוגדרה כ\"פגישת היכרות\", אך על הפרק החלטות הרות גורל • טראמפ מבקש לברר אם איזנקוט שותף ליעדי המלחמה באיראן, כשברקע התקוות לנורמליזציה עם סעודיה • בעזה, לפי גורם ישראלי, אם המהלך המדיני ייכשל, פירוק חמאס מנשקו יתבצע \"בדרך הקשה\"",
-      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22096809",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-19T14:33:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/other-sports/article/22096641",
-      "title": "נוקאאוט תוך 45 שניות: יוצא דובדבן הדהים את ארגנטינה",
-      "summary": "מאורו סטנדל, איש העסקים ששירת ביחידה המובחרת בצה\"ל והפך למיליונר, הכריע את כוכב הרשת מומו כבר בסיבוב הראשון • יריבו ספג חתך בפניו והשופט נאלץ לעצור את הקרב",
-      "link": "https://www.israelhayom.co.il/sport/other-sports/article/22096641",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-19T14:32:00.000Z"
     }
   ]
 }
