@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T09:01:07.967Z",
+  "updatedAt": "2026-12-24T09:13:05.073Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,69 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/world-news/smart-toys-china-safety-concerns-us",
+      "title": "סערה בארה\"ב: בובות חכמות מסין השיבו לילדים תשובות מסוכנות",
+      "summary": "צעצועים חכמים שמנהלים שיחות עם ילדים הפכו ללהיט בסין, אך בדיקות בארצות הברית גילו כי חלקם מספקים מידע מסוכן (חדשות בעולם)",
+      "link": "https://www.kikar.co.il/world-news/smart-toys-china-safety-concerns-us",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-24T09:08:02.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/96013",
+      "title": "סדרת תקיפות של מטוסי קרב ישראלים בדרום לבנון",
+      "summary": "מטוסי קרב ישראלים תוקפים בשעה זו בדרום לבנון, באזורי נבטיה אלפוקא וכפרתבנית.",
+      "link": "https://www.kikar.co.il/scoop-news/96013",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-24T09:06:11.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/96012",
+      "title": "עו\"ד לבנוני מתנגד חזבאללה: לישראל תדמית חיובית בעיני לבנונים רבים",
+      "summary": "מג'ד חרב, עורך דין נוצרי לבנוני ומתנגד חזבאללה, טוען כי לישראל יש תדמית חיובית בעיני חלק גדול מהלבנונים. לדבריו: \"בשל ההתנהלות הכושלת של חזבאללה והמציאות המגעילה שבה הוא מאלץ אותנו לחיות. לא ראינו אפילו הפגנה אחת ברחבי העולם לאות הזדהות עם תושבי דרום לבנון והבקאע - בניגוד להזדהות העולמית עם עזה\".",
+      "link": "https://www.kikar.co.il/scoop-news/96012",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-24T09:06:08.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/96011",
+      "title": "רוכב אופנוע בן 42 נפצע בשטח פתוח סמוך לצוקים; פונה במסוק לסורוקה",
+      "summary": "בשעה 08:46 התקבל דיווח במוקד 101 של מד\"א במרחב נגב על רוכב אופנוע שנפצע במהלך רכיבה בשטח פתוח סמוך לצוקים. חובשים ופראמדיקים מעניקים טיפול רפואי ומפנים במסוק מד\"א-הצלה אייר לבית החולים סורוקה גבר בן 42 במצב בינוני, עם חבלת ראש.",
+      "link": "https://www.kikar.co.il/scoop-news/96011",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-24T09:06:06.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383967557",
+      "title": "האיש הבודד בכנסת עשוי להכריע מי יהיה ראש הממשלה",
+      "summary": "השיחה הממושכת עם מתן כהנא במליאה הרימה לא מעט גבות, אבל מאחוריה מסתתר חשבון פוליטי שעשוי להפוך את בנט לאיש המבוקש בכנסת",
+      "link": "https://www.walla.co.il/news/politics/383967557",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-24T09:02:06.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/ry5sqi911xx",
+      "title": "על ביביסטים ורל\"ביסטים נחרב הבית",
+      "summary": "על שתי אותיות שהחריבו מקדש בהשראת קמצא ובר קמצא, ועל החשש שאנחנו חוזרים לאווירת 6 באוקטובר - מחנה אחד כואב וזועק והשני לא מוכן להקשיב",
+      "link": "https://www.ynet.co.il/news/article/ry5sqi911xx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-24T09:01:49.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/business/real-estate/article/22123866",
+      "title": "פוטנציאל למאות אלפי שקלים: כמה באמת שווה פינוי-בינוי",
+      "summary": "מחקר שמאי שבחן יותר מ-800 עסקאות בשלוש ערים, מצא פערי שווי של יותר מארבעים אחוזים בין דירה ישנה לדירת התמורה המשוערת, אך לא כל בעלי הדירות ייהנו מהם • מומחים מסבירים מה מבדיל פרויקט שמניב תמורה מהבטחה על הנייר, כמה באמת שווים המטרים הנוספים ומה לבדוק לפני החתימה",
+      "link": "https://www.israelhayom.co.il/business/real-estate/article/22123866",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T09:00:00.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1401943",
       "title": "\"סכנה קיומית למדינת ישראל\": שלמה קרעי תוקף את ממשלת איזנקוט",
       "summary": "ח\"כ שלמה קרעי עולה למתקפה ברדיו ב103FM ומדבר נגד הקואליציה, על הפגנות הימין ועל למה הוא עדיין מתעקש להמשיך לבנימין נתניהו ראש הממשלה?",
@@ -59,6 +122,24 @@
       "pubDate": "2026-12-24T08:42:22.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22131910",
+      "title": "\"ג'ה מוראנט ודני אבדיה מתבצרים בשלהם, השיח נהיה מוזר בפורטלנד\"",
+      "summary": "אחרי ההפסד הדרמטי לבוסטון, בתוכנית המקומית מתחו ביקורת על קבלת ההחלטות של הישראלי ברגעי ההכרעה, למרות שהיה מרחק אסיסט מטריפל דאבל • וגם: השיח סביב ג'ה מוראנט וההזדמנות הגדולה שהוחמצה",
+      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22131910",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T08:41:45.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22131869",
+      "title": "כתב ערוץ 14 תיעד את התקיפה הפיזית שעבר: \"צריך להוקיע\"",
+      "summary": "הכתב הפוליטי של ערוץ 14 מוטי קסטל פרסם אמש תיעוד מתקיפתו לכאורה על ידי שוטר בהפגנת הימין. \"כשאחד מהשוטרים קולט שאני מצלם את המעצר הזה, הוא תוקף אותי, שובר את הטלפון שלי, למרות שאני מזדהה כעיתונאי\"",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22131869",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T08:41:26.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/world-news/iranian-scientist-reza-farahani-assassinated",
       "title": "האיש שגרם לישראל לא לישון בלילה: המדען הכימי האיראני שחוסל בגיל 27",
       "summary": "תחקיר של כלי תקשורת המזוהה עם האופוזיציה האיראנית חושף את רשת הקשרים של המדען הצעיר עם משמרות המהפכה, תוכנית הגרעין ומערך הטילים הבליסטיים (חדשות בעולם)",
@@ -66,6 +147,24 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-24T08:39:21.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22131573",
+      "title": "תיעוד דרמטי: כוחות הביטחון עצרו תושב סורי שסיפק נשק שהוברח לישראל",
+      "summary": "תושב הכפר חצ'ר, שהבריח אמצעי לחימה לחייל צה\"ל שפעל בשטח סוריה, יואשם • לפי החשד, החייל הבריח את הנשק שקיבל לישראל ומכר אותו לחשודים תמורת עשרות אלפי שקלים • בפרשה נעצרו עשרות חשודים, בהם חיילים בשירות קבע ובמילואים ואזרחים ישראלים וסורים",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22131573",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T08:39:10.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22131866",
+      "title": "לא הצליחה לחזור לטוס: ענקית התעופה תשלם פיצוי לדיילת",
+      "summary": "דיילת שעבדה בבריטיש איירווייז כמעט 40 שנה פיתחה דיכאון וחרדה בעקבות תקופת הקורונה והתקשתה לחזור לתפקידה • בית הדין לעבודה קבע כי החברה הפלתה אותה בשל מוגבלותה ולא ביצעה התאמות סבירות שיכלו לאפשר לה להמשיך לעבוד בתפקיד קרקעי • זה הפיצוי שמגיע לה",
+      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22131866",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T08:35:55.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/hye3nscbmx",
@@ -86,6 +185,15 @@
       "pubDate": "2026-12-24T08:32:40.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22131804",
+      "title": "אדוה דדון מזהירה: \"רק עניין של זמן\"",
+      "summary": "עיתונאית חדשות 12 נשאה בחדשות הבוקר מונולוג חריף על מה שעובר על הקולגות שלה בהפגנות • אחרי שנים ככתבת שטח היא אומרת שהמציאות הזו זרה לה • מה מפחיד אותה יותר מכול, ומה היא דורשת ממנהיגי המחאה ומהמפגינים עצמם",
+      "link": "https://www.israelhayom.co.il/culture/tv/article/22131804",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T08:30:47.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/hjpgtidb7l",
       "title": "כבשה את העולם עם הקיי-פופ - אבל לא מרשה לרקוד: מרד הבליינים בדרום קוריאה",
       "summary": "מועדון מוזיקה בעיר בוסאן נסגר לחודשיים לאחר שנתפסו בו לקוחות רוקדים, והצית מחאה בקרב מוזיקאים, בעלי מועדונים ובליינים. יותר מ-22 אלף חתמו על עצומה נגד האיסור, מועדון אחר \"הסגיר את עצמו\" לרשויות במחאה - והמאבק הגיע עד לבית המשפט החוקתי. בסיאול אף הוצע בעבר פרס כספי למי שיתעד בליינים רוקדים, ובממשלה מודים: \"אין הגדרה משפטית ברורה למה נחשב לריקוד\"",
@@ -93,6 +201,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-24T08:29:37.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22131847",
+      "title": "\"כשמסתיימת המחאה הלגיטימית - מגיע אירוע אחר לגמרי\"",
+      "summary": "לאחר ההתפרעויות בתל אביב בשבוע שעבר, שבהן נפצעו 45 שוטרים, במשטרה נערכים למנוע את התפשטות האלימות לשכונות המגורים • בכיר במשטרה בשיחה עם \"היום\": \"אנחנו הולכים להיכנס בכל הכוח בעניין הזה\"",
+      "link": "https://www.israelhayom.co.il/news/local/article/22131847",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T08:26:53.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22131847",
@@ -120,6 +237,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-24T08:22:32.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383967530",
+      "title": "מהגולן ועד מצפה רמון: אלה מוקדי ההפגנות ברחבי הארץ היום",
+      "summary": "ההפגנה המרכזית נגד הממשלה צפויה להתקיים בגשר המיתרים בירושלים, שם יוצבו גם פרשים ואמצעים לפיזור הפגנות. במקביל, במשטרה נערכים להכפלת הכוחות במחאה במוצאי שבת בקפלן",
+      "link": "https://www.walla.co.il/news/israel/383967530",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-24T08:20:00.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22131695",
@@ -210,6 +336,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-24T08:05:56.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383967552",
+      "title": "בצה\"ל חוששים מתרחיש שעלול לסבך את ישראל",
+      "summary": "עשרות אלפי צליינים צפויים להגיע לבית לחם, ובמערכת הביטחון חוששים מפרובוקציות, פגיעה בכנסיות והשלכות בינלאומיות",
+      "link": "https://www.walla.co.il/news/israel/383967552",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-24T08:03:59.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383967552",
@@ -795,6 +930,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-24T06:39:39.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22131301",
+      "title": "שוחרר מהכלא לאחר פחות משנתיים - וחשוד באונס נוסף",
+      "summary": "תושב צפת בן 45 חשוד כי עקב אחר אישה בת 58 בחיפה, נכנס בכוח לדירתה, כלא אותה וביצע בה עבירות מין • בתום חקירת המשטרה יוגש נגדו כתב אישום • החשוד ריצה כבר 19 חודשי מאסר בפועל על אונס בת 82",
+      "link": "https://www.israelhayom.co.il/news/local/article/22131301",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T06:37:12.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22131301",
@@ -35490,33 +35634,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-19T09:15:06.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/opinions/383966597",
-      "title": "האדמה החרוכה שהותיר נתניהו והקרב על עתידה של המדינה",
-      "summary": "כיצד בנט סלל את דרכו של איזנקוט לשלטון, מדוע זיני צריך להתפטר ואיך ביקורת של בן לחבר ותיק חשפה את פניו של סער?",
-      "link": "https://www.walla.co.il/news/opinions/383966597",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-19T09:06:14.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22095828",
-      "title": "דיווח: בקהיר מעריכים - נסיגת צה\"ל מעזה עד אמצע 2028",
-      "summary": "בקהיר מביעים אופטימיות בנוגע למעבר לשלב הבא של הסכם הפסקת האש ותחילת שיקום הרצועה • במקביל, מצרים נערכת להכשרת כוח שיטור פלסטיני שימנה עד 5,000 שוטרים • אימוני המחזור הראשון צפויים להתחיל באמצע ינואר",
-      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22095828",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-19T09:06:03.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1400188",
-      "title": "הגילוי על חמאס ביו\"ש היה צריך לטלטל את המדינה - וזה לא קרה | עמית יגור",
-      "summary": "תשתית הטרור של חמאס ביהודה ושומרון פעלה במשך חמש שנים ונחשפה רק בעקבות חקירת עצורים. במקום לראות בחשיפתה הישג מודיעיני, עלינו לבחון מחדש את תפיסת הביטחון ולשאול אילו מלקחי 7 באוקטובר באמת הופנמו",
-      "link": "https://www.maariv.co.il/news/opinions/article-1400188",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-19T09:03:18.000Z"
     }
   ]
 }
