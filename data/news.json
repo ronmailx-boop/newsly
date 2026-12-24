@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T03:16:07.127Z",
+  "updatedAt": "2026-12-24T03:30:56.928Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,42 @@
     }
   ],
   "items": [
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/skhvdqfzml",
+      "title": "נתניהו התחיל לדבר קפלניסטית ויש לו סיבה טובה",
+      "summary": "אפשר להתווכח אם \"דיקטטורה\" הייתה מילה נכונה לתאר את ממשלת נתניהו. אבל את המילה הזאת צריך לבחון מול מה שהממשלה עושה, לא מול מי שצעק אותה קודם",
+      "link": "https://www.ynet.co.il/news/article/skhvdqfzml",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-24T03:25:00.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/5ne1we71z",
+      "title": "הטמפרטורות עולות, ומתי הגשם חוזר? | התחזית המלאה",
+      "summary": "היום הטמפרטורות יעלו, והמגמה תישבר בסוף השבוע. בשבת ייתכנו טפטופים ובראשון צפוי גשם קל",
+      "link": "https://www.ynet.co.il/news/article/5ne1we71z",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-24T03:15:09.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/weather/article/22130837",
+      "title": "אחרי שיאי החום: החורף חוזר ובגדול – זה מה שצפוי בסופ\"ש",
+      "summary": "המהפך במזג האוויר יגיע כבר בשבת עם ירידה ניכרת בטמפרטורות וגשם ראשון • ביום ראשון הגשמים יתרחבו, וביום שני צפויה המערכת להגיע לשיאה עם גשמים, רוחות חזקות וחשש להצפות ולשיטפונות",
+      "link": "https://www.israelhayom.co.il/weather/article/22130837",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T03:10:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/article/22130978",
+      "title": "אירוע מזעזע בצרפת: גבר השליך שתי תינוקות מהקומה השלישית – מצבן אנוש",
+      "summary": "שתי תינוקות בנות שלושה חודשים פונו לבית החולים במצב אנוש, לאחר שסבלו מדום לב ונשימה, והן עדיין בסכנת חיים • החשוד, בן זוגה לשעבר של האם, נפצע אנושות לאחר שהותקף בידי תושבים ועוברי אורח. התביעה פתחה בחקירה",
+      "link": "https://www.israelhayom.co.il/news/world-news/article/22130978",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T03:05:43.000Z"
+    },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/article/22130950",
       "title": "הנמר נכנס למפעל, העובדים נעלו את הדלתות – ואז הוא נעלם",
@@ -1697,21 +1733,21 @@
       "pubDate": "2026-12-23T17:03:42.000Z"
     },
     {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22120675",
-      "title": "כבר בינואר הקרוב: עידן טוקלומטי בדרך למעבר יוקרתי",
-      "summary": "החלוץ מחוזר בצ'מפיונשיפ האנגלית וסוכנו בודק אפשרויות נוספות • הדרישות של שארלוט עלולות להוות מכשול, כשהוא חתום עד 2030 ללא סעיף שחרור • זו ההערכה בנוגע לסכום שיידרש עבורו - והרווח האדיר של אבי לוזון ומכבי פתח תקוה",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22120675",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-23T17:00:23.000Z"
-    },
-    {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1401792",
       "title": "המומחה לארצות הברית על עצירת הסיוע האמריקאי: \"נוצר לנו בור תקציבי\"",
       "summary": "דוקטור אבישי בן ששון גורדיס, ראש תחום ארצות הברית, חוקר בכיר במכון למחקרי ביטחון לאומי (INSS) ואוניברסיטת תל אביב, שוחח עם ענת דוידוב בתוכניתה ב-103FM על מחיר עצירת הסיוע האמריקאי",
       "link": "https://www.maariv.co.il/news/military/article-1401792",
       "source": "מעריב",
       "sourceKey": "maariv",
+      "pubDate": "2026-12-23T17:00:23.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22120675",
+      "title": "כבר בינואר הקרוב: עידן טוקלומטי בדרך למעבר יוקרתי",
+      "summary": "החלוץ מחוזר בצ'מפיונשיפ האנגלית וסוכנו בודק אפשרויות נוספות • הדרישות של שארלוט עלולות להוות מכשול, כשהוא חתום עד 2030 ללא סעיף שחרור • זו ההערכה בנוגע לסכום שיידרש עבורו - והרווח האדיר של אבי לוזון ומכבי פתח תקוה",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22120675",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
       "pubDate": "2026-12-23T17:00:23.000Z"
     },
     {
