@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T21:25:49.658Z",
+  "updatedAt": "2026-12-24T21:31:03.139Z",
   "sources": [
     {
       "key": "ynet",
@@ -205,7 +205,7 @@
     {
       "id": "ynet:https://www.ynet.co.il/news/article/syodj11o11ml",
       "title": "שישה נערים על קורקינטים נפגעו מרכב בקריית אתא, שניים מהם במצב אנוש",
-      "summary": "הנערים רכבו על קורקינטים ונפגעו מרכב ברחוב העצמאות בעיר. מאמצי החייאה בשניים מהם. ארבעה נערים נוספים נפצעו באורחים שונים",
+      "summary": "הנערים נפגעו מרכב ברחוב העצמאות בעיר. מאמצי החייאה בשניים מהם. שלושה נערים נוספים נפצעו באורח קשה, עוד אחד במצב קל",
       "link": "https://www.ynet.co.il/news/article/syodj11o11ml",
       "source": "ynet",
       "sourceKey": "ynet",
@@ -394,7 +394,7 @@
     {
       "id": "walla:https://www.walla.co.il/news/israel/383967679",
       "title": "נבדק חשד למעורבות איראנית בקריאה ליהודים להפגין בטייבה",
-      "summary": "גורם ביטחוני על ההודעות שהופצו בעברית עילגת: \"יש סימנים מחשידים\", אך הדגיש כי אין ודאות. שבעה נעצרו בהפגנות בירושלים, אחד מהם עם אגרופן",
+      "summary": "גורם ביטחוני על ההודעות שהופצו בעברית עילגת: \"יש סימנים מחשידים\", אך הדגיש כי אין ודאות. 13 נעצרו בהפגנות בירושלים, אחד מהם עם אגרופן",
       "link": "https://www.walla.co.il/news/israel/383967679",
       "source": "וואלה",
       "sourceKey": "walla",
@@ -37803,123 +37803,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-19T21:33:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22099445",
-      "title": "החרדים סמכו על האדם הנכון, אבל יש מי שעוד עלול לטרפד להם את החגיגה",
-      "summary": "רה\"מ איזנקוט הולך לספק את אחת ההבטחות הבחירות הגדולות של של החרדים - ולהפר את זו שלו • קשה להתעלם מהעובדה שהיועמ\"שית לא יוצאת למאזק חזיתי נגד החלטת הממשלה המתגבשת • גם בצה\"ל נראה שיש שינוי עמדה, אותו צה\"ל שתחת אותו רמטכ\"ל הניף דגל אדום סביב סוגיית האכיפה נגד עריקים ומשתמטים • למרבה המזל יש עדיין פקידים שלא משחקים תפקיד פוליטי: אגף התקציבים, שסיפק ביקורת מקצועית שפשוט אסור להתעלם ממנה • פרשנות",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22099445",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-19T21:30:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/virgo/article/22039939",
-      "title": "מזל בתולה, תחזית הורוסקופ יומית 20.12.2026",
-      "summary": "החלק האומנותי באישיותכם בא לידי ביטוי. שמרו על כיוון מעשי ואל תתפתו לפנטזיות שלא ניתן להגשימן במציאות",
-      "link": "https://www.israelhayom.co.il/horoscopes/virgo/article/22039939",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-19T21:30:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/libra/article/22039940",
-      "title": "מזל מאזניים, תחזית הורוסקופ יומית 20.12.2026",
-      "summary": "קודם כול אתם צריכים ללמוד לחיות בשלום עם עצמכם ורק אחר כך- כול השאר. אתם מוצאים זמן לטפח ולעודד כול מי שפונה אליכם ומכריז שהוא/היא זקוקים לעזרה",
-      "link": "https://www.israelhayom.co.il/horoscopes/libra/article/22039940",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-19T21:30:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/scorpio/article/22039941",
-      "title": "מזל עקרב, תחזית הורוסקופ יומית 20.12.2026",
-      "summary": "הציניות הנטועה בכם עלולה לגרום לכם לפספס עסקאות כלכליות כמו גם קשרים חברתיים שמבטיחים עניין רב. כדאי לבדוק עד כמה אתם מוכנים להתאמץ וגם לקחת צ'אנס בכול מה שכרוך בסיכון מעמדכם הנוכחי",
-      "link": "https://www.israelhayom.co.il/horoscopes/scorpio/article/22039941",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-19T21:30:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/sagittarius/article/22039942",
-      "title": "מזל קשת, תחזית הורוסקופ יומית 20.12.2026",
-      "summary": "אירועים שהתרחשו בעבר עדיין מנהלים אתכם ואם אתם באמת רוצים לפתוח דף חדש, הרי שאתם צריכים 'לרדת מהדרמה' ולהתחיל להתנהג אחרת. יש לכם השפעה רבה במיוחד על בני המשפחה שרואים בכם את עמוד התווך של הבית",
-      "link": "https://www.israelhayom.co.il/horoscopes/sagittarius/article/22039942",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-19T21:30:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/capricorn/article/22039943",
-      "title": "מזל גדי, תחזית הורוסקופ יומית 20.12.2026",
-      "summary": "ענייני זוגיות ורומנטיקה מעסיקים אתכם. ה- 'פריצה' הגדולה לה אתם מחכים תתרחש בעקבות מעשה מפתיע",
-      "link": "https://www.israelhayom.co.il/horoscopes/capricorn/article/22039943",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-19T21:30:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aquarius/article/22039944",
-      "title": "מזל דלי, תחזית הורוסקופ יומית 20.12.2026",
-      "summary": "ענייני זוגיות ורומנטיקה מעסיקים אתכם. ה- 'פריצה' הגדולה לה אתם מחכים תתרחש בעקבות מעשה מפתיע",
-      "link": "https://www.israelhayom.co.il/horoscopes/aquarius/article/22039944",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-19T21:30:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/pisces/article/22039945",
-      "title": "מזל דגים, תחזית הורוסקופ יומית 20.12.2026",
-      "summary": "עניין עקרוני מעסיק אתכם ולמרות הידיעה הברורה שאתם עלולים להיכנס למלכודת, הינכם ממשיכים. אפשר לשפר את המצב, בלי יותר מידי מהפכות אם כי תידרש כמות לא מבוטלת של אנרגיה ומוטיבציה אישית",
-      "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/22039945",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-19T21:30:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/taurus/article/22039934",
-      "title": "מזל שור, תחזית הורוסקופ יומית 20.12.2026",
-      "summary": "מצפה לכם הפתעה. הרושם החיובי שאתם עושים על אחרים חשוב מאוד אולם אינו צריך לעמוד במקום ראשון",
-      "link": "https://www.israelhayom.co.il/horoscopes/taurus/article/22039934",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-19T21:30:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/gemini/article/22039935",
-      "title": "מזל תאומים, תחזית הורוסקופ יומית 20.12.2026",
-      "summary": "הרעיונות שצצים אל פני השטח, הם רק קצה הקרחון של עולמכם היצירתי. כעת זה הזמן המדויק והנכון ביותר להתחיל ולהשלים פרויקט עליו חולמים ומפנטזים זמן ארוך יחסית",
-      "link": "https://www.israelhayom.co.il/horoscopes/gemini/article/22039935",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-19T21:30:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/cancer/article/22039937",
-      "title": "מזל סרטן, תחזית הורוסקופ יומית 20.12.2026",
-      "summary": "הגישה שלכם משתפרת והיצירתיות עולה על גדותיה ומביאה אתכם למחוזות שלא חשבתם מעולם להגיע אליהם. מי שמכתיב את הקצב זה אולי מישהו אחר אולם בסופו של דבר אתם אלה שקובעים מה תהיה התוצאה",
-      "link": "https://www.israelhayom.co.il/horoscopes/cancer/article/22039937",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-19T21:30:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/leo/article/22039938",
-      "title": "מזל אריה, תחזית הורוסקופ יומית 20.12.2026",
-      "summary": "התמקדו בצד החיובי למרות עיכובים בלוח הזמנים. עשו את המקסימום האפשרי ולאחר מכן תשאירו משהו ליקום",
-      "link": "https://www.israelhayom.co.il/horoscopes/leo/article/22039938",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-19T21:30:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aries/article/22039933",
-      "title": "מזל טלה, תחזית הורוסקופ יומית 20.12.2026",
-      "summary": "עליכם לבחור מתוך שתי דרכים הנפתחות בפניכם. מה שנראה כבחירה מוצלחת עלול אומנם להשתנות בעתיד אולם אל תייסרו את עצמכם במחשבות עד אין סוף",
-      "link": "https://www.israelhayom.co.il/horoscopes/aries/article/22039933",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-19T21:30:22.000Z"
     }
   ]
 }
