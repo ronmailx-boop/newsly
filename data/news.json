@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:31:10.430Z",
+  "updatedAt": "2026-12-24T18:46:26.553Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,60 @@
     }
   ],
   "items": [
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/sy530cq117x",
+      "title": "אחרי שעתיים של חיפושים: גולש שנעדר אותר בחיים",
+      "summary": "דיווח על גולש שנעלם באזור חוף מעיין צבי, הוביל לסריקות וחיפושים של המשטרה. הוא אותר בחיים ופונה לבית החולים במצב קל",
+      "link": "https://www.ynet.co.il/news/article/sy530cq117x",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-24T18:34:12.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/sk4baa5z7l",
+      "title": "נהג האוטובוס הערבי חובש כיפה \"בשביל לשרוד\": \"למה אני צריך לשלם בחיים שלי?\"",
+      "summary": "המחאה נגד הממשלה החריפה את האלימות נגד הנהגים, שמחפשים פתרונות בעצמם. פ' מהנגב סיפר ל-ynet שהתחיל לחבוש כיפה בעבודה: \"אני אבא, יש לי משפחה. אם אתה ערבי אתה מאוים\"",
+      "link": "https://www.ynet.co.il/news/article/sk4baa5z7l",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-24T18:32:20.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/22137541",
+      "title": "אייל ברקוביץ' מודה: העונה במכבי תל אביב הייתה ריאליטי",
+      "summary": "כדורגלן העבר חזר לימי הגלקטיקוס בקריית שלום, סיפר על ההתנהלות המשעשעת של הכוכבים באימונים וחשף את מצבו הגופני באותה תקופה: \"הייתי כבר נכה, גמור בברכיים\"",
+      "link": "https://www.israelhayom.co.il/sport/offside/article/22137541",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T18:29:38.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22137558",
+      "title": "אחרי שעות של חיפושים בים: אותר בחיים גולש הקייט שנעלם בחוף מעיין צבי",
+      "summary": "לאחר שעות של חיפושים באזור חוף מעיין צבי, מעגן מיכאל, דור והבונים • הקשר עם רון אברהם שני (26) אבד בשעות אחר הצהריים וחלק מציודו נפלט לחוף • קרוביו וקהילת הגולשים הזעיקו סירות ואופנועי ים, והערב הגיעה הבשורה המרגיעה",
+      "link": "https://www.israelhayom.co.il/news/local/article/22137558",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T18:28:43.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22137275",
+      "title": "אחרי משחק אחד בלבד: השחקן שיעזוב את הפועל חולון",
+      "summary": "סקיילר וויקס לא הצליח לקדם את מעמדו כמתאזרח והצדדים צפויים לסיים את ההתקשרות • רשם הופעה אחת בליגת האלופות של פיב\"א ולא נרשם לליגת העל",
+      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22137275",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T18:24:31.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22137402",
+      "title": "מירב בן ארי בראיון ראשון: \"סוגיית הגיוס מורכבת, אבל אלה הקלפים שקיבלנו\"",
+      "summary": "שרת התיירות על הישיבה עם המפלגות הערביות: \"מנסור עבאס ראוי להיות שר\" • על ההפגנות: \"מבינה למה קוראים להן 'אינתיפאדת נתניהו'\" • ועל קזינו באילת: \"אני בעד, אבל יש לי את החרדים בממשלה\"",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22137402",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T18:23:07.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/israel-news/protests-against-government-spread-taibe-residents",
       "title": "ההפגנות נגד הממשלה מתרחבות: המוני תושבי טייבה מנסים לבלום את המוחים",
@@ -219,6 +273,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-24T17:50:05.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22137185",
+      "title": "הפגנות הימין: נהג שלף אקדח לעבר מפגינים שחסמו את הכביש | עדכונים שוטפים",
+      "summary": "המחאה נגד ממשלת איזנקוט נמשכת הערב בשורת מוקדים במדינה • תושבי טייבה התאספו להגן על ביתו של אחמד טיבי",
+      "link": "https://www.israelhayom.co.il/news/local/article/22137185",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T17:38:56.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22137185",
@@ -37695,78 +37758,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-19T18:47:53.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rj1tasvbqe",
-      "title": "נוסח הפטור מגיוס שיעלה להצבעה - וחוות הדעת החריפה של האוצר",
-      "summary": "לפי טיוטת ההחלטה, יתאפשר לכל משתמט ועריק להצהיר מדוע לא התגייס - בנוסף להתחייבותו להסדיר את מעמדו מול הרשויות - וכך מעצרו יתועדף נמוך. תוקם ועדה ציבורית-ממשלתית שתגבש הסדר, שר הביטחון יידרש לדווח לרה\"מ על היישום. אגף התקציבים בביקורת קשה: \"לא יביא לגיוס ויעלה מיליארדים\"",
-      "link": "https://www.ynet.co.il/news/article/rj1tasvbqe",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-19T18:40:22.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rj1tasvbqe",
-      "title": "משרד האוצר העביר חוות דעת חריפה נגד מתווה הפטור מגיוס | זה הנוסח שיעלה להצבעה",
-      "summary": "באגף התקציבים מזהירים כי פטור גורף ללומדי התורה והשבת ההטבות שנשללו לא יענו על צורכי צה\"ל, יפגעו במגמת העלייה בגיוס החרדים ועלולים להסב למשק נזק שנאמד בעשרות מיליארדי שקלים בשנה. עוד מתריעים כי שימור \"גיל הפטור\" וריכוך האכיפה בתקופת הביניים שוחקים את אמינות הסנקציות העתידיות, עוד לפני השלמת החקיקה",
-      "link": "https://www.ynet.co.il/news/article/rj1tasvbqe",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-19T18:40:22.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rj1tasvbqe",
-      "title": "משרד האוצר העביר חוות דעת חריפה נגד מתווה הפטור מגיוס | המסמך המלא",
-      "summary": "באגף התקציבים מזהירים כי פטור גורף ללומדי התורה והשבת ההטבות שנשללו לא יענו על צורכי צה\"ל, יפגעו במגמת העלייה בגיוס החרדים ועלולים להסב למשק נזק שנאמד בעשרות מיליארדי שקלים בשנה. עוד מתריעים כי שימור \"גיל הפטור\" וריכוך האכיפה בתקופת הביניים שוחקים את אמינות הסנקציות העתידיות, עוד לפני השלמת החקיקה",
-      "link": "https://www.ynet.co.il/news/article/rj1tasvbqe",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-19T18:40:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22097893",
-      "title": "משרד האוצר נגד חוק הפטור מגיוס: יחזיר הטבות של כ-36 אלף שקל בשנה ויפגע בגיוס החרדים",
-      "summary": "חוות דעת של אגף התקציבים קובעת כי המתווה הנוכחי שמקדמת הממשלה לא יגדיל את מספר המתגייסים החרדים אלא אף יצור תמריץ הפוך • מעבר להתנגדות למתווה - באגף גם דורשים להמשיך בשלילת ההטבות גם בתקופת הביניים • חשיפת \"היום\": זה המתווה המסתמן לחוק הפטור",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22097893",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-19T18:40:17.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/95070",
-      "title": "אלפים מפגינים כעת בקפלן נגד ממשלת השמאל",
-      "summary": "",
-      "link": "https://www.kikar.co.il/scoop-news/95070",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-19T18:40:14.000Z"
-    },
-    {
-      "id": "walla:https://finance.walla.co.il/item/3880025",
-      "title": "האוצר מזהיר: מתווה הגיוס שקול למחיקת חצי מההייטק",
-      "summary": "באגף התקציבים מזהירים כי מתווה הסדרת השירות \"מבטל את מערך התמריצים שהביא לעלייה בהיקפי הגיוס בשנתיים האחרונות\", ומתריעים מפני פגיעה בתוצר לנפש והמשך נטל מילואים כבד. ההשלכות הכלכליות נאמדות",
-      "link": "https://finance.walla.co.il/item/3880025",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-19T18:39:27.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22098487",
-      "title": "לפרק את הקונספציה, לא את המשרד",
-      "summary": "שלוש שנים אחרי 7 באוקטובר, החקלאות היא נכס אסטרטגי, ולא נטל על יוקר המחיה • בשותפות עם משרדי החוץ והחינוך, ישראל יכולה להפוך למעצמה של פתרונות מזון ומים ולהחזיר את הצעירים אל האדמה",
-      "link": "https://www.israelhayom.co.il/news/local/article/22098487",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-19T18:35:27.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/thousands-flock-protests-nationwide-train",
-      "title": "שרים ברכבת: אלפים נוהרים להפגנות מכל רחבי הארץ - הפעילים מחלקים מכתב לשוטרים",
-      "summary": "אלפי בני אדם נוהרים בשעות אלו לתל אביב מכל רחבי הארץ, לקראת הפגנת הענק בקפלן | בתיעוד נראות תחנות הרכבת עמוסות מפגינים בדרכם למוקד שהיה פעם סמל למחאת השמאל | במקביל, מפגיני ימין נצפו מחלקים מכתב אישי שכתב השר לשעבר איתמר בן גביר (חדשות)",
-      "link": "https://www.kikar.co.il/news/thousands-flock-protests-nationwide-train",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-19T18:32:48.000Z"
     }
   ]
 }
