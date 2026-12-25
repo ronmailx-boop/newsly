@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T16:15:53.753Z",
+  "updatedAt": "2026-12-25T16:30:50.429Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,24 @@
     }
   ],
   "items": [
+    {
+      "id": "walla:https://www.walla.co.il/tech/tech-news/383967786",
+      "title": "בנקים מגבילים העברות, מערכות מושבתות: גל הסייבר בעולם מחריף",
+      "summary": "חמש מדינות נוספות מתמודדות עם איומי סייבר: בקמבודיה מגבילים העברות כספים, בשווייץ ממליצים לנתק מערכות וביפן חוששים מדליפת מידע של 300 אלף איש",
+      "link": "https://www.walla.co.il/tech/tech-news/383967786",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-25T16:20:32.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22141873",
+      "title": "טראמפ בירך לחג המולד – אבל לא כולם זכו לברכה שלו",
+      "summary": "נשיא ארה\"ב פרסם מסר לחג שבו תקף עבריינים, מהגרים בלתי חוקיים ואת הממשל הקודם, טען כי נתוני הפשיעה בארה\"ב הם הטובים ביותר בהיסטוריה והצהיר: \"אמריקה שוב גדולה, ובקרוב תהיה גדולה מאי פעם\"",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22141873",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-25T16:05:33.000Z"
+    },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/weather/article/22141843",
       "title": "המהפך במזג האוויר: גשם, רוחות חזקות ושלג בחרמון",
@@ -1958,6 +1976,15 @@
       "pubDate": "2026-12-25T08:14:32.000Z"
     },
     {
+      "id": "walla:https://www.walla.co.il/news/opinions/383967576",
+      "title": "בבית הכנסת הטאואיסטי, החרמת מתן כהנא אינה תקלה - היא מצווה",
+      "summary": "החרמת יו\"ר הכנסת בבני דקלים אינה סתם פוליטיקה, אלא מפגש עם \"טאואיזם\" - דת חדשה המכפיפה מצוות ועבירות לשלטון הרבנים, מתנערת מהברית ומחרימה אדם שומר מצוות רק כי הוא בולם את כוחה",
+      "link": "https://www.walla.co.il/news/opinions/383967576",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-25T08:14:00.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1402332",
       "title": "טראמפ יסייע לכבוש את האיים הבריטיים? הטענה החדשה של הנשיא \"המשוגע\"",
       "summary": "נשיא ארגנטינה משוכנע כי יחסיו עם טראמפ יסייעו לו להשיב את איי פוקלנד לידי ארצו. ראש ממשלת בריטניה הגיב במסר לתושבי האיים והתחייב לשמור על ריבונותם הבריטית כל עוד ירצו בכך",
@@ -3245,15 +3272,6 @@
       "pubDate": "2026-12-24T21:51:35.000Z"
     },
     {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/taurus/article/22113662",
-      "title": "מזל שור, תחזית הורוסקופ שבועית, לשבוע של 25.12.2026 - 31.12.2026",
-      "summary": "מחשבות על שינוי מקום מגורים או עבודה ילוו אתכם בזמן הקרוב, אך השיקולים הפיננסיים עלולים לעכב אתכם. שישי: במפתיע, תקבלו אחריות על פרויקט ייחודי",
-      "link": "https://www.israelhayom.co.il/horoscopes/taurus/article/22113662",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T21:50:21.000Z"
-    },
-    {
       "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/gemini/article/22113663",
       "title": "מזל תאומים, תחזית הורוסקופ שבועית, לשבוע של 25.12.2026 - 31.12.2026",
       "summary": "תקבלו הצעות שידרשו מכם לקבל החלטות. אתם זקוקים לאתגרים חדשים, גם אם הם לא מבטיחים יציבות וביטחון מיידיים",
@@ -3339,6 +3357,15 @@
       "title": "מזל דגים, תחזית הורוסקופ שבועית, לשבוע של 25.12.2026 - 31.12.2026",
       "summary": "תנסו לבדוק קשרים מוכרים כדי ליצור שיתופי פעולה. אולי תהיה פשרה מצידכם, אבל ניסיון העבר יעזור ויעלה אתכם על דרך המלך",
       "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/22113672",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T21:50:21.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/taurus/article/22113662",
+      "title": "מזל שור, תחזית הורוסקופ שבועית, לשבוע של 25.12.2026 - 31.12.2026",
+      "summary": "מחשבות על שינוי מקום מגורים או עבודה ילוו אתכם בזמן הקרוב, אך השיקולים הפיננסיים עלולים לעכב אתכם. שישי: במפתיע, תקבלו אחריות על פרויקט ייחודי",
+      "link": "https://www.israelhayom.co.il/horoscopes/taurus/article/22113662",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-24T21:50:21.000Z"
@@ -35382,78 +35409,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-20T16:31:47.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1400688",
-      "title": "הדרך לשלום: יועץ אמ\"ן לשעבר מציע לשנות את ההמנון הישראלי",
-      "summary": "יועץ אמ\"ן לשעבר, שהתריע לפני 7 באוקטובר מפני חוסר מוכנות למלחמה, מציע תוכנית לשלום תודעתי המבוססת על שינוי תפיסתי ורגשי בשני העמים, בלי לדרוש מהם לוותר על שאיפותיהם הלאומיות",
-      "link": "https://www.maariv.co.il/news/opinions/article-1400688",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-20T16:30:36.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1400688",
-      "title": "הפסיכולוג שהתריע לפני הטבח מציע דרך לשלום | ד\"ר עפר גרוזברד",
-      "summary": "יועץ אמ\"ן לשעבר, שהתריע לפני 7 באוקטובר מפני חוסר מוכנות למלחמה, מציע תוכנית לשלום תודעתי המבוססת על שינוי תפיסתי ורגשי בשני העמים, בלי לדרוש מהם לוותר על שאיפותיהם הלאומיות",
-      "link": "https://www.maariv.co.il/news/opinions/article-1400688",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-20T16:30:36.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/transport-minister-deploys-guards-protect-arab",
-      "title": "בקרוב תראו אותם: הצעד של שרת התחבורה כדי להגן על נהגים ערביים בערים חרדיות",
-      "summary": "שרת התחבורה קרן טרנר הודיעה על החזרת המאבטחים לקווי האוטובוסים בעקבות חיכוכים לאחרונה בין נוסעים לנהגים, בעיקר על רקע היותם ערבים | אלו הערים בהן יוצבו המאבטחים (חדשות)",
-      "link": "https://www.kikar.co.il/news/transport-minister-deploys-guards-protect-arab",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T16:29:52.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/transport-minister-deploys-guards-protect-arab",
-      "title": "הרוב בערים חרדיות: שרת התחבורה מציבה מאבטחים להגנה על נהגים ערביים",
-      "summary": "שרת התחבורה קרן טרנר הודיעה על החזרת המאבטחים לקווי האוטובוסים בעקבות חיכוכים לאחרונה בין נוסעים לנהגים, בעיקר על רקע היותם ערבים | אלו הערים בהן יוצבו המאבטחים (חדשות)",
-      "link": "https://www.kikar.co.il/news/transport-minister-deploys-guards-protect-arab",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T16:29:52.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22106353",
-      "title": "גרעין, לוויין או תקשורת אלחוטית: התעלומה סביב הפיצוץ ליד טהרן",
-      "summary": "שעות לאחר הפיצוץ ממערב לטהרן, זהות שני ההרוגים ונסיבות האירוע עדיין אינן ברורות • בתקשורת האיראנית כבר קושרים את האירוע לממשלת איזנקוט • חוקר איראן: האירוע \"עשוי לסמן את תחילתו של שלב חדש בעימות בין איראן לישראל\"",
-      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22106353",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T16:26:24.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/yeshiva-world/ohel-torah-completes-mosif-vholech-campaign",
-      "title": "סט ש\"ס לכל תלמיד | כך הסתיים מבצע \"מוסיף והולך\" ב'אוהל תורה'",
-      "summary": "במשך חמישה ימים רצופים למדו תלמידי ישיבת 'אוהל תורה' בירושלים ב'שטייגן' אדיר במסגרת מבצע \"מוסיף והולך\" • בסעודת המצווה בליל נר חמישי חולקו 13 חנוכיות כסף ופרסים יוקרתיים לזוכים – ובסיום הפתיע ראש הישיבה הגר\"ש מועלם וחילק סט ש\"ס לכל תלמיד • ראש הישיבה, הגאון רבי משה צדקה שיגר מטבעות לברכה ולשמירה (עולם הישיבות)",
-      "link": "https://www.kikar.co.il/yeshiva-world/ohel-torah-completes-mosif-vholech-campaign",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T16:25:55.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1400682",
-      "title": "כשהוא עומד לצד לפיד: הבכיר מצרפת הציב איום מרומז לישראל",
-      "summary": "למרות המסרים מצד צרפת על שינוי ביחסים לאחר החלפת הממשלה בישראל, וביקור שר החוץ הצרפתי ופגישתו עם לפיד, התקוות הגדולות של ישראל בנוגע לצרפת טרם מומשו, והמצב אף עלול להחמיר",
-      "link": "https://www.maariv.co.il/news/politics/article-1400682",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-20T16:25:49.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22106310",
-      "title": "לא הצליחה לעצור את הדמעות: רוסלנה רודינה קיבלה בשורה",
-      "summary": "הדוגמנית פתחה מצלמה באינסטגרם עם דמעות בעיניים, דקות ספורות אחרי שקיבלה הודעה מאחיה דניס • בהמשך היא חשפה את ההתכתבות המשפחתית ביניהם, שהתחילה עוד לפני הצהריים • עשר דקות אחרי ההודעה הראשונה כבר הגיעה השנייה",
-      "link": "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22106310",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T16:17:16.000Z"
     }
   ]
 }
