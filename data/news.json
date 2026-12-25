@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T15:46:02.634Z",
+  "updatedAt": "2026-12-25T16:01:09.372Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,24 @@
     }
   ],
   "items": [
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/weather/article/22141843",
+      "title": "המהפך במזג האוויר: גשם, רוחות חזקות ושלג בחרמון",
+      "summary": "אחרי ימים חמים מהרגיל, הטמפרטורות יירדו בהדרגה החל משבת • ביום שני תיכנס מערכת חורפית עם גשמים, סופות רעמים ורוחות חזקות",
+      "link": "https://www.israelhayom.co.il/weather/article/22141843",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-25T15:40:19.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22141839",
+      "title": "שחקן ריאל מדריד לא הסיר את הקללה - ועשוי לנחות במכבי תל אביב",
+      "summary": "כבר חמש שנים שהבלאנקוס לא מצליחים להחליף את הקלע האגדי ג'ייסי קארול • ב\"אס\" הספרדי עסקו בשחקנים שניסו להיכנס לנעליו ללא הצלחה, כולל ניק סמית' שקיבל אישור לעזוב ומועמד לצהובים",
+      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22141839",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-25T15:37:46.000Z"
+    },
     {
       "id": "walla:https://sports.walla.co.il/item/3880645",
       "title": "מחיר ההתפרעות: העונשים האפשריים של הפועל פתח תקוה",
@@ -3218,15 +3236,6 @@
       "pubDate": "2026-12-24T21:51:35.000Z"
     },
     {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aries/article/22113661",
-      "title": "מזל טלה, תחזית הורוסקופ שבועית, לשבוע של 25.12.2026 - 31.12.2026",
-      "summary": "אם זה היה תלוי בכם הייתם יוצאים לנסיעה או לטיול, אבל המציאות דורשת מכם להתמודד עם חוסר ודאות בחייכם, מה שיקשה עליכם לממש את הרצון הזה. שישי: תטפלו בבית, אולי תעשו שינויים או חידושים כדי לשפר את הנוחות",
-      "link": "https://www.israelhayom.co.il/horoscopes/aries/article/22113661",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T21:50:21.000Z"
-    },
-    {
       "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/taurus/article/22113662",
       "title": "מזל שור, תחזית הורוסקופ שבועית, לשבוע של 25.12.2026 - 31.12.2026",
       "summary": "מחשבות על שינוי מקום מגורים או עבודה ילוו אתכם בזמן הקרוב, אך השיקולים הפיננסיים עלולים לעכב אתכם. שישי: במפתיע, תקבלו אחריות על פרויקט ייחודי",
@@ -3321,6 +3330,15 @@
       "title": "מזל דגים, תחזית הורוסקופ שבועית, לשבוע של 25.12.2026 - 31.12.2026",
       "summary": "תנסו לבדוק קשרים מוכרים כדי ליצור שיתופי פעולה. אולי תהיה פשרה מצידכם, אבל ניסיון העבר יעזור ויעלה אתכם על דרך המלך",
       "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/22113672",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T21:50:21.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aries/article/22113661",
+      "title": "מזל טלה, תחזית הורוסקופ שבועית, לשבוע של 25.12.2026 - 31.12.2026",
+      "summary": "אם זה היה תלוי בכם הייתם יוצאים לנסיעה או לטיול, אבל המציאות דורשת מכם להתמודד עם חוסר ודאות בחייכם, מה שיקשה עליכם לממש את הרצון הזה. שישי: תטפלו בבית, אולי תעשו שינויים או חידושים כדי לשפר את הנוחות",
+      "link": "https://www.israelhayom.co.il/horoscopes/aries/article/22113661",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-24T21:50:21.000Z"
@@ -35598,87 +35616,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-20T16:01:29.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/mayriv/baby-killed-parents-injured-road-899-shlomi",
-      "title": "הטרגדיה הכפולה במשפחת הסופרת החרדית וההלם בישיבת מיר | מעייריב",
-      "summary": "עוקפים את סולברג: מתווה הגיוס שהשיגה יהדות התורה | שוטרים בתוך ההיכל ומכת\"זית מבחוץ: ההפגנה יצאה משליטה | ההודעה שקיבלו אברכי נדבורנה - וההבהרה: לא מדובר במייצ'ינג | מעמד סיום הש\"ס העולמי | טרגדיה בצפון: תינוקת נהרגה בתאונה, הוריה נפצעו קשה (מעייריב)",
-      "link": "https://www.kikar.co.il/mayriv/baby-killed-parents-injured-road-899-shlomi",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T16:00:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22105991",
-      "title": "דני אבדיה הרוויח: ההפתעה שחיכתה לג'ה מוראנט - בדרך לשיא עונתי",
-      "summary": "גארד פורטלנד טרייל בלייזרס רשם את המשחק הכי טוב שלו בשנה האחרונה עם 31 נקודות מול שארלוט • לפני המשחק הוא הופתע על ידי סבתא רבתא שלו, שהגיעה לראשונה לראות אותו במשחק NBA",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22105991",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T15:59:14.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1400664",
-      "title": "אסור להתרגל למראות האלה: לא בטוח שהמשטרה מסוגלת להתמודד עם ההפגנות",
-      "summary": "שוטרים פצועים, מפגינים שנפגעים ותיעודים מטרידים של אלימות משני הצדדים. הגבולות מיטשטשים, הבלמים נשחקים, והחשש גובר שההפגנה הבאה תסתיים באסון. האחריות לעצור את ההידרדרות מוטלת על כולם",
-      "link": "https://www.maariv.co.il/news/opinions/article-1400664",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-20T15:59:06.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1400664",
-      "title": "משהו לא טוב קורה כאן: כשהמחאה והתגובה המשטרתית יוצאות משליטה",
-      "summary": "שוטרים פצועים, מפגינים שנפגעים ותיעודים מטרידים של אלימות משני הצדדים. הגבולות מיטשטשים, הבלמים נשחקים, והחשש גובר שההפגנה הבאה תסתיים באסון. האחריות לעצור את ההידרדרות מוטלת על כולם",
-      "link": "https://www.maariv.co.il/news/opinions/article-1400664",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-20T15:59:06.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/israel/article-1400672",
-      "title": "המחאה של גוש הימין יצאה משליטה: ההחלטה המסתמנת של משרד התחבורה לגבי הרכבות",
-      "summary": "בסביבת שר התחבורה טוענים כי יפיקו את הלקחים לקראת ההמשך, לאחר המחדל הקשה שנרשם אמש ברכבת, על רקע הפגנת הימין באזור קפלן בתל אביב. \"נלמד את האירוע\", ציינו",
-      "link": "https://www.maariv.co.il/news/israel/article-1400672",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-20T15:53:32.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/israel/article-1400672",
-      "title": "לראשונה: סביבת שרת התחבורה קרן טרנר מגיבה לטענות הקשות מצד הימין",
-      "summary": "בסביבת שר התחבורה טוענים כי יפיקו את הלקחים לקראת ההמשך, לאחר המחדל הקשה שנרשם אמש ברכבת, על רקע הפגנת הימין באזור קפלן בתל אביב. \"נלמד את האירוע\", ציינו",
-      "link": "https://www.maariv.co.il/news/israel/article-1400672",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-20T15:53:32.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/tech/tech-news/article/22103299",
-      "title": "ביל גייטס מזהיר: \"ה-AI יביא למיליארד מתים\"",
-      "summary": "ביוני 2022 עוד לעג ביל גייטס למודל של OpenAI וקבע שיידרשו שלוש שנים עד שיהיה רלוונטי • כעבור שלושה חודשים בלבד, אחרי הדגמה בביתו מול כ-30 אנשים, הוא יצא בהלם - וכעת הוא מזהיר: \"ברור שאנחנו לא עושים מספיק\"",
-      "link": "https://www.israelhayom.co.il/tech/tech-news/article/22103299",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T15:52:26.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/yeshiva-world/samuel-blessing",
-      "title": "ענקי עולם הישיבות הציתו את ההיכלות | מעמדי האורה ב'ברכת שמואל'",
-      "summary": "מאות מתלמידי ישיבות \"ברכת שמואל\" השתתפו במעמדי החנוכה המרוממים בקמפוס החדש בגבעת שאול ובישיבה לצעירים בבית שמש, בראשות גדולי ראשי הישיבות • הגר\"ד כהן זעק נגד \"מלחמת להשכיחם תורתך\", והגר\"ד מילר חיזק את הבחורים לקראת הנחת אבן הפינה וכולל האברכים החדש • צפו בגלריה (עולם הישיבות)",
-      "link": "https://www.kikar.co.il/yeshiva-world/samuel-blessing",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T15:50:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/article/22105789",
-      "title": "למה מטא החליטה להחזיר את סוכני אינסטינקט לוואטסאפ?",
-      "summary": "מטא הודיעה כי תחזיר את פעילות סוכני אינסטינקט לוואטסאפ בישראל ותאפשר לרשות התחרות להמשיך בחקירה במשך שנה • עו\"ד תמר דולב גרין מנתחת את השיקולים המשפטיים שעשויים לעמוד מאחורי החלטת מטא ואת הטענות שיכלה להעלות נגד צו המניעה",
-      "link": "https://www.israelhayom.co.il/business/article/22105789",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T15:49:05.000Z"
     }
   ]
 }
