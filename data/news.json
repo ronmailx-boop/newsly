@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T08:01:01.108Z",
+  "updatedAt": "2026-12-25T08:09:19.293Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/rkilv5sb7x",
+      "title": "3 מחבלים חוסלו ברצועה - בהם ראש חוליה שחדר לקיבוץ בארי ב-7/10",
+      "summary": "צה\"ל הודיע על חיסול המחבלים, ש\"לאורך המלחמה ובעת האחרונה בפרט קידמו מתווי טרור ופעלו לשיקום יכולות ארגון הטרור חמאס\". אחד מהם היה סגן מפקד מחלקת נוח'בה, שפשט גם הוא לשטח מדינת ישראל בטבח 7 באוקטובר",
+      "link": "https://www.ynet.co.il/news/article/rkilv5sb7x",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-25T08:01:18.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/daily-strengthening-rabbi-yigal-cohen-3",
+      "title": "התנאי הראשון לביטחון בהשם - אהבת הבורא • צפו בחיזוק היומי עם הרב יגאל כהן",
+      "summary": "\"חיזוק ב-60 שניות\" ב'כיכר השבת' עם מזכה הרבים הפוסק הגאון רבי יגאל כהן, ראש מוסדות \"יביע אומר\" וחבר מועצת הרבנות הראשית - פינת חיזוק יומית קצרה ואקטואלית מתוך ספר \"חובת הלבבות\" • צפו (חרדים)",
+      "link": "https://www.kikar.co.il/haredim-news/daily-strengthening-rabbi-yigal-cohen-3",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-25T08:00:00.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/dayan-haamet/gur-hasid-yitzchak-zev-lebkowitz-dies-100",
       "title": "בגיל 100 | זקן חסידי גור הרב יצחק זאב לבקוביץ ז\"ל נפטר בצלילות הדעת",
       "summary": "ברוך דיין האמת: מנופה של חסידות גור נגדעה הבוקר דמות הוד של אוד מוצל מאש • הרה\"ח ר' יצחק לבקוביץ ז\"ל, שהלך לעולמו בצלילות הדעת בגיל מאה ושבוע, זכה לפני שבוע בלבד להיפרד מהאדמו\"ר מגור בתפילת מנחה • הלווייתו היום בתל אביב (דיין האמת)",
@@ -48,6 +66,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-25T07:54:24.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22139353",
+      "title": "מגי טביבי הודיעה: \"הנה התשובה\"",
+      "summary": "מגישת המהדורה המרכזית עונה לביקורת באמצעות סרטון שפרסמה בעמודה הפרטי ברשת החברתית אינסטגרם",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22139353",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-25T07:54:12.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/israel-news/majdal-bani-fadil-arson-graffiti",
@@ -84,6 +111,24 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-25T07:44:55.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22139392",
+      "title": "לינור אברג'יל קיבלה בקשה מיוחדת: ''זה ממש חשוב לה''",
+      "summary": "לינור אברג'יל הורידה את בתה בבית הספר, ואז העלתה סטורי נרגש מהבוקר • הילדה מיהרה לשיעור, אבל לא הסכימה לוותר על דבר אחד קטן • אברג'יל סיפרה מה היא אומרת לה בכל יום, ופנתה להורים בבקשה: \"תעשו את זה גם\"",
+      "link": "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22139392",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-25T07:40:31.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22139096",
+      "title": "דור ההמשך: נכדו של ישי לוי מקבל במה",
+      "summary": "חצי שנה אחרי פטירתו של הזמר הוותיק והמוערך, בנו שיר לוי מתכונן להופעה חדשה ומציג את הבן שלו, שמדגים יכולות שירה ומגלה כי יצטרף לאביו על הבמה",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22139096",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-25T07:37:16.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/israel/article-1402323",
@@ -738,6 +783,15 @@
       "title": "מנתניהו לאיזנקוט: תעשיית הנאמנות המזויפת של הפוליטיקה הישראלית | משה נסטלבאום",
       "summary": "הם מחליפים מחנות, משנים את המסרים ומתאימים את המצפן המוסרי לזהותו של ראש הממשלה. לא כל שינוי עמדה הוא אופורטוניזם, אבל עיתוי הביקורת בהחלט מעורר שאלות",
       "link": "https://www.maariv.co.il/news/opinions/article-1402254",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-25T04:00:38.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1402247",
+      "title": "נורמליזציה דיגיטלית: המהלך שעשוי לשבור את הקרח בין ישראל לירדן | ד\"ר ענת הוכברג מרום",
+      "summary": "מה מסתתר מאחורי ההצהרה המפתיעה של שרת האוצר החדשה על חידוש שני המיזמים התקועים עם ירדן והאמירויות – פרויקט המים והאנרגיה “פרוספריטי\" ומסדרון הסחר IMEC",
+      "link": "https://www.maariv.co.il/news/politics/article-1402247",
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-25T04:00:38.000Z"
@@ -37452,51 +37506,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-20T08:16:57.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1400458",
-      "title": "גבר איים על אישתו באקדח טעון, בנוכחות בתם - ונעצר",
-      "summary": "גבר בן 54 מדימונה איים באקדח על אשתו, בנוכחות בתו. בין השניים הוצת ויכוח בו אמרה לו: \"אתה מסוגל רק לשתות\", והוא השיב: \"את לא יודעת למה אני מסוגל\", הביא את אקדחו והכניס אליו מחסנית. הבת חייגה למשטרה",
-      "link": "https://www.maariv.co.il/news/law/article-1400458",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-20T08:07:21.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22100509",
-      "title": "מגישת חדשות 13 לא מתנצלת: \"אודיע למנהליי על התפטרותי\"",
-      "summary": "דוריה למפל, שמגישה את חדשות השבת, כינתה את חבר הכנסת בנימין נתניהו \"ראש הממשלה\" במהלך השידור - פעמיים • הביקורות על פליטת הפה לא איחרו להגיע, אולם היא לא מיהרה להתנצל: \"התבלבלתי, פשוט משום מה הנחתי שכולם מבינים שבסך הכל יצאתי פיתה\"",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/22100509",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T08:06:23.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/alice-huang-nvidia-china-chip-smuggling",
-      "title": "דרמה בוושינגטון: המרגלת הסינית בלב פרשת אנבידיה תועמד לדין בקרוב",
-      "summary": "אחת הפרשות הרגישות ביותר בתעשיית הטכנולוגיה האמריקנית מגיעה לקונגרס: בכירים בוושינגטון חושדים כי גורמים עסקיים סייעו להעביר לסין טכנולוגיה אמריקנית מתקדמת, בניגוד להגבלות הייצוא (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/alice-huang-nvidia-china-chip-smuggling",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T08:06:20.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1400457",
-      "title": "מהומות בקפלן ואזהרות ממלחמת אזרחים - כך רואים אותנו בעולם",
-      "summary": "הפגנת הימין בקפלן זכתה לסיקור נרחב בתקשורת העולמית. בארה\"ב התמקדו בחזרתו של נתניהו לרחובות, באירופה הדגישו את עוצמת העימותים ובעולם הערבי עסקו בחשש ממלחמת אזרחים",
-      "link": "https://www.maariv.co.il/news/world/article-1400457",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-20T08:05:23.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1400456",
-      "title": "מרוויח 170 אלף דולר בשנה כדי להילחם באפליה: \"תנו לי לקנות להם משקה\"",
-      "summary": "עובד בכיר במערכת החינוך בניו יורק, שתפקידו להיאבק באפליה ובבריונות, הביע תמיכה בנאשמים בריסוס צלבי קרס על מוסדות יהודיים וביתו של ניצול שואה. עקבות התבטאותו נפתחה חקירה",
-      "link": "https://www.maariv.co.il/news/world/article-1400456",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-20T08:01:11.000Z"
     }
   ]
 }
