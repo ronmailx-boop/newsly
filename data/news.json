@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T16:30:50.429Z",
+  "updatedAt": "2026-12-25T16:46:01.545Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,24 @@
     }
   ],
   "items": [
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383967758",
+      "title": "חצי מיליון מרגלים ועינויים: כך איראן נלחמת באזרחיה",
+      "summary": "תחקיר הוול סטריט ג'ורנל חושף את מנגנון הדיכוי של המשטר: יותר מ-60 אלף עצורים, עשרות הוצאות להורג ומאות אלפי מודיעים",
+      "link": "https://www.walla.co.il/news/world/383967758",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-25T16:35:27.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22141897",
+      "title": "הכוכב שפורטלנד עלולה להיפרד ממנו כדי להשאיר את דני אבדיה",
+      "summary": "על מנת להבטיח את השארת הישראלי לפני הפיכתו לשחקן חופשי ב-2028, הטרייל בלייזרס יצטרכו לפנות מקום מתחת לתקרת השכר עד הקיץ הקרוב • בפודקאסט של ביל סימונס סברו כי ג'רו הולידיי עלול להישלח בטרייד, רק כדי להיפטר מחוזהו לעונה הבאה: \"קבוצה חכמה הייתה מנסה להביא אותו\"",
+      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22141897",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-25T16:25:59.000Z"
+    },
     {
       "id": "walla:https://www.walla.co.il/tech/tech-news/383967786",
       "title": "בנקים מגבילים העברות, מערכות מושבתות: גל הסייבר בעולם מחריף",
@@ -552,6 +570,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-25T12:59:15.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22141213",
+      "title": "יריקות, קללות וניסיון לפתוח את דלת הרכב: ח\"כ יונתן שלו הותקף",
+      "summary": "נעצר בן 30 החשוד שתקף את חבר הכנסת, ימים לאחר שתוגברה האבטחה סביבו בעקבות איומים ברצח • ח\"כ שלו טען כי הותקף בידי פעיל ימין באזור • תלונה הוגשה למשטרה באמצעות קצין הכנסת",
+      "link": "https://www.israelhayom.co.il/news/crime/article/22141213",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-25T12:58:17.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22141213",
@@ -3272,15 +3299,6 @@
       "pubDate": "2026-12-24T21:51:35.000Z"
     },
     {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/gemini/article/22113663",
-      "title": "מזל תאומים, תחזית הורוסקופ שבועית, לשבוע של 25.12.2026 - 31.12.2026",
-      "summary": "תקבלו הצעות שידרשו מכם לקבל החלטות. אתם זקוקים לאתגרים חדשים, גם אם הם לא מבטיחים יציבות וביטחון מיידיים",
-      "link": "https://www.israelhayom.co.il/horoscopes/gemini/article/22113663",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T21:50:21.000Z"
-    },
-    {
       "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/cancer/article/22113664",
       "title": "מזל סרטן, תחזית הורוסקופ שבועית, לשבוע של 25.12.2026 - 31.12.2026",
       "summary": "תתקשו לקבל החלטות בכמה מישורים. נסו להבין מה כבר לא רלוונטי עבורכם, כדי לפנות מקום להתחלה חדשה",
@@ -3357,6 +3375,15 @@
       "title": "מזל דגים, תחזית הורוסקופ שבועית, לשבוע של 25.12.2026 - 31.12.2026",
       "summary": "תנסו לבדוק קשרים מוכרים כדי ליצור שיתופי פעולה. אולי תהיה פשרה מצידכם, אבל ניסיון העבר יעזור ויעלה אתכם על דרך המלך",
       "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/22113672",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T21:50:21.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/gemini/article/22113663",
+      "title": "מזל תאומים, תחזית הורוסקופ שבועית, לשבוע של 25.12.2026 - 31.12.2026",
+      "summary": "תקבלו הצעות שידרשו מכם לקבל החלטות. אתם זקוקים לאתגרים חדשים, גם אם הם לא מבטיחים יציבות וביטחון מיידיים",
+      "link": "https://www.israelhayom.co.il/horoscopes/gemini/article/22113663",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-24T21:50:21.000Z"
@@ -35292,123 +35319,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-20T16:47:26.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383966911",
-      "title": "רונן מנליס, ושני בכירים נוספים: איזנקוט מעבה את הכוורת",
-      "summary": "איזנקוט משלים את שורת המינויים המשמעותיים בלשכתו ובסביבתו. כך נראית הכוורת שמינה",
-      "link": "https://www.walla.co.il/news/politics/383966911",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-20T16:44:08.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/police-car-arson-tel-aviv-protest-arrests",
-      "title": "צעירים בני 15 ו-18 נכלאו לאחר הפגנת הימין | זה מה שעשו לניידת המשטרה",
-      "summary": "שני חשודים, בני 15 ו-18, נעצרו הלילה על ידי שוטרי תחנת תל אביב דרום במרחב איילון - בחשד למעורבות בהצתת ניידת משטרה ברחוב תובל שבתל אביב, בצל המחאות נגד הממשלה הנשענת על המפלגות הערביות | כך נראתה הניידת אחרי ההצתה (בארץ, משטרה)",
-      "link": "https://www.kikar.co.il/israel-news/police-car-arson-tel-aviv-protest-arrests",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T16:43:36.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/western-wall",
-      "title": "\"אין להפוך את המקום הקדוש לבמה פוליטית\": תגובת הקרן למורשת הכותל לעצרת הימין",
-      "summary": "אלפי מתפללים פקדו לאורך היום, צום עשרה בטבת, את רחבת הכותל המערבי, שריד בית מקדשנו | במהלך היום התקיימה ברחבת התפילה, גם עצרת תפילה שהוגדרה על ידי מארגניה כתפילה 'לאחדות העם' | הקרן למורשת הכותל המערבי מדגישה כי רחבת הכותל המערבי היא מקום תפילה המאחד את כלל חלקי העם ואין להפוך את המקום הקדוש לבמה פוליטית (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/western-wall",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T16:43:10.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/naim-qassem-warns-lebanon-pm",
-      "title": "מזכ\"ל חיזבאללה נאם היום מהבונקר - והוא היה נראה זועם במיוחד",
-      "summary": "מזכ״ל חיזבאללה תקף בנאומו היום את ראש ממשלת לבנון נוואף סלאם ושאל כיצד יעמוד בפני אלוקים ביום הדין | בהמשך כינה את ארה״ב וישראל ״ציר הרשע״ וקרא לגרש את השגריר האמריקני מלבנון | צפו בשני הקטעים (חדשות)",
-      "link": "https://www.kikar.co.il/news/naim-qassem-warns-lebanon-pm",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T16:42:42.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/naim-qassem-warns-lebanon-pm",
-      "title": "נעים קאסם ב'שיחת מוסר' לר\"מ לבנון: מזכ\"ל חיזבאללה זועם מהבונקר | צפו",
-      "summary": "מזכ״ל חיזבאללה תקף בנאומו היום את ראש ממשלת לבנון נוואף סלאם ושאל כיצד יעמוד בפני אלוקים ביום הדין | בהמשך כינה את ארה״ב וישראל ״ציר הרשע״ וקרא לגרש את השגריר האמריקני מלבנון | צפו בשני הקטעים (חדשות)",
-      "link": "https://www.kikar.co.il/news/naim-qassem-warns-lebanon-pm",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T16:42:42.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/weather/article-1400695",
-      "title": "החורף לוקח הפסקה וההתחממות רק בתחילתה",
-      "summary": "מגמת ההתחממות תימשך בהדרגה לאורך השבוע, ומיום רביעי הטמפרטורות יהיו גבוהות מהרגיל לעונה ברוב האזורים. רוחות מזרחיות חזקות ינשבו בצפון הארץ ובהרים",
-      "link": "https://www.maariv.co.il/news/weather/article-1400695",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-20T16:41:37.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/cars/car-news/3880140",
-      "title": "בגלל כשלים בכרית האוויר: 21,000 רכבים התבקשו לחזור למוסך",
-      "summary": "המכוניות, מדגמי 2007 עד 2009 יוזמנו לבדיקת כרית האוויר, במסגרת הריקול העולמי בגלל הכשלים בכריות שסיפקה לתעשיית הרכב טאקטה היפנית והרגו עד היום עשרות נוסעים ונהגים",
-      "link": "https://www.walla.co.il/cars/car-news/3880140",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-20T16:40:40.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/by6la00rw7x",
-      "title": "היחיד שיכול לעצור את הקריסה הוא הרמטכ\"ל",
-      "summary": "מתווה הפטור מגיוס שאושר היום לא רק שאינו פותר את מצוקת כוח האדם, אלא עלול להעמיק את התחושה שיש בישראל שתי מערכות של חובות וזכויות: אחת למי שמשרתים, נלחמים ומסכנים את חייהם, ואחת למי שמקבלים פטור והטבות כלכליות",
-      "link": "https://www.ynet.co.il/news/article/by6la00rw7x",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-20T16:37:24.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22106397",
-      "title": "אשתו של גיא פינס על הריב הגדול ביניהם: \"הכניס הרבה מתח בקשר\"",
-      "summary": "רותי רודנר סיפרה בפודקאסט של שיר אלמליח על הרגל אחד של גיא פינס שהצית את אחד הריבים הגדולים ביניהם • אחרי שלושה עשורים יחד היא מודה שלפעמים היא מנהלת אותו כמו מפיקה, ועונה בכנות אם היה שווה לפרק הכול בגלל זה",
-      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22106397",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T16:34:53.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/95256",
-      "title": "רונן מנליס - ראש הסגל לראש הממשלה",
-      "summary": "",
-      "link": "https://www.kikar.co.il/scoop-news/95256",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T16:33:11.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383966910",
-      "title": "\"אמא, אני אגן עלייך\": צעיר על הרצף האוטיסטי הותקף בהפגנה",
-      "summary": "העיתונאית חנה קים מספרת שבנה אמיל, המאובחן על הרצף האוטיסטי, הותקף בראשו במוט של דגל על ידי מפגינים במהלך הפגנה שנקלעו אליה בצומת כרכור. השוטר שהיה במקום לא התערב",
-      "link": "https://www.walla.co.il/news/israel/383966910",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-20T16:32:42.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rkf6mybw7e",
-      "title": "לשכת רה\"מ הכריזה על שורת מינויים: רונן מנליס יהיה ראש הסגל",
-      "summary": "מלבד היועץ האסטרטגי מנליס, רה\"מ מינה את ראש המטה נעם בר-לב ליועצת בכירה ולראש מערך התקשורת. מנליס ובר-לב מלווים את איזנקוט שנים. במינוי נוסף, היועצת גל גולן תמונה לראש תחום מדיניות בלשכת ראש הממשלה",
-      "link": "https://www.ynet.co.il/news/article/rkf6mybw7e",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-20T16:31:53.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/22106346",
-      "title": "איתי שכטר חושף ששקל לשים קץ לחייו: \"שיהיה מה שיהיה\"",
-      "summary": "כדורגלן העבר ומאמן \"גולסטאר\" בווידוי מטלטל על התקופה הקשה במכבי חיפה • \"נפשית, פיזית, מנטלית, לא הייתי שם בשום שלב\" • רז זהבי חשף: \"הוא היה מטופל בעקבות דיכאון ספורטיבי\"",
-      "link": "https://www.israelhayom.co.il/sport/offside/article/22106346",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T16:31:47.000Z"
     }
   ]
 }
