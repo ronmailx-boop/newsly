@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:16:07.683Z",
+  "updatedAt": "2026-12-25T21:31:07.474Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383967800",
+      "title": "בכיר מועצת השלום לוואלה: קושנר לא נפגש עם בכיר חמאס",
+      "summary": "ג'וש גרונבאום הכחיש בתוקף את הדיווח על פגישה חשאית באיסטנבול עם חליל אל-חיה. ברקע: המאמצים האמריקניים לפירוז הרצועה ולחץ ישראלי לקיצור לוחות הזמנים",
+      "link": "https://www.walla.co.il/news/world/383967800",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-25T21:13:26.000Z"
+    },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/bkzlav2bql",
       "title": "\"יתרון גובה\" באיילון, עיכוב רעולי פנים - וחשש שהחפ\"ק יותקף: כך תנסה המשטרה למנוע מהומות",
@@ -34167,141 +34176,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-20T21:43:08.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aquarius/article/22039931",
-      "title": "מזל דלי, תחזית הורוסקופ יומית 21.12.2026",
-      "summary": "אומנם אתם נחשפים להזדמנות חד פעמית להתקדם, ואולם בכול זאת, עליכם להתאפק ולא להגיב באופן מיידי. אירוע חברתי אליו תוזמנו יהפוך להיות משמעותי ביותר בתחום המעסיק אתכם כרגע",
-      "link": "https://www.israelhayom.co.il/horoscopes/aquarius/article/22039931",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T21:30:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/pisces/article/22039932",
-      "title": "מזל דגים, תחזית הורוסקופ יומית 21.12.2026",
-      "summary": "המצב אינו כול כך קיצוני כפי שאתם חושבים. החיפזון - מהשטן ואל לכם להילחץ",
-      "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/22039932",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T21:30:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/virgo/article/22039926",
-      "title": "מזל בתולה, תחזית הורוסקופ יומית 21.12.2026",
-      "summary": "אין לכם צורך בפרשנות. אתם מבינים היטב את המצב ואין מה להקשיב לאנשים שמנסים להסביר לכם מה קורה לכם",
-      "link": "https://www.israelhayom.co.il/horoscopes/virgo/article/22039926",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T21:30:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/libra/article/22039927",
-      "title": "מזל מאזניים, תחזית הורוסקופ יומית 21.12.2026",
-      "summary": "אל תשכחו גם ברגעים קשים שיש לכם הרבה מאוד להציע. הערך העצמי שלכם הוא חמקמק לעיתים ורק צריך למצוא את האדם המתאים שיחזק אתכם ויזכיר לכם זאת",
-      "link": "https://www.israelhayom.co.il/horoscopes/libra/article/22039927",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T21:30:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/scorpio/article/22039928",
-      "title": "מזל עקרב, תחזית הורוסקופ יומית 21.12.2026",
-      "summary": "אתם מגלים תחום חדש ומעניין במיוחד ומבלים יותר ויותר זמן בחקירה ולימוד. המוטיבציה שלכם גבוהה וזה גורם לכם להתבלט כבר בהתחלה",
-      "link": "https://www.israelhayom.co.il/horoscopes/scorpio/article/22039928",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T21:30:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/sagittarius/article/22039929",
-      "title": "מזל קשת, תחזית הורוסקופ יומית 21.12.2026",
-      "summary": "חילוקי דעות גורמים לכול המעורבים 'כאב ראש' לא קטן, וזאת עקב השפעתם על מירקם מערכת היחסים כולה. עניינים משפחתיים מתנהלים על ידי אדם מבוגר שמשתמש בכספו להשפיע ולהרתיע מפני פעולה שאינה עולה בקנה אחד עם ערכים שכבר מזמן אינם רלוונטיים",
-      "link": "https://www.israelhayom.co.il/horoscopes/sagittarius/article/22039929",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T21:30:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/capricorn/article/22039930",
-      "title": "מזל גדי, תחזית הורוסקופ יומית 21.12.2026",
-      "summary": "חיזוק הגוף וטיפוחו יתרמו להרגשה כללית טובה שמקורה- פנימי. יציבות כלכלית אינה נמדדת רק בחשבון הבנק שלכם",
-      "link": "https://www.israelhayom.co.il/horoscopes/capricorn/article/22039930",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T21:30:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aries/article/22039919",
-      "title": "מזל טלה, תחזית הורוסקופ יומית 21.12.2026",
-      "summary": "אל תסמכו על הבטחות בלי כיסוי. מצד אחד אתם מאוד נאיביים ומצד שני- מאוד חשדניים",
-      "link": "https://www.israelhayom.co.il/horoscopes/aries/article/22039919",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T21:30:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/taurus/article/22039921",
-      "title": "מזל שור, תחזית הורוסקופ יומית 21.12.2026",
-      "summary": "מכרים חדשים מושכים את תשומת ליבכם. החוש התקשורתי המפותח מאפשר לכם לקשור תוך זמן קצר מה שלאחרים לוקח שעות או ימים",
-      "link": "https://www.israelhayom.co.il/horoscopes/taurus/article/22039921",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T21:30:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/gemini/article/22039922",
-      "title": "מזל תאומים, תחזית הורוסקופ יומית 21.12.2026",
-      "summary": "מפגש עסקי מקרב אתכם למטרתכם. בעבודה אתם מגלים חברים חדשים ואווירה תומכת",
-      "link": "https://www.israelhayom.co.il/horoscopes/gemini/article/22039922",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T21:30:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/cancer/article/22039924",
-      "title": "מזל סרטן, תחזית הורוסקופ יומית 21.12.2026",
-      "summary": "אינכם חייבים למצוא הצדקה ריאלית למעשיכם. הפרטים הקטנים גם הם אינם חשובים בשלב זה",
-      "link": "https://www.israelhayom.co.il/horoscopes/cancer/article/22039924",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T21:30:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/leo/article/22039925",
-      "title": "מזל אריה, תחזית הורוסקופ יומית 21.12.2026",
-      "summary": "תנו ביטוי מלא לרגשותיכם. במקום להזכיר לאחרים שוב ושוב כמה הם חורגים מגבולות ה'טעם הטוב', תעשו את מה שטוב ומועיל לכם",
-      "link": "https://www.israelhayom.co.il/horoscopes/leo/article/22039925",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T21:30:57.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/sjb2ntbbxe",
-      "title": "הזדמנות לעצב מציאות אזורית שונה",
-      "summary": "ניתוח קר שאינו שבוי בפרדיגמות עבר של \"שטחים תמורת שלום\" או רצון לקבל אהדה בינלאומית קצרת טווח מוביל למסקנה כי ישראל מחזיקה בקלפים נדירים בגזרה הסורית - ועליה למקסמם",
-      "link": "https://www.ynet.co.il/news/article/sjb2ntbbxe",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-20T21:25:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/22107711",
-      "title": "\"הגנרל\" מול \"איש העסקים\": איזנקוט יפגוש טראמפ טרוד במיוחד",
-      "summary": "ראש הממשלה ממריא לפגישתו הראשונה עם הנשיא, שצפוי להכריע בה על המשך המערכה מול איראן • טראמפ מגיע אחרי שבוע של תבוסות בקונגרס, ועל רקע הנרטיב שלפיו המלחמה תרמה למפלה בבחירות האמצע • הבחירה באחוזה הפרטית - והיחס של הנשיא לגנרלים בארה\"ב ובעולם",
-      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22107711",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T21:22:14.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/israel/article-1400786",
-      "title": "ליל אימים סמוך לשכם: עשרות פורעים יהודים שרפו בתים עם משפחות בפנים",
-      "summary": "עשרות פורעים יהודים-קיצוניים הציתו הערב מבנים ורכוש פלסטיני בכפר בורין הסמוך לשכם. מספר פלסטינים נפצעו ופונו לבית החולים בשכם",
-      "link": "https://www.maariv.co.il/news/israel/article-1400786",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-20T21:20:54.000Z"
     }
   ]
 }
