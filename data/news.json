@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T14:01:02.732Z",
+  "updatedAt": "2026-12-25T14:16:10.970Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,24 @@
     }
   ],
   "items": [
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/r1kv8x2zxe",
+      "title": "איזנקוט: המל\"ל יעסוק בתופעת האלימות וההסתה בחברה",
+      "summary": "",
+      "link": "https://www.ynet.co.il/news/article/r1kv8x2zxe",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-25T14:05:48.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22141565",
+      "title": "גורם ביטחוני ישראלי: \"לא מעוניינים בקריסת הרש\"פ, אך נערכים לכך\"",
+      "summary": "אותו גורם אמר ל\"אל-ערביה\" כי חיזוק שיתוף הפעולה עמה הוא החלטה אסטרטגית • המקור התייחס גם לניכוי כספי המיסים ולאלימות יהודית, שלדבריו מאיימים על היציבות בגזרה • לדבריו, כיום נדרשים מבצעים ממוקדים בלבד נגד קבוצות מחבלים מקומיות",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22141565",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-25T13:59:50.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/scoop-news/96261",
       "title": "חורשים: גבר ואישה נפצעו בינוני בהתהפכות טרקטורון",
@@ -95,6 +113,15 @@
       "pubDate": "2026-12-25T13:59:05.000Z"
     },
     {
+      "id": "walla:https://sports.walla.co.il/item/3880640",
+      "title": "אוהדי הפועל פתח תקוה פרצו פעמיים לדשא, המשחק פוצץ",
+      "summary": "עשרות אוהדים לא עמדו בהשפלה במהלך ה-5:1 בגביע המדינה מול הפועל ראשון לציון מהליגה הלאומית וניסו להתעמת עם השחקנים, שלא עלו בחזרה לדשא",
+      "link": "https://sports.walla.co.il/item/3880640",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-25T13:55:59.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1402407",
       "title": "כ-200 ק\"מ מהגבול: פינלנד יירטה טיל שיוט רוסי - והמתיחות גוברת",
       "summary": "נשיא פינלנד הודיע כי העצם הבלתי מאויש שיורט השבוע בשמי ארצו היה כנראה טיל שיוט חמוש רוסי מסוג Kh-101. ברוסיה נמנעים להגיב על הידיעה וטוענים כי העצם \"יכול היה להגיע מכל מקום\"",
@@ -104,6 +131,24 @@
       "pubDate": "2026-12-25T13:52:57.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/magazine/shishabat/article/22141473",
+      "title": "זה לא אותו הבית",
+      "summary": "קולות איומים של שנאה, אלימות וגזענות השתלטו על השכונה האהובה שלי • בבוקר למחרת הכאוס הכל נראה שליו ורגוע, כאילו כלום לא קרה • קל לחשוב שהאי הפסטורלי שלי יישאר כך לנצח • אבל אני יודעת את האמת • מחליפה צבעים: מדור מאויר",
+      "link": "https://www.israelhayom.co.il/magazine/shishabat/article/22141473",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-25T13:50:38.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383967778",
+      "title": "איזנקוט: \"אי אפשר לכבות שריפה ולהדליק אותה\"",
+      "summary": "ראש הממשלה התייחס להפגנות ולאלימות ברחובות, תוך הפניית ביקורת מרומזת לנתניהו. ביום ראשון יכנס דיון מיוחד בנושא",
+      "link": "https://www.walla.co.il/news/politics/383967778",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-25T13:45:18.000Z"
+    },
+    {
       "id": "walla:https://www.walla.co.il/news/politics/383967778",
       "title": "איזנקוט: אחזיר את נוהג העדכונים הקבועים ליו\"ר האופוזיציה",
       "summary": "ראש הממשלה סיכם את ביקורו בארה\"ב, הודיע על הקמת פורום אסטרטגי עם הממשל האמריקאי ועל חידוש העדכונים ליו\"ר האופוזיציה. לקראת ההפגנות במוצאי שבת קרא להימנע מאלימות והודיע על דיון מיוחד בנושא ההסתה",
@@ -111,6 +156,42 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-25T13:45:18.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383967776",
+      "title": "פעיל ימין תקף פיזית את ח\"כ יונתן שלו: \"הולך עם ערבים\"",
+      "summary": "התוקף קילל את חבר הכנסת, ירק על רכבו, ניסה לבעוט בו ולפתוח את דלתו בכוח. התקרית מתרחשת על רקע איומים שהופנו כלפי שלו ובני משפחתו ברשתות החברתיות בימים האחרונים. תלונה הוגשה למשטרה באמצעות קצין הכנסת",
+      "link": "https://www.walla.co.il/news/politics/383967776",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-25T13:35:55.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22141410",
+      "title": "ספיר נרקיס ויקי רייסנר: תמונה ראשונה ביחד",
+      "summary": "אחרי אישור הזוגיות של גרושתו של ליאור נרקיס עם יזם הנדל\"ן מ\"ווארט\" ו\"הכרישים\", מגיע התיעוד המשותף שלהם, והם נראים הכי ביחד",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22141410",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-25T13:35:51.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22141421",
+      "title": "בפיגור 5:1 בגביע: אוהדי הפועל פתח תקווה פרצו - המשחק פוצץ",
+      "summary": "אוהדי המלאבסים הגיעו עד לספסל במהלך המשחק מול הפועל ראשון לציון מהליגה הלאומית • דקות ארוכות אחרי שירדו לחדר ההלבשה, השחקנים סירבו לחזור והמשחק הסתיים",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22141421",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-25T13:34:14.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22141425",
+      "title": "איזנקוט במסר לנתניהו ולמפגינים: \"אי אפשר לכבות שריפה ביד אחת ובשנייה לתדלק אותה\"",
+      "summary": "ראש הממשלה הודיע כי יחזיר את נוהג העדכון הקבוע של ראש האופוזיציה, ועקץ את נתניהו מבלי להזכיר את שמו • לקראת ההפגנות במוצאי שבת קרא למנוע הידרדרות לאלימות ולגזענות • ביום ראשון יכנס דיון מיוחד בנושא ההסתה בחברה הישראלית • על הפגישה עם טראמפ: \"מה שלא פורסם עד כה, מוטב שיישמר מאחורי הקלעים\"",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22141425",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-25T13:32:33.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1402401",
@@ -3081,6 +3162,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-24T21:36:51.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22138559",
+      "title": "הפוך לגמרי: כך נראה הקמפיין להצדקת אויבי ישראל",
+      "summary": "שר החוץ לפיד הצליח בשבועיים להנהיג מדיניות של חיבוק אויבים והרחקת ידידים • המאמץ לעשות הכל הפוך מממשלת נתניהו גרם להצדקת הנרטיב של חמאס - ואימץ משטרים אנטישמיים • לא פלא שגם ידידינו בעולם לא יכולים להסתיר את זעמם",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22138559",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T21:35:23.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22138559",
@@ -36039,159 +36129,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-20T14:18:02.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22104899",
-      "title": "הפועל תל אביב הודיעה: עורך \"וואלה ספורט\" ועובדת מכבי לשעבר מצטרפים",
-      "summary": "האדומים הודיעו על שורת מינויים חדשים במועדון • עו\"ד ניר ענבר מונה ליו\"ר, שרון תמם מונתה למנכ\"לית אחרי ששימשה בתפקיד זהה אצל הצהובים בכדורגל, דרור הופמן ישמש כסגנה • עופר ינאי: \"אי אפשר להתחרות בטופ האירופי עם הנהלה חובבנית\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22104899",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T14:15:45.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/95230",
-      "title": "לפיד מארח בירושלים את שר החוץ הצרפתי לאחר המתיחות בין המדינות",
-      "summary": "שר החוץ לפיד מארח בירושלים את שר החוץ של צרפת, זאת לאחר המתיחות שנוצרה בין ישראל לצרפת.",
-      "link": "https://www.kikar.co.il/scoop-news/95230",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T14:15:14.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/95229",
-      "title": "ראש האופוזיציה נתניהו מבטיח הצהרה \"חשובה\" בנושא איראן בעוד כשעתיים",
-      "summary": "ראש האופוזיציה בנימין נתניהו הודיע כי בעוד כשעתיים ימסור הצהרה \"חשובה\" בנושא איראן.",
-      "link": "https://www.kikar.co.il/scoop-news/95229",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T14:15:11.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/95228",
-      "title": "לפיד לצד שר החוץ הצרפתי: עובדים על הכנסת סיוע הומניטרי נוסף לעזה",
-      "summary": "יאיר לפיד אמר לצד שר החוץ הצרפתי: \"עובדים על להכניס יותר סיוע הומניטרי לעזה\".",
-      "link": "https://www.kikar.co.il/scoop-news/95228",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T14:15:07.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/netanyahu-statement-iran-6pm",
-      "title": "נתניהו מודיע שימסור הצהרה \"חשובה\" בנושא איראן בשעה 18:00",
-      "summary": "בהודעה רשמית שפורסמה היום, הודיע ראש הממשלה לשעבר בנימין נתניהו כי ימסור בשעה 18:00 הצהרה \"מדינית-ביטחונית חשובה בנושא איראן\" (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/netanyahu-statement-iran-6pm",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T14:11:27.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/celebs/royalhouse/383966881",
-      "title": "\"במקומו הייתי רועדת\": החשיפה החדשה שמסבכת את הנסיך אנדרו",
-      "summary": "הקלטות של וירג'יניה ג'ופרה שנחשפו מעלות חשד כי ג'פרי אפשטיין תיעד בחשאי את המפגש המיני שלכאורה התקיים בינה לבין הנסיך לשעבר. כעת, מיליוני מסמכים שצפויים להתפרסם עלולים לשפוך אור על הפרשה",
-      "link": "https://www.walla.co.il/celebs/royalhouse/383966881",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-20T14:10:50.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/22104106",
-      "title": "טוקיו בדיזנגוף סנטר, מרקים ועוגיות בחינם | חדשות האוכל",
-      "summary": "הראמן של יובל בן נריה חוזר לשני צהריים בלבד • שיתוף פעולה מסקרן בין מחניודה למסעדה כשרה באשדוד • דומינו'ס משיקה פיצת פרימיום אישית • וגם: מרק שלישי במתנה ואיפה תוכלו לקבל הערב עוגיות בחינם • כל מה שטעים השבוע",
-      "link": "https://www.israelhayom.co.il/food/food-news/article/22104106",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T14:10:28.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/bk2dvlhzxe",
-      "title": "שוטר אחד על 50 מפגינים: נחיתות הכוחות מול המפגינים, והחשש מההמשך",
-      "summary": "לפני אחת המחאות האלימות שידעה ישראל בשנים האחרונות החליטה המשטרה להכפיל כוחות - אך גם אחרי התוספת היא נותרה בנחיתות מספרית משמעותית. בכיר במשטרה לשעבר התריע: \"אם לא יבלמו את הפרות הסדר, הן ייצאו משליטה\". צעיר ונער נעצרו בחשד להצתת הניידת בת\"א, אחד מהם שוחרר: \"עריק מצה\"ל\"",
-      "link": "https://www.ynet.co.il/news/article/bk2dvlhzxe",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-20T14:10:10.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22104705",
-      "title": "נעמה קסרי: \"אני מפחדת על אמא שלי ואחותי\"",
-      "summary": "כוכבת \"הישרדות\" החליטה שלא לשמור את מה שהיא חושבת לעצמה, והבהירה לעוקביה שגם לחוסר הסכמה יש מבחינתה גבולות",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22104705",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T14:07:45.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/ukraine-flamingo-hits-putin-bridge-again",
-      "title": "תיעוד מעיני ה'פלמינגו': אוקראינה שיתקה שוב את הגשר של פוטין - קייב חוגגת",
-      "summary": "אוקראינה תקפה היום שוב את גשר קרץ׳ המחבר בין רוסיה לחצי האי קרים, פגעה בקשת ובמסילת הרכבת ועצרה את התנועה עליו בפעם השנייה בתוך ימים אחדים | בקייב טוענים כי טילי פלמינגו פגעו בנקודת החיבור הרגישה של הקשת וכי גם מערכות ההגנה האווירית הרוסיות באזור נפגעו | במוסקבה מדברים על יותר מ־200 רחפנים וטילים, ובינתיים נתיב האספקה המרכזי לכוחות הרוסיים בדרום שוב מושבת (חדשות)",
-      "link": "https://www.kikar.co.il/world-news/ukraine-flamingo-hits-putin-bridge-again",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T14:06:18.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1400626",
-      "title": "\"היא לא ברחה ממני\": האמת המצמררת שנחשפה אחרי 52 שנה",
-      "summary": "גופתה של קלרה מרונה התגלתה בפלורידה ב-1974, אך זהותה נותרה עלומה במשך עשרות שנים. מחקר גנטי מורכב הוביל לזיהויה, ולמפגש מרגש בין בנה לחוקרים ששמרו את חפציה האישיים",
-      "link": "https://www.maariv.co.il/news/viral/article-1400626",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-20T14:05:25.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1400626",
-      "title": "במשך 52 שנה האמין שאימו נטשה אותו - ואז פוענחה תעלומת הרצח",
-      "summary": "גופתה של קלרה מרונה התגלתה בפלורידה ב-1974, אך זהותה נותרה עלומה במשך עשרות שנים. מחקר גנטי מורכב הוביל לזיהויה, ולמפגש מרגש בין בנה לחוקרים ששמרו את חפציה האישיים",
-      "link": "https://www.maariv.co.il/news/viral/article-1400626",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-20T14:05:25.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/95225",
-      "title": "תאונה בין שני כלי רכב בבת ים, שני בני אדם נפצעו קל",
-      "summary": "תאונה בין שני כלי רכב אירעה ברחוב בן גוריון בבת ים. צוותי הרפואה של איחוד הצלה העניקו טיפול רפואי ראשוני בזירה לגבר בן 54 ולאישה בת 66, שנפצעו באורח קל.",
-      "link": "https://www.kikar.co.il/scoop-news/95225",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T14:05:05.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/95224",
-      "title": "נתניהו ישא בשעה 18:00 הצהרה \"חשובה\" בנושא איראן",
-      "summary": "",
-      "link": "https://www.kikar.co.il/scoop-news/95224",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T14:05:03.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/22104556",
-      "title": "אחרי 20 שנה: המסעדה המיתולוגית בנמל נסגרת",
-      "summary": "הסניף האחרון של הרשת שנולדה מתוך השכול של מלחמת לבנון השנייה הגיש את הקפה האחרון שלו • במקומו ייפתח בקרוב בית קפה חדש, אך שמו, מועד פתיחתו וזהות מפעיליו טרם נחשפו",
-      "link": "https://www.israelhayom.co.il/food/food-news/article/22104556",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T14:04:07.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1400624",
-      "title": "\"ידידי, עמנואל מקרון\": לפיד נפגש עם שר החוץ הצרפתי - והציב קו אדום",
-      "summary": "שר החוץ נפגש עם מקבילו הצרפתי ז'אן-נואל בארו, מתח ביקורת על ההכרה במדינה פלסטינית אך יצא נגד היחס לצרפת כמדינה יריבה. השניים דנו גם בסיוע לעזה ובהסכם עם לבנון",
-      "link": "https://www.maariv.co.il/news/politics/article-1400624",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-20T14:02:46.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1400624",
-      "title": "לפיד פגש את שר החוץ הצרפתי - ושלח עקיצה: \"יש לנו מספיק אויבים\"",
-      "summary": "שר החוץ נפגש עם מקבילו הצרפתי ז'אן-נואל בארו, מתח ביקורת על ההכרה במדינה פלסטינית אך יצא נגד היחס לצרפת כמדינה יריבה. השניים דנו גם בסיוע לעזה ובהסכם עם לבנון",
-      "link": "https://www.maariv.co.il/news/politics/article-1400624",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-20T14:02:46.000Z"
     }
   ]
 }
