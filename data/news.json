@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:31:07.474Z",
+  "updatedAt": "2026-12-25T21:45:56.218Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,24 @@
     }
   ],
   "items": [
+    {
+      "id": "walla:https://sports.walla.co.il/item/3880668",
+      "title": "חיזוק לפורטלנד: גארי טרנט ג'וניור צפוי לחבור לדני אבדיה",
+      "summary": "צ'ראניה מדווח כי הגארד בן ה-27, שקולע בכ-39 אחוזים מחוץ לקשת לאורך הקריירה, צפוי לחתום על חוזה מינימום בבלייזרס",
+      "link": "https://sports.walla.co.il/item/3880668",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-25T21:29:04.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22142281",
+      "title": "בחג המולד: גבר נהרג מפגיעת רכבת תחתית במנהטן",
+      "summary": "הגבר נפגע מרכבת F בתחנת הרכבת התחתית ברחוב 14 ובשדרה השישית, בשכונת גריניץ' וילג' • צוותי המשטרה שהגיעו למקום קבעו את מותו • זהותו טרם הותרה לפרסום, ובשלב זה לא עולה חשד לפלילים",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22142281",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-25T21:22:59.000Z"
+    },
     {
       "id": "walla:https://www.walla.co.il/news/world/383967800",
       "title": "בכיר מועצת השלום לוואלה: קושנר לא נפגש עם בכיר חמאס",
@@ -34167,15 +34185,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-20T21:46:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22107740",
-      "title": "הפועל באר שבע בדרך לשפל היסטורי: \"התנהגות על גבול הבושה\"",
-      "summary": "החומות של אצטדיון טרנר, שנחשב למבצר של האלופה, נסדקו העונה והשיא השלילי כבר מעבר לפינה • המאמן רן קוז'וך רתח: \"טעויות פטאליות, השחקנים צריכים להוכיח שהם שייכים למועדון הזה\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22107740",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T21:43:08.000Z"
     }
   ]
 }
