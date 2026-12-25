@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T18:00:59.992Z",
+  "updatedAt": "2026-12-25T18:15:55.199Z",
   "sources": [
     {
       "key": "ynet",
@@ -39,6 +39,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-25T17:56:20.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383967789",
+      "title": "ח\"כ יונתן שלו שובר שתיקה: \"שורפי אסמים. סומנתי כמטרה\"",
+      "summary": "לאחר ההפגנות מול הבית, הקריאות \"בוגד\" ותקיפתו ביישוב אזור, חבר הכנסת הבהיר בשיחה עם וואלה כי אינו חושש לחייו: \"זה לא קרוב ללשבור אותי\". הערב נעצר חשוד בתקיפתו",
+      "link": "https://www.walla.co.il/news/politics/383967789",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-25T17:50:24.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/politics/383967789",
@@ -795,6 +804,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-25T12:39:06.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/rjf8w1211xg",
+      "title": "צו איסור פרסום על מעצר בן 20 בחשד לטרור: \"תכנן להתנקש באישיות פוליטית בכירה מאוד\"",
+      "summary": "החקירה מתנהלת בימ\"ר ש\"י ובשב\"כ, שמאבטח את האישיות נבחר הציבור הבכיר שבמוקד הפרשה. ארגון \"חוננו\" מסר כי החשוד, מתנחל מיהודה ושומרון, מוחזק במתקן שב\"כ וכי נאסר עליו להיפגש עם עורך דין. מעצרו הוארך עד ל-3 בינואר",
+      "link": "https://www.ynet.co.il/news/article/rjf8w1211xg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-25T12:33:49.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/rjf8w1211xg",
@@ -34806,123 +34824,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-20T18:16:25.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/phoenix-insurance-truck-accident-compensation",
-      "title": "עצר בצד לשלוח הודעה ופגעה בו משאית: כך הכריע בית המשפט",
-      "summary": "נהג עצר במפרץ תחנת אוטובוס כדי לשלוח הודעות ומשאית פגעה בו • בית המשפט: נהג המשאית הוא זה שלא שמר מרווח צד | פיצוי מלא ללא אשם תורם (בית המשפט)",
-      "link": "https://www.kikar.co.il/news/phoenix-insurance-truck-accident-compensation",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T18:15:09.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/phoenix-insurance-truck-accident-compensation",
-      "title": "עצר בצד כדי לשלוח הודעה ופגעה בו משאית: כך הכריע בית המשפט",
-      "summary": "נהג עצר במפרץ תחנת אוטובוס כדי לשלוח הודעות ומשאית פגעה בו • בית המשפט: נהג המשאית הוא זה שלא שמר מרווח צד | פיצוי מלא ללא אשם תורם (בית המשפט)",
-      "link": "https://www.kikar.co.il/news/phoenix-insurance-truck-accident-compensation",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T18:15:09.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/22106854",
-      "title": "אסור לחזור לאוסלו: המבחן של איזנקוט מול טראמפ",
-      "summary": "פגישת איזנקוט וטראמפ עשויה לעצב את מדיניות ישראל בשנים הבאות, מאיראן ועד לנורמליזציה עם סעודיה • המרת ההישגים הצבאיים בהסכמים רופפים עלולה להחזיר את ישראל לימי אוסלו",
-      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22106854",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T18:13:58.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22106929",
-      "title": "במקום אייל ברקוביץ': הפאנליסט שנבחן כמחליף לצד מוריה אסרף",
-      "summary": "לאחר שברקו נפרד בשידור חי ועבר ל-i24NEWS, ברשת 13 ערכו פיילוט לתוכנית יומית חדשה עם עיתונאי \"הארץ\". על פי הערכות בערוץ, שיתוף הפעולה לא ייצא לפועל",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22106929",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T18:10:58.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22106929",
-      "title": "לצד מוריה אסרף: פאנליסט חדשות 12 נבחן כמחליף לאייל ברקוביץ'",
-      "summary": "לאחר שברקו נפרד בשידור חי ועבר ל-i24NEWS, ברשת 13 ערכו פיילוט לתוכנית יומית חדשה עם עיתונאי \"הארץ\". על פי הערכות בערוץ, שיתוף הפעולה לא ייצא לפועל",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22106929",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T18:10:58.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/law/383966926",
-      "title": "אחרי תקיפת השוטרים והצתת הניידת: הצעד החריג ששוקלת המשטרה",
-      "summary": "ניידת הוצתה, מטח אבנים הושלח: מצלמות הגוף מתעדות מג\"בניקית שנפגעה מאבן בראש | צפו",
-      "link": "https://www.walla.co.il/news/law/383966926",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-20T18:10:02.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/law/383966926",
-      "title": "המשטרה פרסמה תיעודים: האבן על השוטרת והכאוס ברחוב",
-      "summary": "ניידת הוצתה, מטח אבנים הושלח: מצלמות הגוף מתעדות מג\"בניקית שנפגעה מאבן בראש | צפו",
-      "link": "https://www.walla.co.il/news/law/383966926",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-20T18:10:02.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/law/383966926",
-      "title": "המשטרה פרסמה תיעודים: האבן על השוטרת והכאוס ברחובות",
-      "summary": "ניידת הוצתה, מטח אבנים הושלח: מצלמות הגוף מתעדות מג\"בניקית שנפגעה מאבן בראש | צפו",
-      "link": "https://www.walla.co.il/news/law/383966926",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-20T18:10:02.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/drunk-motorcycle-rider-flees-police-road-412",
-      "title": "השוטר: \"למה עלית ככה?\" | הנהג החל לרוץ ולברוח: \"אמרו לי שמותר\"",
-      "summary": "\"אמרו לי שמותר שתי כוסות\", טען רוכב האופנוע מול השוטרים – אבל המסוף חשף סיפור אחר לגמרי | בדיקה שגרתית בכביש 412 הפכה בתוך שניות למרדף רגלי סוער. צפו (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/drunk-motorcycle-rider-flees-police-road-412",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T18:04:00.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1400721",
-      "title": "תיעוד מליל ההפגנה בקפלן: שוטרת נפגעה מאבן שפגעה בפניה",
-      "summary": "תיעוד שהופץ הערב ע\"י המשטרה, מראה את הרגע שבו נפגעה אמש שוטרת כתוצאה מפגיעת אבן בראשה, במהלך ההפגנה אמש בקפלן",
-      "link": "https://www.maariv.co.il/news/law/article-1400721",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-20T18:03:53.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rksdm9bwql",
-      "title": "האולטימטום של ליברמן למועצת השלום: יש לכם 3 חודשים לפרק את חמאס מנשק",
-      "summary": "שר הביטחון הודיע לניקולאי מלדנוב כי אם מאמציה של מועצת השלום ייכשלו בפרק הזמן הזה - \"מדינת ישראל תפעל לפירוק חמאס בכל האמצעים העומדים לרשותה\". קודם לכן הנחה את מתפ\"ש להיערך ליישום תוכנית 20 הנקודות של טראמפ, אך הוסיף כי שיקום הרצועה יחל רק כשתפורז הרצועה",
-      "link": "https://www.ynet.co.il/news/article/rksdm9bwql",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-20T18:02:39.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rksdm9bwql",
-      "title": "התנאי של ליברמן לקידום תוכנית טראמפ בעזה",
-      "summary": "שר הביטחון ממשיך את מדיניות הממשלה הקודמת בכל הנוגע להתקדמות ביישום תוכנית 20 הנקודות של הנשיא טראמפ, ודורש את \"פירוז הרצועה ופירוק חמאס מנשק\" לפני תחילת שיקום הרצועה. בפגישה עם מתפ\"ש הנחה ליברמן גם לגבש דרישות לארגון מחדש של מנגנוני הביטחון הפלסטיניים ביהודה ושומרון",
-      "link": "https://www.ynet.co.il/news/article/rksdm9bwql",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-20T18:02:39.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22106879",
-      "title": "הירי ברוטשילד: אחרי יותר משבועיים - נעצר אחיינו של ראש ארגון פשע",
-      "summary": "נואל אברג'יל נעצר בתום יותר משבועיים של חיפושים בחשד למעורבות בקרב היריות בשדרות רוטשילד בתל אביב • אברג'יל הוא אחיינו של יצחק אברג'יל, ראש ארגון הפשע המרצה שלושה מאסרי עולם ו-30 שנות מאסר נוספות",
-      "link": "https://www.israelhayom.co.il/news/local/article/22106879",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T18:02:38.000Z"
     }
   ]
 }
