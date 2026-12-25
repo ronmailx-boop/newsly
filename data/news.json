@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T17:45:59.558Z",
+  "updatedAt": "2026-12-25T18:00:59.992Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,42 @@
     }
   ],
   "items": [
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1402435",
+      "title": "צעיר מהתנחלות בשומרון נעצר - חשד שתכנן לפגוע באישיות פוליטית בכירה",
+      "summary": "מתנחל בן כ-20 מהתנחלות בשומרון נעצר בחשד שתכנן לפגוע באישיות פוליטית בכירה, איסור פרסום הוטל על פרטי הפרשה | הטרור היהודי באיו\"ש ממשיך, והפעילים מייעדים כתובות ליאיר גולן",
+      "link": "https://www.maariv.co.il/news/military/article-1402435",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-25T17:56:20.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383967789",
+      "title": "שלו שובר שתיקה בשיחה עם וואלה: \"שורפי אסמים. סומנתי כמטרה\"",
+      "summary": "לאחר ההפגנות מול הבית, הקריאות \"בוגד\" ותקיפתו ביישוב אזור, חבר הכנסת הבהיר בשיחה עם וואלה כי אינו חושש לחייו: \"זה לא קרוב ללשבור אותי\". הערב נעצר חשוד בתקיפתו",
+      "link": "https://www.walla.co.il/news/politics/383967789",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-25T17:50:24.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/hyj9zznwql",
+      "title": "בעלת בית הקפה שעצבנה את הממשלה בלבנון - והפכה ל\"גיבורה\" של חיזבאללה",
+      "summary": "תומכי ארגון הטרור שמחו לגלות שסמאח פארס עיתאני, בעלת בית קפה שכינתה את נשיא ורה\"מ הלבנונים \"ציונים\" וקראה \"לפקודתך נסראללה\", היא נוצרייה. תיעוד שלה מהפגנה התפרסם והיא נלקחה לחקירה - ממנה יצאה מחויכת עם סימון \"וי\" באצבעות. בחיזבאללה מנצלים את המקרה לטעון ל\"תמיכה חוצת עדות\"",
+      "link": "https://www.ynet.co.il/news/article/hyj9zznwql",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-25T17:49:31.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22141992",
+      "title": "אופירה אסייג: ״בשנתיים האחרונות עברתי הטרדה מינית״",
+      "summary": "חמישה ימים אחרי שבית המשפט קבע כי נאור ציון הטריד אותה מינית, אופירה אסייג דיברה על כך בשידור • המגישה פנתה ישירות לנשים שצופות בה וגילתה מה תעשה עם 230 אלף השקלים",
+      "link": "https://www.israelhayom.co.il/culture/tv/article/22141992",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-25T17:47:33.000Z"
+    },
     {
       "id": "walla:https://sports.walla.co.il/item/3880651",
       "title": "הזדמנות להפועל תל אביב? ההתפתחות החדשה בגזרת הזוניה",
@@ -219,6 +255,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-25T14:27:06.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22141715",
+      "title": "שלושה חשודים בפריצה נעצרו: אלו העונשים הצפויים להפועל פתח תקווה",
+      "summary": "המשטרה עצרה חשודים ראשונים בפריצה שהובילה לפיצוץ המשחק מול הפועל ראשון לציון בגביע המדינה • מלבד הפסד טכני, המלאבסים עלולים להיקנס ולהיענש בהפחתת נקודות בליגת העל • המועדון בהודעה: \"מיעוט מאוהדינו חצה את כל הגבולות, אך גם מדובר במחדל אבטחתי חמור\"",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22141715",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-25T14:27:02.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22141715",
@@ -3353,15 +3398,6 @@
       "pubDate": "2026-12-24T21:51:35.000Z"
     },
     {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/virgo/article/22113666",
-      "title": "מזל בתולה, תחזית הורוסקופ שבועית, לשבוע של 25.12.2026 - 31.12.2026",
-      "summary": "תיקחו יוזמה ותעלו רעיון לא שגרתי, אבל תפעלו רק אחרי שתוודאו שיש תמיכה ואישור מגורמי סמכות. שישי: תפגשו אדם שיפתיע אתכם עם הצעה ייחודית",
-      "link": "https://www.israelhayom.co.il/horoscopes/virgo/article/22113666",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T21:50:21.000Z"
-    },
-    {
       "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/libra/article/22113667",
       "title": "מזל מאזניים, תחזית הורוסקופ שבועית, לשבוע של 25.12.2026 - 31.12.2026",
       "summary": "תבנו סדר יום גמיש, שיאפשר לכם להיות מוכנים גם למהמורות שבדרך. אם תאמינו בעצמכם, החזון שלכם יתממש",
@@ -3411,6 +3447,15 @@
       "title": "מזל דגים, תחזית הורוסקופ שבועית, לשבוע של 25.12.2026 - 31.12.2026",
       "summary": "תנסו לבדוק קשרים מוכרים כדי ליצור שיתופי פעולה. אולי תהיה פשרה מצידכם, אבל ניסיון העבר יעזור ויעלה אתכם על דרך המלך",
       "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/22113672",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-24T21:50:21.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/virgo/article/22113666",
+      "title": "מזל בתולה, תחזית הורוסקופ שבועית, לשבוע של 25.12.2026 - 31.12.2026",
+      "summary": "תיקחו יוזמה ותעלו רעיון לא שגרתי, אבל תפעלו רק אחרי שתוודאו שיש תמיכה ואישור מגורמי סמכות. שישי: תפגשו אדם שיפתיע אתכם עם הצעה ייחודית",
+      "link": "https://www.israelhayom.co.il/horoscopes/virgo/article/22113666",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-24T21:50:21.000Z"
@@ -34878,87 +34923,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-20T18:02:38.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22106772",
-      "title": "לא רק דני אבדיה: משחק ה-NBA שהפך למשימת הסברה ישראלית",
-      "summary": "הקהילה הישראלית בניו יורק מצפה לבואו של כוכב פורטלנד, לקראת ה\"דרבי הישראלי\" מול ברוקלין של דני וולף ובן שרף • ארגון הגג של הקהילה הפך את האירוע לחגיגה, גם במהלך המשחק: \"עוקבים אחריהם כמו ילדים שלנו, רוצים שירגישו שיש להם כאן בית\"",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22106772",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T17:59:58.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22106811",
-      "title": "תיעוד ממצלמת הגוף: שוטרת מג\"ב חוטפת אבן בראש בהפגנת הימין בת\"א",
-      "summary": "המשטרה פרסמה את התיעוד הקשה בו נראית שוטרת מג\"ב חוטפת אבן בראש מאחד המפגינים האלימים אתמול בתל אביב • מפקד תחנת לב תל אביב: \"אירוע עברייני של אלימות\"",
-      "link": "https://www.israelhayom.co.il/news/local/article/22106811",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T17:54:46.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/ontheagenda/383966921",
-      "title": "בגלל עמדותיה: משוררת יהודיה עטורת פרסים הורחקה מאירוע",
-      "summary": "ד\"ר טרייסי רוזנברג, יוצרת סקוטית עטורת פרסים, הורחקה מכל אירועי ארגון ספרותי שבו השתתפה במשך יותר מעשור. הובהר לה כי אפילו לבישת חולצה שעליה הכיתוב \"ציונית גאה\" תיחשב להפרה",
-      "link": "https://www.walla.co.il/entertainment/ontheagenda/383966921",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-20T17:54:30.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rjbpx9szme",
-      "title": "\"בואי למד\"א, בואי למד\"א!\" | תיעוד: אבן הושלכה מהגשר - ופגעה לשוטרת בראש",
-      "summary": "בהקלטות קשר נשמעים דיווחים כאוטיים של שוטרים מהמחאה, בעדות לאלימות שהופנתה כלפיהם. \"אנחנו עוד 6 שוטרים פצועים\", נשמע בהקלטה אחת, ובאחרת מודיע שוטר כי מושלכים רימוני עשן לעבר הסוסים. שוטר נוסף תיאר כי הפורעים \"זורקים משתלבות\", אחר דרש תגבורת: \"אני מקבל אבנים וברזלים בלי הפסקה\"",
-      "link": "https://www.ynet.co.il/news/article/rjbpx9szme",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-20T17:51:59.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/22106652",
-      "title": "מיכל הקטנה הגיעה לתחנת המשטרה עם הילדים: \"הכל חזר אליהם\"",
-      "summary": "כוכבת הילדים תיעדה את עצמה בתחנת המשטרה עם ילדיה, אחרי כמה שעות ארוכות במקום • הכול התחיל בשיעור שגרתי בבית הספר שהסתיים בצורה שאף אחד מהם לא ציפה לה",
-      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22106652",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T17:51:33.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/brenze/shlomi-cohen-daughter-kindergarten-police",
-      "title": "שלומי כהן חושף: החששות על הגן של בתו הקטנה הפכו למוחשיים - הוא הגיש תלונה במשטרה",
-      "summary": "כוכב הרשת החרדי שלומי כהן חשף הערב כי הגיש תלונה במשטרה בעקבות חשדות להזנחה ואלימות בגן שבו שהתה בתו הדר: \"החששות שלי הפכו ליותר ויותר אמיתיים\" (ברנז'ה)",
-      "link": "https://www.kikar.co.il/brenze/shlomi-cohen-daughter-kindergarten-police",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-20T17:51:16.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1400701",
-      "title": "טראמפ רוצה לשקם את עזה - ליברמן מציב תנאי שלא יהיה פשוט למלא",
-      "summary": "שר הביטחון ליברמן הבהיר לבכירי מועצת השלום כי על חמאס להתפרק מנשקו בתוך שלושה עד ארבעה חודשים. איזנקוט מעריך כי סיכויי הצלחת התוכנית האמריקנית נמוכים: \"מציאות הביניים הזאת משרתת את חמאס\"",
-      "link": "https://www.maariv.co.il/news/politics/article-1400701",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-20T17:51:10.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1400701",
-      "title": "ליברמן מציב שוב דדליין לפירוק חמאס, אבל הפעם יש להם יותר זמן",
-      "summary": "שר הביטחון ליברמן הבהיר לבכירי מועצת השלום כי על חמאס להתפרק מנשקו בתוך שלושה עד ארבעה חודשים. איזנקוט מעריך כי סיכויי הצלחת התוכנית האמריקנית נמוכים: \"מציאות הביניים הזאת משרתת את חמאס\"",
-      "link": "https://www.maariv.co.il/news/politics/article-1400701",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-20T17:51:10.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/22100901",
-      "title": "כוכב \"ארץ נהדרת\" בווידוי כואב אחרי שהודח: \"עצוב לי בלב\"",
-      "summary": "לאחר שהודח על ידי חבריו לקבוצה ונפרד מהמסך בעונה החדשה של \"גולסטאר\", ירון ברלד שיתף בכאב שמלווה אותו מאז הניפוי • החיבור המרגש של הקומיקאי לריאליטי הכדורגל והגאווה שהסב לאביו המנוח",
-      "link": "https://www.israelhayom.co.il/sport/offside/article/22100901",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-20T17:51:08.000Z"
     }
   ]
 }
