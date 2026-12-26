@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T11:30:50.814Z",
+  "updatedAt": "2026-12-26T11:45:53.505Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,15 @@
   ],
   "items": [
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22143044",
+      "title": "מכבי תל אביב אכזבת העונה ביורוליג, הפועל שנייה: \"אין התקדמות\"",
+      "summary": "הצהובים הוכתרו לקבוצה הכי מאכזבת של הסיבוב הראשון באתר \"Basketball Sphere\": \"ציפו למאבק על הפלייאין, הם תקועים באותו מקום\" • האדומים הגיעו למקום השני: \"יותר מדי דרמה, לא מספיק כדורסל\"",
+      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22143044",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-26T11:28:18.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/rjphagp11qe",
       "title": "המתקפה הקטלנית של בוקו חראם - והגינוי ממקרון: \"הטרור מכה בצ'אד פעם נוספת\"",
       "summary": "56 חיילי צבא צ'אד נהרגו ו-145 נפצעו בעימות מול ארגון הטרור האיסלאמיסטי - באחת המתקפות הקטלניות בשנים האחרונות. מנגד, יותר מ-200 מחבלים חוסלו. בצל חידוש שיתוף הפעולה בין המדינות, נשיא צרפת גינה",
@@ -39,6 +48,51 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-26T11:21:09.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/article/22143010",
+      "title": "השלג הכבד הפך לאסון: שבעה הרוגים בקשמיר",
+      "summary": "מזג האוויר הקיצוני בקשמיר שבשליטת הודו גבה את חייהם של לפחות שבעה בני אדם בשני אירועים נפרדים • שמונה בתים ניזוקו, כבישים נחסמו וכל הטיסות בנמל התעופה בסרינגאר הושבתו",
+      "link": "https://www.israelhayom.co.il/news/world-news/article/22143010",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-26T11:20:46.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/travel/israelisabroad/article/22143040",
+      "title": "טרגדיה בקפריסין: ישראלי נהרג כתוצאה מנפילה",
+      "summary": "גבר ישראלי בשנות ה-40 לחייו מצא את מותו לאחר שנפל מגובה רב במלון יוקרה בלימסול • לפי כלי תקשורת מקומיים, המשטרה החלה לחקור את נסיבות האירוע",
+      "link": "https://www.israelhayom.co.il/travel/israelisabroad/article/22143040",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-26T11:17:32.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1402554",
+      "title": "ארדואן עשה צעדי ענק ל-F-35 - ואז הגיעה ההכחשה שטורפת את הקלפים",
+      "summary": "טורקיה כבר החלה בפירוק מערכות ה-S-400 לקראת שליחתן לאינדונזיה, אבל ג'קרטה מכחישה באופן נחרץ: \"אין הסכם או החלטה לרכוש את המערכת מטורקיה, ולא מתבצעת שום העברה\". ההצהרה עלולה לסבך את הדיל עם טראמפ",
+      "link": "https://www.maariv.co.il/news/world/article-1402554",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-26T11:13:31.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1402552",
+      "title": "\"מחר זה מטענים ממולכדים\": בעוטף עזה חוששים מהבלונים ממצרים",
+      "summary": "לאחר שבלוני הברחה חצו את הגבול עם מצרים ונוטרלו על ידי צה\"ל, בעוטף עזה שוב חוששים: \"חזרה לקונספציה שבה הדרג המדיני בוחר שתושבי העוטף יחיו לצד איום קיומי במקום להסירו\"",
+      "link": "https://www.maariv.co.il/news/military/article-1402552",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-26T10:59:12.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1402551",
+      "title": "השיחה בין איזנקוט לא-סיסי: בקהיר חושפים את מה שלא פורסם",
+      "summary": "נשיא מצרים הוא שביקש לקיים שיחת טלפון עם ראש הממשלה גדי איזנקוט - כך לפי גורם בכיר בלשכת הנשיאות המצרית. שתי המדינות פרסמו הודעות שונות באשר לתוכנה",
+      "link": "https://www.maariv.co.il/news/world/article-1402551",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-26T10:51:03.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22142929",
@@ -78,6 +132,15 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1402548",
+      "title": "הישראלי סעד עם חבריו במלון היוקרה – ולאחר מכן נמצא מת; המשטרה: נפל אל מותו",
+      "summary": "לפי דיווחים בקפריסין, הישראלי בן ה-43 סעד עם חבריו לפני מותו. חוקרי משטרת לימסול מנסים לברר מה אירע בין הארוחה לנפילה המשוערת מגובה, ובשלב זה אין סימנים לאירוע פלילי",
+      "link": "https://www.maariv.co.il/news/world/article-1402548",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-26T10:32:47.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1402548",
       "title": "תעלומה במלון היוקרה בקפריסין – ישראלי בן 43 נמצא מת",
       "summary": "לפי דיווחים בקפריסין, הישראלי בן ה-43 סעד עם חבריו לפני מותו. חוקרי משטרת לימסול מנסים לברר מה אירע בין הארוחה לנפילה המשוערת מגובה, ובשלב זה אין סימנים לאירוע פלילי",
       "link": "https://www.maariv.co.il/news/world/article-1402548",
@@ -102,6 +165,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-26T10:17:56.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1402539",
+      "title": "איראן טורפת את הקלפים במפרץ: \"הלוואי שיכולתי למחוק את 2026 מהזיכרון שלי\"",
+      "summary": "מדינות המפרץ השקיעו מיליארדים בבינה מלאכותית כדי להפחית את תלותן בנפט ובגז. אלא שהמתקפות האיראניות וההגבלות המתגבשות בוושינגטון מאלצות אותן לבחון מחדש גם את תוכניותיהן לעתיד",
+      "link": "https://www.maariv.co.il/news/world/article-1402539",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-26T10:15:45.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1402539",
@@ -31602,78 +31674,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-21T11:48:08.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22110734",
-      "title": "חנן בן ארי: \"זכיתי לסגור מעגל\"",
-      "summary": "הזמר והיוצר חוזר שתיים עשרה שנים אחורה וזוכה להחזיר אהבה למי שתמכו בו כשעוד כלום לא היה ברור מבחינת הקריירה שלו. \"אנחנו פיטים\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22110734",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T11:45:30.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383967032",
-      "title": "הרצוג: \"לא ייתכן שאזרח ערבי יחשוש לצאת מביתו\"",
-      "summary": "על רקע גל האלימות הקשה בהפגנות ותקיפת נהג האוטובוס אמש, הנשיא קורא לפעול למניעת הסלמה: \"מחאה - כן. אלימות - לא, ואף פעם לא גזענות\"",
-      "link": "https://www.walla.co.il/news/politics/383967032",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-21T11:44:00.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1400976",
-      "title": "אירוע חריג: הרוג ופצוע בינוני בפיצוץ בבית פרטי במושב כפר מרדכי",
-      "summary": "גבר בשנות ה-70 לחייו נהרג ואדם נוסף נפצע באורח בינוני היום בעקבות פיצוץ שאירע בבית פרטי במושב כפר מרדכי שבשפלה. המשטרה פתחה בחקירת נסיבות האירוע",
-      "link": "https://www.maariv.co.il/news/law/article-1400976",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-21T11:42:51.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22110686",
-      "title": "הירי ברוטשילד: האקדח טרם נתפס, מעצרו של נואל אברג'יל הוארך",
-      "summary": "נואל אברג'יל הסגיר את עצמו אתמול ומעצרו הוארך בשבעה ימים בחשד לביצוע הירי לעבר עמוס לביא הקטן, שבו נפצעו שלושה בני אדם • המשטרה טוענת לראיה אובייקטיבית מרכזית, אך אישרה כי האקדח טרם נתפס ואין חוות דעת בליסטית • השופטת קבעה כי קיים חשד סביר למעט עבירת השמדת ראיות, וציינה כי נותרו 30 פעולות חקירה • סנגורו טען כי הירי יוחס בעבר גם לחשודים אחרים: \"יד ימין לא יודעת על יד שמאל\"",
-      "link": "https://www.israelhayom.co.il/news/crime/article/22110686",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T11:39:34.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22110662",
-      "title": "בעט, סטר ושבר לו את הלסת: כתב אישום נגד מטפל שתקף קשיש בן 80",
-      "summary": "פרקליטות מחוז דרום הגישה כתב אישום נגד סנג'ר נבייב, אזרח אוזבקיסטן שטיפל בקשיש באשדוד. הקשיש סובל מדמנציה קשה ומרותק לכיסא גלגלים • לפי כתב האישום, נבייב תקף אותו במשך חודשים, גם בזמן שהלביש אותו והחליף לו חיתול, בזמן שהקשיש נאנק וזעק מכאבים",
-      "link": "https://www.israelhayom.co.il/news/crime/article/22110662",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T11:37:12.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383966916",
-      "title": "130 אלף איש נעלמו במקסיקו. עכשיו גם המורדים מצטרפים למאבק",
-      "summary": "משבר הנעדרים במקסיקו: תנועת המורדים הילידית הצטרפה לאימהות המחפשות אחר יקיריהן בצעדת מחאה בבירה באחד ממשברי זכויות האדם החמורים במדינה",
-      "link": "https://www.walla.co.il/news/world/383966916",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-21T11:36:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/herzog-statement-right-wing-protests",
-      "title": "הרצוג בהתייחסות פומבית להפגנות הימין ולטענות על אלימות במהלכן",
-      "summary": "נשיא המדינה פרסם הצהרה מיוחדת ברקע הפגנות הימין שמסעירות המדינה ומגבה אותם. לצד זאת מגנה אלימות: \"לא ייתכן שאזרח ערבי יחשוש לצאת מביתו מחשש שיותקף\" | רומז לתקרית עם חברת הכנסת לימור סון הר מלך: \"יש להבטיח את חסינותם של חברי הכנסת ולאפשר להם למלא את תפקידם באופן חופשי\" (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/herzog-statement-right-wing-protests",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-21T11:35:28.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1400960",
-      "title": "פיצוץ הענק שהוביל לכאוס בביירות: מקורב החיזבאללה נעצר באופן חריג בבית החולים",
-      "summary": "עבאס איבראהים,, המקורב לארגון הטרור חיזבאללה, נעצר ע\"י הרשויות בלבנון, זאת בעקבות חשדות כבדים שנוגעים בו, בסוגית הפיצוץ הקטלני שאירע בלבנון בשנת 2020",
-      "link": "https://www.maariv.co.il/news/world/article-1400960",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-21T11:31:00.000Z"
     }
   ]
 }
