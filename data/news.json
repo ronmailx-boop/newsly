@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:15:52.552Z",
+  "updatedAt": "2026-12-26T21:31:08.275Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,13 +32,49 @@
   ],
   "items": [
     {
+      "id": "walla:https://www.walla.co.il/news/military/383967879",
+      "title": "צה\"ל ניסה להתנקש ברמטכ\"ל חיזבאללה. הערכה - החיסול צלח",
+      "summary": "בישראל מעריכים כי חליל אבו עיסא אכן חוסל בתקיפה בעומק לבנון, וכי תהיה תגובה. מקורבים לארגון מאיימים: \"התקיפה תטרוף את הקלפים\"",
+      "link": "https://www.walla.co.il/news/military/383967879",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-26T21:28:00.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1402710",
+      "title": "חוסל רמטכ\"ל חיזבאללה: ישראל בכוננות לתגובה אפשרית מאיראן ולבנון",
+      "summary": "בלאל אבו עיסא, שהוביל את שיקום היכולות הצבאיות של חיזבאללה, חוסל בתקיפה ישראלית בהר הלבנון. בצה\"ל נערכים לתגובה אפשרית מצד הארגון ואיראן, ובישראל ובלבנון מתרבות התגובות לחיסול.",
+      "link": "https://www.maariv.co.il/news/military/article-1402710",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-26T21:24:45.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1402708",
+      "title": "חרדה באיסטנבול: טורקיה הבריחה את מנהיג חמאס למתקן מבוצר מחשש לחיסול ישראלי",
+      "summary": "במסגרת הידוק האבטחה הועבר אל-חיה למתקן מבוצר היטב באיסטנבול ונאסר עליו להשתמש במכשירי תקשורת אלקטרוניים. לפי הדיווח, טורקיה עדכנה אותו כי יירטה מסרים חשאיים שהצביעו על כוונה ישראלית לפגוע בהנהגת חמאס",
+      "link": "https://www.maariv.co.il/news/world/article-1402708",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-26T21:17:53.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/bkbjfotz7l",
       "title": "דם ליד עמדת הממתקים, מסתור מאחורי המקרר: זירת הירי בבן 10 - ורצח בן 17 בסמוך",
-      "summary": "שבת של אלימות יוצאת דופן בחברה הערבית: לאחר שבערערה שבנגב בן 4 נפצע מירי וגבר נרצח, המוקד עבר לצפון. בעילוט נורה למוות נער בן 17, בכפר כנא יצא ילד לאכול בחוץ ארוחת ערב עם חברו ונפצע קשה. הפרטים המלאים והתמונות הקשות",
+      "summary": "שבת של אלימות יוצאת דופן בחברה הערבית: לאחר שבערערה שבנגב בן 4 נפצע מירי וגבר נרצח, המוקד עבר לצפון. בעילוט נדקר למוות נער בן 17, בכפר כנא יצא ילד לאכול בחוץ עם חברו ונפצע קשה. הפרטים המלאים והתמונות הקשות",
       "link": "https://www.ynet.co.il/news/article/bkbjfotz7l",
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-26T21:03:40.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22145773",
+      "title": "בפורטלנד מזהירים: ג'ה מוראנט גורם לדני אבדיה לעמוד בפינה",
+      "summary": "אחרי ההפסד לוושינגטון, בתקשורת המקומית הצביעו על הבעיה בשיתוף הפעולה בין שני הכוכבים: \"מוראנט מחזיק בכדור ברוב הזמן\" • הפתרון שהוצע למייקה נורי: להעניק לישראלי יותר דקות ללא הרכז האמריקני",
+      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22145773",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-26T21:02:18.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/news/elisha-medan-kaplan-protest-speech",
@@ -896,6 +932,15 @@
       "pubDate": "2026-12-26T18:08:38.000Z"
     },
     {
+      "id": "walla:https://www.walla.co.il/entertainment/ontheagenda/383967867",
+      "title": "“תמיד איחרת, מה פתאום הקדמת למות?”: נפרדים מאהרון גולדפינגר",
+      "summary": "עולם הטלוויזיה הישראלי נפרד מהמפיק האגדי, שהיה ממקימי הערוץ הראשון",
+      "link": "https://www.walla.co.il/entertainment/ontheagenda/383967867",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-26T18:08:07.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/scoop-news/96325",
       "title": "ילד בן 10 נפצע קשה בכפר כנא, מחוסר הכרה",
       "summary": "בשעה 19:41 התקבל דיווח במוקד 101 של מד\"א במרחב גלבוע על ילד שנפצע בכפר כנא. חובשים ופרמדיקים מעניקים טיפול רפואי ומפנים לבית החולים האיטלקי בנצרת ילד בן 10 במצב קשה, מחוסר הכרה, עם פציעות חודרות.",
@@ -1623,6 +1668,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-26T15:58:10.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1402611",
+      "title": "המשטרה: הוכרזה הפגנה לא חוקית באיילון; שלושה נעצרו ו-13 שוטרים נפצעו",
+      "summary": "אלפים ירדו מקפלן לנתיבי איילון, הבעירו מדורות ושיגרו זיקוקים, והמשטרה הכריזה על ההפגנה כבלתי חוקית. שוטרים נפצעו, מפרי סדר נעצרו ומחאות פרצו גם ברחבי הארץ | מתעדכן",
+      "link": "https://www.maariv.co.il/news/politics/article-1402611",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-26T15:57:21.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1402611",
@@ -29793,141 +29847,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-21T21:32:58.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/leo/article/22039904",
-      "title": "מזל אריה, תחזית הורוסקופ יומית 22.12.2026",
-      "summary": "כוכב רגשן ורומנטי ששמו נפטון פותח בפניכם חלון של הזדמנויות בתחום השידוכים וההיכרויות. הימנעו ממאבקי כוח, זה הדבר האחרון נחוץ לכם כעת",
-      "link": "https://www.israelhayom.co.il/horoscopes/leo/article/22039904",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T21:30:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/virgo/article/22039905",
-      "title": "מזל בתולה, תחזית הורוסקופ יומית 22.12.2026",
-      "summary": "יסוד האדמה משפיע על גזרת מזלכם. מה זה אומר? שקודם כול עליכם לטפל בנושאים 'בוערים' - חלקם כרוך בנסיעות וענייני משפחה",
-      "link": "https://www.israelhayom.co.il/horoscopes/virgo/article/22039905",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T21:30:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/libra/article/22039907",
-      "title": "מזל מאזניים, תחזית הורוסקופ יומית 22.12.2026",
-      "summary": "אנרגיות של יסוד המים [רגשניות וחולמניות] גורמות לכם להתחשב בכל העולם ואשתו, אך גם לשכוח את עצמכם: התופעה הקוסמית מעודדת אתכם להתמקד קצת יותר באינטרסים שלכם. אתם עומדים יפה בפיתוי עסקי למרות שבכול זאת, קיימת עליה במתח",
-      "link": "https://www.israelhayom.co.il/horoscopes/libra/article/22039907",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T21:30:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/scorpio/article/22039910",
-      "title": "מזל עקרב, תחזית הורוסקופ יומית 22.12.2026",
-      "summary": "כוכב נוגה מעורר לא מעט מתחרים בכל תחום שעולה בדעתכם. אתם פועלים בכמה 'זירות' ויש לציין את היכולת שלכם לעמוד בהתחייבויות סימולטאניות",
-      "link": "https://www.israelhayom.co.il/horoscopes/scorpio/article/22039910",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T21:30:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/sagittarius/article/22039912",
-      "title": "מזל קשת, תחזית הורוסקופ יומית 22.12.2026",
-      "summary": "כוכב פלוטו הנחשב לגרם רקיע אפלולי ומסתורי יוצר מצבים שמכונים דה-ז'אוו, כלומר - תחושה שכבר הייתם \"בסרט הזה\". להתבודד כדי להעניש את הסביבה, זאת לא שיטה יעילה, מה עוד שזה לא בדיוק מציג אתכם באור חיובי ובוגר",
-      "link": "https://www.israelhayom.co.il/horoscopes/sagittarius/article/22039912",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T21:30:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/capricorn/article/22039913",
-      "title": "מזל גדי, תחזית הורוסקופ יומית 22.12.2026",
-      "summary": "מצבו של כוכב פלוטו גורם לכם לתת אמון במי שמספר לכם סיפורי נפלאות ומנסה למכור לכם אשליות. אימצתם לעצמכם כלים חדשים להתמודד עם עימותים בסביבה",
-      "link": "https://www.israelhayom.co.il/horoscopes/capricorn/article/22039913",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T21:30:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aquarius/article/22039915",
-      "title": "מזל דלי, תחזית הורוסקופ יומית 22.12.2026",
-      "summary": "מצבור גדול של כוכבים מעודד אתכם לפאר את הישגיכם ו'להנמיך ווליום' בכל הנוגע לכישלונותיכם: התופעה הקוסמית מדרבנת אתכם לעשות לעצמכם מסע של יחסי ציבור. המזל מרחף על פני הכרויות אקראיות ופגישות עיוורות",
-      "link": "https://www.israelhayom.co.il/horoscopes/aquarius/article/22039915",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T21:30:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/pisces/article/22039917",
-      "title": "מזל דגים, תחזית הורוסקופ יומית 22.12.2026",
-      "summary": "כוכב מרקורי בבית השניים עשר שלכם [בית החלומות] רומז על חשיבות היכולת שלכם \"לשמור על הפה\". אל תשכחו את הפתגם: \"החיים והמוות ביד הלשון\"",
-      "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/22039917",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T21:30:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aries/article/22039897",
-      "title": "מזל טלה, תחזית הורוסקופ יומית 22.12.2026",
-      "summary": "גזרת מזל דלי מעוררת געגועים אל פרשיה מהעבר. קחו את הכול ביתר קלות",
-      "link": "https://www.israelhayom.co.il/horoscopes/aries/article/22039897",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T21:30:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/taurus/article/22039901",
-      "title": "מזל שור, תחזית הורוסקופ יומית 22.12.2026",
-      "summary": "יוזמה המבוססת על אבחנה והערכה של הנתונים תקפיץ אתכם קדימה. בימים אלה התחום החברתי הינו בעל פוטנציאל רב",
-      "link": "https://www.israelhayom.co.il/horoscopes/taurus/article/22039901",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T21:30:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/gemini/article/22039902",
-      "title": "מזל תאומים, תחזית הורוסקופ יומית 22.12.2026",
-      "summary": "מיקומו של כוכב שבתאי עלול לגרום לכם להסגיר סודות כמוסים. הפעם הינכם עומדים בפני אתגר לא פשוט ומנסים להגיע ל-'קו הגמר'",
-      "link": "https://www.israelhayom.co.il/horoscopes/gemini/article/22039902",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T21:30:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/cancer/article/22039903",
-      "title": "מזל סרטן, תחזית הורוסקופ יומית 22.12.2026",
-      "summary": "כוכב נוגה עוזר לכם לעשות סדר בזוגיות ועשוי להוציא מחייכם דמויות שתעתעו ברגשותיכם. מצב הרוח שלכם עולה בהתמדה וזאת בזכות ההכרה הפנימית ביכולת שלכם",
-      "link": "https://www.israelhayom.co.il/horoscopes/cancer/article/22039903",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T21:30:42.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/95549",
-      "title": "בקבוק תבערה הושלך לעבר שוטרים בהפרת סדר בכניסה לירושלים; 4 חשודים נעצרו",
-      "summary": "במהלך הפרת סדר של עשרות קטינים בכניסה לירושלים, חשוד השליך בקבוק תבערה לעבר הכוחות, לצד אבנים, בקבוקי זכוכית וחפצים נוספים. השוטרים זיהו את מיידה בקבוק התבערה ועצרו אותו. בסך הכול נעצרו 4 חשודים.",
-      "link": "https://www.kikar.co.il/scoop-news/95549",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-21T21:22:08.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/22114935",
-      "title": "עם כאפייה על פניו: התיעוד של לאמין ימאל בדובאי",
-      "summary": "כוכב ברצלונה, שעורר סערה בישראל כשהניף את דגל פלסטין בחגיגות האליפות, שיתף תיעוד מבילוי בחופשה במדבר עם בת זוגו • בספרד חשפו כי גם פיזיותרפיסט מטעם המועדון הצטרף לנסיעה",
-      "link": "https://www.israelhayom.co.il/sport/offside/article/22114935",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T21:16:37.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/sy11shflzql",
-      "title": "הפרעות בבורין והתמונות הקשות: \"זה עלול היה להסתיים באסון כמו דוואבשה\"",
-      "summary": "בתים ומכוניות הוצתו, ילדים פונו לבתי החולים ומשפחה חולצה על ידי צה\"ל מבית בוער: התפרעויות התגמול בבורין הותירו תושבים מבוהלים. ראש המועצה: \"בן 11 עם צרכים מיוחדים הותקף, גרמו לאזרח לשבר בגולגולת\". תושבת הכפר: \"ניסינו להגן על הבית\". באירוע שקדם לכך - נקבע שמבנה במאחז הוצת",
-      "link": "https://www.ynet.co.il/news/article/sy11shflzql",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-21T21:15:59.000Z"
     }
   ]
 }
