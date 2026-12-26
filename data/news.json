@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T13:31:00.587Z",
+  "updatedAt": "2026-12-26T13:45:59.099Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383967823",
+      "title": "השיחה עם א-סיסי: האיתות המצרי - והיוזמה שהוסתרה",
+      "summary": "גורמים בכירים במצרים חשפו כי קהיר ביקשה לקיים את שיחת הטלפון הראשונה בין הנשיא לראש הממשלה. לדבריהם, השניים הסכימו על הצורך בפירוז חמאס",
+      "link": "https://www.walla.co.il/news/world/383967823",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-26T13:30:26.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22143268",
+      "title": "אודטה: \"אני לא מוכנה למות בתשלומים\"",
+      "summary": "בעקבות שיחה עם אדם קרוב שבתו קיבלה רישיון נהיגה, אשת התקשורת שיתפה בפוסט ארוך בשיטה שפיתחה להתמודדות עם דאגה • שני סיפורים מהעבר, הפחד לחיי האהובים עליה והבחירה לחיות בהווה",
+      "link": "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22143268",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-26T13:26:08.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22143299",
+      "title": "בגיל שלוש בלבד: פעוט נפצע מירי בערערה בנגב",
+      "summary": "צוותי מד\"א העניקו לפעוט טיפול רפואי ופינו אותו לבית החולים סורוקה במצב בינוני, כשהוא סובל מפציעות חודרות • נסיבות הירי טרם התבררו",
+      "link": "https://www.israelhayom.co.il/news/crime/article/22143299",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-26T13:24:04.000Z"
+    },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22143242",
       "title": "משאלת חג המולד של אגדת היורוליג: שמכבי תל אביב תשחק בישראל",
@@ -30711,87 +30738,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-21T13:46:23.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22111817",
-      "title": "חיזבאללה מפנה את המאבק פנימה - והעדה השיעית עלולה לשלם את המחיר",
-      "summary": "רבבות מתומכי חיזבאללה יצאו לרחובות ביירות והעלו באש את תמונות הנשיא עאון וראש הממשלה סלאם, לאחר שמזכ\"ל הארגון נעים קאסם הכריז על מאבק ללא גבולות נגד השלטונות • עבור מתנגדיו השיעים, זהו התרחיש שמפניו הזהירו מאז נסיגת ישראל בשנת 2000 • בעוד ההנהגה השיעית ההיסטורית נאבקה על השתלבות במדינה, חיזבאללה נאבק כיום מעליה – ומסכן את עתיד העדה כולה",
-      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22111817",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T13:43:43.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/israel/article-1401032",
-      "title": "36 שקל לחצי שעה - זה המחיר של הבריחה מהפקקים בתל אביב",
-      "summary": "תמיר קינן, פיזיותרפיסט מתל אביב, עבר לאופניים וחוסך לפחות שלוש שעות בשבוע. אלא שבזמן שהעיר נערכת לחסימות ממושכות בגלל עבודות המטרו, גם האלטרנטיבה לפקקים מתגלה כמורכבת מהצפוי",
-      "link": "https://www.maariv.co.il/news/israel/article-1401032",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-21T13:40:35.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/hasidism/sanz-rebbe-menorah-shown-to-satmar-rebbe",
-      "title": "רגע מרגש | חנוכיית הכסף של ה'דברי חיים' מצאנז הוצגה בפני האדמו\"ר מסאטמר",
-      "summary": "התרגשות בחדרו של האדמו\"ר מסאטמר: ימים לאחר חנוכה הוצגה בפני האדמו\"ר חנוכיית הכסף של זקינו, הרה\"ק בעל ה'דברי חיים' מצאנז זי\"ע | האדמו\"ר התרגש עד למאוד, בחן את חפץ הקודש והרחיב על עבודתו של הרה\"ק מצאנז (חסידים)",
-      "link": "https://www.kikar.co.il/hasidism/sanz-rebbe-menorah-shown-to-satmar-rebbe",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-21T13:39:56.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/95433",
-      "title": "הממשלה אישרה את מינוי ניצן אלון לתפקיד ראש המל״ל",
-      "summary": "הממשלה אישרה כעת פה אחד את הצעת ראש הממשלה גדי איזנקוט למנות את ניצן אלון לתפקיד ראש המל״ל",
-      "link": "https://www.kikar.co.il/scoop-news/95433",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-21T13:39:53.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1401038",
-      "title": "נתניהו חושף מה הורה לצה\"ל ב-9 בדצמבר: \"תוך ימים ספורים\"",
-      "summary": "נתניהו טען כי יממה לפני חילופי השלטון הורה לצה\"ל להיערך לתקיפה באיראן, אך איזנקוט וליברמן ביטלו את ההיערכות. במפלגת ישר הכחישו: \"לא בוטלה שום היערכות לתקיפה\" והאשימו את נתניהו בהסתרת הבטחות לארה\"ב",
-      "link": "https://www.maariv.co.il/news/politics/article-1401038",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-21T13:38:18.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1401038",
-      "title": "יום לפני השבעת הממשלה, נתניהו הורה להיערך לתקיפה באיראן: \"איזנקוט וליברמן ביטלו\"",
-      "summary": "נתניהו טען כי יממה לפני חילופי השלטון הורה לצה\"ל להיערך לתקיפה באיראן, אך איזנקוט וליברמן ביטלו את ההיערכות. במפלגת ישר הכחישו: \"לא בוטלה שום היערכות לתקיפה\" והאשימו את נתניהו בהסתרת הבטחות לארה\"ב",
-      "link": "https://www.maariv.co.il/news/politics/article-1401038",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-21T13:38:18.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1401037",
-      "title": "\"אינתיפאדת נתניהו\": גולן, ליברמן וטיבי במתקפה חריפה על רה\"מ לשעבר",
-      "summary": "על רקע האלימות במחאות, גולן מאשים את נתניהו בהסתה נגד שוטרים, ליברמן חושף לטענתו מסמכים סודיים מתקופת ממשלתו, וטיבי טוען: \"נתניהו לא ירד מהמרפסת\"",
-      "link": "https://www.maariv.co.il/news/politics/article-1401037",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-21T13:37:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/aviation/article/22111784",
-      "title": "לאחר יותר מ-3 שנים שלא טסו ליעד: טיסת אל על נחתה במרוקו - אלה המחירים",
-      "summary": "טיסת אל על LY553 נחתה במרקש שבמרוקו, לראשונה מאז אוקטובר 2023 • משך הטיסה כשש שעות לכיוון • האם זו העונה המתאימה לטיול ביעד? כל הפרטים",
-      "link": "https://www.israelhayom.co.il/travel/aviation/article/22111784",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T13:36:39.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/general/netanyahu-iran-strike-eisenkot-liberman",
-      "title": "נתניהו חשף על התקיפה שבוטלה, איזנקוט הגיב בזעם : \"מפיץ שקרים\"",
-      "summary": "ראש הממשלה לשעבר נתניהו טוען כי הורה יחד עם ישראל כ\"ץ להיערך לתקיפה מיידית ונרחבת באיראן • \"היינו צריכים להיות אחרי תקיפה שפוגעת בתוכנית הנשק – ההחלטה הראשונה של איזנקוט וליברמן הייתה לבטל\" (פוליטי)",
-      "link": "https://www.kikar.co.il/general/netanyahu-iran-strike-eisenkot-liberman",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-21T13:36:23.000Z"
     }
   ]
 }
