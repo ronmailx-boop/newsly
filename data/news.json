@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T19:16:02.058Z",
+  "updatedAt": "2026-12-26T19:30:58.195Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/news/kaplan-protest-netanyahu-video-speech",
+      "title": "כאוס ומדורות במחאות - נתניהו תוקף בסרטון מהבמה: \"האויבים הגדולים ביותר של הדמוקרטיה\"",
+      "summary": "שעתיים בלבד אחרי הצהרת איזנקוט, תקף נתניהו בסרטון שהוקרן לעצרת הימין: \"צועדים לדיקטטורה כמו בצפון קוריאה\" • במקביל: מפרי סדר פרצו לנתיבי איילון והדליקו מדורות, וכביש 65 נחסם בכרכור| ח\"כים, משפחות שכולות ופצועי צה\"ל על הבמה (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/news/kaplan-protest-netanyahu-video-speech",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-26T19:29:22.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/haredim/modiin-illit-bus-driver-attacked",
       "title": "נהג אוטובוס בעימות עם חרדים במודיעין עילית: השוטרים נאלצו להפעיל טייזר",
@@ -192,6 +201,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-26T18:34:40.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383967829",
+      "title": "מאות חוסמים את איילון; נתניהו: אינתיפאדה? לשמאל מותר הכול",
+      "summary": "עשרות אלפים מפגינים בת\"א. המשטרה נערכת לפיזור המוחים שפרצו את המחסומים. נתניהו בנאום מוקלט: \"מנסים להשתיק את רוב העם\" | כל העדכונים",
+      "link": "https://www.walla.co.il/news/israel/383967829",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-26T18:32:38.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383967829",
@@ -969,6 +987,15 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1402611",
+      "title": "\"הם באים להשלים את ריסוק הדמוקרטיה\": ראש האופוזיציה נתניהו בהפגנה נגד הממשלה בקפלן",
+      "summary": "כ-2,000 שוטרים, בהם כ-300 בלשים סמויים, פרוסים בתל אביב לקראת הפגנת הימין בצומת קפלן, שבוע אחרי העימותים שבהם נפצעו 43 שוטרים. צירים מרכזיים נחסמו | מתעדכן",
+      "link": "https://www.maariv.co.il/news/politics/article-1402611",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-26T15:57:21.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1402611",
       "title": "הפגנות נגד הממשלה ברחבי הארץ - המשטרה בכוחות מתוגברים בקפלן",
       "summary": "כ-2,000 שוטרים, בהם כ-300 בלשים סמויים, פרוסים בתל אביב לקראת הפגנת הימין בצומת קפלן, שבוע אחרי העימותים שבהם נפצעו 43 שוטרים. צירים מרכזיים נחסמו | מתעדכן",
       "link": "https://www.maariv.co.il/news/politics/article-1402611",
@@ -1465,7 +1492,7 @@
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22143437",
       "title": "החלה מחאת הימין בקפלן: נתיבי איילון נחסמו לתנועה ב-2 הכיוונים",
-      "summary": "כ-2,000 שוטרים ו-300 שוטרים סמויים ייפרסו במחאת הימין המתקיימת הערב בקפלן • צירים מרכזיים בתל אביב נחסמו לתנועה, בהם נתיבי איילון • איזנקוט: \"חובתה של מנהיגות למנוע אלימות\"",
+      "summary": "כ-2,000 שוטרים ו-300 שוטרים סמויים ייפרסו במחאת הימין בקפלן • צירים מרכזיים בתל אביב נחסמו, בהם נתיבי איילון • איזנקוט: \"חובתה של מנהיגות למנוע אלימות\" • נתניהו: \"השמאל מצעיד את המדינה לדיקטטורה שרואים רק במשטרים אפלים כמו איראן\"",
       "link": "https://www.israelhayom.co.il/news/local/article/22143437",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
@@ -29523,60 +29550,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-21T19:34:08.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22114563",
-      "title": "ליברמן נגד נתניהו: \"פקודה בלתי חוקית בעליל\" - \"יצטרך לתת את הדין\"",
-      "summary": "בסביבת ראש הממשלה לשעבר טוענים ששר הביטחון ביטל בכתב הוראה לתקיפה מיידית באיראן ודורשים מוועדת המשנה למודיעין לחשוף את המסמכים • בדוברות השר משיבים שההוראה ניתנה \"בניגוד לעמדת צה\"ל\" ובמחיר \"הרג של אלפי אזרחים וחיילי צה\"ל\" • מה קרה ב-11 בדצמבר?",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22114563",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T19:28:41.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/houthis-china-djibouti-military-deal",
-      "title": "דיווח ומעקב מודיעיני: פגישה חשאית בין החות'ים לאנשי הביון הסיני",
-      "summary": "משלחת בכירה של המורדים החות'ים נפגשה עם גורמי מודיעין סיניים בבסיס בג'יבוטי • ההצעה: אחיזה צבאית תמורת נשק ומימון | סעודיה, ארה\"ב וישראל עוקבות (העולם הערבי)",
-      "link": "https://www.kikar.co.il/world-news/houthis-china-djibouti-military-deal",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-21T19:27:55.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/yeshiva-student-arrested-military-police",
-      "title": "בדרך לברית של אחיינו: בן ישיבה נעצר והוסגר למשטרה הצבאית",
-      "summary": "תלמיד ישיבת אור החיים נעצר הערב בידי משטרת התנועה באזור פרדס חנה והוסגר למשטרה הצבאית בתחנת זכרון יעקב • מחר בבוקר היה אמור להשתתף בברית של אחיינו (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/yeshiva-student-arrested-military-police",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-21T19:27:34.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22114428",
-      "title": "הרגע שבו הכאוס ברכבת יצא משליטה | צפו בתיעוד מתוך הקרון",
-      "summary": "במהלך הפגנת הימין במוצאי השבת משך אחד הנוסעים בידית החירום, לפי ממצאי התחקיר הראשוני • נוסעים ירדו למסילות, ותנועת הרכבות באזור תל אביב הושבתה למשך כשלוש שעות • שרת התחבורה הודתה כי ההיערכות לא הייתה מספקת, ומחר יקיים משרדה תחקיר נוסף",
-      "link": "https://www.israelhayom.co.il/news/local/article/22114428",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T19:27:03.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/ry0urjdbxg",
-      "title": "דיווחים: ארה\"ב תקפה רכב בכביש מהיר בעיראק, לפחות שני איראנים חוסלו | תיעוד",
-      "summary": "לפחות ארבעה בני אדם נהרגו בתקיפת כטב\"ם אמריקני בכביש המהיר הבינלאומי בגדד-בצרה שבדרום עיראק. לפי דיווח סעודי, שני האיראנים שחוסלו הם יועצים מטעם משמרות המהפכה, והאחרים שני מפקדי מיליציות עיראקים",
-      "link": "https://www.ynet.co.il/news/article/ry0urjdbxg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-21T19:23:57.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/tel-aviv-train-chaos-emergency-handle-pulled",
-      "title": "תיעוד חדש מהכאוס ברכבת בתל אביב: \"נוסע משך בידית החירום\"",
-      "summary": "תיעוד מתוך קרונות הרכבת חושף את רגעי הבהלה, משיכת ידית החירום וירידת הנוסעים למסילות שהובילו להשבתת התנועה למשך שלוש שעות | שרת התחבורה: \"מדובר בסיכון בטיחותי מיידי\" (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/tel-aviv-train-chaos-emergency-handle-pulled",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-21T19:20:48.000Z"
     }
   ]
 }
