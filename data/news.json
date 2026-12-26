@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T16:15:55.106Z",
+  "updatedAt": "2026-12-26T16:30:57.386Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/yokra15001171",
+      "title": "המילואימניקים ובני ביתם הם לא עט להשכיר",
+      "summary": "כשהמילואימניקים תקפו את הממשלה הקודמת - היא התעלמה מהם, כשהם תוקפים את הממשלה הנוכחית - מתכחשים להם",
+      "link": "https://www.ynet.co.il/news/article/yokra15001171",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-26T16:24:57.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/political-news/sheffer-golan-reconsider-gun-policy",
+      "title": "שפר מזהיר: \"חולקו נשקים ללא הבחנה - נשקול לבצע איסוף\"",
+      "summary": "סגן השר נמרוד שפר חשף כי יאיר גולן בוחן מחדש את חלוקת הנשק לאזרחים ולא שלל מבצעי איסוף • הרקע: חשש מקריאות להגיע חמושים להפגנות, והטענה ש\"חולקו נשקים ללא הבחנה\" (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/political-news/sheffer-golan-reconsider-gun-policy",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-26T16:21:18.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1402616",
       "title": "רפורמת הנשק של בן גביר בדרך לשינוי? \"אני חושש ומודאג\"",
       "summary": "סגן השר לביטחון פנים דיבר ב\"שבת תרבות\" על האפשרות של שינוי ברפורמת הנשק של בן גביר, שבמסגרתה חלק מהנשקים שחולקו יוחזרו: \"יש כל מיני דרכים לשכנע אנשים, אני חושב שזה אפשרי\"",
@@ -57,6 +75,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-26T16:09:23.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/sk5arwaz7e",
+      "title": "הקריאות לדרוזים להפגין, ותגובת איזנקוט וחבר סיעתו: \"עלילת דם, לא התקיים דיון על נסיגה מסוריה\"",
+      "summary": "בליכוד תקפו את רה\"מ שלא התייחס לדברי טראמפ שאמר כי \"ישראל תחזיר שטח לסוריה\", ואחרי קריאות לדרוזים להגיע להפגנות הערב אמר סגן השר אבו רוקון: \"שוחחתי עם איזנקוט, והוא אישר בפניי כי לא התקיים כל דיון בנושא נסיגה\". איזנקוט: \"'הפקרת הדרוזים'? עלילת דם, הנושא כלל לא עלה בביקורי בארה\"ב\"",
+      "link": "https://www.ynet.co.il/news/article/sk5arwaz7e",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-26T16:09:17.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/sk5arwaz7e",
@@ -102,6 +129,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-26T16:00:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/environment-science/383967846",
+      "title": "מזג האוויר מתהפך: משיא היסטורי לחצי מטר שלג",
+      "summary": "אחרי שיאי החום החריגים לסוף דצמבר, הטמפרטורות כבר צנחו בכמעט 10 מעלות. ביום שני תגיע מערכת חורפית מלאה נוספת. כמויות המשקעים המצטברות צפויות להגיע ל-40%. ומה צפוי בינואר?",
+      "link": "https://www.walla.co.il/news/environment-science/383967846",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-26T15:59:34.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/israel-news/police-deploy-2000-officers-kaplan-protest",
@@ -29937,51 +29973,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-21T16:31:59.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22113453",
-      "title": "לדרישת רע\"מ: כ-400 מיליון שקלים יועברו מהמאבק בפשיעה לרשויות הבדואיות",
-      "summary": "הממשלה אישרה את המהלך פה אחד בדיון בזק, לאחר שנוסח ההחלטה נשלח לשרים דקות לפני תחילת הישיבה • בין הצעדים שבוטלו: שילוב השב\"כ במאבק בנשק הלא חוקי, תגבור האמצעים לאיתור הברחות והקמת צוות בין-משרדי למאבק בפשיעה בחברה הערבית • תנועת רגבים: \"מהלך בלתי מוסרי ומקומם\"",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22113453",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T16:26:43.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22113453",
-      "title": "לדרישת רע\"מ: כ-400 מיליון שקל יועברו מהמאבק בפשיעה לרשויות הבדואיות",
-      "summary": "הממשלה אישרה את המהלך פה אחד בדיון בזק, לאחר שנוסח ההחלטה נשלח לשרים דקות לפני תחילת הישיבה • בין הצעדים שבוטלו: שילוב השב\"כ במאבק בנשק הלא חוקי, תגבור האמצעים לאיתור הברחות והקמת צוות בין-משרדי למאבק בפשיעה בחברה הערבית",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22113453",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T16:26:43.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/political-news/eisenkot-trump-meeting-iran-nuclear",
-      "title": "איזנקוט לפני הפגישה עם טראמפ: \"לא יהיו פשרות מול איראן\"",
-      "summary": "בישיבת סיעת 'ישר!' לקראת פגישתו עם נשיא ארצות הברית, הבהיר ראש הממשלה גדי איזנקוט כי הנושא המרכזי שעל סדר היום הוא הגרעין האיראני: \"נעשה הכול כדי למנוע נשק בלתי קונבנציונלי – עדיין קיימת יכולת אורניום מועשר, טילים ושליחים\" | בהתייחסות לגילויי האלימות וההסתה בימים האחרונים, הזהיר את נבחרי הציבור: \"מי שדוחף להתנגשות בין יהודים לערבים וחושב שזה ישרת אותו פוליטית, לא יודע לאן זה יכול לקחת אותנו\" (פוליטי)",
-      "link": "https://www.kikar.co.il/political-news/eisenkot-trump-meeting-iran-nuclear",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-21T16:26:26.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/welfare/article/22113434",
-      "title": "\"הם צעקו לי 'אנחנו נרצח אותך'\": העדויות של הנהגים הערבים שהותקפו",
-      "summary": "אזרחים ערבים מספרים על איומים, תקיפות וגילויי גזענות במרחב הציבורי • בצל אירועי האלימות האחרונים גובר החשש מהסלמה ביחסים בין יהודים לערבים",
-      "link": "https://www.israelhayom.co.il/news/welfare/article/22113434",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T16:25:58.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/arab-news/iraq-vehicle-strike-four-killed-iranians",
-      "title": "דיווח: ארבעה הרוגים בתקיפת רכב בדרום עיראק – בהם שני אזרחים איראנים",
-      "summary": "על פי גורם ביטחוני עיראקי שצוטט ברשת 'אל-ג'זירה' הקטרית, בפיצוץ שאירע באזור אל-בטחא שבכביש בגדאד–בצרה נהרגו ארבעה בני אדם שזהותם טרם פורסמה | מנגד, הרשויות הרשמיות בעיראק אישרו עד כה שני הרוגים בלבד בזירה (העולם הערבי)",
-      "link": "https://www.kikar.co.il/arab-news/iraq-vehicle-strike-four-killed-iranians",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-21T16:21:31.000Z"
     }
   ]
 }
