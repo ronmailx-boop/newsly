@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:00:57.619Z",
+  "updatedAt": "2026-12-26T08:15:42.976Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,24 @@
     }
   ],
   "items": [
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1402523",
+      "title": "מערכת הביטחון משנה כיוון במאבק בטרור היהודי – אלו היעדים",
+      "summary": "צעיר בן 20 נעצר בחשד שהתכוון לפגוע בדמות פוליטית בכירה. בשב\"כ ובמשטרה ממפים שלושה זרמים בימין הקיצוני, ובמערכת הביטחון מעריכים כי הגברת הלחץ על הפעילים עלולה להוביל להסלמה באלימות",
+      "link": "https://www.maariv.co.il/news/military/article-1402523",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-26T08:14:51.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383967812",
+      "title": "ביירות שוב בוערת: ירי כבד ליד ארמון הממשלה",
+      "summary": "לאחר הפוגה של יומיים לרגל החג הנוצרי, תומכי חיזבאללה שבו לרחובות הבירה הלבנונית והתעמתו עם כוחות הביטחון. המפגינים השליכו רימוני הלם וזיקוקים, חסמו כבישים ואיימו להרחיב את המחאה",
+      "link": "https://www.walla.co.il/news/world/383967812",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-26T08:05:20.000Z"
+    },
     {
       "id": "walla:https://www.walla.co.il/news/world/383967811",
       "title": "אחרי יירוט הטיל הרוסי: חשד לחדירה נוספת לשטח נאט\"ו",
@@ -33069,132 +33087,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-21T08:19:02.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/man-rescued-after-9-hours-trapped-in-sand",
-      "title": "9 שעות של חרדת מוות: טבע בחול דק עד הסנטר - וחולץ ברגע האחרון",
-      "summary": "גבר באוהיו נלכד בתחתית סילו תעשייתי בגובה של כ־24 מטרים, כשהחומר דמוי החול הדק סוגר עליו עד הסנטר ורק ראשו וידו מבצבצים החוצה | במשך תשע שעות הוא נשאר בהכרה מלאה, בעוד המחלצים חוששים שכל תנועה לא נכונה תשקיע אותו עמוק יותר | בסוף הוא חולץ והובהל לבית החולים - אך עד כה לא ברור אפילו איך נכנס לשם (חדשות)",
-      "link": "https://www.kikar.co.il/world-news/man-rescued-after-9-hours-trapped-in-sand",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-21T08:14:59.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22108867",
-      "title": "דני אבדיה התגייס: התוכנית השאפתנית של פורטלנד",
-      "summary": "בעלי הטרייל בלייזרס זיהו הזדמנות עסקית אדירה ומעוניינים להפוך את המועדון לבית של הקהל האסייתי • בתקשורת המקומית חשפו מחדש את הפוטנציאל האדיר בסין, יפן והפיליפינים • גם הסגל הבינלאומי, הכולל את הכוכב הישראלי, הוא חלק מהתפיסה",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22108867",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T08:11:28.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/stage/article/22108994",
-      "title": "ציפי פינס הודיעה על סיום כהונתה כמנכ\"לית תיאטרון בית ליסין",
-      "summary": "פינס הייתה המנכ\"לית והמנהלת האמנותית של התיאטרון במשך 33 שנים • \"לא פשוט להיפרד ממקום שהוא הרבה יותר ממקום עבודה עבורי. הוא היה הבית שלי, מפעל חיי והגשמת חזון\"",
-      "link": "https://www.israelhayom.co.il/culture/stage/article/22108994",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T08:10:59.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1400862",
-      "title": "\"זאת לא יהדות\": השר מתפוצץ על המתפללים בבני דקלים",
-      "summary": "השר אלעזר שטרן תקף ב-103FM את המתפללים שיצאו מבית הכנסת בבני דקלים מול מתן כהנא, אך אמר: \"לא נכון לצבוע את כל היישוב\". על מתווה הגיוס: \"זה לא מתווה להשתמטות, זה מתווה לגיוס\"",
-      "link": "https://www.maariv.co.il/news/politics/article-1400862",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-21T08:09:14.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/hkclhslwxg",
-      "title": "הצתות, תקיפות שוטרים - והעצורים משתחררים: מה ההסברים של המשטרה וביהמ\"ש?",
-      "summary": "51 נעצרו בחשד למעורבות באירועים האלימים במחאה נגד הממשלה בת\"א. 31 כלל לא הגיעו להארכת מעצר. האחרים הובאו לביהמ\"ש, שהורה לשחרר את רובם המכריע למעצר בית בשל חולשת ראיות, בין היתר היעדר תיעוד, או דוח חסר משוטר \"בגלל ריבוי העצורים\". כל זאת אף שהמחוזי קבע: \"האלימות בהפגנות הימים האחרונים היא יוצאת דופן\". המשטרה מערערת",
-      "link": "https://www.ynet.co.il/news/article/hkclhslwxg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-21T08:06:32.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1400858",
-      "title": "המצטרף החדש לנסיעת איזנקוט לטראמפ - ימונה ממש רגע לפני | כל הפרטים",
-      "summary": "הפגישה הראשונה של ראש הממשלה גדי איזנקוט עם נשיא ארה\"ב טראמפ, צפויה להימשך כשעה אחת בלבד. ראש המל\"ל המיועד ימריא גם הוא לארצות הברית, רגע אחרי שהמינוי שלו יהפוך לרשמי",
-      "link": "https://www.maariv.co.il/news/politics/article-1400858",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-21T08:05:41.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1400858",
-      "title": "למרות הציפייה הארוכה: הפרט \"המאכזב\" על פגישת איזנקוט וטראמפ",
-      "summary": "הפגישה הראשונה של ראש הממשלה גדי איזנקוט עם נשיא ארה\"ב טראמפ, צפויה להימשך כשעה אחת בלבד. ראש המל\"ל המיועד ימריא גם הוא לארצות הברית, רגע אחרי שהמינוי שלו יהפוך לרשמי",
-      "link": "https://www.maariv.co.il/news/politics/article-1400858",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-21T08:05:41.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22108873",
-      "title": "עדן עיון חגגה יום הולדת 29 - לצד המיליארדר בן ה-60",
-      "summary": "אחרי הקאמבק באוגוסט ועזיבת הדירה בפלורנטין, כוכבת הרשת מציינת 29 בתיעוד רומנטי וצמוד עם יזם הסייבר שלמה קרמר",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22108873",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T08:04:40.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22108873",
-      "title": "עדן עיון חגגה יום הולדת 29 - לצד המיליארדר בן ה-60: \"זה אנחנו\"",
-      "summary": "אחרי הקאמבק באוגוסט ועזיבת הדירה בפלורנטין, כוכבת הרשת מציינת 29 בתיעוד רומנטי וצמוד עם יזם הסייבר שלמה קרמר",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22108873",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T08:04:40.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/ontheagenda/383966988",
-      "title": "אחרי 33 שנים: המנכ\"לית האגדית ששינתה את התיאטרון - פורשת",
-      "summary": "המנכ\"לית והמנהלת האמנותית, ששינתה את פני התיאטרון, החליטה לסיים את דרכה",
-      "link": "https://www.walla.co.il/entertainment/ontheagenda/383966988",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-21T08:04:09.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/ontheagenda/383966985",
-      "title": "Big Girls Don't Cry: הקול היחודי נדם בגיל 92",
-      "summary": "הזמר האמריקני, שקולו הייחודי עמד מאחורי כמה מהלהיטים הגדולים של שנות ה-60 וה-70, הלך לעולמו בגיל 92. חברו ללהקה בוב גאודיו ספד לו: \"לא היה עוד קול כמו שלו, ולעולם לא יהיה\"",
-      "link": "https://www.walla.co.il/entertainment/ontheagenda/383966985",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-21T08:04:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/europe-suspects-us-trump-putin-ties",
-      "title": "החשד הדרמטי של אירופה כלפי ארה\"ב - בגלל הקשר בין טראמפ לפוטין",
-      "summary": "חלק מסוכנויות המודיעין באירופה החלו לצמצם את המידע שהן מעבירות לארצות הברית על מבצעים מתוכננים של אוקראינה | החשש באירופה הוא שהממשל האמריקני יבלום תקיפות או שהמידע יגיע בדרך כלשהי למוסקבה | פגישה מתוחה עם נציג בכיר של ה-CIA חשפה עד כמה עמוק חוסר האמון בין בעלות הברית הוותיקות (חדשות)",
-      "link": "https://www.kikar.co.il/world-news/europe-suspects-us-trump-putin-ties",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-21T08:02:54.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22108908",
-      "title": "בהשראת חג המולד: אסף גרניט כמו שעוד לא ראיתם",
-      "summary": "אחרי שכוכבי המישלן והמסעדות ברחבי העולם הפכו לחלק משגרת חייו, אסף גרניט מתנסה הפעם בתפקיד קצת אחר",
-      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/22108908",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T08:02:45.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1400866",
-      "title": "הפרשנית הכלכלית הבכירה על המירוץ להעברת התקציב: \"זו נקודת המבחן של הממשלה החדשה\"",
-      "summary": "הפרשנית הכלכלית הבכירה ליאת רון, התייחסה בתוכניתם של ברק סרי ועמיחי אתאלי ב-103FM לתקציב המדינה ובירכה את מנכ\"ל משרד האוצר החדש: \"בחירה מעולה, נותן משקל וניסיון\"",
-      "link": "https://www.maariv.co.il/news/politics/article-1400866",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-21T08:02:30.000Z"
     }
   ]
 }
