@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T07:15:55.100Z",
+  "updatedAt": "2026-12-26T07:30:52.051Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "walla:https://food.walla.co.il/item/3880563",
+      "title": "אדומה, לבנה או צהובה: 3 מתכוני שקשוקה לשבת בבוקר",
+      "summary": "שקשוקה לבנה של בתי קפה, גרסה צהובה מלאת רושם עם פולנטה ותירס, והאחת והיחידה - שקשוקה אדומה קלאסית של בינו גבסו, הלא הוא ד\"ר שקשוקה | מי תככב על השולחן שלכם?",
+      "link": "https://food.walla.co.il/item/3880563",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-26T07:24:00.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/syl96cnzxx",
+      "title": "הצית את הרכב - כשהנהג בפנים: \"ניצלתי ברגע האחרון\" | תיעוד",
+      "summary": "בשעות הבוקר רעול פנים תועד מצית רכב בג'סר א-זרקא בזמן שהנהג שהה בתוכו. \"אם לא הייתי מתעורר בזמן הייתי מת\", סיפר ל-ynet על רגעי האימה. אתמול תועדה תקיפה בחנות של קרוב משפחתו וילד בן 5 נפגע בראשו. \"בכל רגע עלול להתבצע רצח\"",
+      "link": "https://www.ynet.co.il/news/article/syl96cnzxx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-26T07:22:08.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/opinions/383967782",
+      "title": "בלי דקה של מנוחה: התוכנית שתשאיר את איזנקוט בשלטון",
+      "summary": "הממשלה התחילה טוב את הקדנציה, אבל היא חייבת ליזום ולתקוף כל הזמן, ולא לתת לנתניהו זמן להתגונן. אי הסדרים בבלפור, יונתן אוריך וכנף ציון: להשתמש בכל מה שיש - ולהשיב מלחמה שערה | פרשנות",
+      "link": "https://www.walla.co.il/news/opinions/383967782",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-26T07:13:48.000Z"
+    },
+    {
       "id": "walla:https://sports.walla.co.il/item/3880675",
       "title": "\"תכניס את התחת שלך למשחק\": כך לברון עשה היסטוריה",
       "summary": "פסק הזמן היזום, הדו-קרב המשפחתי והציטוטים המרגשים. וגם: האם דווקא המפגש עם אביו יסייע לברוני לזכות באמון של רדיק?",
@@ -57,6 +84,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-26T06:44:42.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/finance/magazine/383967619",
+      "title": "40 אלף איש חיפשו את אוצר המלך ארתור בשווי כמיליון שקל",
+      "summary": "12 חידות מסתוריות ומפה של אירופה בימי הביניים שלחו עשרות אלפי אנשים לחפש אוצר. אחרי 555 ימים וכ-2,000 בורות שנחפרו, שישה אנשים שזהותם עדיין נשמרת בסוד הצליחו לפצח את התעלומה",
+      "link": "https://www.walla.co.il/finance/magazine/383967619",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-26T06:04:00.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22127019",
@@ -33258,87 +33294,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-21T07:32:35.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22108451",
-      "title": "לא רק דניאל תייס: הזר שעשוי לעזוב את מכבי תל אביב",
-      "summary": "לאור היכולת החלשה שהוא מציג מתחילת העונה, עתידו של קיטון וולאס מוטל בספק והוא עלול להיחתך • הגארד רושם מספרים מאכזבים בעונתו הראשונה באירופה",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22108451",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T07:30:23.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1400844",
-      "title": "\"נגמר הפלוס, מעכשיו כסף לא נכנס\": התחזית המדאיגה לאיראן",
-      "summary": "על רקע הדיווחים על חיסול בכיר בפרויקט הטילים, אבנר וילן מסביר מדוע הפגיעה בו לא תשנה את מאזן הכוחות, ומזהיר מפני משבר כלכלי שעלול לערער את המשטר דווקא בחודשים הקרובים",
-      "link": "https://www.maariv.co.il/news/military/article-1400844",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-21T07:30:09.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1400841",
-      "title": "האדמה מתחת לבית הלבן רועדת: דונלד טראמפ עלול לעבור תהליך הדחה",
-      "summary": "אחרי הכישלון בבחירות האמצע, נשיא ארצות הברית טראמפ ממשיך להתמודד עם קשיים פנימיים רבים. באופן מפתיע, גם הדרמה סביב מנכ\"ל אנבידיה קשורה לעניין",
-      "link": "https://www.maariv.co.il/news/world/article-1400841",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-21T07:30:08.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22108334",
-      "title": "לא עוצרת: נועה קירל קטפה קמפיין חדש",
-      "summary": "לצד טיילור מלכוב, ליאל אלי, הילי טולדנו ועידן תלם: שניים מכוכבי הפסטיגל מתאחדים שוב לצד הזמרת בנבחרת שנחשפה בעופר רמת אביב",
-      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/22108334",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T07:26:41.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22108700",
-      "title": "ליהיא גרינר בהופעה של החיים - אבל מה קרה לאליקו",
-      "summary": "מייקל צבר, בנם של ליהיא גרינר ויוסי צבר, חגג בר מצווה באירוע נוצץ במיוחד, והסלבס הגיעו בהתאם עם שלל הופעות חגיגיות • ליהיא גרינר סיפקה רגע אופנתי בלתי נשכח, נעמה קסרי וקיי לונג הביאו את הגלאם, אבל אליקו השאיר אותנו עם לא מעט סימני שאלה • זהירות, ביקורת אופנה לפניכם",
-      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/22108700",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T07:26:05.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1400842",
-      "title": "התפתחות בפרשת \"גן הזוועות\" באריאל: תיעודים מהעבר הובילו למעצר נוסף",
-      "summary": "התפתחות משמעותית בחקירת פרשת \"גן הזוועות\" באריאל: בעקבות חשיפת תיעודים נוספים ממצלמות האבטחה במעון, החליטו במשטרה להעמיק את החקירה ולבדוק גם את התנהלות צוות הגן בשנת הלימודים הקודמת (תשפ\"ו)",
-      "link": "https://www.maariv.co.il/news/law/article-1400842",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-21T07:25:47.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/21480903",
-      "title": "מפת המינויים בממשלת איזנקוט: אלה שבדרך למנכ\"לות - והמשרדים שממתינים לשינוי",
-      "summary": "11 ימים לאחר השבעת הממשלה, מרבית השרים כבר גיבשו את בחירתם באשר לזהות מי שינהלו את משרדיהם • בעוד שב-16 משרדים נבחרו מועמדים או מסתמנים מינויים, במשרדי המשפטים, הבריאות והפנים טרם הוכרזו מנכ\"לים קבועים חדשים • חלק מהמועמדים צפויים להיתקל בקשיים בהליך אישור מינויים",
-      "link": "https://www.israelhayom.co.il/news/politics/article/21480903",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T07:18:29.000Z"
-    },
-    {
-      "id": "hakolhayehudi:https://www.hakolhayehudi.co.ilhttps//fifth-column.hakolhayehudi.co.il/profile/haitham-zahalka",
-      "title": "\"להזכיר לכיבוש שהוא כיבוש\": המאבק התודעתי של הייתם זחאלקה",
-      "summary": "בעיצומו של ניסיון חסר תקדים לטשטש את עמדותיהם של נציגי המפלגות הערביות בכנסת, הקול היהודי חוזר לדברים שאמרו ולמהלכים שקידמו, ובוחן כיצד הם מבקשים להשתמש בכוחם בכנסת כדי לפרק מבפנים את יסודותיה של ישראל כמדינה יהודית.",
-      "link": "https://www.hakolhayehudi.co.ilhttps//fifth-column.hakolhayehudi.co.il/profile/haitham-zahalka",
-      "source": "הקול היהודי",
-      "sourceKey": "hakolhayehudi",
-      "pubDate": "2026-12-21T07:18:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22108535",
-      "title": "לא חוסכים בכלום: הלילה הפרוע של ליאור נרקיס וזוגתו",
-      "summary": "הזמר ובת זוגו מירי פרידלן העלו סדרת תיעודים מבילוי לילי במסעדת יוקרה במיאמי",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22108535",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-21T07:16:44.000Z"
     }
   ]
 }
