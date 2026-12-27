@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T11:01:15.514Z",
+  "updatedAt": "2026-12-27T11:16:17.968Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/news-interviews/menachem-koldetzky",
+      "title": "\"בחורי ישיבה היכו נהג ערבי\": תושב העיר חושף: \"הבת שלי מכירה אותו - הוא טורק דלתות\"",
+      "summary": "התיעוד שפורסם אמש – שבו נראים לכאורה בחורי ישיבה חרדים ממודיעין עילית מכים נהג אוטובוס ערבי של חברת \"קווים\" – הציף מחדש את המתיחות בין חלק מהנוסעים לנהגים בעיר • בריאיון ל\"כיכר השבת\" מביא העיתונאי ותושב העיר מנחם קולדצקי, את עדות בתו שטוענת כי הנהג המדובר מתנכל לנוסעים, ומזהיר כי בתקופה פוליטית רגישה כל כך, תיעודים של אלימות בין יהודים לערבים עלולים להצית את הרחוב | צפו (חדשות, חרדים)",
+      "link": "https://www.kikar.co.il/news-interviews/menachem-koldetzky",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-27T11:12:13.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/fake-idf-evacuation-poster-beirut",
+      "title": "תרגיל מתוחכם בביירות: חיזבאללה מפיץ מפות תקיפה מזויפות בסגנון צה\"ל",
+      "summary": "תומכי חיזבאללה מפיצים ברשתות מפות וכרזות המחקות את הודעות דובר צה\"ל בערבית וקוראות להתפנות ממרכז ביירות – על רקע עימותים חריפים מול הרשויות בלבנון | צה\"ל לא אישר את האותנטיות (העולם הערבי)",
+      "link": "https://www.kikar.co.il/world-news/fake-idf-evacuation-poster-beirut",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-27T11:10:23.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/hyhokdrbxx",
+      "title": "הנתון המדאיג מסקר ההסתדרות - והאיום של בר-דוד: \"מתקרבים להשבתה כללית\"",
+      "summary": "סקר שערכה ההסתדרות בקרב מאות נהגים ונהגות אוטובוס חושף את ממדי הפחד בכביש, בצל החרפת האלימות ואירועי הקיצון נגד נהגים בהפגנות נגד הממשלה. 65% מהנהגים העידו: חווינו אלימות בעבודה. לא פחות מ-86% מהמשיבים השיבו שהם חוששים לצאת לעבודה. יו\"ר ההסתדרות: \"אסור לנו להשלים עם מציאות כזו\"",
+      "link": "https://www.ynet.co.il/news/article/hyhokdrbxx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-27T11:03:43.000Z"
+    },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/rj3bdprbxe",
       "title": "אישום: בן 49 מבאר שבע אנס בת 15 בשירותים בקניון - וסיפק לה סמים",
@@ -399,6 +426,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-27T09:59:50.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383967968",
+      "title": "\"איזנקוט תוקף בביירות ועזה - נתניהו המתוסכל שורף את תל אביב\"",
+      "summary": "שרי הממשלה האשימו את נתניהו ובן גביר באחריות להתפרעויות, ולזימי הודיעה על דיון חירום במשרדה. מנגד, סמוטריץ' ואם תרצו התנערו מהפורעים ותקפו את התנהלות המשטרה מול המפגינים",
+      "link": "https://www.walla.co.il/news/israel/383967968",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-27T09:59:13.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/economy-israel/eisenkot-cost-of-living-ministerial-committee",
@@ -30063,222 +30099,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-22T11:16:18.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/arab-news/iran-mohsen-rezaei-threatens-revenge-iraq-strike",
-      "title": "אחרי החיסול בעיראק | הבכיר האיראני מזהיר מ\"נקמה כואבת\"",
-      "summary": "מוחסן רזאי טוען שאויבי איראן נכשלו בשדה הקרב ובמצור הכלכלי ופנו לחיסולים | האיום מגיע לאחר הרג שלושה איראנים ואיש גדודי חזבאללה בדרום עיראק (העולם הערבי)",
-      "link": "https://www.kikar.co.il/arab-news/iran-mohsen-rezaei-threatens-revenge-iraq-strike",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-22T11:15:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/beauty/article/22117460",
-      "title": "נותרו יומיים בלבד: מכירת החיסול של מותגי הטיפוח הגדולים",
-      "summary": "יבואנית הקוסמטיקה הגדולה פתחה את המרלוג לקהל הרחב, עם הנחות של עשרות אחוזים על בשמים, איפור וטיפוח • כמה עולים נרסיסו, קלואה וקיילי, ומה אפשר לקנות ב-33 שקלים",
-      "link": "https://www.israelhayom.co.il/lifestyle/beauty/article/22117460",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-22T11:14:11.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/h1fcfcdzql",
-      "title": "מתקפת נתניהו, הלעג של ליברמן ל\"מצבו הנפשי\" - וההוראה של איזנקוט מ\"כנף ציון\"",
-      "summary": "רה\"מ לשעבר טען שבפגישת החפיפה עם מחליפו, הוא עדכן אותו על ההוראה שנתן לצה\"ל להיערך לתקיפה באיראן - בלילה שלפני השבעת הממשלה החדשה. \"הוצגה תוכנית מפורטת, חברי הקבינט המצומצם עודכנו\", טען. ליברמן ענה, איזנקוט הורה בדרכו לארה\"ב לדון בכך בוועדה חסויה בכנסת: \"לחדול מעיסוק פומבי בסוגיה\"",
-      "link": "https://www.ynet.co.il/news/article/h1fcfcdzql",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-22T11:13:24.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22116650",
-      "title": "אחרי תקופה בנפרד: הקאמבק של \"קפה שחור חזק\"",
-      "summary": "אילק סהלו ואורי אלמו, בני הדודים מנתניה שעמדו מאחורי הלהיט \"יהיה בסדר\", חוזרים שוב לאותה במה • ביום חמישי הקרוב הם יתאחדו בהאנגר 11",
-      "link": "https://www.israelhayom.co.il/culture/music/article/22116650",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-22T11:12:37.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/israel/article-1401333",
-      "title": "איילון, כביש 4 ועוד: נתוני Waze חושפים תמונה מדאיגה",
-      "summary": "נתוני ווייז לשנת 2026 חושפים עלייה של כ-15% במספר הנסיעות לצד ירידה במהירות הממוצעת בכבישים. באילו שעות נרשמים עומסי השיא ובאילו כבישים התקבלו הכי הרבה דיווחים על תאונות",
-      "link": "https://www.maariv.co.il/news/israel/article-1401333",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-22T11:12:04.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/israel/article-1401333",
-      "title": "36.5 קמ\"ש בלבד: איילון, כביש 4 וכביש 6 - מפת הפקקים של ישראל",
-      "summary": "נתוני ווייז לשנת 2026 חושפים עלייה של כ-15% במספר הנסיעות לצד ירידה במהירות הממוצעת בכבישים. באילו שעות נרשמים עומסי השיא ובאילו כבישים התקבלו הכי הרבה דיווחים על תאונות",
-      "link": "https://www.maariv.co.il/news/israel/article-1401333",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-22T11:12:04.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/israel/article-1401333",
-      "title": "נוסעים יותר, מתקדמים לאט יותר: נתוני ווייז חושפים את המצב",
-      "summary": "נתוני ווייז לשנת 2026 חושפים עלייה של כ-15% במספר הנסיעות לצד ירידה במהירות הממוצעת בכבישים. באילו שעות נרשמים עומסי השיא ובאילו כבישים התקבלו הכי הרבה דיווחים על תאונות",
-      "link": "https://www.maariv.co.il/news/israel/article-1401333",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-22T11:12:04.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/health/article-1401336",
-      "title": "המשבר בטבע מחריף: העובדים חידשו את העיצומים והשביתו את ייצור התרופה המבוקשת",
-      "summary": "עובדי טבע חידשו את העיצומים במחאה על הכוונה לסגור את מרכז המחקר והפיתוח בכפר סבא. ייצור תרופות לטיפול בדיכאון, בחרדה ובסכיזופרניה נפגע, וההנהלה מאשימה את הוועד בעיכוב המשא ומתן",
-      "link": "https://www.maariv.co.il/news/health/article-1401336",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-22T11:11:53.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/health/article-1401336",
-      "title": "המשבר בטבע מחריף: העובדים חידשו את העיצומים והשביתו את יצור התרופה המבוקשת",
-      "summary": "עובדי טבע חידשו את העיצומים במחאה על הכוונה לסגור את מרכז המחקר והפיתוח בכפר סבא. ייצור תרופות לטיפול בדיכאון, בחרדה ובסכיזופרניה נפגע, וההנהלה מאשימה את הוועד בעיכוב המשא ומתן",
-      "link": "https://www.maariv.co.il/news/health/article-1401336",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-22T11:11:53.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/health/article-1401336",
-      "title": "טלטלה בחברת טבע: לא רק אופטלגין ואקמול - התרופות שעשויות להיעלם מהמדפים בקרוב",
-      "summary": "עובדי טבע חידשו את העיצומים במחאה על הכוונה לסגור את מרכז המחקר והפיתוח בכפר סבא. ייצור תרופות לטיפול בדיכאון, בחרדה ובסכיזופרניה נפגע, וההנהלה מאשימה את הוועד בעיכוב המשא ומתן",
-      "link": "https://www.maariv.co.il/news/health/article-1401336",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-22T11:11:53.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/political-news/knesset-committees-arab-mks-chairs",
-      "title": "עבר ב-13 מול 7: אלו הוועדות שיקבלו חברי הכנסת הערבים, האופוזיציה צעקה; \"בושה\"",
-      "summary": "על פי ההצעה שהגיש יו\"ר הוועדה המסדרת ח\"כ רועי פולקמן (ואושרה בכפוף לרביזיה), בראש תשע ועדות קבועות יעמדו נציגי הקואליציה, בראש שלוש יעמדו חברי המפלגות הערביות, ובראש שלוש יעמדו נציגי האופוזיציה | לאחר אישור ההצעה פרצו חברי האופוזיציה והלומי הקרב בצעקות \"בושה, בושה\" | היועמ\"שית לכנסת: \"גם אם מתייחסים לרע\"ם כקואליציה – ההרכב מאוזן\" (חדשות)",
-      "link": "https://www.kikar.co.il/political-news/knesset-committees-arab-mks-chairs",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-22T11:11:47.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22117464",
-      "title": "עובד ציבור לשעבר נעצר בחשד לשוחד ולסחיטה באיומים",
-      "summary": "בתום חקירה סמויה שנמשכה חודשים, פשטו חוקרי מפלג ההונאה של מחוז חוף על ביתו של החשוד, תושב בנימינה בן 65 • המשטרה תבקש להאריך את מעצרו בבית משפט השלום בעכו",
-      "link": "https://www.israelhayom.co.il/news/local/article/22117464",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-22T11:10:36.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/22117086",
-      "title": "עם תפריט לא שגרתי: מסעדת שף כשרה חדשה במרכז",
-      "summary": "מסעדת ZAYA שנפתחה בראשון לציון משלבת בין זיכרונות הילדות של בעליה למטבח הים-תיכוני העכשווי של השף ברק דניאלס • בתפריט: כיסונים במילויים לא שגרתיים, דגים נאים ומנות על פחמים • גם עיצוב החלל שואב השראה ממקום לא צפוי",
-      "link": "https://www.israelhayom.co.il/food/food-news/article/22117086",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-22T11:10:32.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383967206",
-      "title": "בן 16 משליך בקבוק תבערה לעבר השוטרים בהפגנה בירושלים",
-      "summary": "חמישה חשודים, בהם קטינים, נעצרו אמש בהתפרעויות בכניסה לבירה. המשטרה ביקשה להאריך את מעצרם של ארבעה מהם, ובית המשפט האריך את מעצרו של הנער עד מחר. הדיונים בעניינם של יתר החשודים יתקיימו בהמשך",
-      "link": "https://www.walla.co.il/news/israel/383967206",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-22T11:10:25.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22117310",
-      "title": "עונש מוות לרוצחי האחים הרוסים בתאילנד",
-      "summary": "בית המשפט בפטאיה גזר עונש מוות על שני נאשמים שהורשעו בשתי פרשות רצח נפרדות • בין הקורבנות: צעירה רוסייה בת 22 ואחיה בן ה-17, וכן שלושה בני משפחה תאילנדית • שני שותפים נוספים בפרשת הרצח של המשפחה התאילנדית נידונו למאסר עולם",
-      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22117310",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-22T11:09:14.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22117310",
-      "title": "הפרשה שהסעירה את תאילנד: עונש מוות לרוצחי האחים הרוסים",
-      "summary": "בית המשפט בפטאיה גזר עונש מוות על שני נאשמים שהורשעו בשתי פרשות רצח נפרדות • בין הקורבנות: צעירה רוסייה בת 22 ואחיה בן ה-17, וכן שלושה בני משפחה תאילנדית • שני שותפים נוספים בפרשת הרצח של המשפחה התאילנדית נידונו למאסר עולם",
-      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22117310",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-22T11:09:14.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1401331",
-      "title": "ברקוביץ' תקף את שרה נתניהו - התגובה של סג\"ל הפתיעה: \"מסכים\"",
-      "summary": "הוויכוח בין איל ברקוביץ' לאראל סג\"ל על התקיפה באיראן גלש להתבטאויות של בני משפחת נתניהו, לחילופי עקיצות על סידורי הקבורה שלהם ולהסכמה מפתיעה בין השניים",
-      "link": "https://www.maariv.co.il/news/politics/article-1401331",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-22T11:07:08.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1401331",
-      "title": "ברקוביץ' הטיח בשידור: \"מה ששרה אמרה זה טמטום\"; אראל סג\"ל הפתיע: \"מסכים\"",
-      "summary": "הוויכוח בין איל ברקוביץ' לאראל סג\"ל על התקיפה באיראן גלש להתבטאויות של בני משפחת נתניהו, לחילופי עקיצות על סידורי הקבורה שלהם ולהסכמה מפתיעה בין השניים",
-      "link": "https://www.maariv.co.il/news/politics/article-1401331",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-22T11:07:08.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22117304",
-      "title": "מ-40 מדינות ברחבי העולם: אלפי צעירים צפויים להגיע לישראל בחורף",
-      "summary": "בשיא העונה ישהו בארץ יותר מ-2,000 משתתפים בו-זמנית • כמחצית מימי הסיורים יתקיימו בפריפריה, ויותר מחמישית מהמשתתפים צפויים להאריך את שהותם בישראל • גם העסקים בצפון ובדרום צפויים ליהנות מהמהלך",
-      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22117304",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-22T11:04:48.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/jerusalem-entrance-riot-minors-firebomb-arrest",
-      "title": "זרק בקבוק תבערה על שוטרים בכניסה לירושלים - ותועד",
-      "summary": "בעקבות ההתפרעות אלימה בכניסה לירושלים נעצרו חמישה חשודים, בהם קטינים | מעצר הנער בן ה-16 שתועד מיידה בקבוק תבערה על השוטרים הוארך עד מחר (משטרה)",
-      "link": "https://www.kikar.co.il/news/jerusalem-entrance-riot-minors-firebomb-arrest",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-22T11:03:56.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22117163",
-      "title": "מאמן פורטלנד נשאל על הישראלים ביציע - ויצא להגנת דני אבדיה",
-      "summary": "אלפי אוהדים ישראלים ויהודים הגיעו לברוקלין כדי לתמוך בכוכב פורטלנד, שפתח את המשחק עם הטבעה אדירה אך רשם את אחת מהופעותיו החלשות העונה • מייקה נורי נשאל אם הרצון להרשים את הקהל השפיע על יכולתו, יצא להגנתו והתייחס גם למשבר הקליעה שלו",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22117163",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-22T11:02:47.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22117163",
-      "title": "מאמן פורטלנד נשאל על הישראלים ביציע - ויצא להגנתו של דני אבדיה",
-      "summary": "אלפי אוהדים ישראלים ויהודים הגיעו לברוקלין כדי לתמוך בכוכב פורטלנד, שפתח את המשחק עם הטבעה אדירה אך רשם את אחת מהופעותיו החלשות העונה • מייקה נורי נשאל אם הרצון להרשים את הקהל השפיע על יכולתו, יצא להגנתו והתייחס גם למשבר הקליעה שלו",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22117163",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-22T11:02:47.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/beitar-illit-apartment-fire-rescue",
-      "title": "שריפה בדירה בביתר עילית: שלושה לכודים חולצו מהבניין",
-      "summary": "שריפה פרצה בדירה ברחוב דברי חיים בביתר עילית • שלושה חולצו וטופלו לאחר ששאפו עשן | מפקד הכיבוי: \"חתרנו למגע עם האש\" (כיכר ביתר עילית)",
-      "link": "https://www.kikar.co.il/haredim-news/beitar-illit-apartment-fire-rescue",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-22T11:01:49.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/bkvpi0v117x",
-      "title": "האלימות כבר לא נשארת מחוץ לבית החולים",
-      "summary": "כשהתחלנו לארגן כינוס של אנשי מערכת הבריאות נגד גזענות והסתה, חשבתי שהקושי יהיה בעיקר לוגיסטי. התברר שהקושי האמיתי הוא המחיר שאנשים חוששים לשלם רק על כך שיראו אותם שם.",
-      "link": "https://www.ynet.co.il/news/article/bkvpi0v117x",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-22T11:01:18.000Z"
     }
   ]
 }
