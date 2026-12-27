@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:16:05.039Z",
+  "updatedAt": "2026-12-27T15:31:10.128Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/hasidism/nadvorna-rebbe-celebrates-granddaughters",
+      "title": "ווארט באמצע הטיש | הרבי מנדבורנה ירושלים חגג את אירוסי נכדתו בהילולת זקנו",
+      "summary": "בליל שישי האחרון ערך האדמו\"ר מנדבורנה ירושלים את השולחן הטהור לרגל הילולת זקינו בעל ה'דבר חיים' זי\"ע • במהלך הטיש נשא דברים במשנתו ובדרכו • בהמשך נחוגה שמחת הווארט לרגל אירוסי נכדתו, בת לחתנו הרה\"צ שלום רוקח בן האדמו\"ר מירוסלב, עם בן האדמו\"ר מזוטשקא ירושלים (חסידים)",
+      "link": "https://www.kikar.co.il/hasidism/nadvorna-rebbe-celebrates-granddaughters",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-27T15:25:18.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22152320",
+      "title": "לפני האימון הראשון: השאלה החריגה של ענאן חלאילי",
+      "summary": "למרות הירידה במעמדו מאז מינויו של תומאס פרנק, שחקן נבחרת ישראל זוכה להערכה רבה בקריסטל פאלאס בזכות מוסר העבודה שהפגין מרגע הגעתו ונתפס כהשקעה לטווח הארוך • מאבקי ההישרדות פוגעים בסיכוייו להשתלב בהרכב, אך באנגליה מאמינים: \"יש לו איכויות התקפיות מרשימות יותר מהמתחרה שלו על העמדה\"",
+      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22152320",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-27T15:12:13.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22152008",
+      "title": "בלב הכאוס בהפגנה בתל אביב: הצעירים שמנסים לעצור את האלימות",
+      "summary": "תלמידי מכינות ומתנדבים מנסים להפריד בין מפגינים לשוטרים, אחרי לילה עם 123 פצועים וכמאה עצורים • ראש הקבוצה ארז אשל: \"אם אנחנו יכולים לעצור את האלימות, נעשה את זה\"",
+      "link": "https://www.israelhayom.co.il/news/local/article/22152008",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-27T15:11:32.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1402968",
       "title": "חשדות לשוחד ומרמה: תיק מאי גולן שוב בפרקליטות",
       "summary": "המשטרה סיימה את השלמות החקירה בעניין השרה לשעבר מאי גולן, החשודה בשוחד, מרמה והפרת אמונים. להערכת החוקרים, אחרי שמסרה גרסה חלק מהראיות נגדה רק התחזקו",
@@ -39,6 +66,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-27T15:07:58.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22152199",
+      "title": "כמעט 4 שנים אחרי: \"מזוודות ורודות\" חוזרת למסך",
+      "summary": "הן נעצרו בנתב\"ג, הורשעו בהברחת סמים והפכו למוקד של דיון ציבורי • כעת, אחרי שהדוקו על הפרשה עקף כמעט את כל מתחריו בנתוני הצפייה של yes, הוא מגיע גם לרשת 13",
+      "link": "https://www.israelhayom.co.il/culture/tv/article/22152199",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-27T15:06:50.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/news/hamas-official-asked-about-ronen-bar-meeting",
@@ -66,6 +102,24 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-27T15:03:27.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/law/article/22152172",
+      "title": "\"נאנסתי ארבע פעמים בכלא גלבוע - כעת נותר לבוא בחשבון עם הקצינים\"",
+      "summary": "11 שנים לאחר שנפגעה בכלא גלבוע, הסוהרת הילה מסבירה מדוע הסכימה להסדר הטיעון עם המחבל עטאללה • היא הודתה לח\"כ אורית סטרוק על פעילותה למניעת שחרורו והבהירה כי מבחינתה המאבק למיצוי הדין עם הקצינים רק מתחיל",
+      "link": "https://www.israelhayom.co.il/news/law/article/22152172",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-27T15:00:07.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/tech/science/383968041",
+      "title": "נאס\"א מחלקת חלקים מהיקום בחינם: כך תקבלו את שלכם",
+      "summary": "יותר מ-1.6 מיליון פיקסלים כבר אומצו מתוך צילום מרהיב של ערפילית המרוחקת אלפי שנות אור מכדור הארץ. גם אתם יכולים לקבל חלק משלכם, כולל תעודה אישית, בתוך שניות וללא תשלום",
+      "link": "https://www.walla.co.il/tech/science/383968041",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-27T14:58:50.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1402963",
@@ -524,6 +578,15 @@
       "link": "https://www.walla.co.il/news/israel/383968027",
       "source": "וואלה",
       "sourceKey": "walla",
+      "pubDate": "2026-12-27T14:02:06.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1402946",
+      "title": "ליברמן הזדעזע וזימן לבירור את איזנקוט: התחקיר הגורלי שהוצג כבר ב-2017 | יצחק בריק",
+      "summary": "ההחלטה של הממשלה כפי שפורסם שלא להכניס את פיקוד צפון לבדיקה כחלק מרכזי של עבודת ועדת החקירה היא לא פחות משערוריה, הצורך בתיקון המצב בפיקוד צפון עולה בעשרות מונים על עוטף עזה",
+      "link": "https://www.maariv.co.il/news/opinions/article-1402946",
+      "source": "מעריב",
+      "sourceKey": "maariv",
       "pubDate": "2026-12-27T14:02:06.000Z"
     },
     {
@@ -1236,6 +1299,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-27T12:40:25.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/radio/article/22150370",
+      "title": "גיא פלג נגד רשת 13: \"הם בתזוזה\"",
+      "summary": "מגיש 103fm וכתב חדשות 12 עקץ את ערוץ 13, וטען במהלך השידור שהוא מתחיל להפוך בעצמו לערוץ 14",
+      "link": "https://www.israelhayom.co.il/culture/radio/article/22150370",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-27T12:38:00.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/culture/radio/article/22150370",
@@ -30549,51 +30621,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-22T15:33:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/aviation/article/22119649",
-      "title": "טייס סירב להמריא עם תשעה מהגרים: \"שותף לסחר בבני אדם\"",
-      "summary": "הרשויות בספרד אישרו להם לטוס, אבל הקברניט של וולינג לא הסכים להמריא איתם מטנריפה למאלגה • החברה מתנערת מההחלטה, פתחה בחקירה פנימית ולא פוסלת צעדים משמעתיים נגדו",
-      "link": "https://www.israelhayom.co.il/travel/aviation/article/22119649",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-22T15:30:30.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/israeli-flag-returns-unrwa-compound",
-      "title": "ביומו האחרון בתפקיד: דגל ישראל חזר להתנופף במתחם אונר\"א | צפו",
-      "summary": "אחרי שנתיים בתפקיד, אמיר ברעם נפרד ממשרד הביטחון עם שני אירועים בעלי משמעות ביטחונית ולאומית: מפעל חדש לייצור מנועים רקטיים שנחנך ברחובות, והנפת דגלי ישראל וצה״ל במתחם אונר״א לשעבר בירושלים, שבו יוקמו לשכת הגיוס ומוזיאון צה״ל | צפו (חדשות)",
-      "link": "https://www.kikar.co.il/news/israeli-flag-returns-unrwa-compound",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-22T15:28:34.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/bybga11dwqg",
-      "title": "גבר נהרג בהתהפכות רכב שטח בנגב",
-      "summary": "גבר כבן 30 נמצא ללא רוח חיים ועם חבלות בראשו סמוך לבאגי שהתהפך ליד ביר הדאג' שבצפון הנגב, צוות מד\"א קבע את מותו במקום. צעיר כבן 20 פונה לבית החולים במצב קשה אך יציב",
-      "link": "https://www.ynet.co.il/news/article/bybga11dwqg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-22T15:26:02.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/article/22119645",
-      "title": "ישראל בפתח תקופת ההזדמנויות הבלתי מוגבלות",
-      "summary": "פגישתם של ראש הממשלה גדי איזנקוט ונשיא ארצות הברית דונלד טראמפ, לצד האפשרות להרחבת הסכמי אברהם ולחיזוק הקשרים עם שתי המפלגות בארה\"ב, עשויה להניח תשתית לעידן חדש ביחסים הכלכליים בין המדינות • האתגר כעת הוא לתרגם את המומנטום המדיני להשקעות, ליצוא ולצמיחה",
-      "link": "https://www.israelhayom.co.il/business/article/22119645",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-22T15:23:49.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22119636",
-      "title": "יוצרת התוכן מתנצלת: \"זה לא מייצג יהדות\"",
-      "summary": "אשלי וקסמן בקשי לא נותרה אדישה לתיעודים מההפגנות בימים האחרונים, ובפוסט ששיתפה בחשבון האינסטגרם שלה העבירה מסר נוקב לצד התנצלות אישית בפני חלק מעוקבותיה",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22119636",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-22T15:21:32.000Z"
     }
   ]
 }
