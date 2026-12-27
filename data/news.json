@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:13:31.222Z",
+  "updatedAt": "2026-12-27T19:31:09.795Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/israel-news/selective-enforcement-haredi-draft-dodgers-idf",
+      "title": "אכיפה בררנית נגד עריקים חרדים? ההקלטה המטרידה של נציג צה\"ל",
+      "summary": "הקלטת שיחה בין עריק חרדי לנציג המשטרה הצבאית מעלה תהיות באשר למדיניות האכיפה של צה\"ל | בצבא דוחים את הטענות לאכיפה בררנית (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/selective-enforcement-haredi-draft-dodgers-idf",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-27T19:28:41.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22153758",
+      "title": "בלחץ פעילי הימין - ההפגנות בקפלן יימשכו במוצ\"ש: \"נענה במחאה גדולה יותר\"",
+      "summary": "בעקבות הפרסום ב\"היום\" על הכוונה להעביר את ההפגנות לימי חמישי, פנו פעילים לראשי המחאה ודרשו שלא לשנות את מועדן • המארגנים החליטו לדחות את המהלך ולבחון אותו מחדש בהמשך • במקביל, תנועת \"זו ארצנו\" הודיעה על קיום הפגנות בעשרות מוקדים ברחבי הארץ במהלך השבוע הקרוב",
+      "link": "https://www.israelhayom.co.il/news/local/article/22153758",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-27T19:12:06.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1403041",
       "title": "יריב אופנהיימר קרא למתפרעים בהפגנות \"טרוריסטים\": כך הגיב אלמוג כהן",
       "summary": "חבר הכנסת אלמוג כהן (\"הליכוד\") שוחח עם אריה אלדד ויריב אופנהיימר בתוכניתם ב-103fm, התווכח עם יריב אופנהיימר על המתפרעים בהפגנות הימין והעביר מסר: \"תגיד לחבריך באליטה, הדור שלי יודע להשיב מלחמה\"",
@@ -39,6 +57,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-27T19:11:19.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22153599",
+      "title": "חצי עם מחרים: שיעור הצבעה נמוך במיוחד בבחירות לנשיאות סרביה",
+      "summary": "רק 31% מבעלי זכות הבחירה הצביעו בבחירות לתפקיד הסמלי, כמה חודשים לאחר שנציגי מחאת הסטודנטים גרפו ניצחון מול הנשיא אלכסנדר ווייצ'יץ' • סקרים חזו ניצחון לרדומיר סאיצ'יץ', נציג תנועת המחאה",
+      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22153599",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-27T19:08:27.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/health/article-1403044",
@@ -75,6 +102,33 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-27T19:02:06.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22153760",
+      "title": "מבוכה לארה\"ב: סגן הנשיא פנה לאיראן - אך לא קיבל תשובה",
+      "summary": "ג'יי.די ואנס ושר האוצר סקוט בסנט פנו לטהרן במכתב בקריאה לקיום מגעים ישירים, דרך איש עסקים הודי, אך לא זכו לכל תגובה מצדה של טהרן • השניים ביקשו מטהרן להבהיר מי בממשלתה ייצג את עמדתה המאוחדת של הרפובליקה האסלאמית",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22153760",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-27T19:00:34.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/22153663",
+      "title": "לא רק מעיין אדם: הסכסוכים העסקיים שטלטלו את הביצה",
+      "summary": "אשת העסקים והתקשורת הסתבכה בתביעת ענק שהוגשה נגדה, אבל היא לא הראשונה - וכנראה שגם לא האחרונה • המחטבים של ליהיא גרינר, המשקפיים של עומר אדם והתחפושות של מור ממן הן רק חלק מהתביעות שעשו הרבה מאוד רעש",
+      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22153663",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-27T19:00:15.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22153789",
+      "title": "3 חודשים לפני המפגש עם ישראל: היריבה עשויה לעזוב את אופ\"א",
+      "summary": "התפתחות דרמטית לקראת פלייאוף ליגת האומות: על פי דיווח, רוסיה ובלארוס מקדמות מעבר להתאחדות הכדורגל של אסיה • 25 מתוך 28 בכירים בהתאחדויות באסיה הביעו תמיכה במהלך • הסנקציות החדשות עלולות לסבך את קיום המשחקים מול ישראל",
+      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22153789",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-27T18:59:29.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22153789",
@@ -294,7 +348,7 @@
     },
     {
       "id": "walla:https://sports.walla.co.il/item/3880716",
-      "title": "חי מהגביע: טוריאל ודאפה היממו, סיסוקו החזיר את הצהובים לחיים",
+      "title": "חי מהגביע: סיסוקו ולאיוס החזירו את הצהובים לחיים בדרבי",
       "summary": "הדרבי הגדול חותם את סיבוב ח' בגביע המדינה: הזרים האדומים חזרו מהרחקות, גם טוריאל, בוסקילה ודאפה ב-11 של ברדה. מילר המשיך עם בן חמו ולאיוס, וארלה לא בסגל",
       "link": "https://sports.walla.co.il/item/3880716",
       "source": "וואלה",
@@ -308,6 +362,15 @@
       "link": "https://www.israelhayom.co.il/forreal/localy/article/22151890",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
+      "pubDate": "2026-12-27T18:00:00.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3880716",
+      "title": "חי מהגביע: טוריאל ודאפה היממו, סיסוקו החזיר את הצהובים לחיים",
+      "summary": "הדרבי הגדול חותם את סיבוב ח' בגביע המדינה: הזרים האדומים חזרו מהרחקות, גם טוריאל, בוסקילה ודאפה ב-11 של ברדה. מילר המשיך עם בן חמו ולאיוס, וארלה לא בסגל",
+      "link": "https://sports.walla.co.il/item/3880716",
+      "source": "וואלה",
+      "sourceKey": "walla",
       "pubDate": "2026-12-27T18:00:00.000Z"
     },
     {
@@ -1398,6 +1461,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-27T14:51:53.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22152183",
+      "title": "חי מגביע המדינה: הפועל תל אביב - מכבי תל אביב 2:2",
+      "summary": "שלב 32 האחרונות בגביע המדינה: האדומים כבר היו ביתרון כפול כשסתיו טוריאל כבש מהרחבה ובישל לדניאל דאפה • מוליכת הליגה הגיבה כשאיסוף סיסוקו כבש שער נפלא והישאם לאיוס קבע שוויון כבר בדקה ה-50",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22152183",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-27T14:51:27.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22152183",
@@ -30414,78 +30486,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-22T19:33:09.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1401502",
-      "title": "שנה לפיגוע בחוף בונדי: עליה בתכנים האנטישמיים ברשתות החברתיות",
-      "summary": "שנה לאחר פיגוע הטרור הקטלני בחוף בונדי באוסטרליה ב-14 בדצמבר, מתריע ארגון CyberWell מפני עליה והתגברות מחודשת של תכנים אנטישמיים ברשתות החברתיות",
-      "link": "https://www.maariv.co.il/news/world/article-1401502",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-22T19:27:45.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1401501",
-      "title": "נעם תיבון הודיע על החזרת את המס שבוטל; בש\"ס זעמו: \"פגיעה מכוונת בציבור החרדי\"",
-      "summary": "כשלוש שנים לאחר ביטול המס על הכלים החד-פעמיים, השר נעם תיבון מבקש להחזירו במטרה לצמצם את הצריכה. בש\"ס זועמים וטוענים כי מדובר בפגיעה מכוונת במשפחות החרדיות",
-      "link": "https://www.maariv.co.il/news/politics/article-1401501",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-22T19:27:13.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/travel/news-travel/383967187",
-      "title": "קשה לצפייה: נמר התנפל על אדם ברחוב. זה נגמר במוות",
-      "summary": "רגעי אימה במתחם נופש בהודו תועדו במצלמה והפכו לוויראליים. נמר שהסתתר בין השיחים התנפל על גבר ופצע שלושה אנשים נוספים בתוך שעות. כשהצליחו ללכוד אותו, התברר מה עשוי להסביר את התנהגותו",
-      "link": "https://www.walla.co.il/travel/news-travel/383967187",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-22T19:23:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/shas-tibon-disposable-utensils-tax",
-      "title": "מתקפה בש״ס נגד השר: ״פגיעה מכוונת בחרדים ובמשפחות ברוכות״",
-      "summary": "השר להגנת הסביבה נעם תיבון חבר מפלגתו של לפיד הודיע כי בכוונתו להחזיר את המס על הכלים החד־פעמיים, שעורר סערה בממשלה הקודמת ובוטל לאחר הקמת ממשלת נתניהו • בש״ס תקפו בחריפות: ״פגיעה מכוונת ומתריסה בציבור החרדי ובמשפחות ברוכות הילדים״ (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/shas-tibon-disposable-utensils-tax",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-22T19:19:48.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/healthy/nutritionanddiet/383967114",
-      "title": "טופו: פצצת חלבון מהצומח – כך תהפכו אותו למעדן",
-      "summary": "גם אם אתם אוכלים בשר, לטופו יש מה להציע. ד״ר מאיה רוזמן מסבירה מה מקבלים בכל מנה, איזה ירק יכול לעזור לספוג את הברזל, ואיך להפוך קוביות טופו למנה שבאמת תרצו להכין שוב ושוב",
-      "link": "https://www.walla.co.il/healthy/nutritionanddiet/383967114",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-22T19:19:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/stage/article/22121105",
-      "title": "לא עומדים מנגד: 20 גופי תרבות נגד ההסתה והגזענות",
-      "summary": "גופי אמנות ותרבות חתמו על גילוי דעת שמגנה את האלימות כלפי הציבור הערבי בישראל • \"בעת הזאת חובתנו להשמיע קול ברור ובלתי מתפשר. אין מקום לשתיקה ועמידה מנגד, האחריות לעתידנו המשותף היא של כולנו\"",
-      "link": "https://www.israelhayom.co.il/culture/stage/article/22121105",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-22T19:18:57.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383967285",
-      "title": "אחותה של ספיר נחום על שחרור הנאשם ברצח: \"הוא צריך לשלם\"",
-      "summary": "ארבע שנים וחצי לאחר מעצרו בגין חטיפתה ורציחתה של ספיר נחום, קבע העליון כי חלאילה יועבר למוסד שיקומי בפיקוח אלקטרוני. בריאיון ל-103FM הביעה אחותה עדן תסכול מהתמשכות המשפט וחשש לביטחון משפחתה",
-      "link": "https://www.walla.co.il/news/israel/383967285",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-22T19:18:00.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3880387",
-      "title": "בכוסו ובעסו: פרשת הכוס במוקד הפרק החדש של ציון 3 | צפו",
-      "summary": "השער שנפסל, התלונות של מכבי תל אביב והדרך שמתפנה לאליפות. וגם: המשבר בחיפה, הניסויים בבית\"ר והצרות של ברדה וקוז'וך. צפו",
-      "link": "https://sports.walla.co.il/item/3880387",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-22T19:17:00.000Z"
     }
   ]
 }
