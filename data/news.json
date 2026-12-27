@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T06:30:59.162Z",
+  "updatedAt": "2026-12-27T06:45:52.681Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1402765",
+      "title": "אחרי הירי בגולן, האזהרה החריפה: \"אסור לתת לסורים לחזור\"",
+      "summary": "כלי טיס של חיל האוויר חיסל מחבל שפתח באש לעבר מוצב צה\"ל במרחב החיץ. בעקבות התקרית, ראש המועצה האזורית גולן דורש להמשיך בנוכחות הצבאית באזור ולשתף את הנהגת הגולן בהחלטות הביטחוניות",
+      "link": "https://www.maariv.co.il/news/military/article-1402765",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-27T06:34:43.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1402762",
+      "title": "משה סעדה לא מוותר על האחדות: \"הממשלה הזו מסוכנת\"",
+      "summary": "ח\"כ משה סעדה מהליכוד סיפר ב-103fm על שיחתו עם יו\"ר הקואליציה רועי פולקמן בנוגע להקמת ממשלת אחדות, טען כי חסימות הכבישים הפכו ללגיטימיות בשנים האחרונות וייחס את האלימות בהפגנת הימין לנוער שוליים",
+      "link": "https://www.maariv.co.il/news/politics/article-1402762",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-27T06:34:41.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22146530",
+      "title": "צעיר כבן 20 נהרג בתאונה בגליל המערבי",
+      "summary": "הקטל בדרכים גבה קורבן בכניסה ליאנוח ג'ת • אדם נוסף נפגע באורח בינוני • מפקד כוחות החילוץ תיאר: \"זירה קשה מאוד\"",
+      "link": "https://www.israelhayom.co.il/news/local/article/22146530",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-27T06:27:56.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/world-news/hezbollah-chief-of-staff-killed-beirut-strike",
       "title": "8 פצצות על גג הדירה: תיעוד מזירת החיסול של רמטכ\"ל חיזבאללה",
       "summary": "צה\"ל הודיע על חיסולו של ראש המטה הצבאי של חיזבאללה בתקיפה בדוחאת אל-חוס מדרום לביירות | בתיעודים שהופצו ברשתות הערביות נראים נזקי התקיפה, ובהם גג המבנה שנפערו בו חורים (חדשות בעולם)",
@@ -41,9 +68,18 @@
       "pubDate": "2026-12-27T06:26:58.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22146722",
+      "title": "חשד לרצח בירושלים: גבר כבן 30 נורה למוות בשדרות נווה יעקב",
+      "summary": "הגבר אותר מחוסר הכרה בשעת בוקר, וצוותי מד\"א קבעו את מותו במקום • המשטרה סגרה את הזירה והחלה באיסוף ממצאים, והרקע לירי הוא ככל הנראה פלילי • פראמדיק מד\"א: \"הפציעה שלו הייתה קשה ונאלצנו לקבוע את מותו\"",
+      "link": "https://www.israelhayom.co.il/news/crime/article/22146722",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-27T06:25:12.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/hkge3qrwql",
       "title": "חשד לרצח: גבר נורה למוות בירושלים",
-      "summary": "צוות מד\"א שהגיע לזירה ליד שכונת בית חנינא קבע את מותו של הגבר. המשטרה פתחה באיסוף ממצאים בזירה",
+      "summary": "צוות מד\"א שהגיע לזירה ליד שכונת בית חנינא קבע את מותו של הגבר כבן 30. המשטרה פתחה באיסוף ממצאים בזירה",
       "link": "https://www.ynet.co.il/news/article/hkge3qrwql",
       "source": "ynet",
       "sourceKey": "ynet",
@@ -57,6 +93,24 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-27T06:19:41.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22146450",
+      "title": "אחרי התקרית באימון: נבות רטנר עשוי לבקש לעזוב את מכבי חיפה",
+      "summary": "הקשר בן ה-19 מאוכזב ממעמדו, ובסביבתו מקשרים את העובדה שלא שיחק מול הפועל רעננה לאירוע שבו פצע בלי כוונה את ברוניניו • במועדון לא מוכנים לשמוע על שחרורו בהשאלה ומשוכנעים שההזדמנות שלו תגיע בסופו של דבר",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22146450",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-27T06:19:22.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/business/article/22146666",
+      "title": "בנק הפועלים מבהיר: פיטורי עובדים לא תוכננו מלכתחילה",
+      "summary": "מנכ\"ל הבנק ידין ענתבי העביר מסר לעובדים בעקבות ההכרזה על תוכנית ההתייעלות החדשה והדגיש כי המהלך מבוסס על פרישה מרצון • עוד הבהיר כי שינויים מהותיים בבנק יקודמו בהידברות עם ארגון העובדים • \"ההתייעלות היא אמצעי ולא מטרה\"",
+      "link": "https://www.israelhayom.co.il/business/article/22146666",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-27T06:16:02.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/scoop-news/96406",
@@ -102,6 +156,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-27T06:10:27.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383967917",
+      "title": "חשד לרצח בירושלים: גבר כבן 30 נמצא מת עם פציעה חודרת",
+      "summary": "צוותי מד\"א שהוזעקו לשדרות נווה יעקב נאלצו לקבוע את מותו של הגבר במקום. כוחות המשטרה סגרו את הזירה והחלו באיסוף ממצאים ובבירור נסיבות המקרה",
+      "link": "https://www.walla.co.il/news/israel/383967917",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-27T06:10:02.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1402757",
@@ -30108,123 +30171,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-22T06:47:25.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/b1xeiqpwqg",
-      "title": "הערעור נדחה, העליון קבע: הנאשם ברצח ספיר נחום יועבר למוסד שיקומי",
-      "summary": "וולא חלאילה מוחזק במעצר כארבע שנים וחצי, ועל פי הכרעת בית המשפט - ישהה מעתה במוסד שיקומי ולא יורשה לצאת ממנו - אלא לביהמ\"ש, או באישורו. \"זה לא פרס\", קבע המשנה לנשיא העליון סולברג, שהסביר את הצורך לאזן בין חזקת החפות למסוכנות, גם על רקע אורך ההליך",
-      "link": "https://www.ynet.co.il/news/article/b1xeiqpwqg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-22T06:45:13.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/macron-lebanon-elbit-sky-shield-israel",
-      "title": "מטיף לישראל - וסומך עליה באוויר: התיעוד המביך של מקרון בלבנון",
-      "summary": "נשיא צרפת קרא בביקורו בלבנון לנסיגת ישראל מדרום המדינה והציג את נוכחות צה\"ל כמכשול לביטחון | בתיעוד נחיתתו נראית בבירור מערכת \"סקיי שילד\" הישראלית של אלביט שמגנה על מטוסו מפני טילים (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/macron-lebanon-elbit-sky-shield-israel",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-22T06:43:23.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/ontheagenda/383967151",
-      "title": "אבל בהוליווד: כוכב “הסופרנוס” הלך לעולמו בגיל 79",
-      "summary": "השחקן האמריקני, שגילם את עורך דינו של ג’וניור סופרנו בסדרת הפשע המיתולוגית, נמצא ללא רוח חיים בביתו שבמערב הוליווד. על פי דיווח ב-TMZ, השחקן שלח יד בנפשו",
-      "link": "https://www.walla.co.il/entertainment/ontheagenda/383967151",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-22T06:40:31.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/celebs/reality-check/383967051",
-      "title": "נפל בפח: המלכודת שהכינו לסטפן לגר",
-      "summary": "המודח הראשון אחרי האיחוד של \"הישרדות\" התארח ב\"ריאליטי צ'ק\", סיפר על האכזבה מליר, הסביר מדוע התקשה להדיח מתמודדים אחרים וחשף מה היה עושה אחרת במשחק",
-      "link": "https://www.walla.co.il/celebs/reality-check/383967051",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-22T06:37:32.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/celebs/reality-check/383967051",
-      "title": "ההדחה שהדהימה את משתתפי הישרדות: \"לא הגעתי מוכן\"",
-      "summary": "המודח הראשון אחרי האיחוד של \"הישרדות\" התארח ב\"ריאליטי צ'ק\", סיפר על האכזבה מליר, הסביר מדוע התקשה להדיח מתמודדים אחרים וחשף מה היה עושה אחרת במשחק",
-      "link": "https://www.walla.co.il/celebs/reality-check/383967051",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-22T06:37:32.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/skxul9wbxl",
-      "title": "שוטר הוא לא צד אז בואו לא נהפוך אותו לכזה",
-      "summary": "מחאה היא זכות יסוד ויש לעמוד עליה. אבל גם בתוך המחאה הלגיטימית ביותר אין לגיטימציה לאלימות. אפשר להשוות בין מחאות. אסור להצדיק אלימות של צד אחד בטענה שגם הצד השני היה אלים",
-      "link": "https://www.ynet.co.il/news/article/skxul9wbxl",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-22T06:37:27.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1401208",
-      "title": "\"בחייאת ברל'ה\": השאלה שהציתה עימות חריף בשידור",
-      "summary": "שיחה על גיוס המונים למימון מחאת הימין הפכה לעימות בשידור חי, כשעמיחי אתאלי וברק סרי דרשו מברל'ה קרומבי לקבל אחריות על אלימות המפגינים באיילון",
-      "link": "https://www.maariv.co.il/news/politics/article-1401208",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-22T06:34:55.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1401208",
-      "title": "אתם לא תדביקו לנו את האלימות\": מארגן הפגנות הימין יוצא למתקפה",
-      "summary": "שיחה על גיוס המונים למימון מחאת הימין הפכה לעימות בשידור חי, כשעמיחי אתאלי וברק סרי דרשו מברל'ה קרומבי לקבל אחריות על אלימות המפגינים באיילון",
-      "link": "https://www.maariv.co.il/news/politics/article-1401208",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-22T06:34:55.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1401208",
-      "title": "\"קח אחריות\": העימות בין עמיחי אתאלי לברל'ה קרומבי",
-      "summary": "שיחה על גיוס המונים למימון מחאת הימין הפכה לעימות בשידור חי, כשעמיחי אתאלי וברק סרי דרשו מברל'ה קרומבי לקבל אחריות על אלימות המפגינים באיילון",
-      "link": "https://www.maariv.co.il/news/politics/article-1401208",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-22T06:34:55.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3880304",
-      "title": "מה-NBA ועד טראמפ ונתניהו: האשמות חריפות נגד מרים אדלסון",
-      "summary": "מהדי חסן, ממבקריה החריפים של ישראל, אירח עיתונאי ידוע לשיחה על כוחם של בעלי קבוצות פרו-ישראלים והחשש של הספורטאים",
-      "link": "https://sports.walla.co.il/item/3880304",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-22T06:34:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22115233",
-      "title": "הכי גרוע שלו העונה: \"דני אבדיה חיבל במשחק של פורטלנד\"",
-      "summary": "הישראלי של פורטלנד טרייל בלייזרס הציג את אחד המשחקים הכי גרועים של כוכב NBA מפתיחת העונה • \"הוא שכח איך קולעים\", תקפו הפרשנים - והמספרים לא משקרים",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22115233",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-22T06:33:50.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22115310",
-      "title": "נונו: \"התפוצצתי מאושר, זו הייתה הצעת החלומות\"",
-      "summary": "חמש שנים אחרי שפרצה לחיינו, נונו חוגגת את הדרך שעשתה ומלחינה מחזמר שכתבו גיתית פישר ושיר ראובן • לקראת הופעתה בפסטיבל הפסנתר היא מספרת על האהבה לדיסני, החיבור לעלמה גוב והעבודה על אלבום חדש",
-      "link": "https://www.israelhayom.co.il/culture/music/article/22115310",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-22T06:33:17.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22115310",
-      "title": "נונו: \"זה לגמרי דבר שאני רואה את עצמי עושה\"",
-      "summary": "חמש שנים אחרי שפרצה לחיינו, נונו חוגגת את הדרך שעשתה ומלחינה מחזמר שכתבו גיתית פישר ושיר ראובן • לקראת הופעתה בפסטיבל הפסנתר היא מספרת על האהבה לדיסני, החיבור לעלמה גוב והעבודה על אלבום חדש",
-      "link": "https://www.israelhayom.co.il/culture/music/article/22115310",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-22T06:33:17.000Z"
     }
   ]
 }
