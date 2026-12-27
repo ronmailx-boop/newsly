@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:15:51.465Z",
+  "updatedAt": "2026-12-27T20:31:05.778Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,51 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/israel-news/crowd-torches-police-car-protest-footage",
+      "title": "מתקהלים סביב הניידת - ומציתים: תיעוד חדש מהדרמה בהפגנה",
+      "summary": "בתיעוד חדש שפורסם הערב ניתן לראות קבוצת נערים שמציתה ניידת מג\"ב, במהלך המחאות שנערכו אתמול בתל אביב | במקביל, מספר קטינים חשודים שהשליכו חפצים לעבר שלושה אוטובוסים במודיעין עילית (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/crowd-torches-police-car-protest-footage",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-27T20:24:19.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/ministers-warn-protests-fight-save-democracy",
+      "title": "השרים הזהירו מפני המחאות: \"זה יהיה מאבק קשה להציל את הדמוקרטיה\"",
+      "summary": "במערכת הביטחון בוחנים חשד כי התארגנויות של \"טרור יהודי\" פועלות בחשאי במסגרת ההפגנות נגד הממשלה | השרים הזהירו מפני פעילות מאורגנת וגולן הצהיר: \"נצטרך לקבל החלטות מורכבות מאוד כדי להציל את הדמוקרטיה הישראלית\" (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/ministers-warn-protests-fight-save-democracy",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-27T20:14:14.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/law/article/22154054",
+      "title": "מאות מקרי פגיעה חדשים נחשפו במעון באריאל: עובדת נוספת תואשם",
+      "summary": "חקירת ההתעללות במעון באריאל חשפה מאות אירועי פגיעה נוספים בפעוטות, בהם חניקות, מכות וסתימת פיות • מחר יוגש כתב אישום נגד עובדת נוספת, והחקירה בעניינן של שלוש הנאשמות נמשכת",
+      "link": "https://www.israelhayom.co.il/news/law/article/22154054",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-27T20:13:14.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22153691",
+      "title": "בהובלת ג'יילן סמית' ויובל זוסמן: 71:92 להפועל ירושלים על קריית אתא",
+      "summary": "סשה אוברדוביץ' ראה את קבוצתו כמעט מאבדת יתרון 15 במחצית, אמנם הצמד ששיתף פעולה באלבה ברלין הוביל ריצות ברבעים השני והרביעי כדי לרשום ניצחון 22 ברציפות • שייק מילטון הוביל את הקלעים עם 17 נקודות",
+      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22153691",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-27T20:09:38.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/opinions/article/22154042",
+      "title": "שכחתם איום אחד",
+      "summary": "צריך להכיר בביטחון התודעתי כרכיב חיוני בביטחון הלאומי ולהקדיש לכך משאבים וקשב אסטרטגי. חסרים מיקוד, מדידת אימפקט וקישור כל הגורמים",
+      "link": "https://www.israelhayom.co.il/opinions/article/22154042",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-27T20:05:05.000Z"
+    },
+    {
       "id": "walla:https://www.walla.co.il/news/world/383968086",
       "title": "ה-FBI זרק אותו – טראמפ חיבק: המתווך המסתורי מול איראן",
       "summary": "גאורב סריווסטבה נתבע בטענה שהתחזה לאיש CIA והונה סוחר נפט במיליוני דולרים. חשיפת אקסיוס הערב שופכת אור על מעורבותו במגעים עם טהראן",
@@ -57,6 +102,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-27T19:53:13.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/hjyffc0wxl",
+      "title": "מאחורי החיסול הדרמטי של רמטכ\"ל חיזבאללה",
+      "summary": "גם הפעם, כשהכול כבר היה אמור להתחבר, לאנשי תא הסיכולים של חיל האוויר התברר כי המצב בשטח לא תואם את תרחיש תכנון המבצע. הם נאלצו לעצור - ורק לאחר השינוי הנדרש שוגר חימוש מדויק לעבר דירת המאהבת שבה שהה אבו עיסא. ראש מדור סיכול בחיל האוויר: \"הקפדנו על צמצום הפגיעה בבלתי מעורבים\"",
+      "link": "https://www.ynet.co.il/news/article/hjyffc0wxl",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-27T19:53:01.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/hjyffc0wxl",
@@ -1654,7 +1708,7 @@
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22152183",
       "title": "מחזיקת הגביע בחוץ: הפועל תל אביב הדיחה את מכבי עם 2:4 משוגע",
-      "summary": "איזה דרבי קיבלנו: בתום משחק משוגע, האדומים שלחו את היריבה המרה הביתה בזכות משחק יוצא מן הכלל של סתיו טוריאל • הקשר כבש ובישל לדניאל דאפה, איסוף סיסוקו והישאם לאיוס השוו, טוריאל בישל לדורון ליידנר את היתרון ובסיום עמרי אלטמן חתם",
+      "summary": "בתום דרבי משוגע, סתיו טוריאל כיכב עם שער ושני בישולים ושלח את הצהובים הביתה כבר בשלב 32 האחרונות • בעוד כשבוע - הדרבי בליגה",
       "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22152183",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
@@ -30342,105 +30396,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-22T20:38:36.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/rabbi-yigal-cohen-dream-it-receive-it",
-      "title": "תחלום, תקבל! • צפו בשיעורו של הרב יגאל כהן",
-      "summary": "חבר מועצת הרבנות הראשית ומגדולי מזכי הרבים, הפוסק הגאון רבי יגאל כהן, ראש מוסדות 'יביע אומר', בשיעורו השבועי, שנמסר הערב (שלישי) מאולמי מייפל בפתח תקווה ומועבר באתר 'כיכר השבת' • הנושא השבועי: \"תחלום, תקבל!\" • צפו בשיעור בשידור חוזר (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/rabbi-yigal-cohen-dream-it-receive-it",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-22T20:30:00.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/tech/science/383967312",
-      "title": "היסטוריה: אילון מאסק ו-SpaceX בהצלחה חסרת תקדים בחלל",
-      "summary": "חברת החלל של אילון מאסק השלימה מהלך חסר תקדים בתעשיית החלל: לאחר 14 הקפות סביב כדור הארץ, החללית נתפסה בזרועות מגדל השיגור, יממה לאחר החזרת המאיץ הענק",
-      "link": "https://www.walla.co.il/tech/science/383967312",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-22T20:26:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/ashdod-protest-riot-arson-arrests",
-      "title": "הפגנה סוערת במיוחד באשדוד: 12 חשודים נעצרו - רובם קטינים",
-      "summary": "מחאה באשדוד הידרדרה להתפרעות אלימה עם הצתות ונזק לרכוש • משטרה ומג\"ב פעלו להשבת הסדר ועצרו 12 חשודים, רובם קטינים | אין נפגעים (משטרה)",
-      "link": "https://www.kikar.co.il/news/ashdod-protest-riot-arson-arrests",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-22T20:23:15.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/israel/article-1401519",
-      "title": "תחנה מנופצת ונהג פצוע: הלילה הסוער של מתנגדי הממשלה",
-      "summary": "מפגינים מול בית השר יאיר גולן בראש העין קראו \"אחמד טיבי מת\" וניפצו תחנת אוטובוס, באשדוד עוכבו 12 צעירים בחשד להצתות, ובחיפה הותקף נהג אוטובוס ערבי ונפצע בראשו",
-      "link": "https://www.maariv.co.il/news/israel/article-1401519",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-22T20:21:19.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/israel/article-1401519",
-      "title": "לילה של מחאות: 12 צעירים עוכבו באשדוד, גבר הותקף בחיפה",
-      "summary": "מפגינים מול בית השר יאיר גולן בראש העין קראו \"אחמד טיבי מת\" וניפצו תחנת אוטובוס, באשדוד עוכבו 12 צעירים בחשד להצתות, ובחיפה הותקף נהג אוטובוס ערבי ונפצע בראשו",
-      "link": "https://www.maariv.co.il/news/israel/article-1401519",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-22T20:21:19.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1401518",
-      "title": "רוכבי אופנוע ניהלו מרדף אחר עבריין מוכר שאיבד שליטה - החשד לחיסול ביפו",
-      "summary": "צוותי מד\"א שהוזעקו לזירת הירי ברחוב איסקוב ביצעו בגבר פעולות החייאה ופינו אותו לבית החולים במצב אנוש, שם נקבע מותו. המשטרה פתחה בחקירה ובודקת את החשד לחיסול ממוקד",
-      "link": "https://www.maariv.co.il/news/law/article-1401518",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-22T20:20:09.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1401518",
-      "title": "ירו על רוכב האופנוע שאיבד שליטה - החשד לחיסול ביפו",
-      "summary": "צוותי מד\"א שהוזעקו לזירת הירי ברחוב איסקוב ביצעו בגבר פעולות החייאה ופינו אותו לבית החולים במצב אנוש, שם נקבע מותו. המשטרה פתחה בחקירה ובודקת את החשד לחיסול ממוקד",
-      "link": "https://www.maariv.co.il/news/law/article-1401518",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-22T20:20:09.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1401518",
-      "title": "חשד לחיסול ביפו: גבר כבן 40 נורה למוות ברחוב איסקוב",
-      "summary": "צוותי מד\"א שהוזעקו לזירת הירי ברחוב איסקוב ביצעו בגבר פעולות החייאה ופינו אותו לבית החולים במצב אנוש, שם נקבע מותו. המשטרה פתחה בחקירה ובודקת את החשד לחיסול ממוקד",
-      "link": "https://www.maariv.co.il/news/law/article-1401518",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-22T20:20:09.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22121489",
-      "title": "שמונה שנים אחרי אחיו: מוחמד מחאמיד נרצח ביריות ביפו",
-      "summary": "מוחמד מחאמיד, בן 33, נורה בעת שנהג ברכבו ביפו, ומותו נקבע בדרך לבית החולים וולפסון • אחיו, מוסא מחאמיד, נרצח אף הוא ביריות ביפו באפריל 2018, חודשים לאחר שנפצע באירוע ירי בכפר קאסם",
-      "link": "https://www.israelhayom.co.il/news/crime/article/22121489",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-22T20:17:30.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22121489",
-      "title": "גבר נרצח מירי ביפו",
-      "summary": "גבר כבן 40 נרצח הערב ביריות ביפו • חובשי מד\"א נאלצו לקבוע את מותו בדרך לבית החולים • המשטרה פתחה בחקירה",
-      "link": "https://www.israelhayom.co.il/news/crime/article/22121489",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-22T20:17:30.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383967309",
-      "title": "שעתיים לפגישה: הדרישה של טראמפ בזירה הצפונית",
-      "summary": "נשיא ארה\"ב מבקש לקדם את יישום ההסכם מיוני ולהעביר את האחריות הביטחונית בדרום לבנון לידי הצבא המקומי. זה התנאי שמציב מנגד ראש הממשלה איזנקוט",
-      "link": "https://www.walla.co.il/news/world/383967309",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-22T20:16:00.000Z"
     }
   ]
 }
