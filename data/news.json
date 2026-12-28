@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:31:08.834Z",
+  "updatedAt": "2026-12-28T06:46:10.896Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,42 @@
     }
   ],
   "items": [
+    {
+      "id": "maariv:https://www.maariv.co.il/news/israel/article-1403116",
+      "title": "\"הרשויות המקומיות יכולות וצריכות לתבוע\": הפתרון של דוד צור",
+      "summary": "מפקד מחוז תל אביב לשעבר מציע שהרשויות המקומיות יתבעו פיצויים ממשפחות קטינים שהשחיתו רכוש, ומצביע על כשל חינוכי עמוק. לדבריו, גם השב\"כ צריך לסייע בזיהוי גורמים אלימים",
+      "link": "https://www.maariv.co.il/news/israel/article-1403116",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-28T06:39:47.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1403115",
+      "title": "דניאל הגרי היה הפנים של המלחמה - עכשיו הוא אמור לתקן את הנזק",
+      "summary": "מינויו של דובר צה\"ל לשעבר מעורר חשש שהממשלה אינה מבינה את עומק המשבר במעמדה הבינלאומי של ישראל ואת גודל הסכנה הנשקפת לביטחונה ולכלכלתה",
+      "link": "https://www.maariv.co.il/news/opinions/article-1403115",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-28T06:36:42.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/kim-jong-un-ski-resort-group-photo",
+      "title": "חופשת סקי לוחמנית: קים ג'ונג און ו-6,000 'חברים' בתמונה אחת",
+      "summary": "לרגל פתיחת אתר סקי חדש בצפון המדינה, התייצבו אלפי חיילים ועובדים לצילום קבוצתי עצום שהפך לשיחת היום בכלי התקשורת בעולם (חדשות בעולם)",
+      "link": "https://www.kikar.co.il/world-news/kim-jong-un-ski-resort-group-photo",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-28T06:31:36.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1403114",
+      "title": "פרשן ערוץ 14 צייץ על ממשלת אחדות - וחטף: \"אבישי זה שקר\"",
+      "summary": "רונן מנליס, ראש הסגל החדש של איזנקוט, הכחיש את טענת אבישי בן חיים שהוצעה לו ראשות ממשלת אחדות מהיום הראשון לצד ועדת חקירה ממלכתית: \"זה שקר מוחלט גם אם נאמר בנעימים\"",
+      "link": "https://www.maariv.co.il/news/politics/article-1403114",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-28T06:30:52.000Z"
+    },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1403113",
       "title": "הסטודנטים הפילו את השלטון בסרביה - ישראל עלולה לשלם",
@@ -120,6 +156,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-28T05:54:55.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/sj4xed1gxe",
+      "title": "הרופאים נלחמים על חייו של בן 9: תיעוד הירי - וה\"הודנה\" לשבוע",
+      "summary": "עלי טהא מכפר כנא, שנורה כשאכל ארוחת ערב עם בן דודו, מאושפז ברמב\"ם במצב אנוש. סבו: \"הפכנו לחברה מלאה במפלצות, עלי צריך נס מאלוהים\". תיעוד ממצלמות אבטחה: החמושים נמלטים לאחר שפתחו באש",
+      "link": "https://www.ynet.co.il/news/article/sj4xed1gxe",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-28T05:54:42.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/sj4xed1gxe",
@@ -678,6 +723,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-28T01:00:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22154598",
+      "title": "בת 80 נספתה לאחר שמקרר התלקח בקיבוץ בצפון; בשריפה בדימונה, בת 60 נספתה",
+      "summary": "שני אירועי שריפה קטלניים הלילה • בקיבוץ שער העמקים חולצה האישה מתוך המבנה כשהיא עם סימני שאיפת עשן, ללא דופק וללא נשימה • בדימונה פרצו לוחמי האש לדירה בקומה הרביעית וחילצו את האישה מתוך עשן סמיך, אך היא לא שרדה",
+      "link": "https://www.israelhayom.co.il/news/local/article/22154598",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-28T00:55:32.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22154598",
@@ -30396,123 +30450,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-23T06:46:32.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3880416",
-      "title": "יעל ארד: \"המדינה הזו השתגעה לגמרי! רודפים אנשים בגלל דתם?\"",
-      "summary": "יו\"ר הוועד האולימפי בישראל הגיבה לאירועים במדינה, וגינתה בתקיפות את האלימות בהפגנות נגד הממשלה: \"אבוי לנו שננרמל גזענות יהודית\"",
-      "link": "https://sports.walla.co.il/item/3880416",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-23T06:45:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22122846",
-      "title": "עופר ינאי התעמת עם כוכב פרטיזן בלגרד: \"תינוק בכיין\"",
-      "summary": "בעלי הפועל תל אביב כתב ב-X על קארליק ג'ונס: \"מקבל את כל השריקות לטובתו מהשופטים, כולל מגוחכות, ולא שותק לשנייה\" • הרכז ענה לו: \"הוא ישב ליד המגרש והיה יכול להגיד לי את זה פנים אל פנים, במקום זאת הוא רץ לטוויטר\"",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22122846",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-23T06:44:21.000Z"
-    },
-    {
-      "id": "walla:https://finance.walla.co.il/item/3880417",
-      "title": "\"לא היינו ערוכים\": מנכ\"ל אנבידיה חושף מה קרה אחרי שהתפטר",
-      "summary": "\"לא היינו ערוכים\": מנכ\"ל אנבידיה חושף מה קרה אחרי שהתפטר",
-      "link": "https://finance.walla.co.il/item/3880417",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-23T06:43:00.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1401582",
-      "title": "חסד של אמת מעבר לים: זק\"א הקים יחידה מבצעית חדשה בלונדון",
-      "summary": "אחרי מנצ'סטר, זק\"א מרחיב את פעילותו בבריטניה ומקים יחידה מבצעית בלונדון. 27 מתנדבים מקומיים הוכשרו לטיפול בזירות אסון ובאירועי חירום בשניים מריכוזי האוכלוסייה היהודית בעיר",
-      "link": "https://www.maariv.co.il/news/world/article-1401582",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-23T06:39:12.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/95786",
-      "title": "טראמפ מגבה פומבית פעולה ישראלית נגד חמאס; מאמין שישראל תיסוג משטחים בסוריה",
-      "summary": "בפגישה העניק טראמפ לישראל גיבוי פומבי לפעול נגד חמאס, אם תגיע למסקנה שהארגון לא התפרק מנשקו. מנגד, טראמפ מאמין שישראל תיסוג משטחים בסוריה.",
-      "link": "https://www.kikar.co.il/scoop-news/95786",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-23T06:39:06.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/us-sues-over-dangerous-child-game",
-      "title": "ההורים חשבו שהילדים מוגנים: ארה\"ב פותחת בתביעת ענק נגד המשחק המסוכן",
-      "summary": "הרשות הפדרלית לסחר ושתיים מהמדינות טוענות שהפלטפורמה הבטיחה בטיחות וסינון מלא | בפועל, לפי התביעה, הצ'אט לא סונן במקומות רבים ומבוגרים יכלו לדבר עם ילדים כברירת מחדל | גם צ'אט קולי והסכמת הורים עומדים במוקד | היצרנים דוחים את הטענות ומצביעה על בדיקות הגיל שהכניסה (חדשות)",
-      "link": "https://www.kikar.co.il/world-news/us-sues-over-dangerous-child-game",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-23T06:38:14.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/milei-mocks-opposition-argentina-congress",
-      "title": "ההצגה הכי טובה בעיר: נשיא ארגנטינה לעג ליריביו בצורה מרגשת",
-      "summary": "אחרי שני הישגים פוליטיים משמעותיים, חאבייר מיליי החליט לחגוג בדרך יוצאת דופן: הוא הגיע במפתיע לבית הנבחרים, זכה לתשואות מצד תומכיו, ואז החל 'בוכה' (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/milei-mocks-opposition-argentina-congress",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-23T06:38:04.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rj3oskkbme",
-      "title": "אחרי תקיפת נהג האוטובוס הדרוזי: הצעד של ההסתדרות - והאזהרה להמשך",
-      "summary": "כל קווי האוטובוס בבת גלים שבחיפה הושבתו מ-06:30, וההסתדרות מזהירה מפני השבתת התחבורה הציבורית בעיר כולה. נערים פתחו את ברז האוויר באוטובוס, וכשהנהג ירד לסגור אותו, רגמו אותו באבנים. יו\"ר איגוד עובדי התחבורה: \"ההשבתה הבוקר היא אזהרה אחרונה וברורה\". המשטרה: נעצר חשוד בתקיפה",
-      "link": "https://www.ynet.co.il/news/article/rj3oskkbme",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-23T06:37:49.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22122893",
-      "title": "ברגע האחרון: כך הממשלה פתרה את משבר תקציב הביטחון ביו״ש",
-      "summary": "תקציב הביטחון לרשויות ביהודה ושומרון נתקע בעקבות החלטת ממשלה שהתנתה את העברת הכספים בבדיקת צרכים • אף שהבדיקה המליצה להמשיך במתן המענק, חילופי הממשלה עיכבו את אישורו • לאחר התערבותם של יעקב אשר ובן חורין, התקציב צפוי להגיע בימים הקרובים לאישור ועדת הכספים",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22122893",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-23T06:37:19.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22118791",
-      "title": "\"הטבח\" התחפשה למסעדת גורמה, אבל בעצם היתה פלאפל טוב",
-      "summary": "הדרמה בכיכובם של גל תורן וגורי אלפי סיימה את עונתה השלישית, וכנראה גם האחרונה • הצילום המרהיב, הכוכבים הגדולים והדמויות השבורות לא הצליחו להסתיר את הפער בין היומרה לתוצאה • דווקא בסיום, על רקע המלחמה, הסיפור קיבל משקל אמיתי",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/22118791",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-23T06:33:49.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1401507",
-      "title": "קורס שלם בזמן מלחמה: בחיל האוויר מזהים יתרון מפתיע",
-      "summary": "הם התגייסו שלושה חודשים אחרי 7 באוקטובר, למדו בזום בין כוננויות וסייעו לטייסים שחזרו מתקיפות באיראן. שניים מבוגרי קורס טיס 193 מספרים על התסכול, המשימות החריגות והרגע שבו הבינו מה מחכה להם",
-      "link": "https://www.maariv.co.il/news/military/article-1401507",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-23T06:33:02.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1401507",
-      "title": "הם הכירו את הטייסים שתקפו באיראן - ובקרוב יטוסו לצידם",
-      "summary": "הם התגייסו שלושה חודשים אחרי 7 באוקטובר, למדו בזום בין כוננויות וסייעו לטייסים שחזרו מתקיפות באיראן. שניים מבוגרי קורס טיס 193 מספרים על התסכול, המשימות החריגות והרגע שבו הבינו מה מחכה להם",
-      "link": "https://www.maariv.co.il/news/military/article-1401507",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-23T06:33:02.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/france-35000-journalists-data-exposed",
-      "title": "הכתובת, התמונה והטלפון בחוץ: 35 אלף עיתונאים בצרפת קיבלו את ההודעה המפחידה",
-      "summary": "מתקפת סייבר על ועדת תעודות העיתונאי בצרפת חשפה שמות, תמונות, כתובות מגורים ומספרי טלפון של כ־35 אלף עיתונאים | המאגר שהופץ כולל קרוב ל־139 אלף מספרי תעודות משמונים שנות עיתונות צרפתית | הפרקליטות בפריז פתחה בחקירה, והוועדה הזהירה עיתונאים בעלי מערך הגנה ליידע מיד את שירותי הביטחון | ארגון עיתונאים ללא גבולות מזהיר מהשלכות הרסניות ומאיום על חופש העיתונות (חדשות)",
-      "link": "https://www.kikar.co.il/world-news/france-35000-journalists-data-exposed",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-23T06:32:06.000Z"
     }
   ]
 }
