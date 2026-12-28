@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T05:00:52.712Z",
+  "updatedAt": "2026-12-28T05:15:52.777Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/israel-news/night-fires-kill-two-women-dimona-and-shaar",
+      "title": "לילה של טרגדיות: שתי נשים נהרגו בשריפות בדימונה ובשער העמקים",
+      "summary": "שתי שריפות קשות שפרצו הלילה –- בדימונה ובקיבוץ שער העמקים - הסתיימו במותן של שתי נשים, בעוד מטפלת באחת הזירות פונתה במצב קל | כוחות הכיבוי וההצלה פעלו בזירות, וחקירת נסיבות האירועים נפתחה (חדשות)",
+      "link": "https://www.kikar.co.il/israel-news/night-fires-kill-two-women-dimona-and-shaar",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-28T05:07:41.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/haredi-city-youths-free-detainees-police-van",
+      "title": "בלב העיר החרדית: עשרות נערים ניסו לחלץ עצורים מניידת משטרה | קצין וחייל נפצעו, שבעה נעצרו",
+      "summary": "לילה שני של עימותים במודיעין עילית: עשרות התגודדו סביב ניידת המשטרה וניסו למנוע את יציאתה עם שני החשודים בהשלכת חפצים לעבר אוטובוסים • אבנים הושלכו לעבר הכוחות, קצין משטרה שנפצע פונה להדסה הר הצופים וחייל נפצע קל • בתום כשלוש שעות של הפרות סדר נעצרו שבעה חשודים, בהם קטינים | תיעוד נרחב",
+      "link": "https://www.kikar.co.il/haredim-news/haredi-city-youths-free-detainees-police-van",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-28T05:00:48.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22154764",
+      "title": "ירי במקדש סיקי בקליפורניה: שישה נפצעו, חשוד נעצר",
+      "summary": "שישה בני אדם נפצעו בירי בעיר לאת'רופ, כ-110 ק\"מ ממזרח לסן פרנסיסקו, וחשוד אחד נעצר • מושל קליפורניה היוצא והמושל הנבחר התייחסו לאירוע והביעו תמיכה בנפגעים ובקהילה הסיקית • קליפורניה היא ביתה של הקהילה הסיקית הגדולה בארה\"ב, המונה לפי ההערכות כרבע מיליון בני אדם",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22154764",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-28T04:45:57.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/yokra15001987",
       "title": "בעיטות, מכות ונשיכות: האלימות כלפי המורים \"הולכת ומקצינה\" | עדויות מביה\"ס",
       "summary": "תלמיד כיתה ז' הכה באגרופים מורה מול כל הכיתה, אמא איימה על מחנכות במקל וילד בכיתה ב' השליך חפצים על סגנית המנהלת. 60% מהמורים דיווחו שהם מתמודדים עם אלימות, שפוגעת קשות במעמדם בכיתה: \"חוששים לביטחונם האישי\". בעקבות האירועים האחרונים, נקבע דיון בנוכחות שרת החינוך הנכנסת",
@@ -57,6 +84,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-28T04:42:48.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22152155",
+      "title": "מלונות שווים במחירי רצפה: היעדים שבהם תוכלו להתפנק בזול ב-2027",
+      "summary": "בריכות שחייה, מלונות בוטיק ואפילו לינה בארמון מהמאה ה־19 במחירים מפתיעים במיוחד • דירוג לקראת 2027 חושף את היעדים שבהם תקבלו יותר תמורת הכסף, וחלקם אהובים במיוחד על הישראלים",
+      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22152155",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-28T04:38:00.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/scoop-news/96607",
@@ -168,7 +204,7 @@
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383968048",
-      "title": "\"דורכים עלינו מימין ומשמאל\": המילואימניקים על סף שבירה",
+      "title": "\"דורכים עלינו מימין ומשמאל\": המילואימניקים בשבירה",
       "summary": "הממשלה האריכה את צווי ה-8 במקביל לקידום פטור המוני. מילואימניקים לוואלה: \"המשפחות שלנו קורסות\", \"הפכנו למיעוט נרדף\"",
       "link": "https://www.walla.co.il/news/israel/383968048",
       "source": "וואלה",
@@ -218,6 +254,15 @@
       "link": "https://www.israelhayom.co.il/forreal/localy/article/22152456",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
+      "pubDate": "2026-12-28T04:00:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383968048",
+      "title": "\"דורכים עלינו מימין ומשמאל\": המילואימניקים על סף שבירה",
+      "summary": "הממשלה האריכה את צווי ה-8 במקביל לקידום פטור המוני. מילואימניקים לוואלה: \"המשפחות שלנו קורסות\", \"הפכנו למיעוט נרדף\"",
+      "link": "https://www.walla.co.il/news/israel/383968048",
+      "source": "וואלה",
+      "sourceKey": "walla",
       "pubDate": "2026-12-28T04:00:00.000Z"
     },
     {
@@ -30513,51 +30558,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-23T05:17:01.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22122479",
-      "title": "הכוכב האדום בלגרד למכבי תל אביב: ג'ונתן מוטלי תמורת פיצוי",
-      "summary": "הסרבים מערימים קשיים על שחרורו של כריסטיאן קולוקו שסומן על ידי הצהובים, ומוכנים לשקול את העברתו של אקס הפועל ת\"א תמורת פיצוי כספי • האמריקני בן ה-31 מעמיד ממוצעים של 3.4 נקודות ו-2.8 ריבאונדים ביורוליג",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22122479",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-23T05:13:38.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22122479",
-      "title": "הכוכב האדום בלגרד הציעה את ג'ונתן מוטלי למכבי תל אביב",
-      "summary": "הסרבים מערימים קשיים על שחרורו של כריסטיאן קולוקו שסומן על ידי הצהובים, ומוכנים לשקול את העברתו של אקס הפועל ת\"א תמורת פיצוי כספי • האמריקני בן ה-31 מעמיד ממוצעים של 3.4 נקודות ו-2.8 ריבאונדים ביורוליג",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22122479",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-23T05:13:38.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/weather-shift-heatwave-strong-winds-ahead",
-      "title": "המהפך במזג האוויר: התחממות חריגה, ורוחות חזקות בדרך | התחזית המלאה",
-      "summary": "תחזית מזג האוויר לימים הקרובים: עננות גבוהה ובינונית תלווה אותנו עד לסוף השבוע, עם רוחות מזרחיות חזקות בצפון ובהרים והתחממות הדרגתית שתותיר את הטמפרטורות גבוהות מהרגיל לעונה | התחזית המלאה (מזג האוויר)",
-      "link": "https://www.kikar.co.il/israel-news/weather-shift-heatwave-strong-winds-ahead",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-23T05:03:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22118154",
-      "title": "לראשונה בישראל: חופשת היוקרה שלא מסתיימת בצ'ק אאוט",
-      "summary": "מדידות רפואיות, ניטור רמות הסוכר ואימונים המשלבים גוף ומוח: טרנד אריכות החיים שסוחף את עולם תיירות היוקרה מגיע לישראל • החופשה תימשך שלושה לילות, אבל הליווי המקצועי יימשך גם שלושה חודשים לאחר הצ'ק אאוט",
-      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22118154",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-23T05:02:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/recipes/article/22119570",
-      "title": "כמו בבית קפה: הטוסט המתוק שישדרג לכם את הבוקר",
-      "summary": "פרוסת לחם מחמצת פריכה, קרם גבינה בניחוח וניל ותוספת חמה ומקורמלת שמכינים באייר פרייר • רבע שעה של הכנה ויש לכם ארוחת בוקר שנראית כאילו יצאה מתפריט של בית קפה",
-      "link": "https://www.israelhayom.co.il/food/recipes/article/22119570",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-23T05:02:00.000Z"
     }
   ]
 }
