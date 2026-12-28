@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T13:01:19.375Z",
+  "updatedAt": "2026-12-28T13:16:15.647Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,13 +32,76 @@
   ],
   "items": [
     {
-      "id": "kikar:https://www.kikar.co.il/israel-news/arab-minor-disguised-haredi-arrested-protest",
+      "id": "kikar:https://www.kikar.co.il/haredim-news/lithuanian-sephardi-hasidic-wedding-mutzafi",
+      "title": "ליטאי, ספרדי וחסידי תחת חופה אחת; כך נחגגה שמחת נישואי נכד הגרב\"צ מוצפי",
+      "summary": "בירושלים נחגגה שמחת נישואי נכדו של הגאון רבי בן ציון מוצפי, ראש מוסדות 'בני ציון', בן לחתנו הרב יצחק עטיה, ראש כולל ואב\"ד באשדוד ובבית שמש. עם הכלה בת הרה״ג ר׳ שמעון שמואלי ר״מ בישיבת 'מאורות התורה' באשדוד • במעמד החופה כובדו באמירת שבע ברכות הגר\"י אזרחי והאדמו\"ר מטריסק (חרדים)",
+      "link": "https://www.kikar.co.il/haredim-news/lithuanian-sephardi-hasidic-wedding-mutzafi",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-28T13:08:30.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/political-news/eli-cohen-tibi-knesset-plenum",
+      "title": "אלי כהן עוקץ את טיבי על דוכן הכנסת: \"אתה שותף לחיסולים בעזה, כל הכבוד\"",
+      "summary": "ח\"כ אלי כהן פנה לטיבי שניהל את המליאה והזכיר לו את ההצעה לעבור לעזה • קשר בין שותפותו בקואליציה לפעולות הצבא ברצועה | הקטע תורגם לערבית (כיכר בכנסת)",
+      "link": "https://www.kikar.co.il/political-news/eli-cohen-tibi-knesset-plenum",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-28T13:00:30.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/arab-minor-disguised-haredi-protest-arrest",
       "title": "קטין ערבי הגיע להפגנת הימין מחופש לחרדי; זה מה שעשה כשנתפס",
       "summary": "בית המשפט קבע כי לא התקיים חשד סביר נגד הקטין שנעצר בסוף השבוע בצומת בגין-קפלן • עורך דין ממערך הסיוע לעצורי הימין דיווח כי הגיע מחופש לחרדי, וכי לאחר שנעצר ניסה להוריד את הציציות (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/arab-minor-disguised-haredi-arrested-protest",
+      "link": "https://www.kikar.co.il/israel-news/arab-minor-disguised-haredi-protest-arrest",
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-28T12:57:10.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22158758",
+      "title": "דמיאן לילארד רומז על חזרה - ובפורטלנד תוקפים את ה-NBA",
+      "summary": "אחרי שהחמיץ 14 משחקים ברציפות, הכוכב של פורטלנד פרסם תיעוד מאימון אישי • בתקשורת המקומית תהו אם הרכז קיבל אישור להגביר את עומס האימונים והעבירו ביקורת על חוסר השקיפות של הליגה: \"תחושת הבטן שלי אומרת שזה סימן טוב\"",
+      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22158758",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-28T12:56:30.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383968202",
+      "title": "הנזק באיילון אחרי ההפגנות והתפרעויות: 1.8 מיליון שקלים",
+      "summary": "המשטרה חשפה היום בכנסת את היקף הנזקים ממדורות, מפגיעה בשילוט, בגדרות ובתשתית. תושבים בשכונות הסמוכות למהומות מתכננים לעזוב",
+      "link": "https://www.walla.co.il/news/israel/383968202",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-28T12:54:40.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/films/article/22158368",
+      "title": "מטרנטינו ועד \"האודיסאה\": הסרטים הכי גדולים של 2026",
+      "summary": "מי אמר שהקולנוע מת? זו היתה שנה גדושה בהפתעות על המסך הגדול, יצירות נועזות, שוברי קופות וסרטי מופת • מסרטי אימה ברוטליים, דרך קומדיות פרועות ועד דרמות משפחתיות ומותחנים פוליטיים• ישי קיצ'לס בוחר את עשרת הסרטים הטובים ביותר של 2026",
+      "link": "https://www.israelhayom.co.il/culture/films/article/22158368",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-28T12:54:28.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/business/article/22158586",
+      "title": "עסקת הענק של אלקטרה: תקים מתקן אגירת אנרגיה במתח עליון - הגדול בישראל",
+      "summary": "הקבוצה חתמה על הסכם עם חברת האנרגיה או.פי.סי בהיקף של עד 1.2 מיליארד שקל, במסגרת פרויקט רמת בקע שבנגב • ההשקעה הכוללת בפרויקט נאמדת בכ־1.4 מיליארד דולר, ועבודות ההקמה צפויות להימשך כשנתיים • החברה תספק גם שירותי תפעול ותחזוקה שיניבו לה הכנסות קבועות לאורך שנים",
+      "link": "https://www.israelhayom.co.il/business/article/22158586",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-28T12:54:03.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22158715",
+      "title": "זה לא היה בתכנון: אור שפיץ מודה- \"אני לא בסדר\"",
+      "summary": "אור שפיץ כבר הייתה בדרך להגשמת המטרות שלה לשנה החדשה, אלא שרק כשהגיעה לאימון גילתה מה התרחש בזמן שדיברה למצלמה, והתקשתה להירגע",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22158715",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-28T12:50:52.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1403274",
@@ -104,6 +167,42 @@
       "pubDate": "2026-12-28T12:47:11.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22158599",
+      "title": "ח\"כ טיבי בישיבות הסיעה: \"אף פעם לא היו קריאות מוות ליהודים בחברה הערבית\"",
+      "summary": "במפלגתו של איזנקוט דורשים מנתניהו לעצור את ההתבטאויות של חברי סיעתו: \"הוא לא יוכל לומר שלא ידע\"",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22158599",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-28T12:46:28.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22158392",
+      "title": "22 חודשי מאסר ללוביסט שהעביר 50 אלף שקלים לסגן ראש העירייה",
+      "summary": "עומר כרמי הודה כי תיווך בהעברת 50 אלף שקלים במזומן לסגן ראש העירייה דאז, מיכאל מלמד, כדי לקדם עמותה במכרזים למעונות יום • בית המשפט הטיל עליו גם קנס של 100 אלף שקלים, ודחה את בקשת ההגנה להסתפק בעבודות שירות",
+      "link": "https://www.israelhayom.co.il/news/crime/article/22158392",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-28T12:44:26.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3880893",
+      "title": "\"בהפגנות הימין כולם אולטראס מהכדורגל\", \"גועל נפש פה\"",
+      "summary": "אראל סג\"ל קישר ב-103FM בין האלימות בהפגנות נגד הממשלה לבין התקריות הקשות במגרשי הכדורגל. ברקוביץ': \"נהיה גועל נפש אחד גדול במדינה הזאת\"",
+      "link": "https://sports.walla.co.il/item/3880893",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-28T12:42:55.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22155141",
+      "title": "נמצאה ברחוב עם לסת מרוסקת: קרן שחם מחפשת לאילנה בית",
+      "summary": "במסגרת פרויקט \"משפיעים לטובה\" של ForReal ועמותת \"תנו לחיות לחיות\", קרן שחם וערן סויסה פגשו את אילנה - כלבה בת שש שנמצאה משוטטת ברחוב עם לסת מרוסקת ועין אחת בלבד, אך עדיין סומכת על בני אדם ומחכה למשפחה חמה. צפו",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22155141",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-28T12:41:38.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/news/gaza-resident-admits-israel-defeated-us",
       "title": "\"ישראל ניצחה אותנו, אם היה לי נשק לא הייתי מהסס\": וידוי חריג מחאן יונס",
       "summary": "תושב חאן יונס שעבר להתגורר באוהלים מודה: \"ישראל ניצחה אותנו\" • בשיחה גלויה הוא מגדיר עצמו מוכן למוות קדוש אילו היה בידיו נשק | הווידוי המלא (העולם הערבי)",
@@ -129,6 +228,33 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-28T12:39:14.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/transportation/article/22158524",
+      "title": "\"בוסי אוטובוסי\": אגד יוצאת במהלך מקורי לילדי ישראל",
+      "summary": "חברת התחבורה משיקה ספר לגילאי 4 עד 7 ובובה של הדמות הראשית במטרה להעביר לילדים ולהורים מסר של אופטימיות וביטחון",
+      "link": "https://www.israelhayom.co.il/news/transportation/article/22158524",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-28T12:37:43.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22158452",
+      "title": "\"זה מתקרב\": טיבו קורטואה חשף מתי הוא מתכוון לפרוש מכדורגל",
+      "summary": "שוער ריאל מדריד אמר שהוא מתכוון להמשיך עד גיל יחסית מאוחר, כל עוד גופו יאפשר לו • הוא הודה שסירב להצעה להשקיע בביטקוין בתחילת הקריירה, והפסיד בשל כך סכום עתק: \"אבא שלי אמר לי שלא צריך לבזבז כסף\"",
+      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22158452",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-28T12:37:17.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/recipes/article/22157021",
+      "title": "טום קרוז מזמין מאות עוגות כאלה בשנה – ולנו יש מתכון",
+      "summary": "לקראת חג המולד, כוכב הקולנוע שולח לחבריו ולקולגות ברחבי העולם משלוחים ממאפייה משפחתית בקליפורניה, לפעמים אפילו במטוסו הפרטי • כך תכינו גרסה ביתית לעוגה שכמה מהשמות הגדולים בהוליווד מחכים לקבל מדי שנה • מדובר במשימה אפשרית בהחלט",
+      "link": "https://www.israelhayom.co.il/food/recipes/article/22157021",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-28T12:35:50.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/hasidism/zvhil-rebbe-honors-yeshiva-students",
@@ -213,6 +339,15 @@
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22157728",
+      "title": "השיחה המפתיעה של \"היום\" - הגולש שזכה ברכב חשמלי מתנה",
+      "summary": "מבצע \"הכוכבים של היום\" הגיע לסיומו עם זוכה מאושר אחד ועשרות זוכים בשוברי BUYME בשווי 1,000 שקלים • וזו רק ההתחלה: מועדון \"היום\" יוצא לדרך עם שלל הטבות ואירועים בלעדיים לחברים",
+      "link": "https://www.israelhayom.co.il/news/local/article/22157728",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-28T12:21:17.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22157728",
       "title": "השיחה המפתיעה של \"היום\" - הקורא שזכה ברכב חשמלי מתנה",
       "summary": "מבצע \"הכוכבים של היום\" הגיע לסיומו עם זוכה מאושר אחד ועשרות זוכים בשוברי BUYME בשווי 1,000 שקלים • וזו רק ההתחלה: מועדון \"היום\" יוצא לדרך עם שלל הטבות ואירועים בלעדיים לחברים",
       "link": "https://www.israelhayom.co.il/news/local/article/22157728",
@@ -228,6 +363,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-28T12:14:43.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/kikarfm/maoz-schwartz",
+      "title": "המג\"ד שלא חיכה לאישור וכבש את מבצר חמאס: \"אמרו לי לא לעלות - נשבעתי שתוך יממה אני תוקע דגל\"",
+      "summary": "הוא קיבל שיחה לוחשת מלוחם נצור בכפר עזה, גילה על ארגז אוכל בלב עזה שבנו מתחתן ורץ על שדה מוקשים לכיבוש מוצב פלסטין | בריאיון מרתק בפודקאסט 'כיכר FM' בהגשת אלי גוטהלף חושף סא\"ל מעוז שוורץ את המפגש עם נתניהו לפני רפיח – ואת המכינה המשותפת שהקים לדתיים-לאומיים ולחרדים, ובהם בחור מהפלג הירושלמי | צפו (כיכר FM)",
+      "link": "https://www.kikar.co.il/kikarfm/maoz-schwartz",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-28T12:13:37.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/kikarfm/maoz-schwartz",
@@ -286,7 +430,7 @@
     {
       "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/design/article/22155287",
       "title": "תנתקו מהשקע: מכשירי החשמל שאסור לחבר למפצל",
-      "summary": "חשמלאי מוסמך מזהיר: שימוש לא נכון הופך נוחות יומיומית לסכנת עומס יתר ושריפה • ריכזנו את הרשימה המלאה שכדאי להכיר • וגם: ואיך לחבר אותם בצורה בטוחה",
+      "summary": "חשמלאי מוסמך מזהיר: שימוש לא נכון הופך נוחות יומיומית לסכנת עומס יתר ושריפה • ריכזנו את הרשימה המלאה שכדאי להכיר • וגם: ואיך לחבר אותם בצורה בטוחה.",
       "link": "https://www.israelhayom.co.il/lifestyle/design/article/22155287",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
@@ -691,7 +835,7 @@
     {
       "id": "kikar:https://www.kikar.co.il/hasidism/bobover-rebbe-to-make-historic-israel-visit",
       "title": "אחרי שנדחה בגלל המלחמה | האדמו\"ר מבאבוב ינחת לביקור היסטורי בארץ",
-      "summary": "התרגשות שיא בקרב אלפי חסידי באבוב, לאחר שנים של ציפייה ודחיות עקב המצב הביטחוני, האדמו\"ר מבאבוב צפוי לנחות בישראל ביום חמישי פרשת בא לביקור ממושך עד פרשת יתרו | לבקשת חסידים שאינם יכולים לצאת מגבולות הארץ, יקדיש הרבי כשבועיים לקבלת קהל, יערוך טיש מרכזי בט\"ו בשבט באוהל ענק בבת ים ויקיים תפילת רבים בכותל המערבי | הלו\"ז המלא (חסידים)",
+      "summary": "התרגשות שיא בקרב אלפי חסידי באבוב, לאחר שנים של ציפייה ודחיות עקב המצב הביטחוני, האדמו\"ר מבאבוב צפוי לנחות בישראל ביום חמישי פרשת בא לביקור ממושך עד פרשת יתרו | לבקשת חסידים שאינם יכולים לצאת מגבולות הארץ, יקדיש הרבי כשבועיים לקבלת קהל, אוהל ענק יוקם למעמדי ההוד בבת ים וכן יערוך תפילת רבים בכותל המערבי | הלו\"ז המלא (חסידים)",
       "link": "https://www.kikar.co.il/hasidism/bobover-rebbe-to-make-historic-israel-visit",
       "source": "כיכר השבת",
       "sourceKey": "kikar",
@@ -2471,10 +2615,10 @@
       "pubDate": "2026-12-28T08:21:23.000Z"
     },
     {
-      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22155926",
+      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22158850",
       "title": "31 שנה, אלפי משפחות ותיק גירושין אחד שלא שוכחים: עורך דין לענייני משפחה בצפון מספר",
-      "summary": "עו\"ד אמיר בר-לב עוסק רק בדיני משפחה כבר יותר מ-30 שנה. בשיחה איתו הוא מספר על שורה אחת בהסכם גירושין שכמעט עלתה ללקוחה מאות אלפי שקלים, ועל 3 הטעויות הנפוצות שעולות למתגרשים ביוקר.",
-      "link": "https://www.israelhayom.co.il/mumlazim/article/22155926",
+      "summary": "",
+      "link": "https://www.israelhayom.co.il/mumlazim/article/22158850",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-28T08:21:03.000Z"
@@ -30981,150 +31125,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-23T13:17:11.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/law/383967431",
-      "title": "הלם בבית המשפט: רוצח הילד בן ה-7 לא יישלח לכלא",
-      "summary": "בית המשפט קבע כי ליאל איפרגן ביצע את המעשים שבהם נרצח הלל ונפצע קשה בן דודו, אך בשל מצבו הנפשי לא נשא באחריות פלילית. בהתאם לחוות דעת הפסיכיאטר המחוזי, הוא יאושפז בכפייה לתקופה מרבית של 25 שנה",
-      "link": "https://www.walla.co.il/news/law/383967431",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-23T13:14:51.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/law/383967431",
-      "title": "ליאל איפרגן שרצח את הלל בן ה-7 זוכה מחמת אי-שפיות",
-      "summary": "בית המשפט קבע כי ליאל איפרגן ביצע את המעשים שבהם נרצח הלל ונפצע קשה בן דודו, אך בשל מצבו הנפשי לא נשא באחריות פלילית. בהתאם לחוות דעת הפסיכיאטר המחוזי, הוא יאושפז בכפייה לתקופה מרבית של 25 שנה",
-      "link": "https://www.walla.co.il/news/law/383967431",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-23T13:14:51.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22126936",
-      "title": "ג'קי אזולאי על הבגידה: \"זה כל כך רע, לא נכון\"",
-      "summary": "חודש אחרי שהתארסה לאושרי אברג'יל, כוכבת \"מאסטר שף\" פתחה בשידור חי פצע מהעבר ומודה: \"סלחתי על בגידה וזה כל כך רע\"",
-      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22126936",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-23T13:14:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22126936",
-      "title": "ג'קי אזולאי מדברת לראשונה על הבגידה: \"זה כל כך רע\"",
-      "summary": "חודש אחרי שהתארסה לאושרי אברג'יל, כוכבת \"מאסטר שף\" פתחה בשידור חי פצע מהעבר ומודה: \"סלחתי על בגידה וזה כל כך רע\"",
-      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22126936",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-23T13:14:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22126936",
-      "title": "ג'קי אזולאי מדברת לראשונה על הבגידה: \"כאב נוראי\"",
-      "summary": "חודש אחרי שהתארסה לאושרי אברג'יל, כוכבת \"מאסטר שף\" פתחה בשידור חי פצע מהעבר ומודה: \"סלחתי על בגידה וזה כל כך רע\"",
-      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22126936",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-23T13:14:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22126936",
-      "title": "ג'קי אזולאי מדברת לראשונה על הבגידה: \"בסוף באה עוד\"",
-      "summary": "חודש אחרי שהתארסה לאושרי אברג'יל, כוכבת \"מאסטר שף\" פתחה בשידור חי פצע מהעבר ומודה: \"סלחתי על בגידה וזה כל כך רע\"",
-      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22126936",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-23T13:14:46.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/israel-tech-salaries-2026-report",
-      "title": "52 אלף שקל בחודש: אלה העובדים שמרוויחים הכי הרבה בהייטק",
-      "summary": "דוח חדש של חברת ההשמה גוטפרנדס חושף את תמונת השכר והגיוסים בהייטק הישראלי: חוקרי אבטחת מידע מובילים עם יותר מ-52 אלף שקל בחודש, שכר בודקי התוכנה זינק ביותר מ-26% ורק 3.4% מהמגויסים היו עובדים בתחילת דרכם (דיגיטל)",
-      "link": "https://www.kikar.co.il/israel-news/israel-tech-salaries-2026-report",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-23T13:14:06.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22126333",
-      "title": "איזנקוט צודק, ודווקא בגלל זה המשטר האיראני חייב ליפול",
-      "summary": "הגישה שהציג ראש הממשלה לגבי חוסר התוחלת של החלפת שלטון מהאוויר נכונה • אלא שהמסקנה שעל ישראל לחדול מהחתירה להביא לסופו מעבירה מסר שגוי • איראן לא תפסיק לפעול להשמדת ישראל, ולכן היעד ארוך הטווח חייב להיות חיסולו – ייקח כמה שייקח",
-      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22126333",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-23T13:13:45.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1401732",
-      "title": "קוריאה הצפונית מזהירה את יפן: המדינה כולה על הכוונת",
-      "summary": "בעקבות ההתחמשות היפנית והגדלת תקציב הביטחון, פיונגיאנג משגרת אזהרה חריגה ומאיימת לסמן את המדינה כולה כמטרה של מערכות הנשק האסטרטגיות שלה",
-      "link": "https://www.maariv.co.il/news/world/article-1401732",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-23T13:09:48.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1401732",
-      "title": "קוריאה הצפונית באיום ישיר על יפן: \"כל הארכיפלג יסומן כמטרה\"",
-      "summary": "בעקבות ההתחמשות היפנית והגדלת תקציב הביטחון, פיונגיאנג משגרת אזהרה חריגה ומאיימת לסמן את המדינה כולה כמטרה של מערכות הנשק האסטרטגיות שלה",
-      "link": "https://www.maariv.co.il/news/world/article-1401732",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-23T13:09:48.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/celebs/local-news/383967429",
-      "title": "ג'קי אזולאי חושפת: \"סלחתי על בגידה, זה כאב נוראי\"",
-      "summary": "בעקבות הדיון שעוררו אן אברהמי ותרצה כהן ברשת, כוכבת הריאליטי חשפה כי גם היא התמודדה בעבר עם בגידה מצד בן זוג, והסבירה מדוע היא מתחרטת על כך שסלחה לו",
-      "link": "https://www.walla.co.il/celebs/local-news/383967429",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-23T13:09:19.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/laws/liel-ifargen-acquitted-hillel-dadon-murder",
-      "title": "הרצח המזוויע של בן ה-7 בבית שמש: הנאשם זוכה ויישלח לאשפוז כפוי",
-      "summary": "בית המשפט המחוזי בירושלים זיכה את ליאל איפרגן, הנאשם ברצח הילד הלל דדון בבית שמש, והורה על אשפוזו הפסיכיאטרי הכפוי למשך 25 שנים (משפט)",
-      "link": "https://www.kikar.co.il/laws/liel-ifargen-acquitted-hillel-dadon-murder",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-23T13:08:24.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/israel/article-1401734",
-      "title": "אחרי ימים גשומים במיוחד: רשות המים עם תחזית מדאיגה להמשך החורף",
-      "summary": "בתוך 13 ימים ירד יותר גשם מהממוצע של דצמבר כולו, ובאגן הכנרת נמדדו 147% מהממוצע לתקופה. אלא שהתחזית המעודכנת של רשות המים להמשך החורף מציגה תמונה אופטימית פחות",
-      "link": "https://www.maariv.co.il/news/israel/article-1401734",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-23T13:08:07.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/political-news/katz-warns-eisenkot-syria-withdrawal",
-      "title": "ישראל כ\"ץ מזהיר את איזנקוט: \"הקרקע תרעד\" אם נסוג מכתר החרמון",
-      "summary": "שר הביטחון לשעבר תוקף שוב את ראש הממשלה • מזהיר מפני נסיגה מכתר החרמון ומאזור הביטחון בסוריה | \"הקרקע תרעד\" (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/political-news/katz-warns-eisenkot-syria-withdrawal",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-23T13:06:20.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22126899",
-      "title": "רצח הילד בן ה-7 בבית שמש: התוקף אושפז בכפייה ל-25 שנה",
-      "summary": "בית המשפט המחוזי בירושלים קבע כי ליאל איפרגן ביצע את המעשים שבהם נרצח הלל מרדכי דדון ונפצע קשה בן דודו בן ה-5 • הוא זוכה מחמת אי שפיות הדעת, לאחר שנקבע כי לא היה אחראי למעשיו בעת האירוע",
-      "link": "https://www.israelhayom.co.il/news/crime/article/22126899",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-23T13:03:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22126716",
-      "title": "השליח עשה פרסה: מה הכשיל את הניסיון האחרון לאחדות - יומיים לפני ההשבעה?",
-      "summary": "בעוד שליח מוסכם על הליכוד וישר! עושה את דרכו לפגישה בין הצדדים, הציע נתניהו לחרדים להישאר בגוש שבראשותו וללכת לבחירות חוזרות • בישר! הבינו כי נתניהו מנסה לפרק את גוש השינוי במקביל למגעים לאחדות • נתניהו מציג גרסה הפוכה: איזנקוט סירב גם כשהוצע לו לכהן ראשון ברוטציה",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22126716",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-23T13:03:02.000Z"
     }
   ]
 }
