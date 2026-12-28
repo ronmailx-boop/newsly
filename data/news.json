@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T05:30:57.594Z",
+  "updatedAt": "2026-12-28T05:45:50.927Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,24 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/iran-condemns-hezbollah-chief-killing",
+      "title": "באיראן זועמים: \"חיסול רמטכ\"ל חיזבאללה - מעשה טרור, המשטר הציוני אחוז טירוף\"",
+      "summary": "משרד החוץ האיראני הגדיר את חיסול רמטכ\"ל חיזבאללה כ\"מעשה טרור\" • חיבר את הפעולה הישראלית לזירות עזה והגדה המערבית | כך הגיבה טהראן לחיסול הבכיר בלבנון (העולם הערבי)",
+      "link": "https://www.kikar.co.il/world-news/iran-condemns-hezbollah-chief-killing",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-28T05:33:42.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22154827",
+      "title": "מסר מסתורי בעברית: דני אבדיה בתגובה ראשונה להפסד לדטרויט",
+      "summary": "הישראלי, שהודה כי הוא מתמודד עם דברים אישיים מחוץ למגרש, נתן עוד רמז לכך בסטורי אחרי ההפסד הרביעי ברציפות של פורטלנד • הטרייל בלייזרס סיימו את מסע משחקי החוץ במזרח עם ירידה למקום התשיעי במערב",
+      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22154827",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-28T05:25:10.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/world-news/arakchi-fatwa-contradiction-iran-nuclear",
       "title": "עראקצ'י מנסה לטשטש: חמינאי לא ביטל את פסק ההלכה הגרעיני",
@@ -138,6 +156,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-28T04:38:00.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3880845",
+      "title": "המשבר של דני אבדיה נמשך, פורטלנד נכנעה גם לדטרויט החסרה",
+      "summary": "המשבר של דני אבדיה נמשך, פורטלנד נכנעה גם לדטרויט החסרה",
+      "link": "https://sports.walla.co.il/item/3880845",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-28T04:30:00.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/scoop-news/96607",
@@ -30540,51 +30567,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-23T05:48:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22122545",
-      "title": "אחרי אוריין גורן: הכוכב הישראלי החדש שמטריף את ברצלונה",
-      "summary": "את היהלום החדש של האנזי פליק כולכם מכירים, אבל בקטלוניה כבר מסמנים את השחקן הבא - עומרי וייס שרעבי • בן ה-13 שמשחק בקישור גדל במכבי תל אביב ושיחק בניו יורק רד בולס: \"יש לו המון כישרון, טאץ' נהדר, טכני ויצירתי מאוד\"",
-      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22122545",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-23T05:45:08.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1401566",
-      "title": "איזנקוט טוב להם? המינוי משמח את יהודי ארה\"ב - אך לא את כולם",
-      "summary": "יהודי ארה\"ב קיוו לפתוח דף חדש עם כניסתו של גדי איזנקוט לתפקיד ראש הממשלה, אך לא כולם חוגגים. סקר חדש חושף מי מרוצה מהשינוי בישראל ומי דווקא מתקשה לקבל אותו",
-      "link": "https://www.maariv.co.il/news/world/article-1401566",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-23T05:42:44.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3880397",
-      "title": "בארה\"ב מסמנים: כך דני אבדיה יחזור לגדולתו",
-      "summary": "בפודקאסט המסקר את פורטלנד טענו שהישראלי צריך \"לשחק בצורה חכמה וטובה יותר\" - ולמצוא את האיזון בין החוזקות והחולשות שלו",
-      "link": "https://sports.walla.co.il/item/3880397",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-23T05:41:00.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1401567",
-      "title": "תרגיל מדורו יחזור בקובה? ארה\"ב נערכת - ושולחת מאות חיילים",
-      "summary": "ממשל טראמפ שואף להחליף את השלטון בקובה, ולפי ה\"ניו יורק טיימס\" מאיץ את תכנון התקיפות האפשריות באי. בין היעדים הנשקלים: צי הכטב\"מים שקובה רכשה לפי דיווחים מרוסיה ומאיראן",
-      "link": "https://www.maariv.co.il/news/world/article-1401567",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-23T05:31:54.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22122487",
-      "title": "\"קרב אגודלים\": הרשת סוערת סביב לחיצת היד המוזרה בין טראמפ לאיזנקוט",
-      "summary": "כלי תקשורת בארה\"ב וגולשים ברשת X ניתחו והתבדחו על לחיצת היד בין שני המנהיגים, שנמשכה לאורך 36 שניות והסתיימה בזווית מוזרה • \"טראמפ נתפס בניסיון מגוחך לשדר דומיננטיות על פני ראש הממשלה הישראלי\", נכתב במירור • בניו יורק פוסט טענו כי הלחיצה מסמנת את חוסר הנכונות של הנשיא האמריקני להתגמש בנושא הסיוע לישראל",
-      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22122487",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-23T05:31:25.000Z"
     }
   ]
 }
