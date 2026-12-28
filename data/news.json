@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T17:01:36.468Z",
+  "updatedAt": "2026-12-28T17:15:54.726Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/byarbzezme",
+      "title": "הורים זעמו - והרשת החרדית לא תנהל את הצהרונים החילוניים בערד",
+      "summary": "רשת \"פתחיה\", השייכת ל\"בית יעקב\" המזוהה עם חסידות גור, זכתה במכרז על הפעלת הצהרונים בעיר. אחרי הפרסום ב-ynet וביקורת ההורים, ראש העיר יאיר מעיין הודיע על ביטול ההחלטה: \"הרשת לא ניהלה אף פעם צהרונים לחילונים - יימצא פתרון אחר\"",
+      "link": "https://www.ynet.co.il/news/article/byarbzezme",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-28T17:06:26.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/news/tali-gottlieb-indictment-shabak-leak",
+      "title": "אחרי פקיעת החסינות: היועמ\"שית מגישה שוב כתב אישום נגד ח\"כ טלי גוטליב, שהשיבה: \"לא תטילי עלי אימה\"",
+      "summary": "היועצת המשפטית מחליטה על הגשה מחדש של כתב אישום נגד ח\"כ טלי גוטליב בגין חשיפת זהות לוחם שב\"כ • עותק הוגש ליו\"ר הכנסת כדי לאפשר לה לבקש חסינות | חסינותה הקודמת פקעה עם הכנסת החדשה (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/news/tali-gottlieb-indictment-shabak-leak",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-28T17:02:18.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/rjiuxzlfxe",
+      "title": "היועמ\"שית הגישה מחדש את כתב האישום נגד גוטליב - שתבקש חסינות שוב",
+      "summary": "גוטליב נאשמת בפרסום פרטיו של בן הזוג של שקמה ברסלר, איש שב\"כ. הכנסת הקודמת העניקה לה חסינות - והיא הודיעה שתפנה לבקש כזו גם הפעם. בחשבון ה-X שלה הודתה בהיעדר רוב בכנסת, אבל הבטיחה לא לחסוך דיון: \"מיארה, התגעגעת? לא תטילי אימה\"",
+      "link": "https://www.ynet.co.il/news/article/rjiuxzlfxe",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-28T16:58:06.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/news/ben-gvir-children-rights-committee-chairman",
       "title": "בן גביר ממונה לתפקיד חדש בכנסת: \"זה הנושא הראשון שאעלה לדיון\"",
       "summary": "איתמר בן גביר ימונה ליו\"ר הוועדה לזכויות הילד בכנסת • הכריז כי יכנס דיון דחוף על אלימות שוטרים כלפי קטינים במחאות הימין | \"לא ייתכן שילדים ימצאו עצמם על שולחן הניתוחים\" (פוליטי מדיני)",
@@ -39,6 +66,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-28T16:57:58.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22161697",
+      "title": "סבב שני נגד טלי גוטליב: אישום מחודש עם אפשרות למאסר בפועל",
+      "summary": "עם השבעת הכנסת החדשה פקעה החסינות של ח\"כ מהליכוד בפרשת חשיפת שמו של איש השב\"כ, בן זוגה של שקמה ברסלר • היא סירבה למחוק את הציוץ (\"המקורות שלי ברזל\") והצהירה שתמשיך לחשוף מידע חסוי • כעת הכדור חוזר לכנסת שתידרש להכריע אם תחלץ אותה שוב",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22161697",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-28T16:56:34.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/news/tali-gottlieb-indictment-shabak-leak",
@@ -57,6 +93,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-28T16:54:34.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/law/383968271",
+      "title": "היועמ\"שית מגישה מחדש כתב אישום נגד טלי גוטליב",
+      "summary": "חברת הכנסת מהליכוד מואשמת בגילוי ובפרסום מידע חסוי בניגוד לחוק השב\"כ, לאחר שחשפה את שמו ופרטיו של לוחם בארגון. גוטליב בתגובה: \"ד\"ש ליועמ\"שית\"",
+      "link": "https://www.walla.co.il/news/law/383968271",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-28T16:52:48.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/law/383968271",
@@ -132,12 +177,48 @@
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383968266",
+      "title": "מתי הסערה תיחלש סוף סוף? כל הפרטים על מזג האוויר",
+      "summary": "יותר מ-40 מ\"מ של גשם נמדדו בעין השופט וכ-35 מ\"מ בחרשים. הטמפרטורות יוסיפו להיות נמוכות מהרגיל לעונה, שלג ירד בחרמון וקיים חשש להצפות במישור החוף הדרומי. ביום רביעי בצהריים המשקעים ייחלשו",
+      "link": "https://www.walla.co.il/news/israel/383968266",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-28T16:40:07.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383968266",
       "title": "הגשם לא עוצר: עשרות מ\"מ בתוך שעות, וחשש מהצפות בהמשך",
       "summary": "יותר מ-40 מ\"מ של גשם נמדדו בעין השופט וכ-35 מ\"מ בחרשים. הטמפרטורות יוסיפו להיות נמוכות מהרגיל לעונה, שלג ירד בחרמון וקיים חשש להצפות במישור החוף הדרומי. ביום רביעי בצהריים המשקעים ייחלשו",
       "link": "https://www.walla.co.il/news/israel/383968266",
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-28T16:40:07.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/beauty/article/22161202",
+      "title": "נאיה בינשטוק אחרי \"הבריחה\": \"מרגישה כל הזמן שמסתכלים עליי\"",
+      "summary": "אחרי שהפכה לאחת הדמויות הבולטות על המסך, נאיה בינשטוק חושפת מה נאלצה לשנות בשגרת חייה • ובינתיים, היא כבר עובדת על הגשמת החלום הבא",
+      "link": "https://www.israelhayom.co.il/lifestyle/beauty/article/22161202",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-28T16:39:04.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22161434",
+      "title": "התפקידים החדשים של בן גביר ורוטמן בכנסת",
+      "summary": "ח\"כ איתמר בן גביר מיועד לעמוד בראש הוועדה לזכויות הילד, וח\"כ שמחה רוטמן בראש הוועדה לפניות הציבור • שתי הוועדות המיוחדות הוקצו לאופוזיציה במסגרת חלוקת ראשות הוועדות בכנסת ה-26",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22161434",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-28T16:34:46.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22161527",
+      "title": "הישג לחות'ים בקרב על העיר האסטרטגית: חוסל מפקד בכיר בצבא תימן",
+      "summary": "חמדי שוכרי א-סביחי נהרג בעת שהוביל את המערכה לשבירת המצור על העיר תעז שבדרום-מערב תימן • דובר החות'ים קיבל אחריות על התקיפה • בשלטון הפרו-סעודי מזהירים מפני משבר הומניטרי בעיר הנצורה, שבה מתגוררים כ-1.6 מיליון תושבים",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22161527",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-28T16:34:16.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/scoop-news/96778",
@@ -257,6 +338,15 @@
       "pubDate": "2026-12-28T16:27:03.000Z"
     },
     {
+      "id": "walla:https://www.walla.co.il/news/world/383968262",
+      "title": "כטב״מים פרסיים, יועצים מטהרן: הקשר האיראני לאיום מקובה",
+      "summary": "דו״ח רשמי של מחלקת המדינה האמריקנית הצביע כבר ביולי על רכישת כטב״מי תקיפה איראניים. בנוסף, פורסם אז כי בכירים בצבאה ערכו התייעצויות עם יועצים מאיראן, לקראת עימות אפשרי עם ארה״ב",
+      "link": "https://www.walla.co.il/news/world/383968262",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-28T16:26:11.000Z"
+    },
+    {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/other-sports/article/22160805",
       "title": "נהג תקף רוכב אופניים עד זוב דם: \"היכה אותי בפניי ונמלט\"",
       "summary": "רוכב מקצועי הותקף באלימות במהלך רכיבת אימון: \"התקרב אליי בצורה מסוכנת, עצר את רכבו ותקף אותי פיזית\" • עדי ראייה הזעיקו את כוחות הביטחון והספורטאי הגיש תלונה במשטרה",
@@ -327,6 +417,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-28T15:59:26.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/tech/tech-news/3880908",
+      "title": "אפל מפתיעה בישראל: אלו המחירים החדשים של אייפון 18",
+      "summary": "חודשים ספורים לאחר השקת האייפון 18, אפל הנחתה את הספקיות להפחית את מחירי הסדרה ב-50 דולר. ההוזלות המשמעותיות ביותר בישראל נרשמות בדגמים בעלי נפחי האחסון הגדולים, אך גם גרסאות הבסיס של דגמי הפר",
+      "link": "https://www.walla.co.il/tech/tech-news/3880908",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-28T15:58:44.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/tech/tech-news/3880908",
@@ -31269,42 +31368,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-23T17:17:34.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383967474",
-      "title": "ליברמן: \"חקירה פלילית נגד נתניהו בגלל תוכנית התקיפה באיראן\"",
-      "summary": "שר הביטחון טען בריאיון ל\"ג'רוזלם פוסט\" כי רה\"מ לשעבר היה מוכן להקריב מאות חיילים ואזרחים כדי להישאר בשלטון. לשכת נתניהו השיבה: \"ליברמן מודה שהוא ביטל תקיפה באיראן בהינף יד\"",
-      "link": "https://www.walla.co.il/news/israel/383967474",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-23T17:14:49.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/art/article/22129176",
-      "title": "ללילה אחד בלבד: המקום שבו משלמים ארנונה - הופך למסיבה",
-      "summary": "המשרדים שבהם אתם בדרך כלל מחכים בתור ייפתחו מחר בערב למאות יוצרים, עם הופעות, תערוכות ומיצגים בכל פינה • מי הזמר שישיק שם מופע חדש, מה מתכננים באולם מועצת העיר, ואיפה ימשיכו לרקוד אחרי שהבניין ייסגר",
-      "link": "https://www.israelhayom.co.il/culture/art/article/22129176",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-23T17:09:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/22129143",
-      "title": "כתב ומגיש ערוץ 14 לעג לכדורגלן העבר: \"הדביל הזה\"",
-      "summary": "נועם אמיר שיתף ציוץ עם קטע מתוך הפודקאסט \"קיק טוק\" ותקף שוב את גילי ורמוט, ימים אחרי העימות הקודם ביניהם ברשת: \"מסתבר שהוא עושה עליי טראפיק בימים האחרונים\"",
-      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22129143",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-23T17:08:09.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22129150",
-      "title": "לפני הדרבי התל אביבי: שני קטינים נעצרו עם יותר מ-50 אבוקות",
-      "summary": "מספר ימים לפני המשחק בגביע המדינה, שוטרים שהתחפשו ללקוחות עצרו ביפו שני נערים בחשד למכירת אמצעי פירוטכניקה אסורים • השניים הועברו לחקירה והאבוקות יושמדו",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22129150",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-23T17:03:42.000Z"
     }
   ]
 }
