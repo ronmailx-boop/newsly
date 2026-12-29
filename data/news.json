@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:15:52.394Z",
+  "updatedAt": "2026-12-29T00:31:00.677Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22163208",
+      "title": "טקסס רוצה את הכסף בחזרה: 215 מיליון דולר מישראל",
+      "summary": "חודשים לאחר שהמדינה האמריקנית הודיעה על הכפלת השקעתה באג\"ח ישראליות, החשב הכללי היוצא הורה להפסיק את הרכישות ולפעול לפדיון מוקדם של כלל האיגרות שבידיה • לטענתו, קודמיו בתפקיד פעלו משיקולים פוליטיים • לפי לשכתו, משרד האוצר טרם מסר את החלטתו",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22163208",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T00:08:59.000Z"
+    },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22163191",
       "title": "דיווח: ספק אם כטב\"מי קובה יכולים לפגוע בארה\"ב",
@@ -156,6 +165,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-28T22:02:00.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/yokra15004779",
+      "title": "\"כיתות הסרדינים\" בבתי הספר - ומחיר הצפיפות: \"שחיקה מואצת, מורים עוזבים\"",
+      "summary": "דוח חדש של הכנסת חושף כי 55% מתלמידי חטיבות הביניים לומדים בכיתות שבהן יותר מ-30 תלמידים, ובבתי הספר היסודיים הפער לעומת המדינות המפותחות מגיע ל-7-8 תלמידים בכיתה. בצל המחסור במורים, מומחים מזהירים מהשלכות הצפיפות דווקא בגיל ההתבגרות: \"הידרדרות של תחושת השייכות\"",
+      "link": "https://www.ynet.co.il/news/article/yokra15004779",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-28T22:00:00.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/syl00fsxf7l",
@@ -921,6 +939,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-28T19:09:50.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1403397",
+      "title": "בן גביר הקפיא, גולן מפשיר: צמרת המשטרה מגיעה ללשכתו",
+      "summary": "יאיר גולן יפתח מחר בסבב פגישות עם ניצבי המשטרה, בתיאום עם המפכ\"ל דני לוי. תחילה תידון ההתמודדות עם הפגנות הימין ובהמשך יעסוק השר בצבר המינויים ובעתיד הקצינים הבכירים",
+      "link": "https://www.maariv.co.il/news/law/article-1403397",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-28T18:59:19.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1403397",
@@ -31377,15 +31404,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-24T00:36:14.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/opinions/article/22130867",
-      "title": "יוֹסֵף, אֶחָיו וְָאנוּ",
-      "summary": "דרך סיפורו של יוסף ואחיו, השיר עוסק לא רק בקרע משפחתי ובפיוס, אלא גם במשבר האמונה, בייאוש מהדרך ובאובדן האמון בבני אדם",
-      "link": "https://www.israelhayom.co.il/opinions/article/22130867",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T00:18:26.000Z"
     }
   ]
 }
