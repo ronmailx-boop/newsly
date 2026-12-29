@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T09:31:06.268Z",
+  "updatedAt": "2026-12-29T09:45:48.481Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/hjctaxwmqg",
+      "title": "שחק מלוכלך הגרי",
+      "summary": "אין צדק בעולם, המציאות היא מושג סובייקטיבי, מה שאנחנו מספרים הוא המציאות, או נכון יותר, מה שהציבור תופס כמציאות הופך בעיניו למציאות. זה לא תרגיל אינטלקטואלי, זה יסוד תפיסת העבודה. 10 עצות למנהל ההסברה הנכנס",
+      "link": "https://www.ynet.co.il/news/article/hjctaxwmqg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-29T09:40:37.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1403535",
+      "title": "אחרי שנים של פיקוד על הפגנות, בכיר המשטרה לשעבר נחרד: \"מעתיקים מפריז ומברלין\"",
+      "summary": "תנ\"צ בדימוס יהודה סולומון קרא ברדיו צפון לערב את שב\"כ באיסוף מודיעין על מתפרעים בהפגנות נגד הממשלה והביע חשש לחיי השוטרים: \"ראיתי הרבה הפגנות, אבל שנאה כזו לשוטרים עם רצח בעיניים?\"",
+      "link": "https://www.maariv.co.il/news/law/article-1403535",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-29T09:36:58.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/world-news/beirut-aljazeera-reporter-protest-disrupted",
+      "title": "שלדים תומכי חיזבאללה הסתערו על כתבת אל-ג'זירה מבוהלת",
+      "summary": "התחפשו לשלדים והשתיקו את אל-ג'זירה: רעולי פנים התפרצו לשידור בביירות בקריאות \"שיעי, שיעי\" והכתבת נאלצה לעצור (חדשות בעולם)",
+      "link": "https://www.kikar.co.il/world-news/beirut-aljazeera-reporter-protest-disrupted",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-29T09:32:03.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1403529",
       "title": "הצונאמי הראשון מתקרב לממשלת איזנקוט: \"מתחיל להימאס להם\"",
       "summary": "במפלגות הערביות שומרים את הקלפים קרוב לחזה לקראת אישור התקציב הדו־שנתי. כתבנו הפוליטי נחום פרי מעריך כי גם החרדים יציבו דרישות חדשות ומסמן את המועד שבו צפויות להתעורר התנגדויות בתוך הקואליציה",
@@ -39,6 +66,33 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-29T09:29:17.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22165368",
+      "title": "דניאל גרינברג צעקה על אלין גולן: ״לא נורמלית״",
+      "summary": "השתיים הגיעו לאימון משותף בסטודיו, שהסתיים בתיעוד משעשע ובמשקל שיא חדש של גרושתו של אייל גולן: ״תקשיבו שהיא העלתה לי 20 קילו במשקל״",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22165368",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T09:29:01.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/business/article/22165289",
+      "title": "אחרי הרכישה של רפפורט: השינוי הגדול שמחכה ללקוחות מקדונלד'ס",
+      "summary": "רשת המזון המהיר תשקיע יותר מ-100 מיליון שקל במהלך התחדשות מקיף של מסעדותיה בישראל • במסגרת התוכנית ישודרגו המטבחים, יושקו מנות חדשות ויוטמעו פתרונות שירות מתקדמים • המהלך יחל כבר בימים הקרובים",
+      "link": "https://www.israelhayom.co.il/business/article/22165289",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T09:28:01.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/sjdipplz7x",
+      "title": "\"טייוואן חלק מסין, הפלישה בלתי נמנעת\". ההצהרה הדרמטית של טראמפ - והתקדים המסוכן בקובה",
+      "summary": "נשיא ארה\"ב זעזע את טייוואן כשהצהיר 3 פעמים החודש כי האי הוא \"חלק מסין\". מדובר בסטייה ממדיניות \"העמימות האסטרטגית\" ארוכת השנים: \"זה חסר תקדים, עברנו לאבסורד אסטרטגי\". החשש: סין תפרש את האמירה כ\"אור ירוק\" לפלישה, או לפחות להגברת הלחץ ב\"שיטת הסלמי\" עם תרגילים צבאיים. המתקפה על קובה - גם הוא אי השוכן סמוך למעצמה גדולה - מגבירה את החשש, וסנאטור רפובליקני מזהיר: \"מי שלא רואה את קווי הדמיון עיוור. טראמפ מכין 'קייס' לתוכניות של סין\"",
+      "link": "https://www.ynet.co.il/news/article/sjdipplz7x",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-29T09:24:47.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1403524",
@@ -50,6 +104,24 @@
       "pubDate": "2026-12-29T09:23:46.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/you-may-find-interesting/article/22165202",
+      "title": "רואים את האדם, מתאימים את השירות: דנאל סיעוד משנה את חוויית הטיפול הסיעודי",
+      "summary": "עבור ההורים המבוגרים זו דרך להמשיך לחיות בבית בכבוד ובעצמאות, עבור בני המשפחה זו הידיעה שיש מי שדואג ליקיריהם • דנאל סיעוד מקבוצת דנאל, שזכתה במקום הראשון בתחרות המצוינות בשירות וחוויית הלקוח לשנת 2026 של ארגון המ\"יל בקטגוריית פרסונליזציה ובניית מסעות לקוח מותאמים, מספקת חום אנושי לצד ביטחון מקצועי",
+      "link": "https://www.israelhayom.co.il/you-may-find-interesting/article/22165202",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T09:21:55.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/celebs/local-news/383968380",
+      "title": "זוכת רוקדים עם כוכבים על בן הזוג: \"הוא ידע לאן הוא נכנס\"",
+      "summary": "בריאיון לוואלה סלבס, הרקדנית מספרת על הזוגיות הטרייה עם כדורגלן העבר עודד גביש, ההחלטה לפנות מקום לאהבה בחייה והאם המגע הקרוב עם הפרטנרים שלה ב\"רוקדים עם כוכבים\" מפריע לו",
+      "link": "https://www.walla.co.il/celebs/local-news/383968380",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-29T09:21:06.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/hyx8ckwgxe",
       "title": "הפצ\"ר מזהיר מפני התגברות הפשיעה הלאומנית ביו\"ש: \"תופעה חמורה ובזויה\"",
       "summary": "אלוף אופיר התייחס בכנס לשכת עורכי הדין לפרעות כלפי האוכלוסייה הפלסטינית: \"סתירה מוחלטת לערכים יהודיים\". הפצ\"ר הבהיר כי צה\"ל נוקט צעדים נגד חיילים שמעורבים באירועי פשיעה לאומנית, והתייחס גם לסוגיית הפטור מגיוס: \"כל הסדר שייקבע חייב לתת ביטוי לצורכי הצבא ולהיותו צבא העם\"",
@@ -59,6 +131,24 @@
       "pubDate": "2026-12-29T09:20:53.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22165245",
+      "title": "ניצחון ליאיר גולן על שרה נתניהו: \"מנסה להסתתר מאחורי ערוץ 14\"",
+      "summary": "בית המשפט העליון דחה את בקשת רשות הערעור של רעיית ראש האופוזיציה, מבלי שנדרש לקבל את תגובתו של גולן • התביעה, שהוגשה בעקבות התבטאויותיה בריאיון לערוץ 14 בנוגע לאירועי 7 באוקטובר, תמשיך להתברר בבית המשפט המחוזי מרכז-לוד",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22165245",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T09:20:11.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22164851",
+      "title": "ברק שמיר על ההתמודדות של חברו דני אבדיה: \"אני תמיד מאחוריו\"",
+      "summary": "אחרי שכוכב ה-NBA הישראלי סיפר כי הוא מתמודד עם דברים אישיים מחוץ למגרש ובחר שלא לפרט, הדוגמן וחברו הקרוב מדבר על הכדורסלן",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22164851",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T09:18:32.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/syuc00ewf7g",
       "title": "הציבור הערבי רוצה מחאה או השפעה?",
       "summary": "מחאה היא כלי חשוב. לעיתים היא הכרחית. אבל מחאה לבדה אינה מעבירה תקציבים, אינה מקימה תוכניות ממשלתיות ואינה קובעת סדרי עדיפויות לאומיים",
@@ -66,6 +156,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-29T09:18:18.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22165108",
+      "title": "\"פנטזיה שלא יצאה אל הפועל\": השוטר שפוטר בגלל התכתבויות מיניות יחזור לשירות",
+      "summary": "מח\"ש חיפשה בטלפון שלו ראיות לחשדות לעבירות אלימות ומין כלפי ילדיו, ומצאה שיח אינטימי בטלגרם • אשתו העידה כי הסכימה להפצת תמונותיה, התיק נסגר והמשטרה חזרה בה מהערעור על ביטול הפיטורים",
+      "link": "https://www.israelhayom.co.il/news/crime/article/22165108",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T09:18:16.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/haredim-news/military-advocate-general-recruitment-framework",
@@ -167,6 +266,24 @@
       "pubDate": "2026-12-29T09:06:59.000Z"
     },
     {
+      "id": "hakolhayehudi:https://www.hakolhayehudi.co.il/item/security/%D7%9E%D7%94%D7%9B%D7%9C%D7%90_%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99_%D7%9C%D7%9E%D7%A0%D7%92%D7%A0%D7%95%D7%A0%D7%99_%D7%94%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F_%E2%80%93_%D7%94%D7%9E%D7%97%D7%91%D7%9C%D7%99%D7%9D_%D7%94%D7%9E%D7%A9%D7%95%D7%97%D7%A8%D7%A8%D7%99%D7%9D_%D7%91%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%A8%D7%A9%D7%B4%D7%A4",
+      "title": "שר האסירים של הרש\"פ לשעבר: יותר מ-70% מאנשי הביטחון הפלסטינים ישבו בכלא הישראלי",
+      "summary": "רשות הטרור: לדברי הישאם עבד א־ראזק, יותר מ־70% מאנשי מנגנוני הביטחון והמשטרה ברש״פ ישבו בכלא הישראלי. בביטחון המסכל הגיע שיעורם לכ־90%. לדבריו, השנים בכלא הישראלי נחשבות לוותק בפנסיה",
+      "link": "https://www.hakolhayehudi.co.il/item/security/%D7%9E%D7%94%D7%9B%D7%9C%D7%90_%D7%94%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99_%D7%9C%D7%9E%D7%A0%D7%92%D7%A0%D7%95%D7%A0%D7%99_%D7%94%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F_%E2%80%93_%D7%94%D7%9E%D7%97%D7%91%D7%9C%D7%99%D7%9D_%D7%94%D7%9E%D7%A9%D7%95%D7%97%D7%A8%D7%A8%D7%99%D7%9D_%D7%91%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%94%D7%A8%D7%A9%D7%B4%D7%A4",
+      "source": "הקול היהודי",
+      "sourceKey": "hakolhayehudi",
+      "pubDate": "2026-12-29T09:06:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22164874",
+      "title": "בבית\"ר ירושלים החליטו: עומר אצילי ימשיך בכל מקרה",
+      "summary": "הכוכב חווה ירידה משמעותית במעמדו מאז מינויו של המאמן, אך במועדון מעוניינים להאריך את חוזהו • בסביבתו של אצילי, שכבר החל להיערך ליום שאחרי הכדורגל, מבהירים כי הוא מעוניין לסיים את הקריירה בבירה",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22164874",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T09:05:28.000Z"
+    },
+    {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22164874",
       "title": "היחסים השתנו: מה שקרה בין עומר אצילי לאלמוג כהן",
       "summary": "הכוכב חווה ירידה משמעותית במעמדו מאז מינויו של המאמן, אך במועדון מעוניינים להאריך את חוזהו • בסביבתו של אצילי, שכבר החל להיערך ליום שאחרי הכדורגל, מבהירים כי הוא מעוניין לסיים את הקריירה בבירה",
@@ -223,7 +340,7 @@
     {
       "id": "israelhayom:https://www.israelhayom.co.il/business/article/22164910",
       "title": "פרסום ראשון: מי מנסה לייצר רפורמה שתעלה את יוקר המחיה?",
-      "summary": "ל\"היום\" נודע כי הנהלת נמל אשדוד פנתה לשרות האוצר והתחבורה בדרישה לעצור את הרפורמה שנועדה להגביר את התחרות בנמלים • גם יבואני התבואות מתנגדים למהלך ומזהירים כי הוא יגדיל את עלויות היבוא בכ-15 מיליון שקל בשנה",
+      "summary": "ועדת המחירים של משרדי האוצר והתחבורה מקדמת רפורמה שתייקר את פריקת מטעני התבואה בחיפה ותוזיל אותה באשדוד • היבואנים מזהירים מתוספת של כ-15 מיליון שקל בשנה לעלויות היבוא, שעלולה להתגלגל למחירי המזון",
       "link": "https://www.israelhayom.co.il/business/article/22164910",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
@@ -606,6 +723,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-29T08:18:09.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1403497",
+      "title": "המלחמה מגיעה לארמונות המלוכה? האיום החדש על סעודיה",
+      "summary": "על רקע חילופי האיומים בין ריאד לצנעא, מדווחים החות'ים על התקדמות נוספת בעיר תעז ועל השתלטות על שכונות ואזורים אסטרטגיים. סעודיה ובעלות בריתה מציגות תמונה שונה של הלחימה",
+      "link": "https://www.maariv.co.il/news/world/article-1403497",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-29T08:16:24.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1403497",
@@ -2399,24 +2525,6 @@
       "pubDate": "2026-12-28T21:37:42.000Z"
     },
     {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aries/article/22040295",
-      "title": "מזל טלה, תחזית הורוסקופ יומית 29.12.2026",
-      "summary": "נראה כי באמצעות אמונה תוכלו להיחלץ ממצבי לחץ. צפויה התקדמות משמעותית ביחסים עם בן/ת משפחה",
-      "link": "https://www.israelhayom.co.il/horoscopes/aries/article/22040295",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T21:30:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/taurus/article/22040296",
-      "title": "מזל שור, תחזית הורוסקופ יומית 29.12.2026",
-      "summary": "כוכב נוגה מרעיף עליכם היום אנרגיות של שאפתנות ורצינות כלפי התחייבויות. יחד עם זה, קשר ידידותי שאתם מטפחים כבר זמן רב, מגיע לנקודת 'אל חזור'",
-      "link": "https://www.israelhayom.co.il/horoscopes/taurus/article/22040296",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T21:30:15.000Z"
-    },
-    {
       "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/gemini/article/22040297",
       "title": "מזל תאומים, תחזית הורוסקופ יומית 29.12.2026",
       "summary": "הבית התשיעי שבמפת הלידה שלכם, מדגיש את הצורך לדון בעניינים הקשורים ללימודים ולהרחבת אופקים. יחד עם זה, נרשמת עליה משמעותית בפעילות שלכם בתחום החברתי",
@@ -2502,6 +2610,24 @@
       "title": "מזל דגים, תחזית הורוסקופ יומית 29.12.2026",
       "summary": "כוכב כירון מעמת אתכם עם רגשות שהעדפתם להדחיק. משימות לא קלות עומדות בפניכם",
       "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/22040310",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-28T21:30:15.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aries/article/22040295",
+      "title": "מזל טלה, תחזית הורוסקופ יומית 29.12.2026",
+      "summary": "נראה כי באמצעות אמונה תוכלו להיחלץ ממצבי לחץ. צפויה התקדמות משמעותית ביחסים עם בן/ת משפחה",
+      "link": "https://www.israelhayom.co.il/horoscopes/aries/article/22040295",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-28T21:30:15.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/taurus/article/22040296",
+      "title": "מזל שור, תחזית הורוסקופ יומית 29.12.2026",
+      "summary": "כוכב נוגה מרעיף עליכם היום אנרגיות של שאפתנות ורצינות כלפי התחייבויות. יחד עם זה, קשר ידידותי שאתם מטפחים כבר זמן רב, מגיע לנקודת 'אל חזור'",
+      "link": "https://www.israelhayom.co.il/horoscopes/taurus/article/22040296",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-28T21:30:15.000Z"
@@ -31458,132 +31584,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-24T09:47:10.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/political-news/yesha-council-chief-police-protest-violence",
-      "title": "ראשי מועצת יש\"ע למפכ\"ל המשטרה: \"הימנעו מאלימות כלפי המפגינים\"",
-      "summary": "ראש מועצת יש\"ע פנה למפכ\"ל דני לוי בדרישה להנחות שוטרים לנהוג בהוגנות • במקביל קורא לתושבי יו\"ש להצטרף להפגנות ברחבי הארץ | הפנייה המלאה (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/political-news/yesha-council-chief-police-protest-violence",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-24T09:44:48.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/sports-economics/article/22132143",
-      "title": "10 שנים של שערוריות: הכתובת בבני סכנין הייתה על הקיר",
-      "summary": "ב-2015 דיברו במועדון על פער של שמונה מיליון שקל, ב-2019 כבר הודיעה הבקרה התקציבית על הורדת הקבוצה לליגה א', וב-2020 וב-2022 שוב ריחפה מעליה סכנת ירידה בגלל בעיות תקציב • בכל פעם הצליחה סכנין למצוא פתרון ולהמשיך הלאה • כעת, היא תצטרך להתמודד עם איום מסוג אחר",
-      "link": "https://www.israelhayom.co.il/sport/sports-economics/article/22132143",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T09:43:37.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/sports-economics/article/22132143",
-      "title": "הכתובת הייתה על הקיר: העשור השערורייתי של בני סכנין",
-      "summary": "ב-2015 דיברו במועדון על פער של שמונה מיליון שקל, ב-2019 כבר הודיעה הבקרה התקציבית על הורדת הקבוצה לליגה א', וב-2020 וב-2022 שוב ריחפה מעליה סכנת ירידה בגלל בעיות תקציב • בכל פעם הצליחה סכנין למצוא פתרון ולהמשיך הלאה • כעת, היא תצטרך להתמודד עם איום מסוג אחר",
-      "link": "https://www.israelhayom.co.il/sport/sports-economics/article/22132143",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T09:43:37.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/sports-economics/article/22132143",
-      "title": "הכתובת הייתה על הקיר: העשור השערותייתי של בני סכנין",
-      "summary": "ב-2015 דיברו במועדון על פער של שמונה מיליון שקל, ב-2019 כבר הודיעה הבקרה התקציבית על הורדת הקבוצה לליגה א', וב-2020 וב-2022 שוב ריחפה מעליה סכנת ירידה בגלל בעיות תקציב • בכל פעם הצליחה סכנין למצוא פתרון ולהמשיך הלאה • כעת, היא תצטרך להתמודד עם איום מסוג אחר",
-      "link": "https://www.israelhayom.co.il/sport/sports-economics/article/22132143",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T09:43:37.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22132255",
-      "title": "עבדתי בערוץ 14, אבל הפעם אפילו אני התקשיתי להאמין למה ששמעתי",
-      "summary": "יש לי לא מעט ביקורת על איזנקוט, אבל כשהטיעונים נגדו מסתכמים באנגלית שלו, במזרחיותו ובפתקים שהוא שולף מול המצלמות, הבעיה היא כבר לא בו • בתוך מופע הלעג של \"הפטריוטים\" נשכח ההבדל המהותי בינו לבין נתניהו",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22132255",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T09:41:37.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/bydlvp911ql",
-      "title": "בעקבות האלימות הגואה: סיפור על גזענות וחושך",
-      "summary": "קו אפל נמתח בין כיכר רבין, דרך סמטאות חברון וגבעות שומרון ועד לאלימות נגד אזרחים ערבים במדינתם. זהו קו המחבר בין קנאות דתית ללאומנות משיחית, בין שנאת האחר לבוז לכללי המשחק ובין אלימות מילולית לזו המבקשת להכריע בכוח הזרוע את אלו שחושבים אחרת",
-      "link": "https://www.ynet.co.il/news/article/bydlvp911ql",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-24T09:39:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/22131618",
-      "title": "יעקב בוזגלו: \"כאבים בכל הגוף, תקופה כל כך קשה\"",
-      "summary": "כדורגלן העבר וכוכב \"הבוזגלוס\" שיתף בתחושותיו כשבועיים לאחר חילופי השלטון, הביע אופטימיות בנוגע לתפקוד הממשלה החדשה ועקץ את הממשלה הקודמת בראשות בנימין נתניהו: \"אנחנו בידיים הרבה יותר טובות, הגוף מתחיל להחלים\"",
-      "link": "https://www.israelhayom.co.il/sport/offside/article/22131618",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T09:39:04.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/tech/how-to/article/22131907",
-      "title": "לא רק לשאול שאלות: 5 דברים שלא ידעתם ש-Muse יכול לעשות",
-      "summary": "השמירות שלכם באינסטגרם יכולות להפוך למסלול טיול, וקבוצות הדירות בפייסבוק - להתראה אישית • אלה השימושים הפחות מוכרים בסוכן ה-AI של מטא, שהושק בישראל החודש",
-      "link": "https://www.israelhayom.co.il/tech/how-to/article/22131907",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T09:38:33.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22132184",
-      "title": "4 חודשים אחרי הגט: שולי רנד מפריך את הטענות של גרושתו מיכל",
-      "summary": "בריאיון חדש חזר הזמר והיוצר ללהיט \"לב לבן\" וסיפק הבהרה נוספת לאחר שמיכל רנד טענה כי השיר נכתב עבורה: \"כתבתי אותו כמובן לצופית, אבל נכדה זה נכדה\"",
-      "link": "https://www.israelhayom.co.il/culture/music/article/22132184",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T09:35:41.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/beauty/article/22131520",
-      "title": "היילי ביבר מחזירה לאופנה את טיפול הפנים העתיק",
-      "summary": "אחרי שהצטלמה במהלך טיפול בדיקור פנים, היילי ביבר החזירה את השיטה שמקורה ברפואה הסינית המסורתית לשיח הביוטי • בזמן שבהוליווד מגלים בה עניין מחודש, בישראל יש מי שמכירה אותה מקרוב כבר שנים",
-      "link": "https://www.israelhayom.co.il/lifestyle/beauty/article/22131520",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T09:35:17.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/22132278",
-      "title": "כוכב ''ווארט'' על הקשר עם יקי רייסנר: \"פחות ממה שזה נראה\"",
-      "summary": "ישראל דויטש העלה פוסט עם חמישה דברים שהצופים לא יודעים על העונה השנייה, ולא חסך בפרטים הפחות נוצצים • ימי הצילום הארוכים, הפגישות שהמצלמות לא תיעדו והקטעים שנשארו בחוץ • וגם: מה קרה כשהוא ומעיין ניסו להצטלם יחד",
-      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22132278",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T09:35:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/magazine/hashavua/article/22128747",
-      "title": "הטיפול בפשיעה הלאומנית ביו\"ש נכשל. האשם הוא לא מי שחושבים",
-      "summary": "כוונת השר ליברמן להחזיר את הצווים המנהליים נגד פעילי ימין קיצוני ביו\"ש, חושפת את עומק החידלון של מי שהיו אמורים לטפל בפשיעה הלאומנית בכלים פליליים נורמטיביים • מחסור בכוח אדם, טיפול רשלני במקרי אלימות בשטח וכנראה גם חוסר מוטיבציה - לא הותירו ברירה אחרת",
-      "link": "https://www.israelhayom.co.il/magazine/hashavua/article/22128747",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T09:34:05.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22131729",
-      "title": "פחות משבוע לפני ההשבעה: המחוקקת בארה\"ב נעצרה פעמיים ב-4 ימים",
-      "summary": "קניה ווייד, שאמורה להיות מושבעת לבית הנבחרים של קנטאקי בינואר, נעצרה פעמיים בתוך ארבעה ימים • הפעם השנייה אירעה אחרי שסירבה לעזוב עסק והתעמתה עם שוטרים • ברקע: הרשעה קודמת מ-2022 על התכתבות מינית עם אסיר",
-      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22131729",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T09:32:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/article/22132074",
-      "title": "למה הגוף לא \"מרפא\" קעקועים? ההסבר יפוצץ לכם את המוח",
-      "summary": "כשאתם עושים קעקוע, אתם פוצעים את העור ומחדירים אליו חומר זר • בדרך כלל, הגוף נלחם במקרים כאלה – אז איך זה שקעקועים נשארים לנצח? ולמה הם כן דוהים קצת עם הזמן?",
-      "link": "https://www.israelhayom.co.il/lifestyle/article/22132074",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T09:32:40.000Z"
     }
   ]
 }
