@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T10:01:13.489Z",
+  "updatedAt": "2026-12-29T10:15:52.135Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "walla:https://www.walla.co.il/cars/car-news/383968336",
+      "title": "החברה הישראלית שממציאה מחדש את קסדת האופנוען",
+      "summary": "קרדו, שהמציאה את מערכות הקשר בין רוכבים, משיקה עכשיו קסדה שלמה: עם דיבורית פנימית, ולראשונה גם מערכת ביטול רעשים אקטיבית. לקחנו אותה למבחן ראשון",
+      "link": "https://www.walla.co.il/cars/car-news/383968336",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-29T10:05:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/entertainment/ontheagenda/383968383",
+      "title": "מה הדבר היחיד שאשכנזים מכבדים? דודי אמסלם מצא תשובה",
+      "summary": "בן גביר מתקשה עם לקט ההתבטאויות שלו כשר לביטחון פנים, רוני קובן בביצוע חייו, הח\"כית ממפלגת זהות יוצאת מהארון כגזענית ובערוץ 14 תופסים טרמפ עם יגאל עמיר. המביכים של השבוע",
+      "link": "https://www.walla.co.il/entertainment/ontheagenda/383968383",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-29T10:03:30.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/rjq1febmxe",
+      "title": "ניצחון ראשון לגולן בעליון: נדחה הערעור של שרה נתניהו",
+      "summary": "השר לביטחון פנים תובע את רעיית ראש האופוזיציה בטענה שרמזה כי ידע מראש על מתקפת חמאס ב-7/10. היא מצדה טוענת כי מעולם לא הפיצה קונספירציה, אלא גולן מפיץ שכך עשתה. היא ניסתה לסלק את התביעה, אך בקשתה נדחתה",
+      "link": "https://www.ynet.co.il/news/article/rjq1febmxe",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-29T10:00:53.000Z"
+    },
+    {
       "id": "walla:https://www.walla.co.il/news/world/383968378",
       "title": "בן 11 מארה\"ב הוכתר למנהיג הרוחני של מונגוליה. בסין זועמים",
       "summary": "בטקס מסורתי הוכתר הילד, בן למשפחה אמידה, לגלגול העשירי של המנהיג הבודהיסטי של מונגוליה. המינוי, שנעשה בתמיכת הדלאי לאמה, מעורר התנגדות בבייג'ינג. משפחתו מסרבת לחשוף מי משני בניה הוא המנהיג הנבחר",
@@ -39,6 +66,24 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/business/consumers/article/22165729",
+      "title": "לא הבחירות ולא האירוויזיון: אלה היו 15 הדקות הנצפות ביותר ב-2026",
+      "summary": "גמר המונדיאל בין ספרד לארגנטינה רשם את רבע השעה הנצפית ביותר ב-Partner tv+ בשעה 00:15 והקדים את מדגם הבחירות • יותר מ-50 מיליון הודעות SMS נשלחו ביום הבחירות, ופורטנייט הוביל את שיא התעבורה הביתית • אייפון שלט במכירות המכשירים, יוון שמרה על הפסגה בחבילות חו\"ל וצריכת החשמל החודשית הממוצעת ירדה לכ-773 קוט\"ש",
+      "link": "https://www.israelhayom.co.il/business/consumers/article/22165729",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T09:59:55.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22165906",
+      "title": "יעדים לצעירים: לאן טסים אחרי התיכון ולפני הצבא, ואיך בוחרים נכון",
+      "summary": "",
+      "link": "https://www.israelhayom.co.il/mumlazim/article/22165906",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T09:57:56.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/political-news/deri-attacks-attorney-general-democracy",
@@ -50,6 +95,60 @@
       "pubDate": "2026-12-29T09:57:21.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22165542",
+      "title": "החיוך הסגיר הכל: העקיצה האכזרית של אגדת קליבלנד לדיוויד בלאט",
+      "summary": "בשיחה בין ארבעה שחקני עבר של הקאבלירס, קווין לאב טען כי הגרסה המוכשרת של הקבוצה הייתה ב-2017 עם טיירון לו על הקווים: \"לא תמיד הוא היה המאמן\" • ג'יי אר סמית' הגן על המאמן הישראלי: \"הוא האמין בי כשאף אחד אחר לא\"",
+      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22165542",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T09:52:40.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22164769",
+      "title": "כבר לא שרה? עידית סילמן מתקשה להיפרד מהתואר",
+      "summary": "חברת הכנסת והשרה להגנת הסביבה לשעבר סיימה את תפקידה עם השבעת הממשלה החדשה - אך בעמוד הרשמי שלה ברשת X התואר עדיין נשאר • בעקבות ביקורת שהופנתה - בעמודי הפייסבוק והאינסטגרם נוסף הכיתוב \"בממשלת ישראל ה- 37\" • מטעם השרה לשעבר לא נמסרה תגובה",
+      "link": "https://www.israelhayom.co.il/news/local/article/22164769",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T09:51:28.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22165494",
+      "title": "אחרי 9 שנים עדן הראל ועודד מנשה יעזבו מחר: \"תאחלו בהצלחה\"",
+      "summary": "זוג מגישי הטלוויזיה בערוץ 14 יעזוב מחר את ביתם ברעננה אחרי תשע שנים. הבוקר הראל שיתפה בכאוס ובתחושות",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22165494",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T09:47:12.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22165613",
+      "title": "אחרי יותר משנה: המשחק בו יון ניקולאסקו צפוי לחזור למכבי תל אביב",
+      "summary": "החלוץ המולדובי, שנעדר יותר משנה בעקבות קרע ברצועה הצולבת, צפוי לעמוד לרשותו של קני מילר דווקא מול הפועל באר שבע, נגדה נפצע בעונה שעברה • גם הליו וארלה שב להתאמן עם הקבוצה",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22165613",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T09:47:10.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22165540",
+      "title": "בלי דרמות ובלי התחכמויות: יעל שלביה יודעת בדיוק מה עובד",
+      "summary": "הדוגמנית הגיעה לנשף המסכות של פנדורה בשמלה שחורה, צמודה וקלאסית בגזרת אוף דה שולדר, והוכיחה שוב שלפעמים לא צריך להעמיס כדי לייצר את הלוק המדויק ביותר",
+      "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/22165540",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T09:45:59.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/health/article/22165454",
+      "title": "\"סכנה ממשית לבריאות\": שתי צעירות הזריקו חומר הרזיה שנמכר בטלגרם - ואושפזו",
+      "summary": "משרד הבריאות מזהיר מפני רטטרוטייד, תרופה ניסיונית שנמכרת באופן בלתי חוקי וטרם אושרה בישראל ובארצות הברית • אחת הנשים רכשה את החומר דרך מאמן כושר והשנייה בטלגרם, ואצל אחת מהן אובחנה דלקת בלבלב",
+      "link": "https://www.israelhayom.co.il/health/article/22165454",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T09:41:58.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/hjctaxwmqg",
       "title": "שחק מלוכלך הגרי",
       "summary": "אין צדק בעולם, המציאות היא מושג סובייקטיבי, מה שאנחנו מספרים הוא המציאות, או נכון יותר, מה שהציבור תופס כמציאות הופך בעיניו למציאות. זה לא תרגיל אינטלקטואלי, זה יסוד תפיסת העבודה. 10 עצות למנהל ההסברה הנכנס",
@@ -57,6 +156,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-29T09:40:37.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22165544",
+      "title": "כתב פורטלנד הוותיק על דני אבדיה: \"צל של השחקן שהכרנו\"",
+      "summary": "החשיפה האישית של האולסטאר הישראלי ממשיכה לעורר הדים • ג'ייסון קוויק סימן את הירידה ביכולתו כאחת הסיבות המרכזיות למשבר של הבלייזרס • ברדיו המקומי שלחו מסר נוקב לישראלי: \"לכולנו יש עניינים אישיים, אתה עדיין צריך לעשות את העבודה\"",
+      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22165544",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T09:40:36.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1403535",
@@ -358,7 +466,7 @@
     {
       "id": "israelhayom:https://www.israelhayom.co.il/business/article/22164910",
       "title": "פרסום ראשון: מי מנסה לייצר רפורמה שתעלה את יוקר המחיה?",
-      "summary": "ועדת המחירים של משרדי האוצר והתחבורה מקדמת רפורמה שתייקר את פריקת מטעני התבואה בחיפה ותוזיל אותה באשדוד • היבואנים מזהירים מתוספת של כ-15 מיליון שקל בשנה לעלויות היבוא, שעלולה להתגלגל למחירי המזון",
+      "summary": "ועדת המחירים של משרדי האוצר והתחבורה מקדמת רפורמה שתוזיל את פריקת מטעני התבואה בחיפה ותייקר אותה באשדוד • היבואנים מזהירים מתוספת של כ-15 מיליון שקל בשנה לעלויות היבוא, שעלולה להתגלגל למחירי המזון",
       "link": "https://www.israelhayom.co.il/business/article/22164910",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
@@ -411,12 +519,30 @@
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22056096",
+      "title": "עשרות אלפי מנויים ביוטיוב: הכירו את ללוש זעפרני | פוד טייק",
+      "summary": "אמא לשלושה והיוצרת של \"המטבח של ללוש\" - ערוץ יוטיוב ומופע חי שמשלבים בישול וערכים • משתתפת בבית 4 של \"פוד טייק\"",
+      "link": "https://www.israelhayom.co.il/food/food-take/article/22056096",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T08:39:59.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22056096",
       "title": "ללוש זעפרני",
       "summary": "אמא לשלושה והיוצרת של \"המטבח של ללוש\" - ערוץ יוטיוב ומופע חי שמשלבים בישול וערכים • משתתפת בבית 4 של \"פוד טייק\"",
       "link": "https://www.israelhayom.co.il/food/food-take/article/22056096",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-29T08:39:59.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22056094",
+      "title": "\"חנון של אוכל ותהליכים\": הכירו את אפיק בוסקילה | פוד טייק",
+      "summary": "התחיל לעבוד במטבחים בגיל 13 • ב\"אומאמי מאמי\" הוא מסביר בדקה את המדע שמאחורי הבישול • משתתף בבית 4 של \"פוד טייק\"",
+      "link": "https://www.israelhayom.co.il/food/food-take/article/22056094",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T08:39:53.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22056094",
@@ -429,12 +555,30 @@
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22056092",
+      "title": "\"אני טובה בלהרכיב\": הכירו את ליר כהן | פוד טייק",
+      "summary": "משתפת את החיים בלי פילטרים ומנסה במטבח מתכונים מהטיקטוק - מפסטה רוזה ועד כדורי פירה • משתתפת בבית 4 של \"פוד טייק\"",
+      "link": "https://www.israelhayom.co.il/food/food-take/article/22056092",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T08:39:48.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22056092",
       "title": "ליר כהן",
       "summary": "משתפת את החיים בלי פילטרים ומנסה במטבח מתכונים מהטיקטוק - מפסטה רוזה ועד כדורי פירה • משתתפת בבית 4 של \"פוד טייק\"",
       "link": "https://www.israelhayom.co.il/food/food-take/article/22056092",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-29T08:39:48.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22055854",
+      "title": "הדהימה את השופטים במשחקי השף: הכירו את מיטל פרנקו | פוד טייק",
+      "summary": "עוסקת בקייטרינג כבר 18 שנה • ב״משחקי השף״ בלטה בזכות ספירלות הזוקיני הממולאות שהכינה • משתתפת בבית 3 של \"פוד טייק\"",
+      "link": "https://www.israelhayom.co.il/food/food-take/article/22055854",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T08:39:42.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22055854",
@@ -447,12 +591,30 @@
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22055851",
+      "title": "חולמת להיות משפיענית האוכל של ישראל: בת שבע פיטוסי | פוד טייק",
+      "summary": "אמא לשניים, מוכרת סלטים לשבת וממציאת חומוס העדשים הכתומות • משתתפת בבית 3 של \"פוד טייק\"",
+      "link": "https://www.israelhayom.co.il/food/food-take/article/22055851",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T08:39:37.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22055851",
       "title": "בת שבע פיטוסי",
       "summary": "אמא לשניים, מוכרת סלטים לשבת וממציאת חומוס העדשים הכתומות • משתתפת בבית 3 של \"פוד טייק\"",
       "link": "https://www.israelhayom.co.il/food/food-take/article/22055851",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-29T08:39:37.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22055856",
+      "title": "עזב את ההייטק כדי להגשים חלום: הכירו את מידד הר טוב | פוד טייק",
+      "summary": "עזב את ההייטק והקים חנות לציוד שטח וקהילה שנפגשת לבשל יחד סביב המדורה • משתתף בבית 3 של \"פוד טייק\"",
+      "link": "https://www.israelhayom.co.il/food/food-take/article/22055856",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T08:39:33.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22055856",
@@ -465,12 +627,30 @@
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22038777",
+      "title": "לא רק חוקר פרטי: הכירו את דור שלום | פוד טייק",
+      "summary": "אוהב לגלות מסעדות, לצלם אוכל ולארח • את הסרטונים הראשונים שלו למסעדות ערך בתמורה לארוחה • משתתף בבית 2 של \"פוד טייק\"",
+      "link": "https://www.israelhayom.co.il/food/food-take/article/22038777",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T08:39:25.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22038777",
       "title": "דור שלום",
       "summary": "אוהב לגלות מסעדות, לצלם אוכל ולארח • את הסרטונים הראשונים שלו למסעדות ערך בתמורה לארוחה • משתתף בבית 2 של \"פוד טייק\"",
       "link": "https://www.israelhayom.co.il/food/food-take/article/22038777",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-29T08:39:25.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22038781",
+      "title": "יש לה סדרה מצליחה ברשת: הכירו את מאי בן חקון | פוד טייק",
+      "summary": "גדלה בין מסעדות, אוהבת לגלות מקומות חדשים דרך האוכל ונותנת במה לעסקים קטנים בסרטונים שלה • משתתפת בבית 2 של \"פוד טייק\"",
+      "link": "https://www.israelhayom.co.il/food/food-take/article/22038781",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T08:39:20.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22038781",
@@ -510,6 +690,15 @@
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22038578",
+      "title": "מבטיחה להכין את החצ'אפורי הגדול בעולם: הכירו את בר קופר | פוד טייק",
+      "summary": "מתמחה בקינוחים מוגזמים • הסרטון שבו הכינה קוביית דובאי ענקית צבר 8 מיליון צפיות • משתתפת בבית 2 של \"פוד טייק\"",
+      "link": "https://www.israelhayom.co.il/food/food-take/article/22038578",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T08:38:24.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22038578",
       "title": "בר קופר",
       "summary": "מתמחה בקינוחים מוגזמים • הסרטון שבו הכינה קוביית דובאי ענקית צבר 8 מיליון צפיות • משתתפת בבית 2 של \"פוד טייק\"",
       "link": "https://www.israelhayom.co.il/food/food-take/article/22038578",
@@ -519,12 +708,30 @@
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22035831",
+      "title": "עבד עם אסף גרניט: הכירו את טומאס יול | פוד טייק",
+      "summary": "סגן אלוף העונה השביעית של ״משחקי השף״ • משלב במנות שלו את המטבח הבריטי עם טעמים ים תיכוניים • משתתף בבית 1 של \"פוד טייק\"",
+      "link": "https://www.israelhayom.co.il/food/food-take/article/22035831",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T08:38:15.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22035831",
       "title": "טומאס יול",
       "summary": "סגן אלוף העונה השביעית של ״משחקי השף״ • משלב במנות שלו את המטבח הבריטי עם טעמים ים תיכוניים • משתתף בבית 1 של \"פוד טייק\"",
       "link": "https://www.israelhayom.co.il/food/food-take/article/22035831",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-29T08:38:15.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22035694",
+      "title": "מלכת הקינוחים הפשוטים: הכירו את עדי עזרא | פוד טייק",
+      "summary": "מפתחת מתכונים פשוטים לקינוחים בקערה אחת - מעוגיות חלב מרוכז ועד סינבון ועוגות מעוצבות • משתתפת בבית 1 של \"פוד טייק\"",
+      "link": "https://www.israelhayom.co.il/food/food-take/article/22035694",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T08:38:06.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22035694",
@@ -564,6 +771,15 @@
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22027886",
+      "title": "מאלתר בלי הפסקה: הכירו את איתמר שגב | פוד טייק",
+      "summary": "מצלם ועורך בעצמו סרטוני אוכל, עם מנות שף בגרסה ביתית ומתכונים כמו החריימה של סבתא • משתתף בבית 1 של \"פוד טייק\"",
+      "link": "https://www.israelhayom.co.il/food/food-take/article/22027886",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T08:36:33.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/food-take/article/22027886",
       "title": "איתמר שגב",
       "summary": "מצלם ועורך בעצמו סרטוני אוכל, עם מנות שף בגרסה ביתית ומתכונים כמו החריימה של סבתא • משתתף בבית 1 של \"פוד טייק\"",
       "link": "https://www.israelhayom.co.il/food/food-take/article/22027886",
@@ -592,7 +808,7 @@
     {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1403476",
       "title": "היועמ\"שית נגד החוקים של הרפורמה המשפטית - \"אנטי דמוקרטיים\"",
-      "summary": "בכירי מערכת המשפט, חברי כנסת, רגולטורים ואישי ציבור התכנסו לועידת המשפט ה-15 של לשכת עורכי הדין שנפתחה הבוקר ותעמיד במוקד את שיקום הדמוקרטיה ואת מהפכת הבינה המלאכותית",
+      "summary": "ועידת המשפט ה-15 של לשכת עורכי הדין נפתחה: היועמ\"שית קראה לביטול חוק מח\"ש - דרעי תקף, פורר הכריז על הקמת צוות חוקתי, כהנא קרא לגיבוש חוקה רזה, בכר הזהיר מפני רצח והפצ\"ר גינה את הפשיעה הלאומנית באיו\"ש",
       "link": "https://www.maariv.co.il/news/law/article-1403476",
       "source": "מעריב",
       "sourceKey": "maariv",
@@ -741,6 +957,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-29T08:18:09.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1403497",
+      "title": "מוחמד בן סלמאן עשוי להיפרד בקרוב מהארמון שלו",
+      "summary": "על רקע חילופי האיומים בין ריאד לצנעא, מדווחים החות'ים על התקדמות נוספת בעיר תעז ועל השתלטות על שכונות ואזורים אסטרטגיים. סעודיה ובעלות בריתה מציגות תמונה שונה של הלחימה",
+      "link": "https://www.maariv.co.il/news/world/article-1403497",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-29T08:16:24.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1403497",
@@ -2183,15 +2408,6 @@
       "pubDate": "2026-12-29T04:00:00.000Z"
     },
     {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22155611",
-      "title": "הקאמבק שחיכינו לו 20 שנה: מצעד הסדרות הגדולות של 2026",
-      "summary": "\"ברידג'רטון\" ו\"גאווה ודעה קדומה\" החזירו אותנו לאנגליה של המאה ה-19, מלקולם חזר למשפחתו ואיימי פוהלר יצאה לחפור עם יוצר \"מחלקת גנים ונוף\" • דירוג סדרות השנה של ישראל היום נמשך עם מקומות 30 עד 21",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/22155611",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-29T04:00:00.000Z"
-    },
-    {
       "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22158471",
       "title": "מזרח אירופה, המזרח הרחוק: ככה נטוס בשנה הבאה",
       "summary": "בוקרשט, בודפשט וסופיה מזנקות, במקביל ליעדים במזרח הרחוק • היעד שישראלים גילו בקפריסין • מרקש ובואנוס איירס הצטרפו לאחרונה לטיסות הישירות מנתב\"ג • וגם - מומחי התיירות מסבירים האם עדיף להזמין מוקדם או להמתין?",
@@ -2214,6 +2430,15 @@
       "title": "לקראת גיוס השיא: כל המ\"כים בחשמונאים יהיו חרדים",
       "summary": "יותר ממאה לוחמים צפויים להצטרף לחטיבת החשמונאים במחזור הגיוס הקרוב, כשאת הכשרתם יובילו בוגרי החטיבה עצמה • מהשמדת תשתיות חיזבאללה בלבנון ועד לסיוע בהשבת גופות חטופים מעזה - כך משתלבים הלוחמים החרדים בגזרות הלחימה השונות",
       "link": "https://www.israelhayom.co.il/news/defense/article/22163380",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T04:00:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22155611",
+      "title": "הקאמבק שחיכינו לו 20 שנה: מצעד הסדרות הגדולות של 2026",
+      "summary": "\"ברידג'רטון\" ו\"גאווה ודעה קדומה\" החזירו אותנו לאנגליה של המאה ה-19, מלקולם חזר למשפחתו ואיימי פוהלר יצאה לחפור עם יוצר \"מחלקת גנים ונוף\" • דירוג סדרות השנה של ישראל היום נמשך עם מקומות 30 עד 21",
+      "link": "https://www.israelhayom.co.il/culture/tv/article/22155611",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-29T04:00:00.000Z"
@@ -2280,6 +2505,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-29T03:21:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22163425",
+      "title": "טרגדיה בכדורגל העולמי: רעייתו של גיבור המונדיאל מתה",
+      "summary": "חצי שנה לאחר שכבש את השער הראשון במונדיאל 2026, חוליאן קיניונס איבד את רעייתו • סיבת מותה לא נמסרה",
+      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22163425",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T03:13:15.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22163425",
@@ -2543,6 +2777,15 @@
       "pubDate": "2026-12-28T21:37:42.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/pisces/article/22040310",
+      "title": "מזל דגים, תחזית הורוסקופ יומית 29.12.2026",
+      "summary": "כוכב כירון מעמת אתכם עם רגשות שהעדפתם להדחיק. משימות לא קלות עומדות בפניכם",
+      "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/22040310",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-28T21:30:15.000Z"
+    },
+    {
       "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/gemini/article/22040297",
       "title": "מזל תאומים, תחזית הורוסקופ יומית 29.12.2026",
       "summary": "הבית התשיעי שבמפת הלידה שלכם, מדגיש את הצורך לדון בעניינים הקשורים ללימודים ולהרחבת אופקים. יחד עם זה, נרשמת עליה משמעותית בפעילות שלכם בתחום החברתי",
@@ -2619,15 +2862,6 @@
       "title": "מזל דלי, תחזית הורוסקופ יומית 29.12.2026",
       "summary": "אנרגיות מאתגרות זורמות אל כוכבכם אוראנוס, ומעמתות אתכם עם תכנים שהעדפתם להדחיק עד כה: אל תעמיסו על עצמכם יותר מידי. גם כך יש לכם יותר ממה שאתם יכולים לשאת",
       "link": "https://www.israelhayom.co.il/horoscopes/aquarius/article/22040309",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T21:30:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/pisces/article/22040310",
-      "title": "מזל דגים, תחזית הורוסקופ יומית 29.12.2026",
-      "summary": "כוכב כירון מעמת אתכם עם רגשות שהעדפתם להדחיק. משימות לא קלות עומדות בפניכם",
-      "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/22040310",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-28T21:30:15.000Z"
@@ -31314,114 +31548,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-24T10:18:05.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22132598",
-      "title": "אחרי שנים של \"תלות מוחלטת\": הבשורה שמגיעה למלונות באילת",
-      "summary": "מדי בוקר חוצים אלפי עובדים ירדנים את הגבול בדרכם למלונות בעיר • כעת נפתח הליך להקצאת 400 עובדים זרים נוספים, ובענף מצפים לראות את החיזוק מגיע עוד לפני חג הפסח",
-      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22132598",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T10:11:08.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1402013",
-      "title": "אינה פנים חדשות במשטרה: הצהרת תובע תוגש נגד הגננת באריאל",
-      "summary": "טטאינה ברקוביץ' אינה פנים חדשות לחוקרי המשטרה. כבר בראשית הפרשה הגיעה הסייעת לתחנת המשטרה יחד עם אחת האימהות לילדים במעון, ועזבה את המקום לאחר שתושאלה. בהמשך היא נעצרה, אולם לאחר חקירה קצרה שוחררה",
-      "link": "https://www.maariv.co.il/news/law/article-1402013",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-24T10:10:42.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383967593",
-      "title": "לה פמיליה דופקים בדלת: הפגנת ענק מתוכננת מול ביתו של טיבי",
-      "summary": "לפי פרסומים ברשתות החברתיות, מרדכי דוד ופעילי לה פמיליה צפויים להגיע הערב לטייבה. המטה למאבק בשנאה פנה למפכ\"ל בדרישה למנוע את כניסת המפגינים לעיר והזהיר: \"מדובר בחבית אבק שריפה\"",
-      "link": "https://www.walla.co.il/news/israel/383967593",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-24T10:10:11.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/hesed-israel-raphaela-ai-launch",
-      "title": "\"חסד בישראל\" מפתיעה: סוכנת בינה מלאכותית תענה לכל שאלה רפואית בטלפון",
-      "summary": "קהילת \"חסד בישראל\" משיקה סוכנת בינה מלאכותית קולית בשם רפאלה • מידע על קופות חולים, גמ\"חים ואירוח בשבת במרחק שיחת טלפון | זמינה 24 שעות ביממה (חדשות חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/hesed-israel-raphaela-ai-launch",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-24T10:09:21.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383967592",
-      "title": "מסר ישיר מסוריה לישראל: \"יש הזדמנות גדולה\"",
-      "summary": "מסר ישיר מסוריה לישראל: \"יש הזדמנות גדולה\"",
-      "link": "https://www.walla.co.il/news/world/383967592",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-24T10:09:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/you-may-find-interesting/article/22132382",
-      "title": "\"אני תמיד מעדיף להיות בצד הנותן\"",
-      "summary": "הם מגדלים את המזון של כולנו, ובמשך שנים גם תורמים מעודפי התוצרת שלהם למען משפחות המתמודדות עם אי־ביטחון תזונתי • חקלאי ישראל - שותפים מרכזיים בפעילות הצלת המזון של לקט ישראל - המשיכו לתרום גם בתקופות המאתגרות ביותר שידעה החקלאות המקומית • השבוע מגיעים אנשי הארגון למשקים ברחבי הארץ כדי להוקיר את תרומתם, את מחויבותם החברתית ואת השותפות רבת השנים, ובעיקר לומר להם תודה",
-      "link": "https://www.israelhayom.co.il/you-may-find-interesting/article/22132382",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T10:08:06.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/recipes/article/22113106",
-      "title": "4 מרכיבים, סיר אחד: תבשיל הבשר המושלם לחורף",
-      "summary": "לא צריך רשימת מצרכים ארוכה כדי להכין תבשיל עשיר בטעמים • ירק אחד משותף לשני מתכונים חורפיים - אונטריב בבישול ארוך וקציצות עסיסיות על מצע מג'דרה",
-      "link": "https://www.israelhayom.co.il/food/recipes/article/22113106",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T10:07:46.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1402011",
-      "title": "חיים רמון מעריך: רק דבר אחד יכול להפיל את ממשלת איזנקוט - \"היה אפשר להימנע מכך\"",
-      "summary": "בריאיון ל-103fm טוען שר המשפטים לשעבר כי האלימות והגזענות בהפגנות פוגעות בנתניהו, קורא לו לגנות אותן, ומסמן את הכניעה המוחלטת לחרדים כטעות המרכזית של ממשלת איזנקוט, ואת ההתנהלות מול רע\"ם כטעות",
-      "link": "https://www.maariv.co.il/news/politics/article-1402011",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-24T10:07:42.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1402011",
-      "title": "השר לשעבר על האלימות בהפגנות: \"זה הדבר הכי גרוע שיכול לקרות לנתניהו\"",
-      "summary": "בריאיון ל-103fm טוען שר המשפטים לשעבר כי האלימות והגזענות בהפגנות פוגעות בנתניהו, קורא לו לגנות אותן, ומסמן את הכניעה המוחלטת לחרדים כטעות המרכזית של ממשלת איזנקוט, ואת ההתנהלות מול רע\"ם כטעות",
-      "link": "https://www.maariv.co.il/news/politics/article-1402011",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-24T10:07:42.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/celebs/local-news/383967588",
-      "title": "\"יוצא לך הרבה זבל מהפה, אפשר להיות מפורסם ועני\"",
-      "summary": "יוצא האח הגדול יצא להגנתו של ארז איסקוב בעקבות ההתבטאויות של הראפר נגדו ב\"גולסטאר\", ותקף בחריפות: \"אפשר להיות מפורסם ועדיין להיות עני בערכים\"",
-      "link": "https://www.walla.co.il/celebs/local-news/383967588",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-24T10:05:26.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22132622",
-      "title": "אחרי 42 שנים: מחלתו של המורה הוכרה כפגיעה בעבודה",
-      "summary": "מורה בן 67 עמד במשך שעות מול תלמידיו, וגם בהפסקות נדרש להשגיח עליהם • הביטוח הלאומי ניסה להביא לשינוי קביעת המומחה בדבר הקשר בין עבודתו למחלתו, אך בית הדין קיבל את תביעתו",
-      "link": "https://www.israelhayom.co.il/news/local/article/22132622",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T10:04:13.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/military/383967587",
-      "title": "\"יש 21 דיוויזיות שנשיא סוריה מחמש - שמעתי את זה משר הביטחון\"",
-      "summary": "לאחר ההצהרות האופטימיות בין טראמפ לאיזנקוט בנוגע להסכם עם סוריה, הצהיר ראש המועצה האזורית גולן, אורי קלנר בריאיון ל-103: \"נפעל שצה\"ל לא ייצא מאזור החיץ, להבנתי אין הסכם בין הצדדים\"",
-      "link": "https://www.walla.co.il/news/military/383967587",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-24T10:01:56.000Z"
     }
   ]
 }
