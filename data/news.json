@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:15:58.856Z",
+  "updatedAt": "2026-12-29T14:31:08.310Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,51 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/world-news/judges-error-frees-drug-dealer-who-vanishes",
+      "title": "הטעות של השופטים פתחה לו את הדלת: סוחר הסמים הגדול שוחרר - ונעלם",
+      "summary": "מועז קטורסי ריצה 12 שנות מאסר בצרפת ויצא לחופשי בגלל טעות משפטית | הוא הפר את תנאי השחרור, לא התייצב במשטרה והאזיק האלקטרוני הפסיק לשדר | צו מעצר הוצא נגדו והרשויות אינן יודעות היכן הוא | שר המשפטים דרש חקירה של הכשל שהוביל לשחרור (חדשות)",
+      "link": "https://www.kikar.co.il/world-news/judges-error-frees-drug-dealer-who-vanishes",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-29T14:26:50.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/davar-rishon/kiryat-gat-rasco-minyan-enforcement-protest",
+      "title": "\"רק לנו אסור להתפלל\": בשכונת רסקו יוצאים לרחוב נגד האכיפה העירונית",
+      "summary": "מניין על גלגלים תחת מתקפת פקחים: הסערה בקריית גת מגיעה לכיכר | הסערה במירון: ביקורת חריפה על החדרים והתגובה הנחרצת של הוועדה | חומצת סוכר ודלקת בלבלב: המחיר הכבד של קיצורי הדרך להרזיה | 64% מתחת לגיל 19: הנתון שמציב את מודיעין עילית מול אתגר האלימות | \"לא רק דפי גמרא, גם עוז מלחמה\": מכתב האב לבן המתגייס (דבר ראשון)",
+      "link": "https://www.kikar.co.il/davar-rishon/kiryat-gat-rasco-minyan-enforcement-protest",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-29T14:22:14.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1403653",
+      "title": "המוקש המדיני שעלול להגיע לאיזנקוט דווקא מבית - ולסבך את היחסים עם קטאר",
+      "summary": "בנט מבקש להכריז על קטאר כמדינת אויב, אך הצעת חוק זהה שהגיש לפיד ועברה לידי רם בן ברק עשויה להקדים אותו. המהלך עלול להציב את ראש הממשלה בפני דילמה מדינית, דווקא בזמן שהוא בוחן את היחסים עם דוחא",
+      "link": "https://www.maariv.co.il/news/politics/article-1403653",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-29T14:21:46.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/22168373",
+      "title": "יהודה גרין מ\"ווארט\": \"לאן זה הולך?\"",
+      "summary": "כוכב \"ווארט\" העלה סטורי מסקרן שעות ספורות לפני הפרק החדש, ורמז שמשהו בינו לבין מיכל טייב כבר לא כמו שהיה • הוא חושף איזה רגע שינה הכול מבחינתו, אחרי סערת הרזומה • ומה הוא מבטיח שהצופים יגלו כבר הערב",
+      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22168373",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T14:13:49.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/recipes/article/22157856",
+      "title": "הטוויסט הרומני: השדרוג המפתיע לבלינצ'ס הגבינה שלכם",
+      "summary": "במטבח הרומני מכינים את הקלאסיקה האהובה קצת אחרת, עם מילוי שמשלב בין מליחות עדינה, מתיקות וניחוח לימוני • כמה דקות נוספות של הכנה הופכות את הבלינצ'ס למאפה ביתי רך ועשיר • לארוחת בוקר מפנקת, לצד הקפה או כקינוח",
+      "link": "https://www.israelhayom.co.il/food/recipes/article/22157856",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T14:11:02.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/r1jyaqbgml",
       "title": "טבח מזעזע באפריקה: \"ג'יהאדיסטים חטפו 34 נוצרים מכנסייה וערפו את ראשיהם\"",
       "summary": "ארגון קתולי מדווח על מתקפה מזעזעת במוזמביק, ימים לפני חג המולד, שבה מחבלים שמזוהים עם דאעש הסתערו על כנסייה באמצע תפילה, רצחו שניים מול כולם ואז חטפו 50 איש: \"הנשים שוחררו, ומצאנו 34 גברים שראשיהם נערפו\". אלפים ברחו מבתיהם בצל המרד הג'יהאדיסטי: \"ערפו לסבתא שלי את הראש\"",
@@ -39,6 +84,33 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-29T14:09:23.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/travel/aviation/article/22168296",
+      "title": "בגלל עודף משקל: חברת התעופה שהציעה לנוסעים 8,000 דולר לא לטוס",
+      "summary": "כ-50 נוסעים שהיו אמורים לטוס מדאלאס לשנגחאי נשארו מאחור, אחרי שרוחות נגד חזקות שיבשו את התכנון • ההצעה הראשונה עמדה על 200 דולר בלבד, והסכום הסופי לא שולם במזומן",
+      "link": "https://www.israelhayom.co.il/travel/aviation/article/22168296",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T14:08:52.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22168073",
+      "title": "הכדורגלן האגדי ניצל בנס: 4 נהרגו בהתרסקות מטוס מחרידה",
+      "summary": "מטוס של חברת התעופה XEJet התרסק בניגריה בעת שהיה בדרכו לאסוף את ג'יי-ג'יי אוקוצ'ה • טייסת המשנה הייתה היחידה ששרדה את התאונה הטרגית • שחקן העבר בן ה-53 היה בדרכו לאירוע של חברת אנרגיה מפורסמת",
+      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22168073",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T14:08:29.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim/keren-kemach-haredi-employment-report-2026",
+      "title": "המספר שמפתיע: כך כובשים החרדים את ההייטק המבוקש בישראל",
+      "summary": "דו\"ח התעסוקה השנתי חושף מהפכה של ממש: 4,439 מתוך 6,645 הסטודנטים להנדסת תוכנה במה\"ט הם חרדים וחרדיות, שיעור התעסוקה של נשים חרדיות זינק ל-81%, ושכרן קפץ בעשור האחרון בכ-56% (חדשות חרדים)",
+      "link": "https://www.kikar.co.il/haredim/keren-kemach-haredi-employment-report-2026",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-29T14:07:33.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/haredim/keren-kemach-haredi-employment-report-2026",
@@ -66,6 +138,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-29T14:04:48.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/sports-economics/article/22150006",
+      "title": "פרש בגיל 30: הכדורגלן מליגת העל שהפך למולטי מיליונר",
+      "summary": "רועי בקל חלם לשחק כדורגל עד גיל 35, אבל נאלץ לפרוש בגיל 30 בעקבות פציעות • בזמן שחבריו לקבוצה התרכזו בקריירה, הוא רכש דירות, למד משפטים והתכונן ליום שאחרי • כיום הוא מחזיק במלון דירות ביוון, במותג וילות אירוח באילת ועוסק ביזמות נדל\"ן • מדור חדש: \"איפה הם היום?\"",
+      "link": "https://www.israelhayom.co.il/sport/sports-economics/article/22150006",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T14:02:05.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1403643",
@@ -258,6 +339,15 @@
     },
     {
       "id": "walla:https://www.walla.co.il/tech/privacy-and-security/383968456",
+      "title": "מה קורה אם הכסף ייחסם? הבהלה העולמית בבנקים",
+      "summary": "בהולנד מתעכבים תשלומי קצבאות, ביפן בנק ענק ישבית שירותים ל-54 שעות ובסינגפור נגנב כסף מחשבונות לקוחות. ברקע, הבינה המלאכותית מאיצה את יכולות התקיפה של ההאקרים",
+      "link": "https://www.walla.co.il/tech/privacy-and-security/383968456",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-29T13:40:48.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/tech/privacy-and-security/383968456",
       "title": "חרדה במערכת הבנקאית: \"סוכני AI\" כבר פרצו ל-54 בנקים",
       "summary": "בהולנד מתעכבים תשלומי קצבאות, ביפן בנק ענק ישבית שירותים ל-54 שעות ובסינגפור נגנב כסף מחשבונות לקוחות. ברקע, הבינה המלאכותית מאיצה את יכולות התקיפה של ההאקרים",
       "link": "https://www.walla.co.il/tech/privacy-and-security/383968456",
@@ -417,6 +507,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-29T13:13:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/military/383968334",
+      "title": "קרב בלימה? המבחן הגדול של המינוי הכי נפיץ בצה\"ל",
+      "summary": "האלוף דן נוימן ייכנס לתפקידו כשברקע ביקורת על הרמטכ\"ל, שחיקת המילואימניקים וחשש מעזיבת אנשי קבע. השאלה היא האם יגבה את זמיר או יחריף את הטון",
+      "link": "https://www.walla.co.il/news/military/383968334",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-29T13:07:00.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/military/383968334",
@@ -31314,141 +31413,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-24T14:33:39.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383967661",
-      "title": "שרת התחבורה החליטה: זה יהיה יו\"ר רכבת ישראל החדש",
-      "summary": "טרנר הודיע היום לפלור - המזוהה עם השרה הקודמת רגב - על סיום תפקידו. מדובר בצעד ראשון לשיקום הרכבת, שמצויה במשבר ניהולי ותקלות אקוטיות רבות בשנים האחרונות",
-      "link": "https://www.walla.co.il/news/israel/383967661",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-24T14:30:53.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1402142",
-      "title": "יאיר גולן קבע שאריה דורון לא יישאר, בכירים במשטרה: המפכ\"ל מגבה",
-      "summary": "אחרי שיאיר גולן הצהיר בחדשות 12 כי אריה דורון לא יוכל להמשיך בתפקידו, קצינים בכירים במשטרה הביעו בו תמיכה. גורמים מייחסים לו מסר תקיף בשיחות סגורות, אך הוא מכחיש את הדברים",
-      "link": "https://www.maariv.co.il/news/law/article-1402142",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-24T14:30:08.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1402142",
-      "title": "יאיר גולן רצה להדיח את דובר המשטרה - בארגון מגבים: \"לא יכול להתערב\"",
-      "summary": "אחרי שיאיר גולן הצהיר בחדשות 12 כי אריה דורון לא יוכל להמשיך בתפקידו, קצינים בכירים במשטרה הביעו בו תמיכה. גורמים מייחסים לו מסר תקיף בשיחות סגורות, אך הוא מכחיש את הדברים",
-      "link": "https://www.maariv.co.il/news/law/article-1402142",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-24T14:30:08.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim/deri-slams-yinon-magal-knesset",
-      "title": "פרוש יוצא למתקפה חריפה נגד ינון מגל: \"לא אתה שלחת אותי לכנסת\"",
-      "summary": "ח\"כ מאיר פרוש בתגובה לסרטון שפרסם איש התקשורת ינון מגל: \"לא אתה שלחת אותי לכנסת, ולא ממך אני מקבל הנחיות\" - ומבהיר כי ימשיך לפעול אך ורק לפי הוראות גדולי ישראל | הדברים המלאים (חדשות)",
-      "link": "https://www.kikar.co.il/haredim/deri-slams-yinon-magal-knesset",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-24T14:28:06.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/films/article/22135217",
-      "title": "במאי \"הנוקמים\" מסביר את הכישלון - וזה מביך",
-      "summary": "המבקרים קטלו את \"הנוקמים: עלייתו של ד\"ר דום\" וג'ו רוסו, שביים את הסרט לצד אחיו, ניסה לספק הסבר לחוסר שביעות הרצון • אלא שבניגוד למצופה, הוא הודה בלי למצמץ בטעות הגדולה שהם עשו",
-      "link": "https://www.israelhayom.co.il/culture/films/article/22135217",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T14:27:41.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/yeshiva-world/ramat-eshkol-yeshiva-marks-20-years-new-building",
-      "title": "20 שנה של פריחה: ישיבת \"רמת אשכול\" חנכה את הבניין החדש וכינסה את בוגריה",
-      "summary": "בשמחה ובהודיה נערך מעמד חנוכת הבניין החדש של ישיבת \"רמת אשכול\", בנשיאות הרב יעקב בן נאים ובראשות ראש הישיבה הרב שלום בן נאים, בשילוב כינוס בוגרים מרגש לרגל 20 שנות היווסדה של הישיבה | גדול היה המעמד לכבודה של תורה (עולם הישיבות)",
-      "link": "https://www.kikar.co.il/yeshiva-world/ramat-eshkol-yeshiva-marks-20-years-new-building",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-24T14:26:22.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383967658",
-      "title": "בנט חושף את ההסכם שלא יצא לפועל: \"הצד של איזנקוט נסוג\"",
-      "summary": "במפגש עם סטודנטים חשף בנט כי גיבש מסמך סיכום להקמת ממשלת אחדות ברוטציה בין איזנקוט לנתניהו, שאף הסכים לכהן שני, אך לטענתו הצד של איזנקוט חזר בו",
-      "link": "https://www.walla.co.il/news/politics/383967658",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-24T14:23:38.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/hasidism/kehilat-keren-or-marks-hilula",
-      "title": "ממשיך דרכו של רבי נחמן: בקהילת \"קרן אור\" ציינו את הילולת מפיץ המעיינות",
-      "summary": "בקהילת ברסלב \"קרן אור\" ציינו את הילולת הרה\"ק רבי נתן מברסלב זי\"ע, תלמידו המובהק של הרה\"ק רבי נחמן מברסלב וממשיך דרכו להפצת ספריו ומשנתו בעולם | במהלך הסעודה התכנסו חסידים ואנשי מעשה, ושמעו דברי נועם לזכרו של בעל ההילולא, תוך העלאת מורשתו הכבירה בהדפסת והפצת ספרי ברסלב לדורות (חסידים)",
-      "link": "https://www.kikar.co.il/hasidism/kehilat-keren-or-marks-hilula",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-24T14:22:38.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22135035",
-      "title": "גבר על תאילנד וסיישל: גן העדן האירופי שהוכתר ליעד החופים הטוב בעולם",
-      "summary": "לגונות בצבע טורקיז, רצועות חול שנראות כאילו נלקחו מהקריביים, מערות ימיות ומעיינות חמים בלב ההרים • בפעם השלישית ברציפות, יעד בדרום אירופה קטף את התואר הנחשק • עם חזרתה הצפויה של חברת תעופה זרה לישראל, גם הדרך אליו צפויה להפוך לנוחה יותר",
-      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22135035",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T14:19:53.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22135288",
-      "title": "ליאל כהן מ\"ווארט\": \"זה ההזרקות, לא אני\"",
-      "summary": "אחרי שהביעה רק אתמול זעזוע ממראה פניה בעקבות ההזרקות האינטנסיביות שערכה, כוכבת \"ווארט\" התייחסה להערה שנכתבה לה בפרטי",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22135288",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T14:19:26.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22135288",
-      "title": "ליאל כהן: \"זה ההזרקות, לא אני\"",
-      "summary": "אחרי שהביעה רק אתמול זעזוע ממראה פניה בעקבות ההזרקות האינטנסיביות שערכה, כוכבת \"ווארט\" התייחסה להערה שנכתבה לה בפרטי",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22135288",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T14:19:26.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22135392",
-      "title": "בגלל חריגות של חומרי הדברה: התבלין האהוב יורד מהמדפים",
-      "summary": "בדיקת שירות המזון מחוז מרכז מצאה חריגות בשאריות חומרי הדברה בזעתר אסלי באריזת 100 גרם • החברה אוספת את המוצר מדרכי השיווק בתיאום עם משרד הבריאות • \"הציבור מתבקש שלא לצרוך את המוצר\", נמסר בהודעה, ומי שמחזיק באריזה כזו בבית צריך לבדוק את פרטיה",
-      "link": "https://www.israelhayom.co.il/news/local/article/22135392",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T14:18:48.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/finance/consumption/383967657",
-      "title": "כל מה שיתייקר ב-1 בינואר - והדרך להציל מאות שקלים",
-      "summary": "בדיוק בעוד שבוע ייכנסו לתוקף עדכוני התעריפים בחשמל, במים ובארנונה, ובמקביל תימשך השחיקה בתלוש השכר. וואלה עושה סדר בגל ההתייקרויות של 2027 - וגם נותנת לכם את המהלכים הפשוטים שיקזזו את הנזק לכיס",
-      "link": "https://www.walla.co.il/finance/consumption/383967657",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-24T14:17:41.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22134932",
-      "title": "באופן מיידי: השחקן שעוזב את מכבי תל אביב",
-      "summary": "הצהובים הודיעו כי עמית עבו יעזוב את הקבוצה בהחלטה משותפת - פחות משנה אחרי שחתם לעונה וחצי • הרכז מיעט לקבל דקות מעודד קטש ורשם רק ארבע הופעות העונה בליגה",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22134932",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T14:17:11.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/hasidism/great-miracle-four-years-rabbi-schechter-family",
-      "title": "ארבע שנים לנס הגדול | הגרי\"מ שכטר ומשפחתו הודו לבורא עולם",
-      "summary": "ברוב עם ובהתרגשות רבה ערך הגה\"צ רבי יעקב מאיר שכטר, זקן רבני ברסלב, את סעודת ההילולא המרכזית לזכרו של הרה\"ק רבי נתן מברסלב זי\"ע, בהיכל קהילת \"נועם השם\" בירושלים. יחד עם קהל עדתו אשר הודו להשי\"ת על כל הטוב והחסד, כאשר השנה מציינים ארבע שנים מאז שב הגרי\"מ לחיק משפחתו בבריאות איתנה ובחסדי הבורא יתברך (חסידים)",
-      "link": "https://www.kikar.co.il/hasidism/great-miracle-four-years-rabbi-schechter-family",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-24T14:16:13.000Z"
     }
   ]
 }
