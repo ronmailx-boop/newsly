@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T19:31:05.721Z",
+  "updatedAt": "2026-12-29T19:46:10.381Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,42 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/bnei-brak-stabbing-investigation",
+      "title": "הדקירה בבני ברק: כיווני החקירה שנבדקים - ומה שגילו במצלמות האבטחה",
+      "summary": "המשטרה מסרה כי כלל כיווני החקירה נבדקים בחקירת אירוע הדקירה בלב בני ברק הערב | בתיעוד ממצלמות האבטחה נראה הדוקר פוגע באברך בלבד ונמלט מבלי לפגוע בעומדים לצידו באותם רגעים (בארץ)",
+      "link": "https://www.kikar.co.il/haredim-news/bnei-brak-stabbing-investigation",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-29T19:34:45.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/opinions/article/22171287",
+      "title": "אי השוויון הוא מס כבד - שכולנו משלמים",
+      "summary": "תעודת הזהות הגיאוגרפית של ילדים קובעת לאן הם יגיעו - בשנת 2027 הגיע הזמן לשנות את זה • האחריות שלנו כמנהלים, כקהילות וכאזרחים היא לדרוש כלים, להושיט יד למי שעדיין סוחבים את משקעי השנים האחרונות, ולהזכיר לעצמנו שהכישרון נמצא בכל פינה במדינה",
+      "link": "https://www.israelhayom.co.il/opinions/article/22171287",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T19:24:49.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22171206",
+      "title": "הפנייה הדחופה ליעקב אשר: עצירת גיוס עובדים זרים עלולה לייקר את הדירות",
+      "summary": "התאחדות תאגידי כוח האדם הזר בענף הבנייה דורשת מסגן שר הפנים לחדש את האפשרות להביא עובדים לישראל באמצעות חברות פרטיות • כ־4,000 בקשות ממתינות לאישור, וב־1 בינואר צפויה להיפסק הבאת העובדים במסלול זה מהודו ומסרי לנקה • בהתאחדות מזהירים מפני החרפת המחסור בכוח אדם ועיכובים בפרויקטים לאומיים, ובהם המטרו",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22171206",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T19:20:28.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383968511",
+      "title": "אחרי \"אחמד טיבי התבלבל\": טלי גוטליב מכה שוב עם \"יונתן הקטן\"",
+      "summary": "אחרי שהשיר שהקדישה לח\"כ אחמד טיבי הפך לוויראלי ברשתות החברתיות, חברת הכנסת מהליכוד סיפקה אמש מופע נוסף במליאה, הפעם על חשבונו של יונתן שלו",
+      "link": "https://www.walla.co.il/news/israel/383968511",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-29T19:18:04.000Z"
+    },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/opinions/article/22171242",
       "title": "לא על הכיסאות נלחמנו, אלא על המדינה",
@@ -78,12 +114,30 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1403735",
+      "title": "טראמפ כבר גיבש מתווה לאיראן: המהלך של איזנקוט",
+      "summary": "שבוע לאחר פגישת איזנקוט וטראמפ, ניצן אלון ייפגש עם סגן הנשיא ואנס ועם סטיב ויטקוף. במוקד השיחות: גיבוש אסטרטגיה משותפת מול איראן והניסיון הישראלי להשפיע על המתווה האמריקני להסדר עם טהראן",
+      "link": "https://www.maariv.co.il/news/world/article-1403735",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-29T19:01:57.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1403735",
       "title": "אחרי פסגת טראמפ ואיזנקוט: סבב שיחות חדש על איראן",
       "summary": "שבוע לאחר פגישת איזנקוט וטראמפ, ניצן אלון ייפגש עם סגן הנשיא ואנס ועם סטיב ויטקוף. במוקד השיחות: גיבוש אסטרטגיה משותפת מול איראן והניסיון הישראלי להשפיע על המתווה האמריקני להסדר עם טהראן",
       "link": "https://www.maariv.co.il/news/world/article-1403735",
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-29T19:01:57.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22170558",
+      "title": "חי מהיורוליג: הפועל תל אביב - מכבי תל אביב 21:28",
+      "summary": "הדרבי הראשון של סרג'יו סקאריולו כמאמן האדומים • הצהובים עצרו את רצף ההפסדים ביורוליג, אבל הגיעו עם סגל חסר ובתקופה רעה • זהו המפגש החמישי העונה בין הקבוצות - המאזן עד כה 1:3 צהוב",
+      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22170558",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T18:55:39.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22170558",
@@ -483,6 +537,15 @@
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22170668",
+      "title": "חי מליגת העל: בית\"ר ירושלים - בני סכנין 0:1",
+      "summary": "מחזור 16: משחק מתוח מאוד בטדי • נאנא אנטווי עשה צדק עם המשחק והעלה את המארחת ליתרון (60) • ג'ונבוסקו קאלו כבש בדקה ה-48 ורץ לחגוג עם דגל ישראל, אך החלוץ ביצע עבירה במהלך וה-VAR פסל את השער",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22170668",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-29T17:53:38.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22170668",
       "title": "חי מליגת העל: בית\"ר ירושלים - בני סכנין 0:0",
       "summary": "מחזור 16: משחק מתוח מאוד בטדי • ג'ונבוסקו קאלו כבש בדקה ה-48 ורץ לחגוג עם דגל ישראל, אך החלוץ ביצע עבירה במהלך וה-VAR פסל את השער",
       "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22170668",
@@ -525,6 +588,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-29T17:45:01.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3880991",
+      "title": "הכישרון בן ה-17 כבש בבכורה, מכבי חיפה במשחק רב-שערים",
+      "summary": "אמיאן (11) סידר למארחת ליתרון, סייף נפצע (14) וחלאילי שנכנס במקומו היה אחראי למהלך שהוביל לשוויון מעצמי של מוסונדה (20)",
+      "link": "https://sports.walla.co.il/item/3880991",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-29T17:45:00.000Z"
     },
     {
       "id": "walla:https://sports.walla.co.il/item/3880991",
@@ -1580,21 +1652,21 @@
       "pubDate": "2026-12-29T15:12:20.000Z"
     },
     {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96957",
-      "title": "טראמפ: האיראנים משתוקקים להסכם, אך איומי הדמוקרטים מרחיקים אותו",
-      "summary": "הנשיא טראמפ אמר כי האיראנים משתוקקים להסכם, אולם איומי המפלגה הדמוקרטית על המפלגה הרפובליקנית מרחיקים את ההסכם ונותנים תקווה למשטר האיראני. לדבריו, אילו הייתה אחדות בין המפלגות האמריקאיות, המלחמה כבר הייתה מסתיימת.",
-      "link": "https://www.kikar.co.il/scoop-news/96957",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-29T15:12:18.000Z"
-    },
-    {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1403667",
       "title": "מירב כהן נגד אלמוג כהן: \"ניסה להלך אימים על משפחתי\"",
       "summary": "יו\"ר הוועדה לביטחון לאומי הגישה קובלנה נגד ח\"כ אלמוג כהן בטענה להתנהגות מאיימת ולהצהרה כי יפרסם את כתובת ביתה. במקביל, רדיו 103FM הודיע שלא יראיין אותו עד שיתנצל בפני ח\"כ ניר חג'בי",
       "link": "https://www.maariv.co.il/news/politics/article-1403667",
       "source": "מעריב",
       "sourceKey": "maariv",
+      "pubDate": "2026-12-29T15:12:18.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/96957",
+      "title": "טראמפ: האיראנים משתוקקים להסכם, אך איומי הדמוקרטים מרחיקים אותו",
+      "summary": "הנשיא טראמפ אמר כי האיראנים משתוקקים להסכם, אולם איומי המפלגה הדמוקרטית על המפלגה הרפובליקנית מרחיקים את ההסכם ונותנים תקווה למשטר האיראני. לדבריו, אילו הייתה אחדות בין המפלגות האמריקאיות, המלחמה כבר הייתה מסתיימת.",
+      "link": "https://www.kikar.co.il/scoop-news/96957",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
       "pubDate": "2026-12-29T15:12:18.000Z"
     },
     {
@@ -31548,51 +31620,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-24T19:49:04.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96160",
-      "title": "אף מפגין מהימין לא הגיע לטייבה; ההפגנה מול ביתו של טיבי לא תוכננה",
-      "summary": "העיתונאי מחמד מג'אדלה טוען כי אף מפגין מהימין לא הגיע לטייבה, וכי לא תוכננה כלל הפגנה מול ביתו של ח\"כ אחמד טיבי. לדבריו, הסערה נוצרה בעקבות פרסום ברשתות החברתיות שהוכן באמצעות בינה מלאכותית.",
-      "link": "https://www.kikar.co.il/scoop-news/96160",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-24T19:44:08.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96159",
-      "title": "הפרת סדר בירושלים: המשטרה פיזרה מפרי סדר מציר בגין",
-      "summary": "כוחות המשטרה פיזרו את מפרי הסדר מציר בגין בירושלים והחזירו את התנועה לסדרה. התאונה שהתרחשה במקום אינה קשורה להפרת הסדר, ומדובר בתאונה עצמית.",
-      "link": "https://www.kikar.co.il/scoop-news/96159",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-24T19:44:05.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22137086",
-      "title": "כמעט סנסציה בגביע המדינה: עירוני טבריה שרדה רק בפנדלים",
-      "summary": "מכבי קריית מלאכי גררה את הקבוצה מליגת העל לדו קרב מהנקודה הלבנה - שם גד עמוס עצר פעמיים • מכבי בני ריינה מחקה פיגור של שני שערים ועלתה לשמינית הגמר, גם מכבי הרצליה, הפועל עכו ומכבי קריית גת בשלב הבא",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22137086",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T19:43:34.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22137891",
-      "title": "קווין דוראנט חסר מעצורים: \"מטרת חיי הייתה להשתין עליכם\"",
-      "summary": "שחקני העבר של קליבלנד קאבלירס נזכרו במעבר של הכוכב לגולדן סטייט ווריורס: \"למה שיעשה דבר כזה?\" • הפורוורד הוותיק לא נשאר חייב והגיב בבוטות: \"לא רציתי לראות אותם מחייכים ושותים שמפניה שוב\"",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22137891",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T19:37:13.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/22137985",
-      "title": "ערן זהבי במסר חריף: \"מקווה שנתעורר לפני שיהיה מאוחר\"",
-      "summary": "מלך שערי נבחרת ישראל בכל הזמנים שיתף תיעוד של הקריאות נגד תומכי איתמר בן גביר בטייבה • \"אנחנו צריכים להתבייש כמדינה\"",
-      "link": "https://www.israelhayom.co.il/sport/offside/article/22137985",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T19:36:33.000Z"
     }
   ]
 }
