@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T19:46:10.381Z",
+  "updatedAt": "2026-12-29T20:01:07.033Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "maariv:https://www.maariv.co.il/news/israel/article-1403756",
+      "title": "\"היא חלמה בגדול\": אמילי אלפסי היא ההרוגה בתאונת הטרקטורון בגאורגיה",
+      "summary": "אמילי אלפסי, בת 22 מאשדוד ואם לפעוט בן שנה וחצי, נהרגה כשטרקטורון התהפך בבטומי שבגאורגיה. אחותה אלינה: \"לא מפסיקים לשאול את עצמנו אם אפשר היה להציל את החיים שלה\"",
+      "link": "https://www.maariv.co.il/news/israel/article-1403756",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-29T19:57:22.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/news/balfour-residence-eisenkot-tour-netanyahu",
+      "title": "אנשי איזנקוט הגיעו לסיור במעון הרשמי בבלפור - ונדהמו ממה שראו",
+      "summary": "אנשי ראש הממשלה נדהמו מהעיצוב היוקרתי במעון בבלפור ומתכוונים לשנות אותו. במקביל בלשכה זועמים שנתניהו מסרב לפנות בינתיים את הדירה (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/news/balfour-residence-eisenkot-tour-netanyahu",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-29T19:47:23.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1403753",
+      "title": "טראמפ דוחף להסכם עם סוריה, אבל לאיזנקוט יש בעיה גדולה",
+      "summary": "שבוע אחרי פגישת איזנקוט וטראמפ בפלורידה, ארה\"ב מאשרת למעריב כי המגעים נמשכים, אך נמנעת מלחשוף את הצעד הבא. בין ירושלים לדמשק נותרה מחלוקת רגישה שעשויה להכריע את עתיד המהלך",
+      "link": "https://www.maariv.co.il/news/world/article-1403753",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-29T19:46:51.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/haredim-news/bnei-brak-stabbing-investigation",
       "title": "הדקירה בבני ברק: כיווני החקירה שנבדקים - ומה שגילו במצלמות האבטחה",
@@ -588,6 +615,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-29T17:45:01.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3880991",
+      "title": "גולאסו ליהלום החדש: צפו בחמישייה המלהיבה של מכבי חיפה",
+      "summary": "אמיאן (11) סידר למארחת ליתרון, סייף נפצע (14) וחלאילי שנכנס במקומו היה אחראי למהלך שהוביל לשוויון מעצמי של מוסונדה (20)",
+      "link": "https://sports.walla.co.il/item/3880991",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-29T17:45:00.000Z"
     },
     {
       "id": "walla:https://sports.walla.co.il/item/3880991",
@@ -5952,6 +5988,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-29T06:57:18.000Z"
+    },
+    {
+      "id": "walla:https://food.walla.co.il/item/3880942",
+      "title": "ראמן או מרק בצל צרפתי בכיכר לחם? אלה המרקים הכי טובים בארץ",
+      "summary": "מרק בצל בכיכר לחם, ראמן עם פטנט למשלוחים וקובה חמוסטה מיתולוגית: יצאנו לחפש את הקערות הכי חמות ומנחמות בארץ, ולכם רק נשאר לפתח קרייבינג ולהתייצב עם כף שלופה",
+      "link": "https://food.walla.co.il/item/3880942",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-29T06:57:00.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22163966",
@@ -31557,69 +31602,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-24T20:01:16.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96163",
-      "title": "איזנקוט שוחח עם מנהיג הדמוקרטים בקונגרס: אפעל להבטחת תמיכה אמריקנית רחבה בישראל",
-      "summary": "איזנקוט שוחח עם מנהיג המפלגה הדמוקרטית בקונגרס. \"בכוונתי לפעול כדי להבטיח תמיכה אמריקנית רחבה בישראל\", אמר.",
-      "link": "https://www.kikar.co.il/scoop-news/96163",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-24T19:55:04.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/22138033",
-      "title": "הזירה הסורית זקוקה להסדרה במתכונת חדשה",
-      "summary": "טראמפ רואה בא-שרע \"בחור טוב\", אבל לישראל יש סיבה רצינית לחשוד בו • הסכם 1701 והפרדת הכוחות מ-1974 כבר הוכיחו מה קורה כש\"סוגרים זירה\" • במקום גבול של מלחמה קרה, ישראל צריכה לדרוש הסדר שבנוי על סיוע הומניטרי לכפרי הגבול ועל עמידה בהתחייבות לדרוזים",
-      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22138033",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T19:53:52.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96162",
-      "title": "הפרת סדר בירושלים: שני מתפרעים נעצרו, אחד מהם רעול פנים",
-      "summary": "שוטרים עצרו בירושלים שני חשודים בהפרת הסדר הציבורי ובאי-ציות להוראות השוטרים, ואחד מהם היה רעול פנים. הכוחות ממשיכים לפזר מפרי סדר החוסמים צירים ותוקפים שוטרים. השניים הועברו להמשך טיפול וחקירה.",
-      "link": "https://www.kikar.co.il/scoop-news/96162",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-24T19:53:11.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/hyz11hyowme",
-      "title": "דיווחים: לפחות חמישה הרוגים בתקיפת שני כלי רכב בעיראק",
-      "summary": "כלי תקשורת במדינה דיווחו על תקיפה שכוונה לעבר גורמים מהמיליציות הפרו איראניות במדינה. בתחילת השבוע דווח על חיסולם של אנשי משמרות המהפכה שפעלו בעיראק",
-      "link": "https://www.ynet.co.il/news/article/hyz11hyowme",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-24T19:51:07.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/hj8vreozme",
-      "title": "ליברמן: \"לנתניהו ולמשמרות המהפכה מטרה זהה - הקרסת ישראל\"",
-      "summary": "את ההתבטאות השמיע שר הביטחון אחרי הודעת שב\"כ על כך שאיראן מנסה לנצל את מחאות האופוזיציה ולנצל ישראלים בחסותן. בארגון בוחנים בין השאר אם לאיראנים יש קשר לקריאה ליהודים להפגין בטייבה - מהלך שהוציא המוני ערבים לכניסה לעיר כדי למנוע את המחאות. הליכוד בתגובה לליברמן: \"עדיף שישתוק\"",
-      "link": "https://www.ynet.co.il/news/article/hj8vreozme",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-24T19:50:47.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22138046",
-      "title": "בעקבות פרשת ההימורים: מאמנו לשעבר של דני אבדיה בבקשה חריגה",
-      "summary": "עורכי דינו של צ'ונסי בילאפס ביקשו להעביר שאלון למועמדים לשמש מושבעים במשפטו, מחשש שהסיקור התקשורתי הנרחב יפגע בסיכוייו לזכות במשפט הוגן • התביעה מתנגדת לבקשה",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22138046",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-24T19:50:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96161",
-      "title": "נהג שתועד שולף אקדח ומשתמש בתרסיס דאודורנט ברחובות נעצר לחקירה",
-      "summary": "שוטרי מחוז מרכז עיכבו לחקירה נהג שתועד משתמש בתרסיס דאודורנט ושולף אקדח בעיר רחובות. הנהג הובא לחקירה בתחנת המשטרה, ואקדחו, המוחזק ברישיון, נתפס על ידי השוטרים. נסיבות האירוע נבדקות.",
-      "link": "https://www.kikar.co.il/scoop-news/96161",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-24T19:49:04.000Z"
     }
   ]
 }
