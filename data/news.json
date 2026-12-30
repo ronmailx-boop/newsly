@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:15:52.572Z",
+  "updatedAt": "2026-12-30T15:31:10.773Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,13 +32,40 @@
   ],
   "items": [
     {
-      "id": "kikar:https://www.kikar.co.il/israel-news/girl-buys-hallucinogen-telegram-aftermath",
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1404040",
+      "title": "איזנקוט נפגש איתו בארבע עיניים - ובקואליציה מעריכים שמצאו את עידית סילמן הבאה",
+      "summary": "בקואליציה חוששים משידור חוזר של פרשת עידית סילמן, ובליכוד מנסים לנצל את התסיסה בישר. איזנקוט נועד עם אליסף פרץ, שהחשש מפני צעדיו מעכב את המיזוג עם ששת פורשי בנט",
+      "link": "https://www.maariv.co.il/news/politics/article-1404040",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-30T15:25:14.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/hjg249mfml",
+      "title": "במשטרה ביקשו לפתוח 132 חקירות הסתה, הבכיר הודה: \"רף אלימות כזה לא ראיתי\"",
+      "summary": "פרסום ראשון: המשטרה חשפה בוועדה לביטחון פנים בכנסת כי הוגשו 116 בקשות לאישור פתיחת חקירה על חשד להסתה לאלימות, ו-16 נוספות על חשד להסתה לגזענות. נצ\"מ דודי כץ מאגף החקירות הדגיש את רף האלימות החריג: \"הייתי במהומות אוקטובר, דבר כזה לא ראיתי\"",
+      "link": "https://www.ynet.co.il/news/article/hjg249mfml",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-30T15:20:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/teen-hospitalized-illegal-weight-loss-injection",
       "title": "נערה קנתה \"זריקת הזייה\" בטלגרם - וזה מה שקרה לה לאחר מכן",
       "summary": "נערה שרכשה זריקת הרזיה פיראטית דרך הטלגרם אושפזה באסותא אשדוד עם דלקת בלבלב, לאחר שהזריקה לעצמה חומר המשווק כרטאטרוטייד שטרם אושר לשיווק. המקרה מצטרף לאזהרה חמורה של משרד הבריאות בעקבות אשפוזן של שתי צעירות נוספות שרכשו את החומר הלא חוקי דרך מאמן כושר וברשת, ופיתחו תופעות לוואי קשות (בריאות)",
-      "link": "https://www.kikar.co.il/israel-news/girl-buys-hallucinogen-telegram-aftermath",
+      "link": "https://www.kikar.co.il/israel-news/teen-hospitalized-illegal-weight-loss-injection",
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-30T15:15:22.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22177005",
+      "title": "אישה בת 33 נדקרה בתל אביב; הרקע לאירוע פלילי",
+      "summary": "הצעירה נפצעה באורח בינוני ברחוב המח\"ל בעיר ופונתה לבית החולים שיבא בתל השומר, כשהיא סובלת מפציעות חודרות • המשטרה פתחה בחקירה ופועלת לאיתור החשודים במעשה",
+      "link": "https://www.israelhayom.co.il/news/crime/article/22177005",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T15:15:06.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/scoop-news/97145",
@@ -174,6 +201,24 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-30T15:10:24.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/article/22177214",
+      "title": "רשת הסופרים המיתולוגית משנות ה-90 חזרה - ופתחה 2 סניפים",
+      "summary": "מי שגדל בשנות ה-90 זוכר את הסלוגן \"קונים חכם, קונים בזול\", ועכשיו היפר נטו של שופרסל חוזרת • איפה נפתחו שני הסניפים הראשונים, מה קרה למחירים אחרי שהוחלף השילוט, ובאילו רשתות אותו סל קניות עדיין עולה פחות",
+      "link": "https://www.israelhayom.co.il/lifestyle/article/22177214",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T15:06:41.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/health/article/22176954",
+      "title": "נערה קנתה זריקת הרזיה בטלגרם - ואושפזה באשדוד עם דלקת בלבלב",
+      "summary": "הנערה הגיעה לאסותא אשדוד כשהיא סובלת מכאבי בטן ומהקאות, ואובחנה אצלה דלקת בלבלב • לאחר טיפול במחלקת הילדים היא שוחררה לביתה, והבקבוקון שרכשה הועבר לבדיקת משרד הבריאות • הרופאים מזהירים: \"מה שמטריד במיוחד במקרה הזה הוא הנגישות של חומרים מסוג זה לבני נוער\"",
+      "link": "https://www.israelhayom.co.il/health/article/22176954",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T14:57:22.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/health/article/22176954",
@@ -330,6 +375,15 @@
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/rkfvu9ffxe",
+      "title": "תקיפה חריגה בצפון לבנון: צה\"ל תקף אוטובוס במרחק כ-130 ק\"מ מהגבול",
+      "summary": "יממה אחרי הדיווח ב\"ניו יורק טיימס\" על כך שחיזבאללה ניצל את הכאוס בסוריה לטובת שיקומו, צה\"ל תקף בטריפולי שבצפון לבנון. היעד: אוטובוס עם לוחית רישוי סורית שנשא אמל\"ח שיועד לארגון הטרור, שהשתמש בעיר הסונית כניסיון הסוואה. צה\"ל: \"לא נאפשר לחיזבאללה לבנות מחדש את כוחו הצבאי\"",
+      "link": "https://www.ynet.co.il/news/article/rkfvu9ffxe",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-30T14:37:34.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/rkfvu9ffxe",
       "title": "תקיפה חריגה בלבנון: צה\"ל תקף אוטובוס במרחק כ-130 ק\"מ מהגבול | תיעוד",
       "summary": "יממה אחרי הדיווח ב\"ניו יורק טיימס\" על כך שחיזבאללה ניצל את הכאוס בסוריה לטובת שיקומו, צה\"ל תקף בטריפולי שבצפון לבנון. היעד: אוטובוס עם לוחית רישוי סורית שנשא אמל\"ח שיועד לארגון הטרור, שהשתמש בעיר הסונית כניסיון הסוואה. צה\"ל: \"לא נאפשר לחיזבאללה לבנות מחדש את כוחו הצבאי\"",
       "link": "https://www.ynet.co.il/news/article/rkfvu9ffxe",
@@ -354,6 +408,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-30T14:35:23.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22177204",
+      "title": "איך להתלבש בחורף: ג’קטים, מעילים ושכבות לכל יום",
+      "summary": "יש בוקר אחד בשנה שבו משהו משתנה. את יוצאת מהבית עם החולצה שליוותה אותך כל הסתיו, ומרגישה את האוויר מכה בך. ופתאום מתברר שהארון, שנראה רק אתמול מלא לגמרי, לא באמת מוכן לחורף.",
+      "link": "https://www.israelhayom.co.il/mumlazim/article/22177204",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T14:33:58.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/welfare/article/22176529",
@@ -453,6 +516,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-30T14:25:04.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1404002",
+      "title": "טורקיה היא צינור החמצן של חמאס – וישראל ממשיכה לעצום עיניים | עמית יגור",
+      "summary": "40 אלף פקידים, 10,000 שוטרים והנהגה שזוכה למקלט בטורקיה: בזמן שישראל וארה\"ב מקדמות הסדרים אזוריים, חמאס פועל לשמר את כוחו ולהמתין לסיום כהונת טראמפ",
+      "link": "https://www.maariv.co.il/news/opinions/article-1404002",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-30T14:23:13.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/opinions/article-1404002",
@@ -696,6 +768,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-30T13:41:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/22176395",
+      "title": "צעד כחלק מהשיח המדיני? ישראל החזירה את גופות המחבלים שניסו לחדור מסוריה",
+      "summary": "שלושה שבועות לאחר שניסו להיכנס לשטח ישראל, הוחזרו גופות המחבלים • המהלך מגיע על רקע נכונותו של ראש הממשלה לקדם הידברות עם סוריה לבקשת טראמפ • האם מדובר במחווה לקראת פתיחת שיחות בין המדינות?",
+      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22176395",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T13:39:54.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/22176395",
@@ -1146,6 +1227,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-30T12:29:47.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/entertainment/music/383968621",
+      "title": "הוא התחיל בקבוצות וואטסאפ, עכשיו הוא ממלא את מנורה",
+      "summary": "השיחה עם אסף אמדורסקי התיישנה כמו חלב, הלהיטים כבשו את המצעדים והכרטיסים למנורה נחטפו תוך שעה. אבל מאחורי שנת הפריצה של אופק אדנק מסתתר סיפור לא ייאמן",
+      "link": "https://www.walla.co.il/entertainment/music/383968621",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-30T12:25:55.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/world-news/animal-pupil-shapes-explained",
