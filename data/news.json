@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T11:31:16.731Z",
+  "updatedAt": "2026-12-30T11:46:09.016Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,60 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/hj5trwmmmx",
+      "title": "יו\"ר ועדת החוקה למשפחות שכולות והלומי קרב: זמן הדיבור שלכם בדיונים יוגבל",
+      "summary": "ח\"כ יאיא פינק הודיע כי למשפחות שכולות והלומי קרב תינתן רשות דיבור של 20 דקות בפתח כל דיון. לטענתו, \"זה יאפשר דיון יעיל ומכבד\". הדוברים יצטרכו להירשם מראש, ולכל אחד יינתנו 3 דקות",
+      "link": "https://www.ynet.co.il/news/article/hj5trwmmmx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-30T11:37:36.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim/bnei-brak-stabbing-suspect-psychiatric",
+      "title": "הדקירה אמש בבני ברק | החשוד בחקירה: \"יש לי בנאדם בראש שאמר לי\"",
+      "summary": "החשוד בן ה-37 בדקירת האברך בבני ברק טען כי פנה לעזרה נפשית שבועיים קודם וסורב • \"הקול בראש אמר לי במי לפגוע\" | מעצרו הוארך עד מחר (חרדים)",
+      "link": "https://www.kikar.co.il/haredim/bnei-brak-stabbing-suspect-psychiatric",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-30T11:35:56.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/israel/article-1403957",
+      "title": "על הכוונת של ועדת הכלכלה: המאבק בתאונות הדרכים",
+      "summary": "ועדת הכלכלה של הכנסת בראשות ח\"כ ואליד אלהואשלה (רע\"מ), פתחה היום את דיוניה בכנסת ה־26 בישיבה שמטרתה היא לעצור את הקטל בדרכים: \"המטרה שלנו היא לשים את הנושא הזה על סדר היום\"",
+      "link": "https://www.maariv.co.il/news/israel/article-1403957",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-30T11:33:39.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/political-news/peretz-yashar-faction-split-merger",
+      "title": "החשש בקואליציה: ח\"כ אליסף פרץ עשוי לנצל את המיזוג - ולהתפצל; \"אפשרות יותר מסבירה מבחינתי\"",
+      "summary": "ח\"כ אליסף פרץ אותת בשיחות סגורות על אפשרות פרישה ממפלגת איזנקוט לסיעת יחיד • בשיחות סגורות לא שלל חבר הכנסת ממפלגת \"ישר\" את האפשרות לפרוש ללא סנקציות אם המיזוג ייצא לפועל: \"יש להם סיבות טובות לדאוג\". חבר הכנסת פרץ השיב בתגובה נחרצת: \"שקר מוחלט\" (פוליטי מדיני)",
+      "link": "https://www.kikar.co.il/political-news/peretz-yashar-faction-split-merger",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-30T11:32:02.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/recipes/article/22174988",
+      "title": "רק 4 מרכיבים ובלי שמרים: לחמניות שום במילוי גבינה נמסה",
+      "summary": "מרכיב מפתיע בבצק חוסך את הצורך בשמרים ובהתפחה, והמילוי משלב חמאת שום ועשבי תיבול עם תערובת גבינות מגורדות • בלי ביצים, בלי התפחה ובלי לישה ממושכת: מתכון פשוט לשמונה לחמניות זהובות ורכות",
+      "link": "https://www.israelhayom.co.il/food/recipes/article/22174988",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T11:29:17.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/recommendations/article/22174811",
+      "title": "בלי לכלוך ובלי מאמץ: מתברר שכל החיים חתכנו אבוקדו לא נכון",
+      "summary": "שתי בדיקות מהירות לזיהוי בשלות, חיתוך ישר בתוך הקליפה וטריק הכף שמוציא הכל לצלחת ברגע • וגם: הטיפ הקטן שישמור על האבוקדו שלכם ירוק ורענן",
+      "link": "https://www.israelhayom.co.il/food/recommendations/article/22174811",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T11:28:45.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/israel/article-1403951",
       "title": "לא מחיר נמוך יותר: מעל 50% השיבו - זה מה שהישראלים באמת רוצים באוטובוס",
       "summary": "דו\"ח התחבורה הציבורית העולמי של Moovit לשנת 2026 מציב את ישראל במקום הראשון בביקוש להגדלת תדירות הקווים. זמן ההמתנה בתחנות התארך, והנוסע הישראלי מבלה בהן כחמש יממות בשנה",
@@ -41,6 +95,33 @@
       "pubDate": "2026-12-30T11:24:41.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22174688",
+      "title": "ההרגל שעלול להגדיל משמעותית את הסיכון לשפעת",
+      "summary": "מחקר חדש מצביע על קשר בין עישון לבין סיכון מוגבר להידבקות בשפעת • הקשר נמצא חזק במיוחד בקרב בני 50 ומעלה, ומומחים מסבירים מדוע גם החיסון לא בהכרח מבטל אותו",
+      "link": "https://www.israelhayom.co.il/lifestyle/well-being-and-fitness/article/22174688",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T11:24:36.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383968629",
+      "title": "ח\"כ פינק מגביל את דברי המשפחות השכולות והלומי הקרב",
+      "summary": "יו\"ר ועדת החוקה הודיע על שינוי בניהול הישיבות: המעוניינים לשאת דברים יידרשו להירשם מראש, ורק ששת הנרשמים הראשונים יקבלו את זכות הדיבור. לדברי פינק, המהלך נועד לאפשר \"דיון יעיל ומכבד\"",
+      "link": "https://www.walla.co.il/news/politics/383968629",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-30T11:23:50.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/health/article/22174998",
+      "title": "אלפי ישראלים עשויים לשלם פחות על תרופות: ההוזלה שתיכנס לתוקף בינואר",
+      "summary": "מחירן המירבי של כ־1,500 תרופות מרשם יופחת בשיעור ממוצע של כ-7.4% החל מתחילת השנה האזרחית החדשה • ההחלטה מצטרפת להפחתה נוספת של 5% שנרשמה ביולי האחרון ועשויה להוזיל גם את ההשתתפות העצמית של המטופלים",
+      "link": "https://www.israelhayom.co.il/health/article/22174998",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T11:23:40.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/israel-news/fuel-price-january-2027-increase",
       "title": "אם לא די בגזירות הכלכליות בשנה הבאה: מחר בחצות מחיר הדלק יזנק",
       "summary": "מחיר הבנזין בשירות עצמי יעלה ב-16 אגורות לליטר • העדכון ייכנס לתוקף בחצות הלילה שבין חמישי לשישי | כך זה ישפיע על הכיס (כלכלה בארץ)",
@@ -48,6 +129,42 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-30T11:21:12.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/films/article/22174695",
+      "title": "הבמאי עטור הפרסים: \"העולם אינו סובלני כרגע\"",
+      "summary": "אחרי שזכה בפרס דקל הזהב עבור סרטו החדש \"פיורד\", הבמאי הרומני כריסטיאן מונג'יו מסביר ל\"היום\" מדוע הביקורת שהוא סופג מצחיקה אותו • \"בסוף איכשהו כולם ישנאו אותך\"",
+      "link": "https://www.israelhayom.co.il/culture/films/article/22174695",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T11:17:02.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22174913",
+      "title": "בעקבות ההפגנות: ההחלטה הדרמטית שתשפיע על מכבי והפועל תל אביב",
+      "summary": "במנהלת ליגת העל בכדורסל התקבלה החלטה עקרונית להימנע ככל הניתן מקיום משחקי הבית של שתי התל אביביות במוצאי שבת, בעקבות ההפגנות בעיר • המשחקים יועברו לימי שישי או ראשון, ובמקרה של אילוצי לו\"ז יתקיימו בשעה מוקדמת ככל האפשר",
+      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22174913",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T11:16:31.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22174585",
+      "title": "ביגל מעורב תקף את בנו של יוסי בפניו: \"אף אחד לא אמור לעבור את זה\"",
+      "summary": "בסוף השבוע מצא עצמו יוסי אטינגר מחוץ לחדר הניתוח, לאחר שהכלב מגזע שנחשב חמוד וידידותי תקף את בנו בן ה-17 בפניו • \"המחיר כבד וכואב מאוד\", כתב בפוסט שפרסם ברשת X וביקש מבעלי הכלבים: \"היו ערניים והחזיקו אותו ברצועה גם כשאתם בטוחים שלא יעשה כלום\"",
+      "link": "https://www.israelhayom.co.il/news/local/article/22174585",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T11:16:28.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22174948",
+      "title": "הפעם לא כמנחה: רון שחר בדרך לריאליטי | פרסום ראשון",
+      "summary": "ל-ForReal נודע כי אחרי שנים ארוכות בצד השני של המצלמה ב\"המירוץ למיליון\" ו\"פאוור קאפל\", שחר נמצא במשא ומתן להשתתף בגרסה הישראלית של \"אני סלבריטי, תוציאו אותי מכאן\"\" בקשת 12. וגם: הג'ודוקא האולימפי שעשוי להצטרף אליו לג'ונגל",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22174948",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T11:15:50.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/political-news/eisenkot-office-denies-syria-reports",
@@ -1365,6 +1482,15 @@
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/22172956",
+      "title": "בלגן במכבי תל אביב: אשתו של ג'ון דיברתולמיאו נגד עודד קטש",
+      "summary": "לאחר ההפסד להפועל בדרבי, סתיו אביטל, אשתו של הקפטן, יצאה נגד מאמן הצהובים על ההחלטה להוריד את בעלה לספסל: \"מתחמם בסוף הרבע השלישי, אז נוציא אותו\" • הסטורי נמחק כעבור זמן קצר",
+      "link": "https://www.israelhayom.co.il/sport/offside/article/22172956",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T08:16:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/22172956",
       "title": "בלגן במכבי תל אביב: אשתו של ג'ון דבירתולמיאו נגד עודד קטש",
       "summary": "לאחר ההפסד להפועל בדרבי, סתיו אביטל, אשתו של הקפטן, יצאה נגד מאמן הצהובים על ההחלטה להוריד את בעלה לספסל: \"מתחמם בסוף הרבע השלישי, אז נוציא אותו\" • הסטורי נמחק כעבור זמן קצר",
       "link": "https://www.israelhayom.co.il/sport/offside/article/22172956",
@@ -1767,6 +1893,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-30T07:43:01.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/maariv-lanoar/teen-magazine/article/22172983",
+      "title": "מרגישים זקנים? 6 דברים שלא תאמינו שיחגגו עשור ב-2027",
+      "summary": "מלהיטי הפופ שחרשנו עליהם בלי הפסקה, דרך סדרות הנוער שגדלנו עליהן ועד לטרנדים ששיגעו את כולנו. רגע לפני ש-2027 נכנסת לחיינו, חזרנו לשנת 2017 כדי להיזכר בכמה רגעים אייקוניים. מוכנים להרגיש זקנים?",
+      "link": "https://www.israelhayom.co.il/maariv-lanoar/teen-magazine/article/22172983",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T07:42:53.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/maariv-lanoar/teen-magazine/article/22172983",
@@ -32583,33 +32718,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-25T11:49:53.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22140756",
-      "title": "שרת התחבורה טרנר: \"שומעת את השיח בתקשורת - זה מה שאני מתכננת לרכבת\"",
-      "summary": "השרה הנכנסת קרן טרנר מציגה את התוכנית לרכבת: דירקטוריון חדש, מנכ\"ל קבוע ויותר רכבות • עוד התחייבה להאיץ פרויקטים ולהרחיב את שעות הפעילות, יממה אחרי שהודיעה ליו\"ר החברה כי תחליף אותו • לדבריה, היעדר מנכ\"ל קבוע ותפקידים בכירים לא מאוישים פוגעים בתפקוד הרכבת",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22140756",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-25T11:43:08.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/baqa-al-gharbiyye-mk-bashir-threat-arrest",
-      "title": "ערבי נעצר בחשד שאיים על ח\"כית ערבייה - וזה התירוץ המקורי שלו",
-      "summary": "תושב באקה אל-גרבייה נעצר בחשד שאיים על חייה של ח\"כ סומיה בשיר • מעצרו הוארך עד יום ראשון | הסנגור: מישהו פרץ למכשיר של מרשי (משטרה)",
-      "link": "https://www.kikar.co.il/news/baqa-al-gharbiyye-mk-bashir-threat-arrest",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-25T11:39:32.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/r1tii8q11mx",
-      "title": "אגרת הגודש עלתה על המסלול המהיר: בקרוב תצטרכו לשלם בכניסה לגוש דן",
-      "summary": "אחרי שנים של דחיות, מסמך שהוצג לרשויות המקומיות במרכז קובע כי גביית מס הגודש על כניסה לגוש דן תחל ב-2028 - והפעם גם הדרג הפוליטי תומך. כך יתבצע החיוב המדורג, מי יזכה לפטור מלא או חלקי - והאם המס ישנה התנהגות של מיליוני נהגים שהתרגלו לבזבז שעות ארוכות בפקקי ענק?",
-      "link": "https://www.ynet.co.il/news/article/r1tii8q11mx",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-25T11:33:36.000Z"
     }
   ]
 }
