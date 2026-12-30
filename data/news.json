@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:31:04.529Z",
+  "updatedAt": "2026-12-30T17:45:56.683Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,60 @@
   ],
   "items": [
     {
+      "id": "walla:https://sports.walla.co.il/item/3881090",
+      "title": "כוכב ברצלונה התפוצץ על העיתונאי: \"פשוט נמאס לי\"",
+      "summary": "ז'ול קונדה יצא נגד סגן עורך \"מונדו דפורטיבו\" בעקבות כתבה על השיפור בכושרו. העיתונאי התגונן, קונדה החריף בתגובתו את הטון",
+      "link": "https://sports.walla.co.il/item/3881090",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-31T16:18:00.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1404073",
+      "title": "\"תוכנית פעולה שמעולם לא עשינו\": העיר שנערכת למחאת הימין",
+      "summary": "לקראת מחאת הימין במוצאי שבת, ראש עיריית רמת גן כרמל שאמה הכהן חושף את תוכנית האבטחה העירונית, הכוללת אנשי ביטחון חמושים, ומותח ביקורת חריפה על ההסתה והאלימות",
+      "link": "https://www.maariv.co.il/news/politics/article-1404073",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-30T17:40:31.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/hjnnytmzml",
+      "title": "הליכוד פרסם סרטון מהבית שנתניהו לא פינה: \"דירה קטנה וצנועה שכעת הוא ישכור על חשבונו\"",
+      "summary": "",
+      "link": "https://www.ynet.co.il/news/article/hjnnytmzml",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-30T17:31:14.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/business/article/22178542",
+      "title": "לפחות 2,500 שקל בשנה למשפחה: גל ההתייקרויות של 2027 בדרך לכיס שלנו",
+      "summary": "מחירי החשמל, המים והארנונה יעלו כבר בתחילת השנה, אבל זו עשויה להיות רק ההתחלה • התייקרות עלויות הייצור של המגזר העסקי צפויה להתגלגל לצרכנים ולהביא לעלייה במחירי המזון והשירותים • במקביל, הקפאת מדרגות המס עלולה לשחוק את ההכנסה הפנויה של הציבור",
+      "link": "https://www.israelhayom.co.il/business/article/22178542",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T17:28:27.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22178520",
+      "title": "\"כמעט דירת סטודנטים\": הצצה לדירה של משפחת נתניהו | צפו",
+      "summary": "בליכוד השיבו לטענות סביבת איזנקוט על \"התבצרות במעון\" וחשפו בסרטון סלון עמוס במזוודות ומתלי בגדים • \"מכרו לתקשורת תמונה שקרית\", תקפו במפלגה • ומה שודר על מסך הטלוויזיה בחדר השינה?",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22178520",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T17:22:22.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/netanyahu-releases-apartment-tour-video",
+      "title": "חריג: נתניהו פרסם סיור מצולם ב\"דירת הפאר\" שבו הוא ושרה מתגוררים",
+      "summary": "באופן חריג ביותר, לשכת נתניהו מפרסמת תיעוד מצולם וחריג מהדירה שבו נתניהו ורעייתו מתגוררים: \"אין גבול לשקרים האובססיביים של איזנקוט כלפי ראש הממשלה לשעבר נתניהו ומשפחתו\" | צפו (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/netanyahu-releases-apartment-tour-video",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-30T17:22:14.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/israel-news/netanyahu-aides-tour-balfour-luxury-apartment",
       "title": "חריג: נתניהו פרסם סיור מצולם ב\"דירת הפאר\" שבו הוא מתגורר",
       "summary": "באופן חריג ביותר, ובצל דיווח על כך שאנשי איזנקוט נדהמו מסגנון הבית הרשמי, לשכת נתניהו מפרסמת תיעוד מצולם וחריג מהמעון בבלפור: \"אין גבול לשקרים האובססיביים של איזנקוט כלפי ראש הממשלה לשעבר נתניהו ומשפחתו\" | צפו (בארץ)",
@@ -39,6 +93,33 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-30T17:22:14.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22177958",
+      "title": "מאפיל על קאאני: מיהו איש הצללים של איראן בעיראק",
+      "summary": "הערוץ הסעודי \"אל־ערביה\" חשף את פעילותו של שליח איראני המכונה חאג'י חאמד, שנחשב לדמות בעלת השפעה רבה יותר ממפקד כוח קודס, איסמעיל קאאני • לפי הדיווח, חאמד אחראי על היועצים האיראנים המוצבים במדינה ופועל להקמת ארגונים חשאיים ולארגון מחדש של הפלגים החמושים • במקביל, בבגדד מדווחים על הבנות חדשות לריכוז הנשק בידי המדינה",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22177958",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T17:20:12.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22177861",
+      "title": "נינט טייב סוגרת את הדלת: \"אין מקום לאהבה בחיים\"",
+      "summary": "הזמרת ענתה בנחרצות על זוגיות, הודתה שהיה לה קשה לשמוע את הצד של הגרוש יוסי מזרחי בשירים - ושללה סופית את האפשרות לאיחוד של \"השיר שלנו\" • וגם: הפרגון לדנה פרידר",
+      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22177861",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T17:19:48.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/22178400",
+      "title": "גיא הוכמן קיבל החלטה: \"תודה על הרעיונות\"",
+      "summary": "אחרי \"שנת שיא\" באולמות מלאים, גיא הוכמן ביקש מהעוקבים לעזור לו להחליט מה לעשות עם 18 אלף שקל • כעבור כמה שעות בלבד הוא חזר עם תשובה מפורטת, ועם סיבה אישית במיוחד שקשורה לאמא שלו ומסתתרת מאחורי אחת הבחירות",
+      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22178400",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T17:19:35.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/world-news/iran-new-photo-mojtaba-khamenei-undated",
@@ -867,6 +948,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-30T15:06:41.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383968623",
+      "title": "בסוריה חיים בפרנויה: \"בכל רגע ישראל תגיע עד דמשק\"",
+      "summary": "כרמית ולנסי, ראש תחום סוריה ב-INSS, הסבירה בריאיון ל-103fm כי בדמשק מעוניינים בהסדרה ביטחונית עם ישראל, אך התנאים לשלום טרם הבשילו. לדבריה, הנוכחות הצבאית הישראלית מחריפה את העוינות כלפיה",
+      "link": "https://www.walla.co.il/news/israel/383968623",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-30T15:00:00.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/health/article/22176954",
