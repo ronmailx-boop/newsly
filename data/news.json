@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:01:19.319Z",
+  "updatedAt": "2026-12-30T13:16:02.225Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/news/mobileye-screen-defect-settlement",
+      "title": "1.3 מיליון שקל: תביעה ייצוגית בגלל סדקים ובועות בצגים",
+      "summary": "שתי בעלות רכב טענו שסדקים ובועות בצג מערכת ההתרעה הקשו על קריאת ההודעות • בית המשפט המחוזי מרכז קבע: \"דרך יעילה והוגנת בנסיבות העניין\" (בית המשפט)",
+      "link": "https://www.kikar.co.il/news/mobileye-screen-defect-settlement",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-30T13:04:08.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1403987",
+      "title": "המומחית מזהירה - האיום האמיתי על איראן מגיע מבפנים",
+      "summary": "המומחית לזירה האיראנית ד\"ר תמר עילם גינדין מסבירה על עליית המחירים, האינפלציה והעוני במדינה: \"עובד מדינה באיראן מרוויח 300 שקלים, משפחה עם שני עובדי מדינה יכולה בקושי לסגור את החודש\"",
+      "link": "https://www.maariv.co.il/news/politics/article-1403987",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-30T13:02:47.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/celebs/local-news/383968653",
+      "title": "כמו שרק היא יודעת: פנינה רוזנבלום חגגה 72",
+      "summary": "אשת העסקים חגגה את יום הולדתה ה-72 לצד חברותיה המפורסמות, בהן אירית רחמים ופולה בליק, וכמיטב המסורת לא ויתרה על ההזדמנות להשתלט על המיקרופון | צפו",
+      "link": "https://www.walla.co.il/celebs/local-news/383968653",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-30T12:57:47.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1403979",
       "title": "יו\"ר ועדת החוקה הודיע: זמן הדיבור של המשפחות השכולות והלומי הקרב יוגבל",
       "summary": "יו\"ר ועדת החוקה יאיא פינק קבע כי שישה נציגים של משפחות שכולות והלומי קרב יקבלו כשלוש דקות דיבור כל אחד. ההחלטה משנה את הנוהג שהשתרש בוועדות הכנסת מאז 7 באוקטובר",
@@ -41,6 +68,42 @@
       "pubDate": "2026-12-30T12:57:34.000Z"
     },
     {
+      "id": "walla:https://www.walla.co.il/news/politics/383968652",
+      "title": "לפיד הורה להחזיר לישראל את השגריר באמירויות יוסי שלי",
+      "summary": "שגריר ישראל באיחוד האמירויות קיבל הודעה על החזרתו ארצה להתייעצויות, כשבמקביל נבחן המשך כהונתו. שלי לא היה מעורב בביקורו האחרון של שר החוץ באבו דאבי בשל מה שהוגדר כ\"בעיית אמון קשה\"",
+      "link": "https://www.walla.co.il/news/politics/383968652",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-30T12:56:42.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/h1asavmzqe",
+      "title": "גויסו באמצע הלילה, שוחררו מהרגע להרגע - ונפגעו כלכלית: \"היחס לכלבים טוב יותר\"",
+      "summary": "חברי כיתות כוננות בגבול לבנון גויסו בצו 8 אחרי חיסול רמטכ\"ל חיזבאללה, ונאמר להם שהגיוס יימשך עד יום רביעי. הם נעדרו מהעבודה, עצמאים ביטלו עבודות ומעסיקים הביאו מחליפים, אבל כבר ביום שני שוחררו לביתם. חלקם נשארו בבית בלי עבודה: \"מי ישלם את הימים האלו?\". צה\"ל לא התייחס לטענות",
+      "link": "https://www.ynet.co.il/news/article/h1asavmzqe",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-30T12:56:31.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/r1ekr00ggmg",
+      "title": "לפיד מחזיר את השגריר באמירויות יוסי שלי ויבחן את המשך כהונתו",
+      "summary": "השגריר באבו דאבי שנחשב למקורבו של ראש האופוזיציה נתניהו יוחזר להתייעצויות בישראל. הוא לא היה מעורב בביקור של לפיד באבו דאבי בגלל מה שהוגדר אצל שר החוץ כ\"בעיית אמון קשה\"",
+      "link": "https://www.ynet.co.il/news/article/r1ekr00ggmg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-30T12:55:46.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/films/article/22175889",
+      "title": "קומדיה ואימה: הסרטים שיחכו לכם בקולנוע בחודש הבא",
+      "summary": "שלל סרטים מסקרנים מגיעים למסכים בחודש הקרוב, וזו ההזדמנות להתעדכן בכל מה שכדאי לשלם עבורו על כרטיס לקולנוע • ישי קיצ'לס מארגן לכם רשימת צפייה לחודש ינואר",
+      "link": "https://www.israelhayom.co.il/culture/films/article/22175889",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T12:53:34.000Z"
+    },
+    {
       "id": "walla:https://sports.walla.co.il/item/3881072",
       "title": "בעקבות האירועים בטדי: חברי כנסת ערבים פנו לפיפ\"א",
       "summary": "ב\"גרדיאן\" נחשף המכתב ששלחה סיעת הרשימה במגרשי הכדורגל בישראל. לא נעמוד מהצד\"",
@@ -48,6 +111,24 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-30T12:53:04.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/law/article/22176006",
+      "title": "פאנליסט ערוץ 12 תובע: \"מעולם לא הצדקתי את רצח רבין\"",
+      "summary": "בכתב התביעה שהוגש לבית משפט השלום בהרצליה נטען כי רבין היה חבר אישי של משפחת בושינסקי ואף השתתף בבר המצווה שלו, וכי אביב בושינסקי סיקר את הרצח ככתב לענייני משטרה • מעבר לפיצוי הכספי, הוא דורש להורות לנתבע להסיר את הפוסט ולפרסם התנצלות",
+      "link": "https://www.israelhayom.co.il/news/law/article/22176006",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T12:51:07.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/article/22175601",
+      "title": "זעזוע באוסטרליה: רצח את אביו בן ה-92 והחביא את גופתו במקפיא",
+      "summary": "שוטרים שהוזעקו לבדיקת שלום בעיירה קומה פרצו לחדר אטום ומצאו את הגופה במצב ריקבון • הבן נעצר כשעה לאחר מכן בבית חולים מקומי וטען בפני השופט כי הוא מטופל נגד דיכאון: \"הראש קצת מעורפל\" • הוא צפוי לעונש של לפחות 20 שנה",
+      "link": "https://www.israelhayom.co.il/news/world-news/article/22175601",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T12:49:43.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/viral/article-1403986",
@@ -104,6 +185,15 @@
       "pubDate": "2026-12-30T12:37:49.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22175877",
+      "title": "ביקש מהנערים שקט לפנות בוקר - והותקף בפתח ביתו: \"שברו לי את הלסת\"",
+      "summary": "תושב בית הכרם בשנות ה-50 לחייו מספר כי יצא להעיר לנערים בחדר המדרגות, והותקף בבעיטות ובאגרופים: \"סימנתי שיתרחקו - הם קפצו עליי\" • התוצאה: שבר בארובת העין ושלושה שברים בלסת • בבית החולים גילה כי לדברי ילדיו, אחד הנערים היה מעורב לפני שנתיים בתקיפה באגרופן של בן משפחתו",
+      "link": "https://www.israelhayom.co.il/news/local/article/22175877",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T12:36:49.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/news/beit-alfa-business-burglary-indictment",
       "title": "פרצו לעסק בקיבוץ בית אלפא דרך הגג - ונתפסו דקות לאחר מכן | כך נתפסה החוליה",
       "summary": "חוליית פורצים התפרצה לבית עסק בקיבוץ בית אלפא דרך גג המבנה ונמלטה • בלשי מג\"ב שנערכו מראש עצרו את השלושה דקות ספורות לאחר מכן בצומת יזרעאל | כתב אישום הוגש נגדם (משטרה)",
@@ -156,6 +246,24 @@
       "source": "הקול היהודי",
       "sourceKey": "hakolhayehudi",
       "pubDate": "2026-12-30T12:34:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22175893",
+      "title": "יותר משנה אחרי הלידה: נופר מור חושפת את בתה לראשונה",
+      "summary": "כוכבת \"האח הגדול\" לשעבר בחרה לסיים את השנה עם רגע משפחתי מיוחד, כששיתפה את עוקביה בתיעוד מתוק במיוחד מחופשה בפריז עם אמיליה הקטנה",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22175893",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T12:33:21.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22175900",
+      "title": "\"שירתנו בנבחרת ישראל, והיום אומרים לנו 'מוות לערבים' ברחובות\"",
+      "summary": "נג'ואן גרייב דורש בראיון נוקב לעצור את \"העליהום המטורף על ערביי ישראל\" • הוא נזכר בימיו כפורץ דרך: \"הייתי הראשון מהמגזר בליגה האנגלית הבכירה\", ובוחר את הכוכב הכי גדול ששיחק איתו: \"אייל ברקוביץ' היה מספר אחת\"",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22175900",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T12:33:10.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/israel-news/work-grant-quarterly-payment-reform",
@@ -708,6 +816,15 @@
     },
     {
       "id": "walla:https://www.walla.co.il/news/politics/383968599",
+      "title": "כשהביקורת על ג'ובים הופכת לחגיגה: הפרצוף החדש של הקואליציה",
+      "summary": "יאיר גולן כינה את החוק הנורווגי \"קומבינה פוליטית\", אך מנצל אותו עד תום. ליברמן מתח עליו ביקורת ולפיד שקרא לו \"סידור עבודה\",משתמש בו",
+      "link": "https://www.walla.co.il/news/politics/383968599",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-30T11:08:09.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383968599",
       "title": "חגיגת הג'ובים של ראשי הקואליציה - שבעבר זעקו על שחיתות",
       "summary": "יאיר גולן כינה את החוק הנורווגי \"קומבינה פוליטית\", אך מנצל אותו עד תום. ליברמן מתח עליו ביקורת ולפיד שקרא לו \"סידור עבודה\",משתמש בו",
       "link": "https://www.walla.co.il/news/politics/383968599",
@@ -1060,7 +1177,7 @@
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22174454",
       "title": "לכבוד ביקור ועדת שקדי? מספר גבוה במיוחד של מתגייסים חרדים",
-      "summary": "חברי הוועדה הגיעו ללשכת הגיוס, לאחר שאתמול נפגשו עם תלמידי ישיבת גור בראשון לציון • בצה\"ל מציינים כי מדובר במחזור הגיוס הגדול ביותר בשנים האחרונות • אלוף (מיל') אליעזר שקדי סבור כי הצבא כבר ביצע את ההתאמות הנדרשות וכי האתגר המרכזי הוא נכונות הציבור החרדי להתגייס",
+      "summary": "חברי הוועדה הגיעו ללשכת הגיוס, לאחר שאתמול נפגשו עם תלמידי ישיבת גור בראשון לציון • בצה\"ל מציינים כי מדובר במחזור הגיוס הגדול ביותר בשנים האחרונות • אלוף (מיל') אליעזר שקדי סבור כי הצבא כבר ביצע את ההתאמות הנדרשות וכי האתגר המרכזי הוא נכונות הציבור החרדי להתגייס • וגם: שאלתו של שקדי לראש ישיבת גור, שמעידה על הכיוון שאותו הוא מבקש לקדם",
       "link": "https://www.israelhayom.co.il/news/local/article/22174454",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
@@ -1083,6 +1200,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-30T10:28:42.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/other/article/22174207",
+      "title": "תדהמה בעולם: \"נתניהו לא מוכן לעזוב את הבית\"",
+      "summary": "ה\"פייננשל טיימס\" הקדיש כתבה שלמה למחאה בתל אביב תוך מסגורה כ\"משבר פנימי שמלובה על ידי נתניהו\" • כלי תקשורת בטורקיה, הודו ובריטניה כבר דיווחו בהרחבה על סירובו של ראש הממשלה לשעבר לעזוב את מעון ראש הממשלה בבירה",
+      "link": "https://www.israelhayom.co.il/news/world-news/other/article/22174207",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T10:28:12.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/other/article/22174207",
@@ -1913,6 +2039,15 @@
       "pubDate": "2026-12-30T08:39:41.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22173298",
+      "title": "מאיה ורטהיימר מודה שכבר לא תחזור להיות מה שהייתה",
+      "summary": "מנחת \"אהבה חדשה\" שהביאה לעולם את בנה השלישי רק במוצאי השבת האחרון, שיתפה בשעת לילה מאוחרת באתגרים ובשינוי שהיא עוברת",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22173298",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T08:38:02.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/rksb11hgmxe",
       "title": "גם שר החקלאות יתפטר מהכנסת: זו מחליפתו במשכן",
       "summary": "השר אלעזר שטרן מישר יתפטר במסגרת החוק הנורבגי - ויכניס במקומו לכנסת את הבאה ברשימה: ליאן פולק דוד, שמשמשת מרצה ופרשנית ועבדה בין השאר במשרד רה\"מ ובמל\"ל. בצבא הייתה האישה הראשונה שזכתה בתואר מצטיינת גדודית בבה\"ד 1. עד כה נכנסו 14 ח\"כים \"נורבגים\", העלות: 31.5 מיליון שקל בשנה",
@@ -2064,6 +2199,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-30T08:15:33.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22173079",
+      "title": "אליעזר מ\"ווארט\" על עתיד הקשר עם חיה: \"האמת שקרו דברים\"",
+      "summary": "כוכב הריאליטי אליעזר בראונר שיתף בפרט אישי שאתם לא יודעים עליו אחרי סצנת בחירת הפאה המאתגרת עם ארוסתו חיה זנזורי וגם התייחס לעתיד הקשר הזוגי. \"זה עושה לי חלחלה בגוף\"",
+      "link": "https://www.israelhayom.co.il/forreal/localy/article/22173079",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T08:14:44.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22173079",
@@ -2298,6 +2442,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-30T07:53:17.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/sports-economics/article/22172985",
+      "title": "175 מיליון שקל: עסקת הענק של עמוס לוזון",
+      "summary": "הקבוצה שבשליטת הבעלים לשעבר של מכבי פתח תקווה חתמה על הסכם למכירת 15% ממניות לוזון אנרגיה • מור גמל ופנסיה תרחיב את חשיפתה לתחנת הכוח דוראד, עם אופציה להגדלת ההשקעה לכ־233 מיליון שקל",
+      "link": "https://www.israelhayom.co.il/sport/sports-economics/article/22172985",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-30T07:53:16.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/sports-economics/article/22172985",
@@ -32808,51 +32961,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-25T13:17:28.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22141316",
-      "title": "רופא מרדים בסורוקה נעצר בחשד שהרעיל את אשתו",
-      "summary": "הרופא נעצר על ידי שוטרי תחנת באר שבע בחשד שהרעיל את אשתו, שגם היא עובדת בבית החולים • מצבה של האישה קשה",
-      "link": "https://www.israelhayom.co.il/news/crime/article/22141316",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-25T13:14:34.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96254",
-      "title": "אישה נפצעה קל בתאונה בין שני כלי רכב באלעד",
-      "summary": "תאונה בין שני כלי רכב אירעה ברחוב בן קיסמא באלעד. צוותי הרפואה של איחוד הצלה העניקו סיוע רפואי ראשוני בזירה לאישה (כבת 25) שנפצעה באורח קל, ולאחר מכן היא פונתה לבית החולים.",
-      "link": "https://www.kikar.co.il/scoop-news/96254",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-25T13:11:04.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96253",
-      "title": "השב״כ עצר צעיר כבן 20 מיהודה ושומרון בחשד לניסיון פגיעה בנבחר ציבור",
-      "summary": "צעיר כבן 20 מיהודה ושומרון נעצר הלילה בידי השב״כ בחשד ל״נסיון פגיעה בנבחר ציבור״. החשוד עצור במתקן של השב״כ, ומעצרו הוארך בכ-10 ימים.",
-      "link": "https://www.kikar.co.il/scoop-news/96253",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-25T13:11:04.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22141252",
-      "title": "דאגה במכבי חיפה: ברוניניו פונה לבית חולים, בן שמעון זעם",
-      "summary": "הקשר נפצע באימון לאחר תיקול לא מכוון של נבות רטנר, שננזף על ידי המאמן לעיני השחקנים • במועדון טוענים: אין נזק לרצועות הברך או המיניסקוס",
-      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22141252",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-25T13:08:02.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22141254",
-      "title": "ארגון ימין: השב\"כ עצר צעיר בחשד לפגיעה בנבחר ציבור",
-      "summary": "הצעיר, כבן 20, מוחזק במתקן שב\"כ ונמנע ממנו להיפגש עם עורך דינו • המשטרה הודיעה כי החקירה עוסקת בעבירות טרור וכי הוטל צו איסור פרסום על פרטיה • בארגון חוננו תקפו: \"מניעת המפגש עם עורך דין היא פסולה וחריגה\"",
-      "link": "https://www.israelhayom.co.il/news/defense/article/22141254",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-25T13:04:26.000Z"
     }
   ]
 }
