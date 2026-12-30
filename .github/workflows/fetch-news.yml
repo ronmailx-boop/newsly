@@ -23,6 +23,10 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          # The newest main, not the commit from when the run was triggered: a run that
+          # waited in the queue would otherwise start from old data and fail to push.
+          ref: main
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -38,15 +42,31 @@ jobs:
 
       - name: Commit and push if changed
         run: |
-          if git diff --quiet -- data/news.json; then
-            echo "No changes to data/news.json"
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/news.json
-          git commit -m "chore: update news feed"
-          git push
+          pushed=false
+          for attempt in 1 2 3; do
+            if git diff --quiet -- data/news.json; then
+              echo "No changes to data/news.json"
+              exit 0
+            fi
+            git add data/news.json
+            git commit -m "chore: update news feed"
+            if git push origin HEAD:main; then
+              pushed=true
+              break
+            fi
+            # main moved during the run. A rebase would conflict in news.json, so
+            # start again from the new main and merge the feeds into it.
+            echo "Push failed (attempt $attempt), retrying from the newest main"
+            git fetch --depth=1 origin main
+            git reset --hard FETCH_HEAD
+            npm run fetch-news
+          done
+          if [ "$pushed" != true ]; then
+            echo "::error::Could not push data/news.json after 3 attempts"
+            exit 1
+          fi
           # Deploy only when news.json really changed (GITHUB_TOKEN pushes do not
           # trigger on:push workflows; workflow_dispatch via GITHUB_TOKEN is allowed).
           gh workflow run deploy-pages.yml --ref main
