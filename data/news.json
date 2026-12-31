@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:00:56.170Z",
+  "updatedAt": "2026-12-31T19:15:43.547Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,51 @@
   ],
   "items": [
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22187600",
+      "title": "רוכב אופנוע כבן 20 נהרג בתאונה סמוך לשדה עוזיהו",
+      "summary": "רוכב האופנוע אותר כשהוא מחוסר הכרה, ללא דופק וללא נשימה, וצוותי מד\"א נאלצו לקבוע את מותו במקום • מוקדם יותר, רוכב אופנוע בן 42 נפצע קשה מפגיעת רכב בכביש 20, סמוך למחלף רוקח",
+      "link": "https://www.israelhayom.co.il/news/local/article/22187600",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-31T19:14:23.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/hasidism/rebbe-prepares-mezuzahs-beit-shemesh-yeshiva",
+      "title": "לפנות בוקר | הרבי הכין בעצמו את המזוזות לבית מדרשו בבית שמש",
+      "summary": "האדמו\"ר מנדבורנה ירושלים הגיע השבוע לבית מדרשו ברמה ד' שהוקם בתוך שנה אחת בלבד | הרבי הכין בעצמו את המזוזות וקבען בדחילו ורחימו | לאחר תפילת שחרית ערך לחיים טיש בתופים ובמחולות | לילדי החסידות נערך מעמד מיוחד עם חלוקת מיני מתיקה (חסידים)",
+      "link": "https://www.kikar.co.il/hasidism/rebbe-prepares-mezuzahs-beit-shemesh-yeshiva",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-31T19:09:54.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/22187612",
+      "title": "נפגשו באבו דאבי: ישראל ומועצת השלום דנו בעצירת החיסולים ובפירוק חמאס",
+      "summary": "לפי לוח הזמנים המתוכנן, ישראל תידרש לעצור את הפגיעה בבכירי הארגון לשבועיים, ורק לאחר מכן יחל התהליך ההדרגתי, בהתאם לתאריך שהוסכם, 15 בינואר • בהמשך: נסיגת צה\"ל מהקו הצהוב",
+      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22187612",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-31T19:06:58.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/gedera-protester-hit-by-truck-protests",
+      "title": "מפגין נדרס בצומת גדרה, אלפים יצאו להפגנות הימין ב־60 מוקדים ברחבי הארץ",
+      "summary": "אלפים הפגינו הערב נגד ממשלת איזנקוט מהגליל ועד הנגב. בצומת גדרה נדרס מפגין על ידי נהג משאית שעוכב לתחנת המשטרה. בכניסה לירושלים חסמו מפגינים את הצירים סמוך לגשר המיתרים, והמשטרה עצרה חשוד שהפר צו בית משפט | העצרת המרכזית התקיימה בבאר שבע, ובירושלים למדו אברכים ותלמידי ישיבות מול בית השרה שירה שפירא (בארץ)",
+      "link": "https://www.kikar.co.il/israel-news/gedera-protester-hit-by-truck-protests",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-31T19:05:01.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/magazine/hashavua/article/22187490",
+      "title": "בשינוי קידומת: \"המטבחון\" מקבל את 2027",
+      "summary": "ניפרד מ-2026 ונסכם: מה בעצם עשינו בשנה היוצאת? • רצנו (לממ\"ד), טסנו (כשלא היתה מלחמה), הצבענו (על אשמים ובבחירות), יצרנו (ב-AI) • והנה מתחילה 2027, והכל שונה לגמרי • מה, לא? • \"המטבחון\": מדור מאויר",
+      "link": "https://www.israelhayom.co.il/magazine/hashavua/article/22187490",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-31T19:00:40.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/security-news/judea-samaria-division-2026-terror-summary",
       "title": "26 אלף פעולות בשנה אחת: אוגדת איו\"ש חושפת מה קרה למספר הפיגועים",
       "summary": "סיכום 2026 של אוגדת יהודה ושומרון: זינוק של כ-50% במאמץ ההתקפי נגד חמאס והג'יהאד האסלאמי, כ-3,500 עצורים ויותר מ-3,000 כלי נשק שהוחרמו",
@@ -39,6 +84,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-31T18:54:21.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22187174",
+      "title": "צה\"ל מסכם שנה: מספר הפיגועים ביהודה ושומרון - הנמוך ביותר מאז 2011",
+      "summary": "יותר מ-26 אלף פעילויות לסיכול טרור, עלייה של כ-50% לעומת 2025, וכ-3,500 חשודים ומבוקשים שנעצרו • הכוחות החרימו יותר מ-3,000 כלי נשק וכ-6 מיליון שקלים, והרסו 16 בתי מחבלים",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22187174",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-31T18:52:29.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383968908",
@@ -77,6 +131,15 @@
       "pubDate": "2026-12-31T18:46:53.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22187375",
+      "title": "תיעוד: משאית דהרה לעבר מפגינים בערד - הנהג נעצר",
+      "summary": "יו\"ר עוצמה יהודית הגיע להפגנה באור עקיבא • בירושלים נעצר מפגין בחשד להפרת צו שאסר עליו להשתתף בהתקהלות לא חוקית • שיבושים בשלושה מקווי הרכבת הקלה בעקבות חסימת המסילה • מאות מפגינים בבאר שבע",
+      "link": "https://www.israelhayom.co.il/news/local/article/22187375",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-31T18:41:29.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/hasidism/satmar-rebbes-son-visits-israel-deserters-aid",
       "title": "ביקר בחמ\"ל הסיוע לעריקים | בנו של האדמו\"ר מסאטמר בביקור בזק בישראל",
       "summary": "הגה\"צ רבי יואל טייטלבוים הגיע השבוע לביקור בזק מיוחד בארץ הקודש בשליחות אביו האדמו\"ר מסאטמר | במהלך הביקור נשא דברי חיזוק בהיכלי הישיבות והכוללים, ביקר במשרדי קרנות הצדקה המסייעים לעריקים וסייר בבניית מוסדות החסידות בירושלים | שמואל דריי מגיש תיעוד (חסידים)",
@@ -102,6 +165,24 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-31T18:36:55.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/magazine/shishabat/article/22172791",
+      "title": "אלה היו 20 דקות שכמותן לא שמעתי אף פעם. ככה מנהלים משא ומתן",
+      "summary": "תשכחו מתורת המשחקים - את השיעור הכי טוב שקיבלתי במשא ומתן העביר חברי ט' בתוך חנות שמלות עמוסת פאייטים בנתניה • התגובה שלו כשהמוכרת נקבה במחיר זול בצורה בלתי רגילה היתה השיא",
+      "link": "https://www.israelhayom.co.il/magazine/shishabat/article/22172791",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-31T18:36:36.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22187320",
+      "title": "פטריק בוורלי נזרק מקבוצתו: \"אף שחקן לא מעל המועדון\"",
+      "summary": "אקס הפועל תל אביב שוחרר לאלתר מבולזאק באסקט הצרפתית, עם מסר חריג בהודעה הרשמית: \"השמות מתחלפים, המדים נשארים\" • הוא שותף רק בארבעה משחקים והעמיד ממוצעים של 11.8 נקודות, 6 אסיסטים ו-4 ריבאונדים",
+      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22187320",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-31T18:34:54.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/haredim-news/child-estrangement-marriage-strain-warning",
@@ -1893,6 +1974,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-31T13:51:33.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1404363",
+      "title": "ניו זילנד, תאילנד, ועוד: המדינות שכבר פתחו את השנה החדשה | תיעוד",
+      "summary": "קיריבטי פתחה את 2027 כבר ב-12:00 בצהריים שעון ישראל, אחריה ניו זילנד, ואז סידני עם יותר מ-9 טונות של זיקוקים מעל גשר הנמל. כמיליון חוגגים הגיעו למקום, למרות הגשם ותחת אבטחה כבדה",
+      "link": "https://www.maariv.co.il/news/world/article-1404363",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-31T13:51:12.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1404363",
@@ -38721,24 +38811,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-26T19:19:59.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim/modiin-illit-bus-driver-attacked",
-      "title": "אלימות קשה נגד נהג במסוף מודיעין עילית: השוטרים נאלצו להפעיל טייזר",
-      "summary": "נהג אוטובוס הותקף בידי קבוצת צעירים חרדים במסוף ונפצע • המשטרה עצרה חשודים תוך שימוש באקדח טייזר | המשטרה סורקת במודיעין עילית אחר חשודים בתקיפת נהג האוטובוס. חשוד שניסה ליידות אבן נעצר (חדשות חרדים)",
-      "link": "https://www.kikar.co.il/haredim/modiin-illit-bus-driver-attacked",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-26T19:10:42.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim/modiin-illit-bus-driver-attacked",
-      "title": "נהג אוטובוס בעימות עם חרדים במודיעין עילית: השוטרים נאלצו להפעיל טייזר",
-      "summary": "נהג אוטובוס הותקף בידי קבוצת צעירים במסוף העיר ונפצע • המשטרה עצרה חשודים תוך שימוש באקדח טייזר | המשטרה סורקת במודיעין עילית אחר חשודים בתקיפת נהג האוטובוס. חשוד שניסה ליידות אבן נעצר (חדשות חרדים)",
-      "link": "https://www.kikar.co.il/haredim/modiin-illit-bus-driver-attacked",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-26T19:08:23.000Z"
     }
   ]
 }
