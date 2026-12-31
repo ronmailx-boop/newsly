@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:40:28.099Z",
+  "updatedAt": "2026-12-31T16:45:49.701Z",
   "sources": [
     {
       "key": "ynet",
@@ -48,6 +48,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-31T16:33:45.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/bytex11vzmx",
+      "title": "גיבוי מהרמטכ\"ל למג\"דים שנחקרו על \"נוהל יתוש\": \"הצבא כולו עומד מאחוריהם\"",
+      "summary": "",
+      "link": "https://www.ynet.co.il/news/article/bytex11vzmx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-31T16:33:20.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/bytex11vzmx",
@@ -210,6 +219,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-31T16:04:40.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3881122",
+      "title": "לא ימאל ולא אמבפה: המדד המיוחד שבחר בכדורגלן הזה לטוב בעולם",
+      "summary": "אמבפה כבש עשרה שערים יותר ממנו, קיין זכה בכדור הזהב, אבל מחקר שבחן את השפעת השחקנים על קבוצותיהם הכתיר דווקא את כוכב ברצלונה",
+      "link": "https://sports.walla.co.il/item/3881122",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-31T16:03:00.000Z"
     },
     {
       "id": "walla:https://sports.walla.co.il/item/3881122",
@@ -38865,51 +38883,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-26T16:47:12.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22144203",
-      "title": "נאור ציון נגד ערוץ 12: \"אי אפשר לעשות את זה\"",
-      "summary": "אחרי המונולוג של אופירה אסייג בתוכניתה בקשת 12 בעקבות הניצחון המשפטי, תקף הקומיקאי בחריפות את גוף השידור וטען לניגוד עניינים: \"אתם רואים את דני קושמרו סוגר חשבונות באולפן שישי?",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22144203",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-26T16:45:28.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/law/383967853",
-      "title": "\"כדור בראש תקבל בקרוב\": בן 29 נעצר בחשד לאיומים על יאיר גולן",
-      "summary": "בעקבות פרסום ברשת החברתית שכלל קללות ואיומים כלפי השר לביטחון הפנים, פתחה המשטרה בחקירה והצליחה לאתר את החשוד. הוא נעצר אמש ונכלא בתום חקירתו, והערב תבקש המשטרה להאריך את מעצרו בבית המשפט",
-      "link": "https://www.walla.co.il/news/law/383967853",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-26T16:45:15.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/celebs/local-news/383967852",
-      "title": "יוצאת “המירוץ למיליון” רותם רביבו בהיריון ראשון",
-      "summary": "מרגש: ארבעה חודשים אחרי שעמדו מתחת לחופה, יוצאת הריאליטי ויוצרת התוכן ובעלה, איש העסקים ירין שלו, בישרו כי הם מצפים לילד ראשון",
-      "link": "https://www.walla.co.il/celebs/local-news/383967852",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-26T16:44:05.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96311",
-      "title": "קים ג'ונג און חנך אתר סקי חדש ליד הר פאקטו",
-      "summary": "שליט צפון קוריאה, קים ג'ונג און, חנך אתר סקי חדש סמוך להר פאקטו, במטרה למשוך תיירים. בתו, קים ג'ו אה, תועדה גולשת במדרונות האתר.",
-      "link": "https://www.kikar.co.il/scoop-news/96311",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-26T16:41:05.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96310",
-      "title": "איזנקוט: לא דנתי עם טראמפ בנושא הדרוזים בסוריה",
-      "summary": "גדי איזנקוט מסר כי לא דן עם הנשיא טראמפ בנושא הדרוזים בסוריה.",
-      "link": "https://www.kikar.co.il/scoop-news/96310",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-26T16:41:04.000Z"
     }
   ]
 }
