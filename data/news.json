@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:01:01.496Z",
+  "updatedAt": "2026-12-31T20:15:54.880Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,42 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/education/article-1404495",
+      "title": "מבעד לעיני התלמידים: תערוכת האמנות שמבקשת להתבונן באלימות מקרוב",
+      "summary": "רשת החינוך עתיד קיימה בשבוע שעבר את התערוכה \"עצרנו כדי לראות”, במסגרת מיזם אמנותי המבקש לתת מקום לקולם של התלמידים ולהפוך סוגיות חברתיות ורגשיות ליצירות אמנות",
+      "link": "https://www.maariv.co.il/news/education/article-1404495",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-31T20:15:11.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1404496",
+      "title": "טראמפ מאשר את החשש בקובה: \"אנחנו פועלים להוציא אותם\"",
+      "summary": "אלפי אמריקנים היו עלולים להיתקע בקובה בעקבות התקיפה בהוואנה. טראמפ אישר כי ממשלו פועל להוצאתם, אך נמנע מלפרט כיצד ומתי יתבצע הפינוי",
+      "link": "https://www.maariv.co.il/news/world/article-1404496",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-31T20:12:58.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/sk11jbtqzqx",
+      "title": "הלקח של טייוואן מ-7/10: \"כשסין מאיימת לפלוש - היא מתכוונת לזה\"",
+      "summary": "אחרי 5 שנים בתפקיד, נציגת טייוואן בישראל אבבי לי חוזרת לטאיפיי. בריאיון סיכום היא מספרת מה למדה ארצה מישראל על הגנת העורף (\"חייבים למנוע מתרגיל להפוך למלחמה אמיתית\"), מגיבה לדברי טראמפ ומגלה למה היא הכי תתגעגע בישראל",
+      "link": "https://www.ynet.co.il/news/article/sk11jbtqzqx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-31T20:06:30.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1404493",
+      "title": "טראמפ מאשר: המודיעין הישראלי התריע מפני תקיפת כטב\"מים קובניים באחוזת מאר-א-לאגו",
+      "summary": "טראמפ אישר בריאיון ל-NBC כי קיבל תדרוך על אופציה לתקיפה קובנית. דבריו של טראמפ מגיעים יממה לאחר שסוכנות הידיעות רויטרס חשפה כי כבר בקיץ 2025 תודרך הנשיא בחדר הסגלגל על הערכה מודיעינית ישראלית",
+      "link": "https://www.maariv.co.il/news/politics/article-1404493",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-31T20:00:47.000Z"
+    },
+    {
       "id": "walla:https://www.walla.co.il/news/world/383968934",
       "title": "בת 49 שהרעיבה את בנה מתה יום לפני קביעת גזר דינה",
       "summary": "אישה בת 49 ממדינת ויומינג שבארצות הברית, שהרעיבה את בנה המתבגר, מתה יום לפני שהייתה אמורה לקבל את גזר דינה בגין התעללות חמורה בקטין, כך לפי דיווח במגזין \"פיפל\".",
@@ -39,6 +75,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-31T19:57:00.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/hj4clevfqx",
+      "title": "טראמפ מאשר: \"קיבלתי מודיעין ישראלי שקובה עלולה לשגר כטב\"מים לאחוזה שלי\"",
+      "summary": "בריאיון ל-NBC News נתן טראמפ אישור לדיווח השבוע בסוכנות רויטרס שלפיו הועבר לו מידע מישראל על כטב\"מים של הוואנה שעלולים לפגוע באחוזת מאר-א-לאגו בפלורידה. גורמים אמרו לסוכנות שלפי ישראל קובה קיבלה את הכטב\"מים מאיראן, נתניהו הכחיש כי הוא עצמו שוחח עם טראמפ על איום כזה וכי ידע עליו",
+      "link": "https://www.ynet.co.il/news/article/hj4clevfqx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-31T19:56:47.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/world/383968936",
@@ -561,6 +606,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-31T17:53:21.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383968921",
+      "title": "בצל המתיחות מול איראן: המסר החריג של איזנקוט לטראמפ",
+      "summary": "על רקע ההתייעצויות בוושינגטון ובירושלים בנוגע לאפשרות של חידוש המערכה באיראן, ראש הממשלה שיגר לנשיא ארה״ב ולמנהיגי העולם איגרת לרגל כניסתה של שנת 2027. איזנקוט לטראמפ: ״שנת שלום, התחדשות ושמחה משותפת\"",
+      "link": "https://www.walla.co.il/news/politics/383968921",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-31T17:48:00.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383968919",
@@ -38604,33 +38658,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-26T20:23:42.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/security-news/idf-strikes-hezbollah-senior-mount-lebanon",
-      "title": "במערכת הביטחון מברכים על תקיפת אבו עיסא | צפו בתיעוד מהזירה",
-      "summary": "צה\"ל הודיע על תקיפת בכיר בזרוע הצבאית של חיזבאללה במרחב הר הלבנון • הרמטכ\"ל אייל זמיר פיקד על הפעולה מבור חיל האוויר | היעד הוא רמטכ\"ל ארגון הטרור (צבא)",
-      "link": "https://www.kikar.co.il/security-news/idf-strikes-hezbollah-senior-mount-lebanon",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-26T20:11:31.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22145509",
-      "title": "כוכבת הרשת נגד המפגינים: \"העיקר שמים ציצית וכיפה\"",
-      "summary": "ירדן ויזל שיתפה תיעוד מתוך מהדורת החדשות, הביעה את דעתה על המתרחש והעבירה לעוקביה מסר חד וברור",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22145509",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-26T20:06:35.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22145214",
-      "title": "עדן הראל ועודד מנשה נדרשו לעזוב את ביתם: ״התבקשנו לפנות״",
-      "summary": "אחרי תשע שנים בבית המשפחתי ברעננה, מגישת הטלוויזיה ובעלה נערכים למעבר לבית חדש • כעת הראל מבהירה שההחלטה לעזוב כלל לא הייתה שלהם",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22145214",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-26T20:05:36.000Z"
     }
   ]
 }
