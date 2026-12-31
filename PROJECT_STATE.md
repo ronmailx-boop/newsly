@@ -597,3 +597,10 @@ run #22 (13:34, הידני), #23 (13:45, +11.1 דק'), #24 (14:00, +15.2 דק'),
 - נמדד ב-24 שעות: 100 ריצות fetch + 100 Pages + 100 Cloudflare = ~300 דקות מחויבות (עיגול למעלה לדקה לכל job).
 - הערה: הריפו ציבורי, ושימוש Actions בריפו ציבורי לא נספר במכסה (נראה ב-Billing כ-gross עם discount מלא).
   אם הריפו יהפוך ל-private כמתוכנן - כל דקה כאן תיספר, וכדאי לעבור ל-Cloudflare Worker עם Cron (בלי Actions).
+
+## 2026-12-30 - תיקון כשלי push ב-Fetch news
+
+- [x] הסיבה: ה-trigger החיצוני (`workflow_dispatch`) וה-cron מפעילים לפעמים שתי ריצות כמעט יחד. השנייה חיכתה בתור
+      (`concurrency`) אבל עשתה checkout ל-commit מרגע ההפעלה, ולכן ה-push נדחה (`fetch first`).
+- [x] `fetch-news.yml`: checkout של `main` העדכני, ועד 3 ניסיונות push. בכל ניסיון חוזר מתחילים מ-`main` החדש
+      ומריצים שוב `npm run fetch-news` (לא `rebase`, שהיה נתקע בקונפליקט ב-`news.json`).
