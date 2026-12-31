@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:30:55.971Z",
+  "updatedAt": "2026-12-31T16:40:28.099Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "walla:https://www.walla.co.il/news/israel/383968909",
+      "title": "טרגדיה באיכילוב: תינוקת בת 4 חודשים מתה; חשד לחיידק אלים",
+      "summary": "התינוקת הגיעה למיון בביה\"ח לילדים במצב של שוק זיהומי וחשד לזיהום פולשני מחיידק המנינגוקוק. למרות מאמצי ההחייאה, הרופאים נאלצו לקבוע את מותה. ביוני אירע מקרה דומה באיכילוב",
+      "link": "https://www.walla.co.il/news/israel/383968909",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-31T16:34:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/97288",
+      "title": "תאונה בכביש 31: נער בן 15 נפצע קשה",
+      "summary": "ארבעה פצועים פונו לבית החולים סורוקה לאחר תאונה בין שני כלי רכב היום סמוך לחורה, כך לפי מד\"א. הנער סובל מחבלה רב מערכתית, ושלושה נוספים נפצעו קל.",
+      "link": "https://www.kikar.co.il/scoop-news/97288",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-31T16:33:45.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/bytex11vzmx",
+      "title": "\"'נוהל יתוש' נאסר לשימוש, עומדים מאחורי המג\"דים\": הודעת צה\"ל על חקירת המג\"דים",
+      "summary": "",
+      "link": "https://www.ynet.co.il/news/article/bytex11vzmx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-31T16:33:20.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/law/article-1404433",
       "title": "דרך סנאפצ'אט: החשוד איים על בנות 11 כדי שייענו לדרישותיו",
       "summary": "תושב ירושלים בשנות ה־30 לחייו נעצר בחשד שביצע עבירות מין בבנות 11 באמצעות אפליקציית סנאפצ'אט, תוך איומים עליהן. הפרקליטות צפויה להגיש נגדו כתב אישום",
@@ -39,6 +66,24 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-31T16:24:41.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22186325",
+      "title": "במהלך האימון: השיחה של שחקני הפועל באר שבע עם האוהדים",
+      "summary": "עשרות אוהדים הגיעו למתחם האימונים ודרשו הבהרות על רקע המשבר הכבד אליו נקלעה האלופה • רן קוז'וך סופר שמונה הפסדים ב-11 המשחקים האחרונים בכל המסגרות, הודח מגביע המדינה והתרחק מאוד מהפסגה",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22186325",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-31T16:23:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/22186201",
+      "title": "רז רהב מרחיב את האימפריה - והפעם זו לא מסעדה",
+      "summary": "עשור אחרי שפתח את מסעדת OCD ביפו, השף רז רהב נכנס לשותפות עסקית חדשה עם קבוצת פרא אציל של המסעדן אביעד פלד • המהלך צפוי להניב בשורה קולינרית לקהל הרחב כבר במהלך 2027",
+      "link": "https://www.israelhayom.co.il/food/food-news/article/22186201",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-31T16:20:55.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/israel-news/four-month-old-baby-dies-ichilov-bacteria",
@@ -38865,42 +38910,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-26T16:41:04.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/golan-threat-suspect-arrested",
-      "title": "\"כדור בראש אתה צריך לקבל בקרוב\": בן 29 שאיים על גולן נעצר",
-      "summary": "חשוד בן 29 עוצר בחשד שאיים לרצוח את השר לביטחון הפנים יאיר גולן • המשטרה תבקש הערב להאריך את מעצרו | גל האיומים על נבחרי ציבור נמשך (משטרה)",
-      "link": "https://www.kikar.co.il/news/golan-threat-suspect-arrested",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-26T16:38:56.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22144175",
-      "title": "פרשן ערוץ 14 על החשש שיסגרו: \"הם לא לוקחים בחשבון\"",
-      "summary": "הפרשן הצבאי של ערוץ 14 נועם אמיר פרסם סרטון שבו התריע מפני סגירת הערוץ שבו הוא עובד ופנה לעזרת הגולשים. \"אם יש מישהו שיכול להציל את הערוץ הזה, זה רק אתם\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22144175",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-26T16:38:34.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/bkxknlaw7g",
-      "title": "סגנו של גולן לא שולל רפורמת נגד - ומבצע לאיסוף נשק: \"אפשר לקנות בפי 4\"",
-      "summary": "\"אם פיזור הנשק גדול הוא יכול ליפול לידיים לא מיומנות, זה הכי מסוכן שיש\", אמר נמרוד שפר באירוע \"שבת תרבות\" ברשת משען, שם ציין כי ״אם נגיע למסקנה שרפורמת הנשק מסכנת את שלום הציבור - נעשה מבצעי איסוף״. השבוע נמסר מלשכת גולן: \"כל מה שבן גביר עשה - ייבחן מחדש\"",
-      "link": "https://www.ynet.co.il/news/article/bkxknlaw7g",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-26T16:33:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22144185",
-      "title": "\"אתה צריך לקבל כדור בראש\": בן 29 נעצר בחשד לאיומים על יאיר גולן",
-      "summary": "בן 29 נעצר בחשד ששלח איומים לשר לביטחון הפנים יאיר גולן, בהם כתב: \"אתה צריך לקבל כדור בראש ותקבל בקרוב\" • המשטרה תבקש הערב להאריך את מעצרו בבית המשפט",
-      "link": "https://www.israelhayom.co.il/news/crime/article/22144185",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-26T16:33:06.000Z"
     }
   ]
 }
