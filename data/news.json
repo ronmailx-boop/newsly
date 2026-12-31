@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T15:31:12.695Z",
+  "updatedAt": "2026-12-31T15:45:58.011Z",
   "sources": [
     {
       "key": "ynet",
@@ -41,6 +41,51 @@
       "pubDate": "2026-12-31T16:18:00.000Z"
     },
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/ry6dc6mfmx",
+      "title": "בעוטף עזה החלו בספירה לאחור: \"נותרו 12 שבועות לפירוק חמאס מנשקו\"",
+      "summary": "\"הביטחון של תושבי העוטף לא מחליף ממשלות, וכל ממשלה מחויבת להביא ביטחון אמיתי\". כך אמרו תושבים המתגוררים בסמוך לרצועה, שפתחו במחאה שנועדה להזכיר לפוליטיקאים את האולטימטום שהציב ליברמן לפירוק ארגון הטרור מנשק: \"לא שאלה של ימין או שמאל\"",
+      "link": "https://www.ynet.co.il/news/article/ry6dc6mfmx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-31T15:40:28.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/donotmiss/383968607",
+      "title": "אחרי התקיפה בקובה: השידור המצמרר שהפחיד את רוסיה",
+      "summary": "קול אנושי קטע את הזמזום הקבוע ואיית מילה מסתורית ברוסית בין רצפי מספרים. העיתוי הצית ספקולציות על מתקפה רוסית נרחבת - ויש כבר מי שטוען שהסיכוי למתקפה כזו \"מתקרב ל-100%\". האזינו לשידור",
+      "link": "https://www.walla.co.il/news/donotmiss/383968607",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-31T15:38:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/finance/finance-news/383968873",
+      "title": "2026 בבורסה: שני הענפים שהמריאו - והתחום שהתרסק",
+      "summary": "התחלה טובה, סיום חמוץ-מתוק: אחרי זינוק של 52% ב-2025, מדד תל אביב 125 הוסיף 12.5% ב-2026, אבל המחצית השנייה כבר היתה הרבה יותר מורכבת. ואיזה מדד עלה ב-372% מתחילת המלחמה?",
+      "link": "https://www.walla.co.il/finance/finance-news/383968873",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-31T15:36:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/peoples/yaniv-mador-eulogy-father-pinchas",
+      "title": "ההספד המצמרר של הזמר על אביו: \"רבי יעקב אבוחצירה נגלה אליך\"",
+      "summary": "הזמר יניב מדר נפרד בדמעות מאביו, פנחס מדר ז\"ל, שנפטר בגיל 72 בהספד מרגש | חשף כי בעת אשפוזו נגלה אליו רבי יעקב אבוחצירא ובירך אותו להאריך ימים | \"איפה שנגמר השכל, אצלנו מתחילה האמונה\" (אנשים)",
+      "link": "https://www.kikar.co.il/peoples/yaniv-mador-eulogy-father-pinchas",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-31T15:35:55.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/r1y7xxngxl",
+      "title": "בעקבות פירוק מאחז: פורעים השחיתו רכבי פלסטינים וחסמו כביש בשומרון",
+      "summary": "עשרות פורעים יהודים לבושי שחורים חסמו את כביש 505 בשומרון, ולפי דיווחים השחיתו כלי רכב רבים של פלסטינים. חלק מהפורעים הגיעו עד לכניסה לכפר קוסרה. כוחות צה\"ל ומג\"ב נמצאים באזור",
+      "link": "https://www.ynet.co.il/news/article/r1y7xxngxl",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-31T15:28:08.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/israel-news/bat-yam-woman-falls-death-saving-cat",
       "title": "טרגדיה: ניסתה להציל את החתול שלה - ונפלה אל מותה מהקומה השביעית",
       "summary": "אישה נפלה מגובה של שבע קומות בבת ים שבמרכז הארץ, לאחר שעל פי עדויות ניסתה להציל את החתול שלה שנתקע בחלון הדירה. למרות פעולות ההחייאה הממושכות של כוחות הרפואה, נקבע מותה (בארץ)",
@@ -57,6 +102,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-31T15:24:52.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22177769",
+      "title": "בלי לב שבור: אוליביה רודריגו זכתה בתואר \"אלבום השנה\"",
+      "summary": "הצבעתם והשפעתם: לפי תוצאות המצעד הבינלאומי השנתי של \"היום\" וגלגלצ, You Seem Pretty Sad For A Girl So In Love הוא האלבום הטוב ביותר שיצא בשנת 2026",
+      "link": "https://www.israelhayom.co.il/culture/music/article/22177769",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-31T15:24:29.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/scoop-news/97276",
@@ -77,6 +131,15 @@
       "pubDate": "2026-12-31T15:22:55.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/global/article/22185838",
+      "title": "אחרי הסרת העוקב: נורת' ווסט ודני לוי בתיעוד משותף",
+      "summary": "שלושה חודשים אחרי שצעד אחד באינסטגרם העלה שאלות בנוגע ליחסים בין השתיים, בתה של קים קרדשיאן והסטייליסטית הישראלית מציגות לוקים מתואמים, וגם כינוי חדש נכנס לתמונה",
+      "link": "https://www.israelhayom.co.il/forreal/global/article/22185838",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-31T15:22:11.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1404385",
       "title": "אחרי הדרישה החריגה של נתניהו לגבי משפחתו: גדי איזנקוט קיבל החלטה",
       "summary": "ניצב בדימוס זהר דביר יעמוד בראש הוועדה המייעצת לאבטחת אישים, על רקע הדיווח שנתניהו ביקש מאיזנקוט לא להפסיק את האבטחה שלו ושל משפחתו. ההכרעה הסופית תהיה בידי ועדת השרים",
@@ -84,6 +147,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-31T15:19:23.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22185145",
+      "title": "בגלל מצלמות החניה: עיריית תל אביב תשלם כרבע מיליון שקל",
+      "summary": "הרשות להגנת הפרטיות הטילה עיצום כספי על העירייה לאחר שסירבה למסור מידע על השימוש במצלמות לזיהוי לוחיות רישוי • העירייה העבירה את המידע רק לאחר שקיבלה הודעה על הכוונה להטיל עליה עיצום, אך טענותיה לביטולו נדחו",
+      "link": "https://www.israelhayom.co.il/news/local/article/22185145",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-31T15:18:37.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/ayom-bakikar/idf-iran-readiness-briefing-liberman",
@@ -38757,87 +38829,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-26T15:46:51.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/tv/383967843",
-      "title": "ממייסדי הטלוויזיה הישראלית: אהרון גולדפינגר הלך לעולמו",
-      "summary": "גולדפינגר, ממקימי הטלוויזיה הישראלית, הפיק תוכניות מכוננות, מ\"סיבה למסיבה\" ו\"שעה טובה\" ועד \"פופוליטיקה\" ו\"המטה המרכזי\", וליווה מקרוב אירועים היסטוריים, מביקור סאדאת ועד האירוויזיון",
-      "link": "https://www.walla.co.il/entertainment/tv/383967843",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-26T15:44:36.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383967842",
-      "title": "גבר נעצר בחשד לתקיפת ח\"כ שלו, צעיר נוסף נעצר בחשד לאיומים",
-      "summary": "תושב קריית ביאליק בן 28 נעצר הערב בעקבות איומים שפרסם לכאורה ברשת החברתית. במקביל, המשטרה תבקש להאריך את מעצרו של חשוד בן 30 שנעצר אמש בעקבות תקיפת חבר הכנסת ביישוב אזור",
-      "link": "https://www.walla.co.il/news/politics/383967842",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-26T15:44:27.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383967842",
-      "title": "גבר מהקריות נעצר בחשד שאיים על יונתן שלו",
-      "summary": "תושב קריית ביאליק בן 28 נעצר הערב בעקבות איומים שפרסם לכאורה ברשת החברתית. במקביל, המשטרה תבקש להאריך את מעצרו של חשוד בן 30 שנעצר אמש בעקבות תקיפת חבר הכנסת ביישוב אזור",
-      "link": "https://www.walla.co.il/news/politics/383967842",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-26T15:44:27.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/security-news/gaza-balloon-smuggling-mk-shlo-attack",
-      "title": "יממה ביטחונית ופוליטית: בלונים מעזה, חיסולים ומעצר מהיר של תוקף ח\"כ",
-      "summary": "צה\"ל סיכל ניסיון הברחת בלונים מגבול מצרים ושני מחבלים חוסלו בצפון רצועת עזה • תושב אזור נעצר בחשד שתקף את ח\"כ יונתן שלו בהפגנה | מה אמר לו החשוד (בארץ)",
-      "link": "https://www.kikar.co.il/security-news/gaza-balloon-smuggling-mk-shlo-attack",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-26T15:44:18.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96305",
-      "title": "הפגנת הימין הערב בתל אביב: אלפי שוטרים ורכבות נוספות",
-      "summary": "לקראת הפגנת הימין שתתקיים הערב בתל אביב נערכת המשטרה עם אלפי שוטרים. הופעלו רכבות נוספות, ונקבעה היערכות מיוחדת שתמנע חסימת איילון.",
-      "link": "https://www.kikar.co.il/scoop-news/96305",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-26T15:42:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/recipes/article/22136739",
-      "title": "לפני הקורנפלור: לא תאמינו ממה הכינו פעם את הסחלב",
-      "summary": "במשך מאות שנים השתמשו בחומר גלם מפתיע, שייחסו לו גם סגולות מעוררות תשוקה, כדי להעניק למשקה החורפי האהוב את המרקם הסמיך שלו • הסיפור המרתק מאחורי הסחלב ומתכון ביתי פשוט עם שלושה מרכיבים בסיסיים",
-      "link": "https://www.israelhayom.co.il/food/recipes/article/22136739",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-26T15:40:00.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1402608",
-      "title": "בעקבות הטענות לאלימות בבורקה: בג\"ץ ידון בעתירה נגד המדינה",
-      "summary": "תושבי הכפר הפלסטיני בורקה דורשים מהמדינה להגן עליהם מפני פעולות אלימות והשתלטות על קרקעות. לקראת הדיון מחר, המדינה עדכנה על פינוי מאחזים ועל פעולות אכיפה חוזרות באזור",
-      "link": "https://www.maariv.co.il/news/law/article-1402608",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-26T15:34:23.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/other-sports/article/22143860",
-      "title": "בגיל 28: אלוף העולם לשעבר מת - אחרי שחבר ל\"אולימפיאדת הסמים\"",
-      "summary": "קלרנס מוניאי, שיאן דרום אפריקה בריצת 200 מטר, הלך לעולמו בערב חג המולד • מוקדם יותר השנה הוא עזב את האתלטיקה המסורתית לטובת \"המשחקים המשופרים\" השנויים במחלוקת • משפחתו ספדה לו: \"מותו הותיר חלל עצום בליבנו\" • סיבת המוות טרם פורסמה",
-      "link": "https://www.israelhayom.co.il/sport/other-sports/article/22143860",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-26T15:33:26.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/golan-police-boundaries-legal-meeting",
-      "title": "המסר ליאיר גולן: \"מתווה בן גביר\" מול המשטרה יחול גם עליך",
-      "summary": "בעקבות טענות להתערבות בעבודת המשטרה והסערה סביב הדובר אריה דורון: המשנים ליועמ\"שית יציגו לגולן את מתווה בהרב-מיארה שסוכם עם בן גביר • המפכ\"ל דני לוי פועל למנוע את ההדחה (משטרה)",
-      "link": "https://www.kikar.co.il/news/golan-police-boundaries-legal-meeting",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-26T15:31:30.000Z"
     }
   ]
 }
