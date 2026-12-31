@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:46:21.145Z",
+  "updatedAt": "2026-12-31T19:00:56.170Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,51 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/security-news/judea-samaria-division-2026-terror-summary",
+      "title": "26 אלף פעולות בשנה אחת: אוגדת איו\"ש חושפת מה קרה למספר הפיגועים",
+      "summary": "סיכום 2026 של אוגדת יהודה ושומרון: זינוק של כ-50% במאמץ ההתקפי נגד חמאס והג'יהאד האסלאמי, כ-3,500 עצורים ויותר מ-3,000 כלי נשק שהוחרמו",
+      "link": "https://www.kikar.co.il/security-news/judea-samaria-division-2026-terror-summary",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-31T18:54:21.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383968908",
+      "title": "מפגינים מול שוטרים: מחאת הימין ברחבי הארץ",
+      "summary": "ערב נוסף של הפגנות: חסימות בירושלים ובבאר שבע, מפגינים הפריעו לצוות חדשות, צעקות מול בית הוריו של ח\"כ שלו בזכרון יעקב: \"בושה, בוגד\"",
+      "link": "https://www.walla.co.il/news/israel/383968908",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-31T18:52:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/97303",
+      "title": "חיפה: צעיר בן 25 נפצע קשה מפציעות חודרות",
+      "summary": "הצעיר פונה הערב לבית החולים רמב\"ם במצב קשה, לאחר שנפצע ברחוב דפנה, כך לפי מד\"א. חובשים ופרמדיקים העניקו לו טיפול רפואי.",
+      "link": "https://www.kikar.co.il/scoop-news/97303",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-31T18:48:56.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1404475",
+      "title": "שבוע שלישי ברצף: הפגנות נגד הממשלה בעשרות מוקדים",
+      "summary": "הפגנות נגד ממשלת איזנקוט מתקיימות הערב בעשרות מוקדים ברחבי הארץ, זה השבוע השלישי ברציפות. עצרת מרכזית תוכננה בבאר שבע, ובירושלים מתקיים לימוד תורה במחאה מול ביתה של השרה שירה שפירא",
+      "link": "https://www.maariv.co.il/news/politics/article-1404475",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-31T18:47:54.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/97302",
+      "title": "גם הערב: מחאות נגד הממשלה בעשרות מוקדים - ניסיון לחסום את הכניסה לירושלים",
+      "summary": "",
+      "link": "https://www.kikar.co.il/scoop-news/97302",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-31T18:46:53.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/hasidism/satmar-rebbes-son-visits-israel-deserters-aid",
       "title": "ביקר בחמ\"ל הסיוע לעריקים | בנו של האדמו\"ר מסאטמר בביקור בזק בישראל",
@@ -453,6 +498,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-31T17:06:08.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1404449",
+      "title": "\"מלחמה כואבת וכוללת\": איראן מאיימת על כל האזור אם תותקף",
+      "summary": "גורם ביטחוני איראני בכיר מאיים ב\"מלחמה כואבת\" באזור כולו אם ארה\"ב תתקוף שוב, בזמן שטראמפ שוקל לחדש את התקיפות. בישראל כוחות הביטחון בכוננות, והקבינט התכנס ודן באירועים",
+      "link": "https://www.maariv.co.il/news/world/article-1404449",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2026-12-31T17:04:35.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1404449",
@@ -38685,96 +38739,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-26T19:08:23.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22145048",
-      "title": "דניאל גרינברג על אייל גולן: \"יש דברים שאין צורך לשתף\"",
-      "summary": "גרושתו של הזמר נשאלה על מידת המעורבות שלו בגידול ילדיהם המשותפים, מיאל ורון • בתשובתה התייחסה גם לסוגיית החיסונים שעוררה ביקורת לאחרונה",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22145048",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-26T18:59:23.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/22145073",
-      "title": "אייל ברקוביץ' על הנחת התפילין של בנו: \"מה קרה לילד שלי?\"",
-      "summary": "כדורגלן העבר ומגיש i24NEWS התעמת עם בנו ליאור בפודקאסט המשותף שלהם בעקבות התקרבותו למסורת היהודית והטיח בו: \"אתה לא קשור למשפחה\" • בהמשך עקץ את כוכב \"גולסטאר\": \"תמשיך להניח תפילין נראה לאיפה נגיע\"",
-      "link": "https://www.israelhayom.co.il/sport/offside/article/22145073",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-26T18:57:58.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3880715",
-      "title": "עודד קטש חושף את הקשיים הגדולים במכבי תל אביב",
-      "summary": "הרכז הפצוע בספק גדול לדרבי, מאמן מכבי תל אביב סיכם את הניצחון הקשה על נס ציונה: \"אנחנו לא במקום שהיינו בו, לא מובן מאליו שניצחנו עם האווירה הזאת\"",
-      "link": "https://sports.walla.co.il/item/3880715",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-26T18:56:55.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/brenze/omer-atzili-rabbi-religious-journey-beitar",
-      "title": "רבו של הכדורגלן חושף: \"המשפחה שלו שומרת טהרה, הוא מניח תפילין כל יום\"",
-      "summary": "מזכה הרבים הרב ניצן ראובן חושף את תהליך ההתחזקות של כדורגלן קבוצת 'בית\"ר ירושלים' עומר אצילי, מספר על השיקולים הרוחניים שהובילו אותו לחתום בקבוצה ועל החלום שהשפיע על ההחלטה (ברנז'ה)",
-      "link": "https://www.kikar.co.il/brenze/omer-atzili-rabbi-religious-journey-beitar",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-26T18:55:50.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim/officials-condemn-attack-rav-hakotel-rabinowitz",
-      "title": "\"לעצור את התוקפים\": איזנקוט, הרצוג, כהנא וליאון שוחחו עם הגר\"ש רבינוביץ",
-      "summary": "ראש הממשלה גדי איזנקוט שוחח עם הגר\"ש רבינוביץ ודרש למצות את הדין עם התוקפים • הנשיא הרצוג, יו\"ר הכנסת כהנא וראש עיריית ירושלים ליאון הצטרפו לגינויים | \"אין מקום לאלימות\" (חרדים)",
-      "link": "https://www.kikar.co.il/haredim/officials-condemn-attack-rav-hakotel-rabinowitz",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-26T18:51:26.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/hasidism/rabbi-nachman-baal-shem-tov-sick-daughter-story",
-      "title": "\"מה אתה כל כך בצער\": המעשה על רבי נחמן מברסלב, בתו החולה והבעל שם טוב",
-      "summary": "רבנו הקדוש הגיע לביתה של ביתו שהייתה חולה מאוד, וישב רבנו בביתה והיה בצער גדול ונרדם, ובא אליו הבעל שם טוב הקדוש ואמר לו: מה אתה כל כך בצער? סיפור חסידי למוצאי שבת (חסידים)",
-      "link": "https://www.kikar.co.il/hasidism/rabbi-nachman-baal-shem-tov-sick-daughter-story",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-26T18:50:31.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/hasidism/baal-shem-tov-frozen-river-story",
-      "title": "\"תעצור\": המחזה המטורף על הקרח שבגללו הבעל שם טוב הפסיק את הנסיעה",
-      "summary": "אמר הבעל שם טוב לעגלון: תעצור. הוא מתבונן, הוא מסתכל, לאחר זמן אומר לו: תמשיך לנסוע. התלמידים לא הבינו. ותלמידו רבי זאב וולף קיצעס שישב לידו אמר: רבנו, ילמדנו מה העניין לעצור, לראות, להסתכל? | הרב יצחק ישי בנון עם הסגולה למוצאי שבת (חסידים)",
-      "link": "https://www.kikar.co.il/hasidism/baal-shem-tov-frozen-river-story",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-26T18:50:04.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22144950",
-      "title": "אירוניה בבריטניה: המחוקק שנלחם לאסור את ציד השועלים הותקף על ידי שועל",
-      "summary": "המחוקק אנדרו ג'ורג' הפתיע את בעל החיים במהלך הליכה סמוך לבירה לונדון וננשך בידו • \"אני חושב שמדובר בכפיות טובה מסויימת\", אמר חבר הפרלמנט ל\"פייננשל טיימס\" אך הוסיף כי ימשיך לתמוך באיסור על ציד",
-      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22144950",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-26T18:48:48.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22144995",
-      "title": "רומן סורקין חשף את השיחה עם עודד קטש: \"דברים עברו לי בראש\"",
-      "summary": "סנטר מכבי תל אביב התייחס להחלטה להשאירו מחוץ לסגל ביורוליג והדף את הטענות למתיחות עם מאמנו: \"זה היה הדדי, הלוואי שאשחק איתו ובשבילו כל החיים\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22144995",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-26T18:48:36.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383967871",
-      "title": "נהג אוטובוס ערבי הותקף במודיעין עילית, כמה חשודים נעצרו",
-      "summary": "השוטרים השתמשו באקדח טייזר במהלך המעצרים, והרקע לתקיפה נבדק. ארגון נהגי התחבורה הודיע על השבתת הקו שבו הותקף הנהג, והזהיר כי אם האלימות תימשך, שירות האוטובוסים במודיעין עילית יופסק לחלוטין",
-      "link": "https://www.walla.co.il/news/israel/383967871",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-26T18:46:38.000Z"
     }
   ]
 }
