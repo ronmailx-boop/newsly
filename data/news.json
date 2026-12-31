@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:45:50.876Z",
+  "updatedAt": "2026-12-31T21:00:57.965Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/security-news/middle-east-refueling-aircraft-comparison",
+      "title": "איזה מספר קובע: הנתון הנסתר שמכריע מי שולט בשמי המזרח התיכון",
+      "summary": "ערב הסעודית מחזיקה בצי התדלוק הגדול בעולם הערבי עם 22 מטוסים • ישראל מדורגת חמישית עולמית עם 13 מטוסים ומטוס ה'גדעון' החדש | מי נשארו בלי יכולת עצמאית בעומק (תקיפה והגנה)",
+      "link": "https://www.kikar.co.il/security-news/middle-east-refueling-aircraft-comparison",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2026-12-31T20:47:18.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/byf1pb4mxe",
+      "title": "התרופה שכמעט שלחה ישראלי ל-5 שנים בכלא הבלארוסי - והסיוע מבן של שר בכיר",
+      "summary": "ישראלי נעצר במינסק לאחר שברשותו נמצאו 170 כדורי ואבן. לאחר התערבות של גורמים ישראלים, הסתיימה הפרשה בשחרורו - ובתשלום קנס. עו\"ד מרדכי ציבין: \"המרחק מבית המרקחת בישראל לבית מעצר בחו\"ל יכול להיות טיסה של שעות\"",
+      "link": "https://www.ynet.co.il/news/article/byf1pb4mxe",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2026-12-31T20:44:29.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/22188096",
+      "title": "לא רק הגרעין: האיום האיראני שיחייב תקיפה אמריקנית",
+      "summary": "הממשל האמריקני העביר מסר עקיף לטהרן בעקבות מאמציה להשיג נשק כימי • לפי מקור המעורה בדיונים, טראמפ הורה להתייחס למאמצים הללו בדומה לפרויקט הגרעין • התקדמות משמעותית של איראן בתחום תחייב תקיפה ממוקדת",
+      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22188096",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-31T20:35:32.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/scoop-news/97309",
       "title": "גבר בן 41 מת בשטח פתוח סמוך למצדה",
@@ -309,6 +336,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-31T19:08:47.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/22187612",
+      "title": "הפגישה באבו דאבי וההסכמה: קודם עצירת חיסולים ורק אז פירוק חמאס מנשק",
+      "summary": "לפי לוח הזמנים המתוכנן, ישראל תידרש לעצור את הפגיעה בבכירי הארגון לשבועיים, ורק לאחר מכן יחל התהליך ההדרגתי, בהתאם לתאריך שהוסכם, 15 בינואר • בהמשך: נסיגת צה\"ל מהקו הצהוב",
+      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22187612",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2026-12-31T19:06:58.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/22187612",
@@ -1564,7 +1600,7 @@
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1404385",
       "title": "אחרי הדרישה החריגה של נתניהו לגבי משפחתו: גדי איזנקוט קיבל החלטה",
-      "summary": "ניצב בדימוס זהר דביר יעמוד בראש הוועדה המייעצת לאבטחת אישים, על רקע הדיווח שנתניהו ביקש מאיזנקוט לא להפסיק את האבטחה שלו ושל משפחתו. ההכרעה הסופית תהיה בידי ועדת השרים",
+      "summary": "ניצב בדימוס זהר דביר יעמוד בראש הוועדה המייעצת לאבטחת אישים, על רקע הדיווח שנתניהו ביקש מאיזנקוט לא להפסיק את האבטחה שלו ושל משפחתו. ההכרעה הסופית תהיה בידי ועדת השרים. בליכוד תקפו: \"מסכן את נתניהו\"",
       "link": "https://www.maariv.co.il/news/politics/article-1404385",
       "source": "מעריב",
       "sourceKey": "maariv",
@@ -38514,87 +38550,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-26T21:02:18.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/elisha-medan-kaplan-protest-speech",
-      "title": "אלישע מדן ריגש את המפגינים ופונה לציבור החרדי: \"בואו איתנו, אתם אחים שלנו\"",
-      "summary": "בשיחה עם כתב 'כיכר השבת' היישר מהפגנת הימין בתל אביב, קרא ח\"כ אלישע מדן לציבור החרדי להצטרף למאבק: \"אנחנו נלחמים יחד על הזהות היהודית – צריך אתכם ברחובות\" (בארץ)",
-      "link": "https://www.kikar.co.il/news/elisha-medan-kaplan-protest-speech",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-26T20:58:42.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/military/383967889",
-      "title": "הופקד על שיקום חיזבאללה: מי הוא הרמטכ\"ל שהותקף?",
-      "summary": "מי ששימש כסגן מפקד יחידת רדואן מונה לתפקידו לאחר חיסול קודמו לפני כשנה. במשך עשורים מילא שורת תפקידים, סייע לפלסטינים וטיפח קשרים עם אנשי דת",
-      "link": "https://www.walla.co.il/news/military/383967889",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-26T20:56:57.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/military/383967889",
-      "title": "הופקד על שיקום חיזבאללה: מי הוא רמטכ\"ל הארגון?",
-      "summary": "מי ששימש כסגן מפקד יחידת רדואן מונה לתפקידו לאחר חיסול קודמו לפני כשנה. במשך עשורים מילא שורת תפקידים, סייע לפלסטינים וטיפח קשרים עם אנשי דת",
-      "link": "https://www.walla.co.il/news/military/383967889",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-26T20:56:57.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383967888",
-      "title": "\"במלחמה נפצעים\": דוברו של איתמר בן גביר נעצר בהפגנה",
-      "summary": "זיו ברנס נעצר בהפגנת הימין בקפלן. הוא זעק בזמן שהובל בידי שוטרים: \"700 ימי מילואים, עכשיו הם עוצרים אותי ככה. תתביישו לכם. איך אתם לא מתביישים?\"",
-      "link": "https://www.walla.co.il/news/politics/383967888",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-26T20:55:29.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22144375",
-      "title": "המחבל מכוח רדואן שהגיע לצמרת: זהו בכיר חיזבאללה שחוסל בלבנון",
-      "summary": "בילאל אבו עיסא התקדם בשרשרת הפיקוד של חיזבאללה בעקבות חיסול קודמיו והוביל את שיקום יכולותיו הצבאיות • חיסולו מגיע על רקע המתיחות בין הארגון לממשלת לבנון",
-      "link": "https://www.israelhayom.co.il/news/defense/article/22144375",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-26T20:52:18.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22144375",
-      "title": "המחבל מכוח רדואן שהגיע לצמרת חיזבאללה: זהו יעד התקיפה בלבנון",
-      "summary": "בילאל אבו עיסא התקדם בשרשרת הפיקוד של חיזבאללה בעקבות חיסול קודמיו והוביל את שיקום יכולותיו הצבאיות • ניסיון חיסולו מגיע על רקע המתיחות בין הארגון לממשלת לבנון",
-      "link": "https://www.israelhayom.co.il/news/defense/article/22144375",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-26T20:52:18.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/security-news/idf-strikes-hezbollah-senior-mount-lebanon",
-      "title": "פיקד על ארגון הטרור במבצע \"שאגת הארי\": צה\"ל מאשר שתקף את בלאל אבו עיסא",
-      "summary": "צה\"ל הודיע על תקיפת בכיר בזרוע הצבאית של חיזבאללה במרחב הר הלבנון • הרמטכ\"ל אייל זמיר פיקד על הפעולה מבור חיל האוויר | היעד הוא רמטכ\"ל ארגון הטרור (צבא)",
-      "link": "https://www.kikar.co.il/security-news/idf-strikes-hezbollah-senior-mount-lebanon",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-26T20:50:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22145723",
-      "title": "דני אבדיה הפך לאולסטאר, אבל האקסית נותרה הסיוט שלו",
-      "summary": "למרות הפיכתו לכוכב בליגה, הישראלי לא מצליח להתעלות מול וושינגטון מאז המעבר לפורטלנד ועדיין לא חצה מולם את רף 20 הנקודות • הוא סיים עם 9 נקודות בלבד הפעם, ואפילו לא שיחק ב-4 הדקות האחרונות",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22145723",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-26T20:48:22.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3880721",
-      "title": "\"האם משהו לא בסדר עם דני אבדיה? זו התנהלות חריגה\"",
-      "summary": "כוכב פורטלנד נראה מאופק למדי בהפסד לוושינגטון. המספרים איומים, ואם התהיות לא מספיקות, הרי שהוא סופסל במאני טיים",
-      "link": "https://sports.walla.co.il/item/3880721",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-26T20:46:15.000Z"
     }
   ]
 }
