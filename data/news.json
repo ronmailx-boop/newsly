@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T05:30:50.527Z",
+  "updatedAt": "2027-01-01T05:45:44.220Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,42 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/general/yeshiva-students-arrested-north-maale-adumim",
+      "title": "המעצרים נמשכים: בחורי ישיבה נעצרו בצפון ובמעלה אדומים, ניסיון הסגרה בדרום",
+      "summary": "שני תלמידי ישיבה נעצרו במחסום בצומת גולני והוסגרו למשטרה הצבאית, בחור נוסף נעצר בביתו במעלה אדומים | בצומת קמה נמנע ניסיון להסגיר אברך לידי המשטרה הצבאית | 27 בחורים ואברכים צפויים לשהות השבת בכלא הצבאי (חרדים)",
+      "link": "https://www.kikar.co.il/general/yeshiva-students-arrested-north-maale-adumim",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2027-01-01T05:34:48.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383968974",
+      "title": "זינוק של כ-25% במספר התקריות האנטישמיות בעולם ב-2026",
+      "summary": "התנועה למאבק באנטישמיות תיעדה בשנה החולפת 8,374 תקריות ברחבי העולם, בממוצע כ-23 תקריות מדי יום. בשבוע האחרון של השנה לבדו תועדו 111 תקריות, יותר מרבע מהן בגרמניה",
+      "link": "https://www.walla.co.il/news/world/383968974",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-01T05:26:52.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22188570",
+      "title": "שנה לפרישה: חייו החדשים של ערן זהבי - והקשר למכבי תל אביב",
+      "summary": "עסקאות נדל\"ן במיליונים, ליגת פאדל, וחשבונות פתוחים עם הכדורגל הישראלי • בשנה הראשונה מאז שתלה את הנעליים באופן רשמי, הכוכב עדיין נשאר בכותרות ולא שוכח את הצהובים לרגע",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22188570",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T05:25:41.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/b1sdwn4zxe",
+      "title": "גבר נספה בשריפה במחסן בנתניה",
+      "summary": "צוותי מד\"א שהוזעקו לזירה במחסן של מבנה מגורים ליד שדרות בנימין בעיר קבעו את מותו של האיש. הנסיבות נחקרות",
+      "link": "https://www.ynet.co.il/news/article/b1sdwn4zxe",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-01T05:25:29.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1404544",
       "title": "טראמפ משאיר את ארדואן בחוץ - וישראל ניצבת במרכז התוכנית",
       "summary": "אישור חוק מסדרון מזרח הים התיכון בקונגרס האמריקאי מעורר דאגה באנקרה, שם חוששים מהתחזקות מעמדה האסטרטגי של ישראל ומדחיקתה של טורקיה ממוקדי הכוח האזוריים",
@@ -39,6 +75,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2027-01-01T05:25:27.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22188601",
+      "title": "אסון בנתניה: אדם נספה בשריפה במבנה",
+      "summary": "צוותי מד\"א שהוזעקו לזירת השריפה מצאו אדם עם כוויות, ללא דופק וללא נשימה • פרמדיק וחובשי מד\"א: \"כוחות הכיבוי הובילו אותנו אליו, ביצענו בדיקות רפואיות אך לא נותר לנו אלא לקבוע מוות\"",
+      "link": "https://www.israelhayom.co.il/news/local/article/22188601",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T05:23:18.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/news/israel-weather-forecast-friday-shabbat-warming",
@@ -84,6 +129,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2027-01-01T04:46:03.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22188543",
+      "title": "ממופע הזיקוקים בסידני ועד לחגיגות במנהטן: העולם קיבל את 2027",
+      "summary": "כמיליון בני אדם צפו בירידת הכדור המסורתי בכיכר טיימס בניו יורק, תחת אבטחה מוגברת • באוסטרליה נערך מופע זיקוקים ענק, בדנמרק אלפים טבלו במי הים הקפואים ובאוקראינה קיוו התושבים ללילה ללא אזעקות • כך נפתחה השנה החדשה ברחבי העולם",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22188543",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T04:44:45.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22188543",
@@ -168,7 +222,7 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1404499",
-      "title": "תוך זמן קצר: הרגע שנדע מתי תתחיל המתקפה באיראן",
+      "title": "דקות לפני התקיפה באיראן: ההחלטה שעשויה להשאיר את הציבור בחשכה",
       "summary": "בצה\"ל מעריכים שהסיכוי להפתיע את איראן בפעם השלישית כמעט לא קיים, ושוושינגטון תעדכן את ישראל רק זמן קצר לפני תקיפה. הציבור, ככל הנראה, לא יידע על כך מראש",
       "link": "https://www.maariv.co.il/news/military/article-1404499",
       "source": "מעריב",
@@ -257,6 +311,15 @@
       "pubDate": "2027-01-01T04:00:37.000Z"
     },
     {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1404499",
+      "title": "תוך זמן קצר: הרגע שנדע מתי תתחיל המתקפה באיראן",
+      "summary": "בצה\"ל מעריכים שהסיכוי להפתיע את איראן בפעם השלישית כמעט לא קיים, ושוושינגטון תעדכן את ישראל רק זמן קצר לפני תקיפה. הציבור, ככל הנראה, לא יידע על כך מראש",
+      "link": "https://www.maariv.co.il/news/military/article-1404499",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2027-01-01T04:00:37.000Z"
+    },
+    {
       "id": "walla:https://www.walla.co.il/news/military/383968948",
       "title": "מנוף הלחץ והמהלך של המשטר: בצה\"ל ערוכים למתקפה איראנית",
       "summary": "במערכת הביטחון מרוצים מהמצור האמריקני שעשוי לעורר מחאה ציבורית רחבה, אך מבינים כי טהרן מנסה לשבור אותו. בינתיים, רמת הכוננות בישראל הועלתה",
@@ -318,6 +381,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2027-01-01T03:48:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/cars/car-news/383968957",
+      "title": "האוטו הבא שלכם: הדגמים החדשים שיגיעו לארץ ב-2027",
+      "summary": "יותר מ-70 דגמים חדשים יושקו בישראל בשנה הקרובה, מחציתם חשמליים. גל של רכבי פנאי שטח מסין, לצד רבי מכר פוטנציאלים מקוריאה",
+      "link": "https://www.walla.co.il/cars/car-news/383968957",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-01T03:47:00.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/h1zzeigzqg",
@@ -5367,6 +5439,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-31T09:30:14.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/cars/car-news/3875978",
+      "title": "איך מוציאים את ישראל מהפקקים? תוכנית פעולה לממשלה הבאה",
+      "summary": "מספר המכוניות ממשיך לגדול, הכבישים לא עומדים בקצב והישראלים מבזבזים שעות בפקקים. תוכנית פעולה חדשה מציעה שמונה צעדים לשיפור התחבורה הציבורית כבר בתוך ארבע שנים, בלי לחכות למטרו. מה אפשר ללמוד מאירופה?",
+      "link": "https://www.walla.co.il/cars/car-news/3875978",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-31T09:30:00.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/entertainment/music/383968174",
@@ -38289,51 +38370,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-27T05:48:41.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22146482",
-      "title": "דני אבדיה חשף: \"מתמודד עם דברים אישיים מחוץ לכדורסל\"",
-      "summary": "הכוכב הישראלי הודה על רקע המשבר המקצועי שעובר עליו: \"אשמור לעצמי, אבל אין לי תירוצים, אני צריך לעזוב את כל מה שקורה מחוץ למגרש\" • וגם: החזרה לוושינגטון והתמיכה מהקהל",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22146482",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T05:41:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22146448",
-      "title": "דני אבדיה חשף משבר אישי - וכך הגיב מאמן פורטלנד",
-      "summary": "מאמן הטרייל בלייזרס, מייקה נורי, תמך בכוכב הישראלי: \"הוא אולסטאר, אני בטוח שהוא יחזור לפני שנשים לב\" • וגם: ההסבר לספסול בדקות ההכרעה",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22146448",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T05:37:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22146448",
-      "title": "\"דני אבדיה השחקן הכי טוב שלנו, אין ספק שיחזור למסלול\"",
-      "summary": "מאמן פורטלנד טרייל בלייזרס, מייקה נורי, תמך בכוכב הישראלי: \"הוא אולסטאר, אני בטוח שהוא יחזור לפני שנשים לב\" • וגם: ההסבר לספסול בדקות ההכרעה",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22146448",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T05:37:57.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383967912",
-      "title": "\"שכנים מסתגרים בממ\"ד\": ליל אימה בשכונת מונטיפיורי",
-      "summary": "יידוי אבנים, ירי זיקוקים לעבר מרפסות, הצתת עצים ופלישה לחצרות פרטיות: תושבי השכונה בתל אביב תיארו את רגעי החרדה כשהמתפרעים הגיעו לרחובותיהם",
-      "link": "https://www.walla.co.il/news/israel/383967912",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-27T05:37:50.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/health/article-1402749",
-      "title": "הפחד להזדקן פוגש את הפחד לאבד את העבודה: התופעה החדשה בקרב גברים",
-      "summary": "גברים בגיל העמידה כבר לא מוכנים להזדקן, והמרדף אחר הנעורים הופך לתעשייה שלמה שמשלבת רפואה, אסתטיקה, הורמונים וגם חרדה תעסוקתית: \"זה משהו שעושים למען העתיד\"",
-      "link": "https://www.maariv.co.il/news/health/article-1402749",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-27T05:32:20.000Z"
     }
   ]
 }
