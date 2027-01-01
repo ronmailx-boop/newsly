@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T00:15:52.311Z",
+  "updatedAt": "2027-01-01T00:31:12.165Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22188416",
+      "title": "דיווחים על פיצוצים באיראן: \"שמשות הבית שלנו רעדו\"",
+      "summary": "העדויות הגיעו מבנדר עבאס ומהאי קשם • תושב באזור טען שבסיס חיל האוויר הותקף ושנשמעו שיבושים ברשת • ברשויות באיראן הכחישו פגיעה בשדה התעופה, אך לא הסבירו מה גרם לרעש החזק",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22188416",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T00:00:03.000Z"
+    },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/opinions/article/22188408",
       "title": "ממשלת איזנקוט במבחן - החשש מעקירת יישובים נוספת עדיין באוויר",
@@ -552,6 +561,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-31T20:12:58.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383968938",
+      "title": "תקיפה מוגבלת, כתישה או המשך המצור: ישראל מחכה לטראמפ",
+      "summary": "אחרי שבוע של מגעים קדחתניים עם ארה\"ב, רה\"מ איזנקוט הציג הערב לשרים את 3 התרחישים לחידוש המלחמה עם איראן. הערכה: החלטה סופית – תוך ימים",
+      "link": "https://www.walla.co.il/news/politics/383968938",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2026-12-31T20:12:00.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/politics/383968938",
@@ -38397,15 +38415,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-27T00:44:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22146061",
-      "title": "לילה שלם בגובה 3,700 מטרים: מבצע החילוץ הדרמטי באלפים",
-      "summary": "מטפס הרים פולני נותר לכוד לבדו על הר המטרהורן בתנאי מזג אוויר קשים • רוחות במהירות של עד 160 קמ\"ש סיכלו שני ניסיונות חילוץ במסוק • מנהל שירות החילוץ האלפיני: \"הוא לא היה שורד לילה נוסף בגובה כזה\"",
-      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22146061",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T00:27:04.000Z"
     }
   ]
 }
