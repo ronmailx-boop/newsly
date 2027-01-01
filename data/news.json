@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T06:45:50.178Z",
+  "updatedAt": "2027-01-01T07:01:23.801Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,24 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/beitar-illit-power-outage-shabbat",
+      "title": "דרמה בעיר החרדית: בעקבות השריפה, התושבים יישארו ללא חשמל בשבת",
+      "summary": "שריפה בארון חשמל שפרצה לאחר הפסקת חשמל בגבעה ב' • תושבי רח' דרכי איש והחוזה מלובלין יישארו בלי חשמל בשבת | פסק הלכה: הגנרטור יופעל גם בשבת קודש (כיכר ביתר עילית)",
+      "link": "https://www.kikar.co.il/haredim-news/beitar-illit-power-outage-shabbat",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2027-01-01T06:48:34.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3881187",
+      "title": "לא רק שוער: האיש שהפך לדבק של חדר ההלבשה של ברצלונה",
+      "summary": "שצ'סני השאיר את דקו להמתין שעות לטובת ארוחה עם לבנדובסקי ונרדם במתחם האימונים עד הבוקר. בספרד חושפים גם את תוכנית הפרישה",
+      "link": "https://sports.walla.co.il/item/3881187",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-01T06:30:37.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/security-news/trump-iran-statement-mar-a-lago",
       "title": "טראמפ על איראן: \"הם לא מתנהגים יפה\" – סירב לגלות אם יתמוך בתקיפה ישראלית",
@@ -168,6 +186,15 @@
     },
     {
       "id": "walla:https://www.walla.co.il/news/politics/383968946",
+      "title": "מי הפוליטיקאי האמין בישראל - ועל מי אף אחד לא סומך?",
+      "summary": "42% מהישראלים תומכים בממשלה לעומת 41% שמתנגדים לה. איזנקוט וליברמן מובילים במדד האמון הציבורי, בעוד יאיר גולן ולפיד בתחתית הרשימה. 52% חוששים ממלחמה באיראן, ו-70% מודאגים מהתפרצות אלימות | סקר מעריב",
+      "link": "https://www.walla.co.il/news/politics/383968946",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-01T05:51:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383968946",
       "title": "סקר מפתיע: מי הפוליטיקאי האמין בישראל - ועל מי אף אחד לא סומ",
       "summary": "42% מהישראלים תומכים בממשלה לעומת 41% שמתנגדים לה. איזנקוט וליברמן מובילים במדד האמון הציבורי, בעוד יאיר גולן ולפיד בתחתית הרשימה. 52% חוששים ממלחמה באיראן, ו-70% מודאגים מהתפרצות אלימות | סקר מעריב",
       "link": "https://www.walla.co.il/news/politics/383968946",
@@ -194,10 +221,10 @@
       "pubDate": "2027-01-01T05:47:55.000Z"
     },
     {
-      "id": "kikar:https://www.kikar.co.il/haredim/chassidic-stories-civil-new-year",
+      "id": "kikar:https://www.kikar.co.il/hasidism/chassidic-stories-civil-new-year",
       "title": "בזמן שהעולם חוגג בזיקוקים: הברכה שגדולי החסידות שמרו דווקא ללילה הזה",
       "summary": "בעל ה'אוהב ישראל' נהג לברך \"שנה טובה לכל עם ישראל\" • רבי לוי יצחק מברדיטשוב מצא בהבדל שבין החגיגות לימוד זכות | הסיפורים שמאחורי ליל 31 בדצמבר (חסידים)",
-      "link": "https://www.kikar.co.il/haredim/chassidic-stories-civil-new-year",
+      "link": "https://www.kikar.co.il/hasidism/chassidic-stories-civil-new-year",
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2027-01-01T05:45:44.000Z"
@@ -38055,159 +38082,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-27T07:03:12.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/health/article-1402761",
-      "title": "לא רק תה וקפה: 8 נשנושים חמים שמספקים לגוף הרבה יותר ממה שחשבתם | ד\"ר מאיה רוזמן",
-      "summary": "במקום להסתפק בכוס תה או בקפה, יש 8 מאכלים חמים וטעימים שהם גם בחירות טובות למי ששומר על תפריט תזונה בריא ומאוזן. אלו ההמלצות של ד\"ר מאיה רוזמן",
-      "link": "https://www.maariv.co.il/news/health/article-1402761",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-27T07:00:38.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1402776",
-      "title": "במהלך ישיבת הממשלה: גל תקיפות חריג בלבנון, דיווח על תקיפה בבקעא",
-      "summary": "צה\"ל הזהיר את תושבי נבי שית מפני תקיפה קרובה של תשתיות חיזבאללה והורה על פינוי מבנים במקביל דיווחים בלבנון על תקיפות באזור ג'בשית שבדרום המדינה",
-      "link": "https://www.maariv.co.il/news/military/article-1402776",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-27T06:59:50.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1402776",
-      "title": "דיווחים על תקיפות צה\"ל בלבנון לאחר אזהרת פינוי לתושבים",
-      "summary": "צה\"ל הזהיר את תושבי נבי שית מפני תקיפה קרובה של תשתיות חיזבאללה והורה על פינוי מבנים במקביל דיווחים בלבנון על תקיפות באזור ג'בשית שבדרום המדינה",
-      "link": "https://www.maariv.co.il/news/military/article-1402776",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-27T06:59:50.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1402776",
-      "title": "צה\"ל בהודעת פינוי חריגה בלבנון: \"להתרחק 300 מטרים לפחות\"",
-      "summary": "דוברת צה\"ל בערבית פרסמה אזהרה דחופה לתושבי הכפר נבי שית לקראת פעולה נגד מתקני חיזבאללה. התושבים בבניין שסומן במפה ובמבנים הסמוכים לו נקראו להתפנות מיידית",
-      "link": "https://www.maariv.co.il/news/military/article-1402776",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-27T06:59:50.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1402763",
-      "title": "\"ללא דופק וללא נשימה\": גבר בן 24 נורה למוות בירושלים",
-      "summary": "חשד לרצח בירושלים: גבר בן 24 ממחנה הפליטים שועפאט נורה למוות בשדרות נווה יעקב בירושלים. מחקירה ראשונית עולה כי הרקע לאירוע הוא ככל הנראה סכסוך ממושך בין הקורבן לבין אדם אחר",
-      "link": "https://www.maariv.co.il/news/law/article-1402763",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-27T06:57:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22138251",
-      "title": "הכל בגלל אפשטיין? \"האיומים נגד קובה הם הסחת דעת של טראמפ\"",
-      "summary": "לקראת כניסת הרוב הדמוקרטי לתפקידו בקונגרס בינואר, חבר הקונגרס רוברט גרסיה תוקף את משרד המשפטים על אי-פרסום המסמכים שנותרו בפרשה • במשרד המשפטים משיבים אש: \"הצגה פוליטית, ביקרת בחדר העיון רק פעמיים\"",
-      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22138251",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T06:56:55.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/bkhgi4aw7g",
-      "title": "אחרי חיסול רמטכ\"ל חיזבאללה: צה\"ל פרסם אזהרת פינוי חריגה - גל תקיפות בעומק לבנון",
-      "summary": "שעות לאחר התקיפה מדרום לביירות שבה חוסל בילאל אבו עיסא, בלבנון מדווחים על כ-15 תקיפות באזור אל-בקעה. לפני כן, פרסם צה\"ל אזהרת פינוי חריגה - לראשונה מספטמבר - לתושבי הכפר א-נבי שית הסמוך לגבול סוריה. ליברמן: \"עבדנו קשה בסופ\"ש\"",
-      "link": "https://www.ynet.co.il/news/article/bkhgi4aw7g",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-27T06:56:46.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/bkhgi4aw7g",
-      "title": "אחרי האזהרה: גל תקיפות חריג בעומק לבנון - והצהרת ליברמן | התיעודים",
-      "summary": "שעות לאחר התקיפה מדרום לביירות שבה חוסל בילאל אבו עיסא, קרא צה\"ל לתושבי הכפר א-נבי שית הסמוך לגבול סוריה להתרחק מ\"מתקני חיזבאללה שצה\"ל עומד לפעול נגדם\"",
-      "link": "https://www.ynet.co.il/news/article/bkhgi4aw7g",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-27T06:56:46.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/bkhgi4aw7g",
-      "title": "לראשונה מספטמבר: אזהרת הפינוי החריגה, אחרי חיסול רמטכ\"ל חיזבאללה",
-      "summary": "שעות לאחר התקיפה מדרום לביירות שבה חוסל בילאל אבו עיסא, קרא צה\"ל לתושבי הכפר א-נבי שית הסמוך לגבול סוריה להתרחק מ\"מתקני חיזבאללה שצה\"ל עומד לפעול נגדם\"",
-      "link": "https://www.ynet.co.il/news/article/bkhgi4aw7g",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-27T06:56:46.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/22146758",
-      "title": "רגע לפני ינואר: עדן קארצב מאותת לבית\"ר ירושלים",
-      "summary": "הקשר ואשתו שובל המריאו לסין לקראת פתיחת ההכנות לעונה החדשה - והוא ניצל את עצירת הביניים באתיופיה כדי לצפות בצהובים-שחורים • קבוצתו, שנזן פנג סיטי, תתחיל את האימונים ב-5 בינואר: \"שיהיה בהצלחה\"",
-      "link": "https://www.israelhayom.co.il/sport/offside/article/22146758",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T06:51:34.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/military/383967922",
-      "title": "צה\"ל מאשר רשמית: רמטכ\"ל חיזבאללה חוסל בלבנון",
-      "summary": "תושבי הכפר א-נבי שית נקראו להתרחק ממבנים הסמוכים לתשתיות ארגון הטרור. בקריית שמונה עדכנו כי הדי הפיצוצים הנשמעים בגליל מקורם בתקיפות שצפויות להימשך בשעות הקרובות, וכי אין שינוי בהנחיות לתושבים",
-      "link": "https://www.walla.co.il/news/military/383967922",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-27T06:50:53.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/military/383967922",
-      "title": "לאחר חיסול רמטכ\"ל חיזבאללה: צה\"ל בהודעת פינוי לתושבים בלבנון",
-      "summary": "תושבי הכפר א-נבי שית נקראו להתרחק ממבנים הסמוכים לתשתיות ארגון הטרור. בקריית שמונה עדכנו כי הדי הפיצוצים הנשמעים בגליל מקורם בתקיפות שצפויות להימשך בשעות הקרובות, וכי אין שינוי בהנחיות לתושבים",
-      "link": "https://www.walla.co.il/news/military/383967922",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-27T06:50:53.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/aviation/article/22146799",
-      "title": "חשד: רוסיה מטעה את מערכות הניווט של מטוסי נוסעים באירופה",
-      "summary": "תחקיר בריטי חושף יותר מ-2,300 תקריות בשנה במטוסים של שש חברות תעופה, בהן וויז אייר וריינאייר • הטייסים נאלצים לעיתים לכבות את המערכת שמתריעה מפני התקרבות לקרקע",
-      "link": "https://www.israelhayom.co.il/travel/aviation/article/22146799",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T06:49:01.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/white-house-renovation-exposes-secret-bunker",
-      "title": "מבוכה ביטחונית בבית הלבן: הבנייה של טראמפ חשפה את הבונקר הסודי",
-      "summary": "מה שהתחיל בפרויקט ראוותני של טראמפ הפך לכאב ראש ביטחוני: הריסת האגף המזרחי חשפה תשתיות תת־קרקעיות סודיות, ואפשרה לעקוב אחר פרטים שמודיעין זר היה שמח לגלות (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/white-house-renovation-exposes-secret-bunker",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T06:48:39.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1402768",
-      "title": "\"מישהו מנסה לייצר מהומה\": מה באמת מתרחש בגבול הצפון",
-      "summary": "ראש מועצת מטה אשר חושף את המסר שקיבל מאיזנקוט על עתיד כוחות צה\"ל בלבנון ובסוריה, מתאר את החשש ביישובי הצפון בעקבות חיסול בכיר חיזבאללה ומותח ביקורת על הממשלה",
-      "link": "https://www.maariv.co.il/news/politics/article-1402768",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-27T06:47:52.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/tv/383967919",
-      "title": "לא עומד בציפיות? הארי פוטר מאכזב דווקא את המעריצים",
-      "summary": "הפתעה בהוגוורטס: בעוד רוב הביקורות שיבחו את הסדרה החדשה שמחזירה את \"הילד שחי\" אל המסך דווקא המעריצים מדרגים אותה נמוך - ויש לזה חתיכת הסבר",
-      "link": "https://www.walla.co.il/entertainment/tv/383967919",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-27T06:47:07.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/entertainment/tv/383967919",
-      "title": "המבקרים התאהבו, אבל דווקא המעריצים התאכזבו מהארי פוטר",
-      "summary": "הפתעה בהוגוורטס: בעוד רוב הביקורות שיבחו את הסדרה החדשה שמחזירה את \"הילד שחי\" אל המסך דווקא המעריצים מדרגים אותה נמוך - ויש לזה חתיכת הסבר",
-      "link": "https://www.walla.co.il/entertainment/tv/383967919",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-27T06:47:07.000Z"
     }
   ]
 }
