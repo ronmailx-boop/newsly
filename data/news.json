@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:01:03.700Z",
+  "updatedAt": "2027-01-01T13:15:55.285Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,96 @@
     }
   ],
   "items": [
+    {
+      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1404653",
+      "title": "שנה אזרחית חדשה, תקווה ישנה | לירון חאיק מעוז",
+      "summary": "בין מסיבות הסילבסטר בתקופת הרווקות לחגיגות המשפחתיות של היום אני מסכמת שנה ומבינה שלא כל משאלת לב מתגשמת לפי התוכנית - אבל לפעמים המציאות עולה על כל תסריט",
+      "link": "https://www.maariv.co.il/news/opinions/article-1404653",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2027-01-01T13:13:11.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1404652",
+      "title": "רימוני ההלם במוקד הסערה – בן גביר דורש התערבות מיידית",
+      "summary": "בג\"ץ לא הוציא צו ביניים האוסר שימוש ברימוני הלם בהפגנות, אך הבהיר למשטרה כי השימוש בהם מותר רק כלפי מפירי סדר אלימים ובהתאם לנוהל. בן גביר תקף בחריפות את השופטים",
+      "link": "https://www.maariv.co.il/news/politics/article-1404652",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2027-01-01T13:11:07.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/torah-world-mourns-grodno-rosh-yeshiva",
+      "title": "מפוניבז' לפוניבז' | עולם התורה נפרד מראש ישיבת גרודנא זצוק\"ל - תיעוד ענק ממסע ההלוויה",
+      "summary": "עיר התורה והחסידות בני ברק השחירה היום בצהרי ערב שבת קודש כאשר אלפים מישראל, בראשות גדולי הדור וראשי הישיבות, באו לחלוק כבוד אחרון במסע הלוויית חבר מועצת גדולי התורה, הגאון רבי יצחק הקר זצ\"ל, ראש ישיבת גרודנא | צפו בתיעוד ענק ממסע ההלוויה (חרדים)",
+      "link": "https://www.kikar.co.il/haredim-news/torah-world-mourns-grodno-rosh-yeshiva",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2027-01-01T13:07:53.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1404651",
+      "title": "ראש הממשלה מסכם שלושה שבועות בתפקיד ומותח ביקורת חריפה",
+      "summary": "שלושה שבועות לאחר כניסתו לתפקיד, ראש הממשלה מתח ביקורת על הליכי קבלת ההחלטות בשנים האחרונות, הכחיש שורת דיווחים על מהלכי ממשלתו והציג את האתגרים הביטחוניים לשנה הקרובה",
+      "link": "https://www.maariv.co.il/news/politics/article-1404651",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2027-01-01T13:05:07.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/bkxkb7rmme",
+      "title": "איזנקוט לקראת סופ\"ש מתוח: \"נקבל החלטות בשום שכל ותוך מלאכת מחשבת\"",
+      "summary": "",
+      "link": "https://www.ynet.co.il/news/article/bkxkb7rmme",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-01T13:00:40.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383969013",
+      "title": "\"זה רק ילך ויחמיר\": האזהרה של איזנקוט לקראת 2027",
+      "summary": "בהודעה לקראת שבת התייחס ראש הממשלה לשלושת השבועות הראשונים לכהונתו, מתח ביקורת על הפגיעה בממלכתיות והתחייב כי הממשלה תקבל החלטות על בסיס שיקולים ענייניים ותציג לציבור את העובדות מאחוריהן",
+      "link": "https://www.walla.co.il/news/israel/383969013",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-01T13:00:30.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22190522",
+      "title": "\"הושחתו לאורך השנים הליכי קבלת ההחלטות\": איזנקוט על הפורומים החשובים במדינה",
+      "summary": "במסר לציבור לקראת השבת תקף ראש הממשלה את \"תרבות השקר\", והכחיש דיווחים על נסיגות בגבול סוריה ועל שותפות של רע\"מ בהנהלת הקואליציה • \"הממשלה הזו תגיב לרעש, בעשייה. לשקרים מכוערים היא תגיב בעובדות\"",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22190522",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T12:58:47.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/tech/tech-news/article/22190470",
+      "title": "אזהרה: 350 מיליון מכשירי אייפון חשופים למתקפה",
+      "summary": "חוקרי אבטחה מ-iVerify ו-Report URI מזהירים מפני כלי תקיפה חדש בשם d0wnp0ur, המנצל שתי פרצות בדפדפן ספארי ומסוגל לפעול מעצם ביקור באתר פרוץ - בלי הורדות ובלי לחיצות • אם לא עדכנתם את המכשיר ל-iOS 27.3 ומעלה, כך תתגוננו מיד",
+      "link": "https://www.israelhayom.co.il/tech/tech-news/article/22190470",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T12:55:54.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22190430",
+      "title": "אחרי 7 שנים: כוכבת הענק חוזרת להנחות",
+      "summary": "אלישיה קיז תשוב לתפקיד מנחת טקס הגראמי בפעם השלישית • זאת כשהוא יחזור לשידור ברשת ABC לראשונה זה עשרות שנים",
+      "link": "https://www.israelhayom.co.il/culture/music/article/22190430",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T12:47:01.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22190408",
+      "title": "ההתכתבות הקשה בטלגרם: כתב אישום חדש בפרשת רשת ההורים הפדופילים",
+      "summary": "תושב חיפה בן 32, גרוש ואב לארבעה, הואשם בהחזקה ובצריכה של 75 קובצי תועבה שמתעדים פגיעות בקטינים • למרות הדברים שכתב על בתו, לא נמצאו ראיות לפגיעה בה, והוא לא הואשם בכך",
+      "link": "https://www.israelhayom.co.il/news/crime/article/22190408",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T12:37:37.000Z"
+    },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/hjs3sfszmg",
       "title": "בן 4 נהרג מפגיעת רכב ליד ערד",
@@ -374,15 +464,6 @@
       "pubDate": "2027-01-01T10:38:29.000Z"
     },
     {
-      "id": "walla:https://www.walla.co.il/finance/finance-news/383968997",
-      "title": "מהפכה בשירות הציבורי: תוכנית הענק של שרת האוצר החדשה",
-      "summary": "שרת האוצר לירן אבישר בן חורין מבקשת לשנות את החינוך, התחבורה והשירות הציבורי מהיסוד, לצד צמצום משרדי ממשלה והגבלת כהונת בכירים. השאלה הגדולה: מאיפה יגיע הכסף",
-      "link": "https://www.walla.co.il/finance/finance-news/383968997",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2027-01-01T10:36:00.000Z"
-    },
-    {
       "id": "kikar:https://www.kikar.co.il/scoop-news/97379",
       "title": "דיווח: מפקד בכיר בג'האד האסלאמי נהרג בתקיפה בג'באליא",
       "summary": "ההרוג בתקיפת הכטב\"ם הבוקר בג'באליא הוא מפקד בכיר בזרוע הצבאית של הג'האד האסלאמי בצפון הרצועה, כך לפי דיווח. בתקיפה בדיר אלבלח נהרג בנו הבכור של ראש העירייה. מניין ההרוגים ברצועה מאז חצות עלה ל-15, בהם שבעה בני משפחה אחת בעיר עזה.",
@@ -426,6 +507,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2027-01-01T10:21:49.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/finance/finance-news/383968997",
+      "title": "מהפכה בשירות הציבורי: תוכנית הענק של שרת האוצר החדשה",
+      "summary": "שרת האוצר לירן אבישר בן חורין מבקשת לשנות את החינוך, התחבורה והשירות הציבורי מהיסוד, לצד צמצום משרדי ממשלה והגבלת כהונת בכירים. השאלה הגדולה: מאיפה יגיע הכסף",
+      "link": "https://www.walla.co.il/finance/finance-news/383968997",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-01T10:21:33.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/finance/finance-news/383968997",
@@ -36138,150 +36228,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-27T13:17:19.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22150755",
-      "title": "לאחר החיסול הדרמטי בלבנון: זהו המלכוד של חיזבאללה",
-      "summary": "חיסול רמטכ\"ל חיזבאללה תופס את ארגון הטרור באחת משעותיו הקשות, כשהוא נתון ללחץ גובר מצד ישראל והממשל הלבנוני וללא הגיבוי האיראני שהורגל לקבל בעבר • אלא שדווקא המצוקה האסטרטגית של הארגון ושל פטרוניתו בטהרן עלולה להגביר את הסכנה לפעולות טרור בישראל ובחו\"ל",
-      "link": "https://www.israelhayom.co.il/news/defense/article/22150755",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T13:14:14.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22150755",
-      "title": "להגיב ולהסתכן או להבליג ולהישחק: זהו המלכוד של חיזבאללה",
-      "summary": "חיסול רמטכ\"ל חיזבאללה תופס את ארגון הטרור באחת משעותיו הקשות, כשהוא נתון ללחץ גובר מצד ישראל והממשל הלבנוני וללא הגיבוי האיראני שהורגל לקבל בעבר • אלא שדווקא המצוקה האסטרטגית של הארגון ושל פטרוניתו בטהרן עלולה להגביר את הסכנה לפעולות טרור בישראל ובחו\"ל",
-      "link": "https://www.israelhayom.co.il/news/defense/article/22150755",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T13:14:14.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1402932",
-      "title": "זה לא ימין ולא שמאל: האספסוף משתלט על ישראל | שלמה שמיר",
-      "summary": "ההפגנות האלימות נגד ממשלת איזנקוט הן הרבה מעבר למאבק פוליטי, הן מעוררות חשש מפני השתלטות האספסוף על החברה הישראלית, והשתיקה של הרבנים ומנהיגי הציבור רק מעמיקה את הסכנה",
-      "link": "https://www.maariv.co.il/news/opinions/article-1402932",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-27T13:13:46.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383968013",
-      "title": "פרסם \"דין רודף\" וזומן לחקירה: \"לא מתחרט, זאת התורה\"",
-      "summary": "לאחר פרסום פסק ההלכה בנובמבר האחרון, הרב גדליה אקסלרוד מחיפה צפוי להיחקר בחשד להסתה. ארבעה ראשי שב”כ ומוסד לשעבר וכן רמטכ”ל לשעבר נמנו עם הדורשים לחקור אותו בחשד להסתה לרצח. הרב: \"לא אתנצל\"",
-      "link": "https://www.walla.co.il/news/israel/383968013",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-27T13:12:21.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383968013",
-      "title": "הצעד נגד הרב שפרסם “דין רודף” לראשי מפלגות שיתמכו בממשלה",
-      "summary": "לאחר פרסום פסק ההלכה בנובמבר האחרון, הרב גדליה אקסלרוד מחיפה צפוי להיחקר בחשד להסתה. ארבעה ראשי שב”כ ומוסד לשעבר וכן רמטכ”ל לשעבר נמנו עם הדורשים לחקור אותו בחשד להסתה לרצח. הרב: \"לא אתנצל\"",
-      "link": "https://www.walla.co.il/news/israel/383968013",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-27T13:12:21.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383968013",
-      "title": "רב פרסם “דין רודף” לראשי מפלגות שיתמכו בממשלה – וזומן לחקירה",
-      "summary": "לאחר פרסום פסק ההלכה בנובמבר האחרון, הרב גדליה אקסלרוד מחיפה צפוי להיחקר בחשד להסתה. ארבעה ראשי שב”כ ומוסד לשעבר וכן רמטכ”ל לשעבר נמנו עם הדורשים לחקור אותו בחשד להסתה לרצח. הרב: \"לא אתנצל\"",
-      "link": "https://www.walla.co.il/news/israel/383968013",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-27T13:12:21.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1402930",
-      "title": "תנועה מצילת חיים: סימנה בידה 19 פעמים - עד שלקוח אחד הבין את המסר",
-      "summary": "משטרת בריטניה פרסמה תיעוד ממצלמות האבטחה שחשף כיצד צעירה שסבלה במשך חודשים מהתעללות קשה הצליחה להיחלץ ממערכת יחסים אלימה. בשבוע שעבר נגזרו על בן זוגה 11 שנות מאסר",
-      "link": "https://www.maariv.co.il/news/viral/article-1402930",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-27T13:10:30.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22150402",
-      "title": "כומר הכריז במיסה לילדים: \"סנטה קלאוס הוא רק אגדה\" - הורים דרשו להדיחו",
-      "summary": "ההורים והילדים היו בהלם כתוצאה מההכרזה של הכומר ודרשו מהארכיבישוף לשקול את המשך כהונתו • הכומר הביע התנצלות מסויגת וקרא לדיאלוג",
-      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22150402",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T13:08:53.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1402927",
-      "title": "לא רק תל אביב: המפגינים הגיעו לעוד עיר - \"מסע הרס ונזקים\"",
-      "summary": "מצלמות אבטחה תיעדו עשרות בני אדם מטפסים על גדר ונכנסים לחצר בניין במונטיפיורי, לפי דייריו. בגבעתיים הושחתו שלט הכניסה לעיר, תחנת אוטובוס ורכוש בבניין מגורים",
-      "link": "https://www.maariv.co.il/news/politics/article-1402927",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-27T13:03:37.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1402927",
-      "title": "\"זו לא הפגנה ולא מחאה\": הזעם בגבעתיים אחרי המהומות",
-      "summary": "מצלמות אבטחה תיעדו עשרות בני אדם מטפסים על גדר ונכנסים לחצר בניין במונטיפיורי, לפי דייריו. בגבעתיים הושחתו שלט הכניסה לעיר, תחנת אוטובוס ורכוש בבניין מגורים",
-      "link": "https://www.maariv.co.il/news/politics/article-1402927",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-27T13:03:37.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1402927",
-      "title": "המהומות חצו את גבול תל אביב: הנזקים הגיעו לגבעתיים",
-      "summary": "מצלמות אבטחה תיעדו עשרות בני אדם מטפסים על גדר ונכנסים לחצר בניין במונטיפיורי, לפי דייריו. בגבעתיים הושחתו שלט הכניסה לעיר, תחנת אוטובוס ורכוש בבניין מגורים",
-      "link": "https://www.maariv.co.il/news/politics/article-1402927",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-27T13:03:37.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96512",
-      "title": "נגיד בנק ישראל מתפטר",
-      "summary": "נגיד בנק ישראל מתפטר מתפקידו.",
-      "link": "https://www.kikar.co.il/scoop-news/96512",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T13:03:18.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96511",
-      "title": "מכתב ההתפטרות של נגיד בנק ישראל אמיר ירון: מוכן להישאר עד מרץ 2027 במידת הצורך",
-      "summary": "נגיד בנק ישראל אמיר ירון הגיש מכתב התפטרות. במכתב הוא מסכים להישאר בתפקידו עד מרץ 2027, אם יהיה צורך בכך.",
-      "link": "https://www.kikar.co.il/scoop-news/96511",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T13:03:11.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96510",
-      "title": "ירון: על הממשלה לבטל כספים קואליציוניים הפוגעים בצמיחה",
-      "summary": "ירון קרא לממשלה לבטל את הכספים הקואליציוניים, שלדבריו פוגעים בצמיחה.",
-      "link": "https://www.kikar.co.il/scoop-news/96510",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T13:03:05.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96509",
-      "title": "צה\"ל תקף מחסן אמל\"ח ואתר לייצור נשק של חיזבאללה",
-      "summary": "במסגרת תקיפות ממוקדות לאורך היום תקף צה\"ל מחסן אמל\"ח ואתר ששימש את חיזבאללה לייצור נשק.",
-      "link": "https://www.kikar.co.il/scoop-news/96509",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T13:03:05.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96508",
-      "title": "תאונה בין רכב למשאית בכביש 6 סמוך למחלף קרית גת; נהג כבן 20 נפצע קל",
-      "summary": "תאונה שבה מעורבים רכב ומשאית אירעה בכביש 6 בסמוך למחלף קרית גת. צוותי הרפואה של איחוד הצלה העניקו סיוע רפואי ראשוני בזירה לנהג הרכב, צעיר כבן 20, שמצבו מוגדר קל.",
-      "link": "https://www.kikar.co.il/scoop-news/96508",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T13:03:04.000Z"
     }
   ]
 }
