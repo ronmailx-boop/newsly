@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T21:16:03.232Z",
+  "updatedAt": "2027-01-01T21:31:08.257Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22190764",
+      "title": "דיווח: טראמפ צפוי לאשר תקיפה באיראן; באיראן מאיימים: \"אם נותקף - יהיה משבר עולמי\"",
+      "summary": "",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22190764",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T21:12:14.000Z"
+    },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383969030",
       "title": "טראמפ צפוי לאשר תקיפה באיראן, מטוסי קרב אמריקניים בעיראק",
@@ -543,6 +552,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2027-01-01T15:48:26.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3881232",
+      "title": "חוששים למקצוע? אילון מאסק חושף את הרובוט החדש",
+      "summary": "חברת הענק חשפה את הדור השלישי של אופטימוס, שמכדרר, מגן ובועט לשער ללא שליטה מרחוק, לטענת החברה. צפו: כך זה נראה",
+      "link": "https://sports.walla.co.il/item/3881232",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-01T15:44:51.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22191352",
@@ -34050,168 +34068,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-27T21:34:24.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/capricorn/article/22040324",
-      "title": "מזל גדי, תחזית הורוסקופ יומית 28.12.2026",
-      "summary": "יש לכם מה ללמוד. ייתכן וזה מתרחש בדרך שאינה נעימה לכם במיוחד אולם כנראה שכך זה צריך להיות",
-      "link": "https://www.israelhayom.co.il/horoscopes/capricorn/article/22040324",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T21:30:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aquarius/article/22040325",
-      "title": "מזל דלי, תחזית הורוסקופ יומית 28.12.2026",
-      "summary": "לפני שאתם עושים צעד גורלי, תחשבו שוב האם המעשה שאתם מתכננים באמת יפעל לטובתכם. משימה שלקחתם על עצמכם מאבדת לפתע את משמעותה וחשיבותה",
-      "link": "https://www.israelhayom.co.il/horoscopes/aquarius/article/22040325",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T21:30:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/pisces/article/22040326",
-      "title": "מזל דגים, תחזית הורוסקופ יומית 28.12.2026",
-      "summary": "עליכם להקדיש קצת יותר למשפחה. יש מי שמנסה ליצור רושם כאילו שום דבר לא מזיז לו/ה אבל האמת לא יכולה להיות רחוקה יותר",
-      "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/22040326",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T21:30:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aries/article/22040313",
-      "title": "מזל טלה, תחזית הורוסקופ יומית 28.12.2026",
-      "summary": "הפיתויים שאתם עומדים בפניהם אינם פשוטים, אולם אתם מצליחים במידה רבה לעמוד ב\"אתגר\". קחו בחשבון שיש מי שמשגיח על מעשיכם ואתם עלולים להיתפס ברגע הכי מביך",
-      "link": "https://www.israelhayom.co.il/horoscopes/aries/article/22040313",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T21:30:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/taurus/article/22040315",
-      "title": "מזל שור, תחזית הורוסקופ יומית 28.12.2026",
-      "summary": "אתם צריכים לאסוף כוח לקראת תחרות כלשהי. תצטרכו להוכיח את עצמכם במספר מישורים",
-      "link": "https://www.israelhayom.co.il/horoscopes/taurus/article/22040315",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T21:30:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/gemini/article/22040316",
-      "title": "מזל תאומים, תחזית הורוסקופ יומית 28.12.2026",
-      "summary": "הצעה מעניינת, שיש בה יותר מהגלוי לעין, מגיעה אליכם. בשלב זה אינכם בטוחים מה עליכם לעשות אולם התשובה תגיע אם רק תתנו אמון באינטואיציה הפנימית \"שתאמר\" לכם מה לעשות",
-      "link": "https://www.israelhayom.co.il/horoscopes/gemini/article/22040316",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T21:30:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/cancer/article/22040317",
-      "title": "מזל סרטן, תחזית הורוסקופ יומית 28.12.2026",
-      "summary": "לאחרונה היו לכם ימים עמוסים במיוחד. אתם מנסים לשמור על איזון נפשי אם כי את הרגעים הקשים אתם עוברים לבד",
-      "link": "https://www.israelhayom.co.il/horoscopes/cancer/article/22040317",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T21:30:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/leo/article/22040318",
-      "title": "מזל אריה, תחזית הורוסקופ יומית 28.12.2026",
-      "summary": "אספקט שכלל לא עלה על דעתכם, מזיז אתכם מנקודת המוצא שנראתה לכם עד כה כאקסיומה לכול דבר. לפני שאתם נגררים לוויכוחים שאינם מובילים לשום מקום - חשוב לשנות את ההתנהגות שלכם ולקחת פסק זמן לחשוב על מה שקרה לאחרונה",
-      "link": "https://www.israelhayom.co.il/horoscopes/leo/article/22040318",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T21:30:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/virgo/article/22040319",
-      "title": "מזל בתולה, תחזית הורוסקופ יומית 28.12.2026",
-      "summary": "אתם עסוקים היום מעל הראש. בעבודה, הדרישות מכם הולכות וגדלות מרגע לרגע ונדמה שהזמן הולך ומתקצר",
-      "link": "https://www.israelhayom.co.il/horoscopes/virgo/article/22040319",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T21:30:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/libra/article/22040321",
-      "title": "מזל מאזניים, תחזית הורוסקופ יומית 28.12.2026",
-      "summary": "השלב הראשוני שעליכם לצלוח הוא קבלת החלטה פנימית. אם אינכם מרוצים במיוחד ממצבכם, אתם צריכים לבדוק מה מפריע לכם",
-      "link": "https://www.israelhayom.co.il/horoscopes/libra/article/22040321",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T21:30:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/scorpio/article/22040322",
-      "title": "מזל עקרב, תחזית הורוסקופ יומית 28.12.2026",
-      "summary": "בכל מקום אליו אתם מגיעים, מקבלים אתכם בשמחה ואהבה. שמרו על צניעות ואל תתנו לזה לעלות לכם לראש",
-      "link": "https://www.israelhayom.co.il/horoscopes/scorpio/article/22040322",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T21:30:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/sagittarius/article/22040323",
-      "title": "מזל קשת, תחזית הורוסקופ יומית 28.12.2026",
-      "summary": "בכל מקום אליו אתם מגיעים, מקבלים אתכם בשמחה ואהבה. שמרו על צניעות ואל תתנו לזה לעלות לכם לראש",
-      "link": "https://www.israelhayom.co.il/horoscopes/sagittarius/article/22040323",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T21:30:44.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96603",
-      "title": "כביש 65: נהגת נפצעה בינוני בתאונה עצמית סמוך לאילניה",
-      "summary": "נהגת רכב כבת 55 נפצעה בינוני בתאונה עצמית בכביש 65, סמוך למושב אילניה. צוותי איחוד הצלה העניקו לה טיפול רפואי ראשוני בזירה, והיא פונתה לבית החולים פוריה להמשך טיפול. החובשים בן בר משה ושמואל ורבקה רובין מסרו: \"הענקנו טיפול רפואי ראשוני בזירה לנהגת הרכב שנפצעה באורח בינוני\".",
-      "link": "https://www.kikar.co.il/scoop-news/96603",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T21:28:05.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96602",
-      "title": "אישה בת 52 נפצעה במצב בינוני בהתנגשות רכב במעקה בכביש 65 סמוך לאילניה",
-      "summary": "בשעה 22:35 התקבל דיווח במוקד 101 של מד\"א במרחב ירדן על רכב שהתנגש במעקה הבטיחות בכביש 65 בסמוך לאילניה. חובשים ופראמדיקים מעניקים טיפול רפואי ומפנים למרכז הרפואי צפון פוריה אישה בת 52 במצב בינוני, עם חבלות בחזה ובגפיים.",
-      "link": "https://www.kikar.co.il/scoop-news/96602",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T21:28:05.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/b1bme00bme",
-      "title": "הנתונים נחשפים: 127 שוטרים נפצעו במחאות האופוזיציה, 20 מהם הוכו",
-      "summary": "אחרי שורת ההפגנות שהידרדרו לאלימות קשה בתל אביב וסביבותיה מאז השבעת ממשלת איזנקוט, הגיעו לידי ynet הנתונים על היקף הפגיעות בשוטרים. סך לובשי המדים שנזקקו לטיפול רפואי בגזרה ב-3 שבועות גבוה ממספר השוטרים שנפצעו במשך 7 חודשים בהפגנות נגד המהפכה המשפטית ב-2023. איזנקוט כינס דיון בנושא, מפכ\"ל המשטרה לוי התריע: \"זה לא דומה לאירועים שפגשנו בעבר\"",
-      "link": "https://www.ynet.co.il/news/article/b1bme00bme",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-27T21:27:09.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/b1bme00bme",
-      "title": "הנתונים נחשפים: 125 שוטרים נפצעו במחאות האופוזיציה בת\"א, 20 מהם הוכו",
-      "summary": "אחרי שורת ההפגנות שהידרדרו לאלימות קשה בתל אביב וסביבותיה מאז השבעת ממשלת איזנקוט, הגיעו לידי ynet הנתונים על היקף הפגיעות בשוטרים. סך לובשי המדים שנזקקו לטיפול רפואי בגזרה ב-3 שבועות גבוה ממספר השוטרים שנפצעו במשך 7 חודשים בהפגנות נגד המהפכה המשפטית ב-2023. איזנקוט כינס דיון בנושא, מפכ\"ל המשטרה לוי התריע: \"זה לא דומה לאירועים שפגשנו בעבר\"",
-      "link": "https://www.ynet.co.il/news/article/b1bme00bme",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-27T21:27:09.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383968097",
-      "title": "\"לא דומה למה שפגשנו בעבר\": הדיון הדרמטי על ההפגנות",
-      "summary": "לפי המשטרה, 70 קטינים נעצרו במחאות האחרונות. רה\"מ הנחה להקים צוות לטיפול באלימות ובהסתה. הוצגה הערכה בנוגע למעורבות האיראנית | כל הפרטים",
-      "link": "https://www.walla.co.il/news/politics/383968097",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-27T21:18:10.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383968097",
-      "title": "קטינים ומעורבות איראנית: הדיון הסגור אצל איזנקוט",
-      "summary": "לפי נתוני המשטרה, 70 נעצרו בהפגנות האחרונות. רה\"מ הנחה להקים צוות לטיפול באלימות ובהסתה. המפכ\"ל: \"לא דומה לאירועים מהעבר\"",
-      "link": "https://www.walla.co.il/news/politics/383968097",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-27T21:18:10.000Z"
     }
   ]
 }
