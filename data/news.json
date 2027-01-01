@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:15:52.799Z",
+  "updatedAt": "2027-01-01T19:30:47.927Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/r13ivdhg7l",
+      "title": "דגל \"ישראל\" עורר סערה בסוריה: \"מייצג את המדינה הדרוזית\"",
+      "summary": "לבן, שני פסים כחולים - וחמישה כוכבים: לפי הדיווחים הדגל הונף בא-סווידא ע\"י \"המשמר הלאומי\" של מנהיג המתנגדים הדרוזים למשטר א-שרע. המושל הסורי תקף: \"מדינות לא מוקמות בתפירת דגלים - אינכם יכולים לתפור לגיטימיות\". שנתיים לנפילת משטר אסד, קראו הדרוזים לישראל: \"כבדו את התחייבויותיכם\"",
+      "link": "https://www.ynet.co.il/news/article/r13ivdhg7l",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-01T19:26:10.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/syaqydbm7x",
+      "title": "כך הושמדו 300 מיליון דולר: תיעוד דרמטי של הפגיעה במלחמה ב\"עיניים\" של ארה\"ב",
+      "summary": "יותר מתשעה חודשים אחרי הפגיעה במטוס E-3 סנטרי בבסיס סעודי, פורסם תיעוד ראשון שממנו עולה כי כטב\"ם שאהד 136 איראני פגע ישירות במכ\"ם",
+      "link": "https://www.ynet.co.il/news/article/syaqydbm7x",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-01T19:19:34.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383969027",
+      "title": "שנה בלי רקטה מעזה לישראל: המסר של קושנר - והמגעים החשאיים",
+      "summary": "חתנו של נשיא ארה\"ב בירך על הנתון שנרשם לראשונה זה יותר מ-25 שנה. במקביל, נציגים ישראלים נועדו באבו דאבי עם אנשי מועצת השלום. אחד מבכיריה לוואלה: \"2027 תהיה שנת היישום והשינוי האמיתי ובר-הקיימא בשטח\"",
+      "link": "https://www.walla.co.il/news/israel/383969027",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-01T19:17:20.000Z"
+    },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/22191887",
       "title": "אייל ברקוביץ' חשף: \"לא היה אימון במכבי חיפה שהוא לא פצע מישהו\"",
@@ -34491,78 +34518,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-27T19:31:47.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/soldier-defective-car-dealer-lawsuit",
-      "title": "150 מטר אחרי המגרש הרכב נעצר: מה התגלה מתחת למנוע",
-      "summary": "חייל בשירות סדיר קנה רכב ראשון מסוחר שהבטיח \"התחייבות מלאה בבדיקה\" • בית המשפט לתביעות קטנות חייב את הסוחר לשלם לו 15,150 שקל (בית המשפט)",
-      "link": "https://www.kikar.co.il/news/soldier-defective-car-dealer-lawsuit",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T19:30:47.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/byxgqyygxx",
-      "title": "מורה בשומרון הזמינה תלמידים ל\"כנס נוער\": \"נלחמים על מדינה יהודית\"",
-      "summary": "המורה הזמינה את תלמידיה לכנס - והעבירה להם את הודעת המארגנים שבה נכתב \"למלא את איילון\". משרד החינוך: \"נחדד הנחיות. אסור להפיץ תעמולה פוליטית במרחב החינוכי\"",
-      "link": "https://www.ynet.co.il/news/article/byxgqyygxx",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-27T19:29:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/selective-enforcement-haredi-draft-dodgers-idf",
-      "title": "אכיפה בררנית נגד עריקים חרדים? ההקלטה המטרידה של נציג צה\"ל",
-      "summary": "הקלטת שיחה בין עריק חרדי לנציג המשטרה הצבאית מעלה תהיות באשר למדיניות האכיפה של צה\"ל | בצבא דוחים את הטענות לאכיפה בררנית (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/selective-enforcement-haredi-draft-dodgers-idf",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T19:28:41.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/hjzj6oc11mg",
-      "title": "הדרך שבה קטאר חדרה לארצות הברית - והמהלך שלפיד מקדם",
-      "summary": "מיליארדים לאוניברסיטאות והשקעות בהוליווד: מחקר של הקרן להגנה על דמוקרטיות חושף את מערך ההשפעה שנבנה בדוחא במשך שני עשורים - כדי להשפיע על הציבור האמריקני. במשרד החוץ מעריכים: קטאר מתכננת לחזק את מעמד האחים המוסלמים במערב ולערער את הלגיטימציה של ישראל להתקיים",
-      "link": "https://www.ynet.co.il/news/article/hjzj6oc11mg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-27T19:27:24.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383968080",
-      "title": "\"מי כמוך מבין בכסף\": העקיצה שהותירה את הח\"כ חסר מילים",
-      "summary": "בדיון על שינויים בתקציב המדינה האשים חבר הכנסת מעוצמה יהודית את עמיתו מהדמוקרטים בלקיחת כספי תרומות שנאספו למפגינים. רדמן השיב: \"מה שאני עשיתי בחודש אתה לא עשית בשנה\"",
-      "link": "https://www.walla.co.il/news/israel/383968080",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-27T19:26:11.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383968080",
-      "title": "\"גנבת כסף ממפגינים\": עימות בין דורפמן לרדמן בוועדת הכספים",
-      "summary": "בדיון על שינויים בתקציב המדינה האשים חבר הכנסת מעוצמה יהודית את עמיתו מהדמוקרטים בלקיחת כספי תרומות שנאספו למפגינים. רדמן השיב: \"מה שאני עשיתי בחודש אתה לא עשית בשנה\"",
-      "link": "https://www.walla.co.il/news/israel/383968080",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-27T19:26:11.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22153866",
-      "title": "הרופא שהחזיק את ליבו של דייגו מראדונה: \"אפשר היה להציל אותו\"",
-      "summary": "חמישה ימים לאחר שרופאו האישי של אגדת הכדורגל נידון לעשר שנות מאסר, פדריקו קוראסניטי, שביצע את הנתיחה שלאחר המוות, שיחזר את הרגעים הקשים וחשף את הממצאים בגופו ואת התנאים שבהם העביר את ימיו האחרונים • \"זה שבר לי את הלב\"",
-      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22153866",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T19:17:39.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22153830",
-      "title": "לא רק בישראל בירכו: המלכוד של חיזבאללה אחרי חיסול אבו עיסא",
-      "summary": "חיסול רמטכ\"ל חזבאללה מגיע בעיצומו של משבר פנימי חסר תקדים בארגון • תגובה צבאית עלולה להמיט עליו מכה נוספת, והבלגה תשחק את שאריות ההרתעה • בלבנון מבינים כי פירוק הארגון מנשק כבד לא יוכל להתבצע ללא פעולות ישראליות",
-      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22153830",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T19:16:44.000Z"
     }
   ]
 }
