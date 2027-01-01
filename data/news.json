@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T21:46:05.745Z",
+  "updatedAt": "2027-01-01T22:01:15.067Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,9 +32,27 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/sk8ukcrm7x",
+      "title": "מבוקשת בגרמניה: החשודה בתכנון מתקפת הסייבר ההיסטורית נגד סופרמרקטים באירופה",
+      "summary": "האקרים השביתו את מערכות הקירור במאות חנויות מזון לאחר שהעלו בחלקן את הטמפרטורה ל-50 מעלות - ובבריטניה דווח כי אחת החשודות היא אולגה יבסטרטובה, בת 23 מרוסיה. זו קבוצת הפשיעה שלפי החשד היא משתייכת אליה",
+      "link": "https://www.ynet.co.il/news/article/sk8ukcrm7x",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-01T21:55:56.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1404736",
+      "title": "הפור נפל: טראמפ קיבל החלטה לגבי התקיפה באיראן",
+      "summary": "שעות לאחר שטראמפ הצהיר כי \"שום דבר לא קרוב\", דיווח ב\"ניו יורק פוסט\" שופך אור על הדיונים הסגורים בבית הלבן בנוגע לאיראן, על עמדת בכירי הממשל ועל המהלך שמקדמים הדמוקרטים בקונגרס",
+      "link": "https://www.maariv.co.il/news/world/article-1404736",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2027-01-01T21:37:27.000Z"
+    },
+    {
       "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22190764",
       "title": "דיווח: טראמפ צפוי לאשר תקיפה באיראן; באיראן מאיימים: \"אם נותקף - יהיה משבר עולמי\"",
-      "summary": "",
+      "summary": "בצה\"ל נמצאים בכוננות שיא בהגנה ובהתקפה, וההערכה היא כי ישראל תצטרף למהלך האמריקני אם ייצא לפועל • במערכת הביטחון נערכים גם לאפשרות של תגובה מצד חיזבאללה והחות'ים • גורמי ביטחון במפרץ מדווחים על הרחבת ההגבלות על הגישה לאינטרנט ברפובליקה האסלאמית",
       "link": "https://www.israelhayom.co.il/news/defense/article/22190764",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
@@ -1283,21 +1301,21 @@
       "pubDate": "2027-01-01T11:14:56.000Z"
     },
     {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/bnei-brak-siren-test-routine-check",
-      "title": "בצל הדריכות הביטחונית: זה מה שעמד מאחורי הצפירות שנשמעו בבני ברק",
-      "summary": "בעקבות פניות תושבים: בבני ברק בוצעה בדיקת צופרים יזומה ומתוכננת • ההבהרה מגיעה על רקע הדריכות מול איראן במרכז הארץ | אין שינוי בהנחיות (חדשות חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/bnei-brak-siren-test-routine-check",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2027-01-01T11:10:42.000Z"
-    },
-    {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22190135",
       "title": "איראן מתריסה נגד ארה\"ב: \"אם אתם מסוגלים לתקוף, למה אתם מחכים?\"",
       "summary": "דובר משמרות המהפכה זלזל באפשרות של מתקפה אמריקנית והזהיר כי \"לאויב לא תהיה המילה האחרונה\" • מפקד הארגון טען כי וושינגטון מהמרת על קריסתה הכלכלית של איראן • במקביל, במשמרות המהפכה טענו כי שתי מכליות נפט נפגעו ממוקשים ימיים באזור מצר הורמוז",
       "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22190135",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T11:10:42.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/bnei-brak-siren-test-routine-check",
+      "title": "בצל הדריכות הביטחונית: זה מה שעמד מאחורי הצפירות שנשמעו בבני ברק",
+      "summary": "בעקבות פניות תושבים: בבני ברק בוצעה בדיקת צופרים יזומה ומתוכננת • ההבהרה מגיעה על רקע הדריכות מול איראן במרכז הארץ | אין שינוי בהנחיות (חדשות חרדים)",
+      "link": "https://www.kikar.co.il/haredim-news/bnei-brak-siren-test-routine-check",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
       "pubDate": "2027-01-01T11:10:42.000Z"
     },
     {
@@ -1841,21 +1859,21 @@
       "pubDate": "2027-01-01T09:00:54.000Z"
     },
     {
-      "id": "kikar:https://www.kikar.co.il/sederhalacha/how-to-reheat-soup-for-winter-shabbat",
-      "title": "הפתרון המעשי לשבת חורף: איך מחממים את המרק? • צפו",
-      "summary": "קול סיני – סדר הלכה • מדי יום הרב יעקב סיני מזמין אתכם ללימוד הלכתי מעמיק בסוגיות העומדות על הפרק | והיום, שבת חורף: בישול אחר בישול בדבר יבש או בדבר לח, וכל הפתרונות לחימום מרק על גבי הפלטה בשבת • צפו בפינת ההלכה (יהדות)",
-      "link": "https://www.kikar.co.il/sederhalacha/how-to-reheat-soup-for-winter-shabbat",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2027-01-01T09:00:00.000Z"
-    },
-    {
       "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22183128",
       "title": "נטפליקס פותחת את 2027 במתקפה של סדרות ענק",
       "summary": "לא פחות משש סדרות מעולם \"המתים המהלכים\" מגיעות לנטפליקס בישראל • \"בעיית שלושת הגופים\" ו\"הסמוראית כחולת העין\" חוזרות אחרי המתנה ממושכת • וגם: דרמת מתח עם ג'יימי דורנן והלהיט הישראלי של נועה קולר",
       "link": "https://www.israelhayom.co.il/culture/tv/article/22183128",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T09:00:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/sederhalacha/how-to-reheat-soup-for-winter-shabbat",
+      "title": "הפתרון המעשי לשבת חורף: איך מחממים את המרק? • צפו",
+      "summary": "קול סיני – סדר הלכה • מדי יום הרב יעקב סיני מזמין אתכם ללימוד הלכתי מעמיק בסוגיות העומדות על הפרק | והיום, שבת חורף: בישול אחר בישול בדבר יבש או בדבר לח, וכל הפתרונות לחימום מרק על גבי הפלטה בשבת • צפו בפינת ההלכה (יהדות)",
+      "link": "https://www.kikar.co.il/sederhalacha/how-to-reheat-soup-for-winter-shabbat",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
       "pubDate": "2027-01-01T09:00:00.000Z"
     },
     {
@@ -2147,21 +2165,21 @@
       "pubDate": "2027-01-01T08:00:25.000Z"
     },
     {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/rabbi-yigal-cohen-daily-boost-murphys-law",
-      "title": "הסוד של חוק מרפי: דרך האדם לזכור שלילי • צפו בחיזוק היומי עם הרב יגאל כהן",
-      "summary": "\"חיזוק ב-60 שניות\" ב'כיכר השבת' עם מזכה הרבים הפוסק הגאון רבי יגאל כהן, ראש מוסדות \"יביע אומר\" וחבר מועצת הרבנות הראשית - פינת חיזוק יומית קצרה ואקטואלית מתוך ספר \"חובת הלבבות\" • צפו (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/rabbi-yigal-cohen-daily-boost-murphys-law",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2027-01-01T08:00:00.000Z"
-    },
-    {
       "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22176004",
       "title": "\"מתלבש עליך\": לאון שניידרובסקי סוגר חשבון עם 2026 | חלק 2",
       "summary": "בחלק השני של פרק הבכורה של \"מתלבש עליך\", לאון שניידרובסקי, גילי אלגבי ודניאלה קפלוטו בוחרים את מתלבשות השנה, מתווכחים על קולקציות המשפיעניות, נפרדים מהטרנדים שמיצו את עצמם ומספקים לא מעט עקיצות לתעשיית האופנה הישראלית",
       "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/22176004",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T08:00:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/rabbi-yigal-cohen-daily-boost-murphys-law",
+      "title": "הסוד של חוק מרפי: דרך האדם לזכור שלילי • צפו בחיזוק היומי עם הרב יגאל כהן",
+      "summary": "\"חיזוק ב-60 שניות\" ב'כיכר השבת' עם מזכה הרבים הפוסק הגאון רבי יגאל כהן, ראש מוסדות \"יביע אומר\" וחבר מועצת הרבנות הראשית - פינת חיזוק יומית קצרה ואקטואלית מתוך ספר \"חובת הלבבות\" • צפו (חרדים)",
+      "link": "https://www.kikar.co.il/haredim-news/rabbi-yigal-cohen-daily-boost-murphys-law",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
       "pubDate": "2027-01-01T08:00:00.000Z"
     },
     {
@@ -34014,33 +34032,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-27T22:02:04.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/finance/crypto/383968000",
-      "title": "תעלומה בדובאי: סוחר קריפטו נפל מגורד שחקים ואשתו מתה מחניקה",
-      "summary": "איש העסקים הרוסי, שעל פי הדיווחים סייע לבעלי הון לעקוף את הסנקציות המערביות, הותיר אחריו חובות של כ-40 מיליון שקל. עדויות סותרות מעלות חשד לרצח כפול או לרצח והתאבדות",
-      "link": "https://www.walla.co.il/finance/crypto/383968000",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-27T22:00:00.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/by0oklkgme",
-      "title": "ממחאת הסטודנטים לארמון הנשיאות: פרופסור לכימיה ניצח בבחירות בסרביה",
-      "summary": "שנתיים אחרי שאסון בתחנת רכבת שבו נהרגו 16 בני אדם הצית מחאה המונית נגד השחיתות בסרביה, וחודשיים אחרי שתנועת הסטודנטים שמה קץ ל-14 שנות שלטונה של מפלגת הנשיא לשעבר ווצ'יץ' - היא כובשת גם את הנשיאות: רדומיר סאיצ'יץ', פרופסור לכימיה בן 65 באונ' בלגרד, ניצח בבחירות. הוא מבטיח לקרב את ארצו לאיחוד האירופי, ומתנגד לסנקציות על רוסיה: \"אנו עלולים להישאר בלי גז\"",
-      "link": "https://www.ynet.co.il/news/article/by0oklkgme",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-27T21:57:48.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22154389",
-      "title": "\"דני אבדיה נראה זועף, משחק כאילו יש לו גושי פחם בנעליים\"",
-      "summary": "לקראת המשחק מול דטרויט, בתקשורת המקומית בפורטלנד הצביעו על השינוי בשפת הגוף של הכוכב הישראלי לצד הירידה החדה באחוזי הקליעה שלו • \"השינוי צריך להתחיל ממנו\"",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22154389",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T21:50:09.000Z"
     }
   ]
 }
