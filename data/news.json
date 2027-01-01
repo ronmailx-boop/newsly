@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T12:30:59.124Z",
+  "updatedAt": "2027-01-01T12:45:55.534Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,33 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/hjs3sfszmg",
+      "title": "בן 4 נהרג מפגיעת רכב ליד ערד",
+      "summary": "צוות מד\"א שהוזעק לכסייפה דיווח על ילד ללא סימני חיים, עם חבלות קשות בגופו, ונאלץ לקבוע את מותו. \"פציעותיו היו משמעותיות\", סיפרו",
+      "link": "https://www.ynet.co.il/news/article/hjs3sfszmg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-01T12:31:51.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/yokra15007670",
+      "title": "\"מאמין שש\"ס ייכנסו לממשלה אחרי חוק הגיוס\"",
+      "summary": "למרות המורדים, למרות הריבים המכוערים עם האופוזיציה, יו\"ר הקואליציה רועי פולקמן משדר אופטימיות: \"המחאות שלהם מאוד–מאוד תוקפניות, אבל הן גם מחזקות את הלכידות שלנו. תהיה פה ממשלה יציבה לארבע שנים\" | ונתניהו? \"הוא מדבר על אחדות, אבל מתכוון למשהו אחר\"",
+      "link": "https://www.ynet.co.il/news/article/yokra15007670",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-01T12:30:21.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383969009",
+      "title": "מאות אלפים בצעדה באיסטנבול: \"לא תוכלו להשמיד את פלסטין\"",
+      "summary": "כ-670 אלף בני אדם השתתפו לפי המארגנים בעצרת הענק שהתקיימה בגשר גלאטה, בהם שרים בממשלת טורקיה ובנו של הנשיא ארדואן. המפגינים קראו: \"מהנהר ועד הים, פלסטין תהיה חופשית\"",
+      "link": "https://www.walla.co.il/news/world/383969009",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-01T12:28:17.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/scoop-news/97390",
       "title": "ילד כבן 4 נהרג מפגיעת רכב ביישוב כסייפה",
       "summary": "ילד כבן 4 נפגע היום מרכב ביישוב כסייפה, וחובשים ופרמדיקים של מד\"א קבעו את מותו. לפי מד\"א, הוא היה ללא סימני חיים וסבל מחבלה רב מערכתית.",
@@ -39,6 +66,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2027-01-01T12:25:36.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/yokra15007130",
+      "title": "גזענים עלייך, ישראל",
+      "summary": "מבפנים ומבחוץ, שונאי ישראל נותנים עבודה: חבורות של חוליגנים צועקות \"מוות לערבים\" ברחבי הארץ, משליטות טרור - ומעניקות רוח גבית לאנטישמיות המערבית, שהשבוע מתנוססת מעל מעל דפי עיתון מוביל בארה\"ב, במאמר שמשווה את ישראל לגרמניה הנאצית. בחמאס מסתכלים על כל אלו, ויכולים להיות מרוצים",
+      "link": "https://www.ynet.co.il/news/article/yokra15007130",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-01T12:23:18.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/scoop-news/97389",
@@ -57,6 +93,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2027-01-01T12:21:35.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22190275",
+      "title": "\"בחרתי במכבי תל אביב על פני כל הגדולות, בדיעבד טעיתי\"",
+      "summary": "עופר לוי נחשב לסמל בבני יהודה, אבל ההחלטה לעבור לקבוצת נעוריו התבררה כשגויה: \"הגיעו הרבה כוכבים, זה פשוט לא התחבר\" • כיום הוא מנסה להשפיע מתפקידו כסגן ראש עיריית הרצליה: \"החיבור המחודש בעם יגיע דרך הספורט\"",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22190275",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T12:18:09.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/political-news/foerer-pm-term-limit-bill-netanyahu",
@@ -187,7 +232,7 @@
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22190064",
       "title": "\"קפטן נבחרת ישראל צריך להיות יהודי ששר את ההמנון\"",
-      "summary": "אייל ברקוביץ' הגיב לראשונה לדבריו הנוקבים של ביברס נאתכו • \"שחקן נהדר שייצג אותנו בכבוד, אבל אני לא רוצה שנאבד את הזהות\" • הקוסם הוסיף: \"אני לא כועס עליו ומבין אותו, אז למה שהערבים לא יבינו?\"",
+      "summary": "אייל ברקוביץ' הגיב לראשונה לדבריו הנוקבים של ביברס נאתכו בראיון ל\"היום\" • \"שחקן נהדר שייצג אותנו בכבוד, אבל אני לא רוצה שנאבד את הזהות\" • הקוסם הוסיף: \"אני לא כועס עליו ומבין אותו, אז למה שהערבים לא יבינו?\"",
       "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22190064",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
@@ -633,6 +678,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2027-01-01T09:27:08.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22189313",
+      "title": "קיבל הצעות עתק: מכבי נתניה וירין אבוחצירא בהחלטה דרמטית",
+      "summary": "שלוש קבוצות מה-MLS עוקבות אחרי הכישרון המבטיח וההערכות מדברות על סכומים של 4-5 מיליון דולר • בינתיים, השחקן ומשפחתו מתכננים להישאר גם בעונה הבאה בישראל, ואביו מבהיר: \"בזמן הנכון הוא יגיע לאירופה\"",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22189313",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T09:25:25.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22189313",
@@ -1740,6 +1794,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2027-01-01T05:26:52.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22188570",
+      "title": "העביר מסר למכבי תל אביב: השנה שעברה על ערן זהבי מאז הפרישה",
+      "summary": "עסקאות נדל\"ן במיליונים, ליגת פאדל, וחשבונות פתוחים עם הכדורגל הישראלי • בשנה הראשונה מאז שתלה את הנעליים באופן רשמי, הכוכב עדיין נשאר בכותרות ולא שוכח את הצהובים לרגע",
+      "link": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22188570",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T05:25:41.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22188570",
@@ -36309,159 +36372,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-27T12:46:20.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/finance/finance-news/383968006",
-      "title": "נגיד בנק ישראל התפטר מתפקידו",
-      "summary": "אמיר ירון התפטר מתפקידו: \"זכות שאין כמותה ואחריות כבדה מנשוא לשרת את המדינה בשנים גורליות אלה\"; איזנקוט הודה לירון: \"עמידה איתנה ובלתי מתפשרת\"",
-      "link": "https://www.walla.co.il/finance/finance-news/383968006",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-27T12:45:48.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96504",
-      "title": "נגיד בנק ישראל אמיר ירון הודיע לאיזנקוט על התפטרותו",
-      "summary": "",
-      "link": "https://www.kikar.co.il/scoop-news/96504",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T12:45:05.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/urgent-petition-stop-yoni-shlo-votes",
-      "title": "עתירה דחופה הוגשה: לעצור את ההצבעות של חבר הכנסת יונתן שלו",
-      "summary": "לבג\"ץ הוגשה היום עתירה דחופה בבקשה לאסור על ח\"כ יונתן שלו להשתתף בהצבעות במליאה ובוועדות, בטענה שהצהיר אמונים מבלי להשלים את ההליך הנדרש (פוליטי)",
-      "link": "https://www.kikar.co.il/israel-news/urgent-petition-stop-yoni-shlo-votes",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T12:42:10.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/skotqt0wml",
-      "title": "כחצי יממה אחרי ההתפרעויות: כ-90% מהעצורים שוחררו",
-      "summary": "המשטרה הודיעה על מעצר כ-100 מפרי סדר בהפגנה, ולמרות שזו גלשה למעשי אלימות ו-ונדליזם ברחובות ת\"א, רק ארבעה צפויים להגיע לדיון בהארכת מעצרם. היתר שוחררו כבר בתחנת המשטרה. הוארך ביממה מעצרו של בן 18, שחשוד כי הכה שוטרת באגרוף. בדיון התברר: לשוטרת לא הייתה מצלמת גוף",
-      "link": "https://www.ynet.co.il/news/article/skotqt0wml",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-27T12:42:03.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/food-distribution-stampede-21-killed-closed-gate",
-      "title": "התור הפך למלכודת מוות: 21 נרמסו מול שער סגור - בגלל חלוקת אוכל",
-      "summary": "אלפי אנשים חיכו לחלוקת מזון ומתנות כשהקהל פרץ קדימה ונשים וילדים נפלו ונרמסו, התוצאה: 21 הרוגים | יממה קודם נהרגו 19 בני אדם באירוע דומה בעיר אחרת במדינה | ארגוני זכויות אדם מאשימים את העוני ואת מחירי המזון ודורשים חקירה (חדשות)",
-      "link": "https://www.kikar.co.il/world-news/food-distribution-stampede-21-killed-closed-gate",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T12:41:57.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/food-distribution-stampede-21-killed-closed-gate",
-      "title": "התור לאוכל הפך למלכודת מוות: 21 נרמסו מול שער סגור - בגלל חלוקת אוכל",
-      "summary": "אלפי אנשים חיכו לחלוקת מזון ומתנות כשהקהל פרץ קדימה ונשים וילדים נפלו ונרמסו, התוצאה: 21 הרוגים | יממה קודם נהרגו 19 בני אדם באירוע דומה בעיר אחרת במדינה | ארגוני זכויות אדם מאשימים את העוני ואת מחירי המזון ודורשים חקירה (חדשות)",
-      "link": "https://www.kikar.co.il/world-news/food-distribution-stampede-21-killed-closed-gate",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T12:41:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22150274",
-      "title": "ראש עיריית טייבה: \"אין לי נתונים לקבוע אם חמאס ארגון טרור\" | האזינו",
-      "summary": "ראש עיריית טייבה יחיא חאג' סירב להגדיר את חמאס כארגון טרור וטען: \"אין לי את המידע שאנסו\" • בהמשך השווה זאת ליחס ההיסטורי לאש\"ף: \"בסוף דיברו וישבו איתו\" • מנגד, על הקריאות בעירו אמר: \"זו טעות של בודדים, אני מגנה בתוקף קריאות גזעניות נגד יהודים\"",
-      "link": "https://www.israelhayom.co.il/news/local/article/22150274",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T12:40:32.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22150489",
-      "title": "\"זרקו אותו והטיחו אותו ברצפה\": הורי הפעוטות מרעננה דורשים צדק",
-      "summary": "עשרות הורים הגיעו לדיון בעניינן של בעלת הפעוטון יונה לוי והסייעת אפרת הרוש, שהורשעו בתקיפת קטינים • ח\"כ לשעבר אורן חזן, שילדיו נפגעו בפרשת הגן באריאל, בא לתמוך: \"מקווה שיקבלו קצת מזור\"",
-      "link": "https://www.israelhayom.co.il/news/crime/article/22150489",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T12:40:25.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/radio/article/22150370",
-      "title": "גיא פלג נגד רשת 13: \"הם בתזוזה\"",
-      "summary": "מגיש 103fm וכתב חדשות 12 עקץ את ערוץ 13, וטען במהלך השידור שהוא מתחיל להפוך בעצמו לערוץ 14",
-      "link": "https://www.israelhayom.co.il/culture/radio/article/22150370",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T12:38:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/radio/article/22150370",
-      "title": "גיא פלג נגד ערוץ 13: \"הם בתזוזה לכיוון 14\"",
-      "summary": "מגיש 103fm הבחין בשידור של ערוץ 14 שהוצג על אחד המסכים סביבו ופנה ישירות לטכנאי בדרישה להחליף אותו : \"אתה מנסה לשבש לי את התודעה?\"",
-      "link": "https://www.israelhayom.co.il/culture/radio/article/22150370",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T12:38:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/police/police-weapon-blinds-amputates-fingers-protests",
-      "title": "מאבד ראייה וקוטע אצבעות: הכלי הקטלני של המשטרה שנפוץ בהפגנות ימין וחרדים",
-      "summary": "במהלך מחאת הימין אמש בתל אביב הושלכו מאות רימוני הלם לעבר המוחים, וגרמו לעשרות פצועים, ביניהם פצוע קשה שנותח בעינו וצעיר שנקטעה חלק מאצבעו | יצאנו לבדוק על הכלי הקטלני שבשירות המשטרה ובאיז מצב מותר להשתמש בו (משטרה)",
-      "link": "https://www.kikar.co.il/police/police-weapon-blinds-amputates-fingers-protests",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T12:37:19.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96500",
-      "title": "כתב אישום נגד אחים מרהט שגבו דמי חסות בסך 364 אלף שקל",
-      "summary": "פרקליטות המדינה הגישה לבית משפט השלום בבאר שבע כתב אישום נגד האחים סמי (49) ויוסף (51) אלהוזייל מרהט. לפי כתב האישום, במשך כשנתיים וחצי גבו דמי חסות בסך כ-364 אלף שקל מחברת בנייה באזור בית קמה, תוך שימוש בחברות שמירה מורשות ככסות. החברה שילמה כ-11,700 שקל בחודש, ועיקר הסכום הועבר לנאשמים. לשניים מיוחסות 30 עבירות של גביית דמי חסות. הפרקליטות ביקשה מעצר עד תום ההליכים, וטענה כי הנאשמים פעלו באופן מאורגן תוך הטלת אימה וכי עדים דיווחו על איומים. התיק נחקר ביחידת פרוטקשן דרום בלהב 433.",
-      "link": "https://www.kikar.co.il/scoop-news/96500",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T12:37:06.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96499",
-      "title": "שני בכירי שב\"כ עקבו מהחפ\"ק המשטרתי בתל אביב אחר ההפגנות",
-      "summary": "לראשונה: שני בכירי שב\"כ עקבו אמש מהחפ\"ק המשטרתי בתל אביב אחר ההפגנות. השניים אחראיים, בין היתר, על החטיבה היהודית ועל ערביי ישראל, וכן על האגף לסיכול ריגול והתערבות זרה.",
-      "link": "https://www.kikar.co.il/scoop-news/96499",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T12:37:04.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22150493",
-      "title": "כוכבת נטפליקס חושפת: \"מעדיפה סצנות אינטימיות עם נשים\"",
-      "summary": "בריטני סנואו, שמגלמת את סופי אוניל בסדרת המתח \"נשות הציד\", סיפרה מדוע היא מרגישה בנוח יותר לצלם סצנות ואינטימיות עם שחקניות • מהן הסיבות לכך?",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/22150493",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T12:36:49.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383968005",
-      "title": "עבירות מין בחמש סוהרות: 8 שנים נגזרו על המחבל מחמוד עטאללה",
-      "summary": "עטאללה שמרצה מאסר עולם הודה במסגרת הסדר טיעון, שנגע באיברים אינטימיים של הסוהרות שליוו אותו במסדרונות כלא גלבוע. להגנתו טען ששירות בתי הסוהר איפשר את שהיית הסוהרות במחיצתו - אך ביהמ\"ש דחה את הטענה",
-      "link": "https://www.walla.co.il/news/israel/383968005",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-27T12:35:45.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22150471",
-      "title": "הרים גלגל ופגע באורפז בת ה-19: רוכב אופנוע נאשם בהמתתה",
-      "summary": "לפי כתב האישום, שראל נהרי בן ה-21 רכב במהירות מופרזת וללא ביטוח במהלך מפגש רוכבים בראשון לציון • לאחר התאונה הקטלנית הורה לכאורה להזיז את האופנוע מהזירה במטרה לשבש את החקירה • הפרקליטות מבקשת לפסול את רישיון הנהיגה שלו עד תום ההליכים",
-      "link": "https://www.israelhayom.co.il/news/crime/article/22150471",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T12:32:29.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/former-pm-plans-border-crossing-death-sentence",
-      "title": "דרמה בגבול: ראש הממשלה לשעבר מתכננת לעבור את הקו - למרות גזר דין מוות",
-      "summary": "ראש הממשלה לשעבר של בנגלדש שייח' חסינה מתכננת לחצות את הגבול ולשוב למולדתה אף שגזר דין מוות תלוי מעל ראשה | היא דוחה את ההליך נגדה ומכנה אותו עיוות דין, ומפלגתה קוראת לתומכיה לקבל את פניה | הממשלה מתעקשת על הסגרה רשמית בלבד, והכוחות בגבול בכוננות גבוהה עם מחסומים ורחפנים (חדשות)",
-      "link": "https://www.kikar.co.il/world-news/former-pm-plans-border-crossing-death-sentence",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T12:31:11.000Z"
     }
   ]
 }
