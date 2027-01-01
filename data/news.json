@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:45:59.344Z",
+  "updatedAt": "2027-01-01T20:01:22.465Z",
   "sources": [
     {
       "key": "ynet",
@@ -48,6 +48,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2027-01-01T19:19:34.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383969027",
+      "title": "המסר של קושנר לישראל - והמגעים החשאיים",
+      "summary": "חתנו של נשיא ארה\"ב בירך על הנתון שנרשם לראשונה זה יותר מ-25 שנה. במקביל, נציגים ישראלים נועדו באבו דאבי עם אנשי מועצת השלום. אחד מבכיריה לוואלה: \"2027 תהיה שנת היישום והשינוי האמיתי ובר-הקיימא בשטח\"",
+      "link": "https://www.walla.co.il/news/israel/383969027",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-01T19:17:20.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383969027",
@@ -219,6 +228,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2027-01-01T17:33:25.000Z"
+    },
+    {
+      "id": "walla:https://sports.walla.co.il/item/3881238",
+      "title": "אחרי מספר שבועות: דירוג ה-MVP של אבדיה שונה",
+      "summary": "התקופה הפחות טובה עלתה לכוכב פורטלנד בדירוג שמתפרסם מדי שבוע באתר הרשמי של הליגה. בארה\"ב טוענים: לילארד יסייע לו לשוב לתלם",
+      "link": "https://sports.walla.co.il/item/3881238",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-01T17:16:34.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22191622",
@@ -1130,21 +1148,21 @@
       "pubDate": "2027-01-01T11:14:56.000Z"
     },
     {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/bnei-brak-siren-test-routine-check",
-      "title": "בצל הדריכות הביטחונית: זה מה שעמד מאחורי הצפירות שנשמעו בבני ברק",
-      "summary": "בעקבות פניות תושבים: בבני ברק בוצעה בדיקת צופרים יזומה ומתוכננת • ההבהרה מגיעה על רקע הדריכות מול איראן במרכז הארץ | אין שינוי בהנחיות (חדשות חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/bnei-brak-siren-test-routine-check",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2027-01-01T11:10:42.000Z"
-    },
-    {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22190135",
       "title": "איראן מתריסה נגד ארה\"ב: \"אם אתם מסוגלים לתקוף, למה אתם מחכים?\"",
       "summary": "דובר משמרות המהפכה זלזל באפשרות של מתקפה אמריקנית והזהיר כי \"לאויב לא תהיה המילה האחרונה\" • מפקד הארגון טען כי וושינגטון מהמרת על קריסתה הכלכלית של איראן • במקביל, במשמרות המהפכה טענו כי שתי מכליות נפט נפגעו ממוקשים ימיים באזור מצר הורמוז",
       "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22190135",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T11:10:42.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/bnei-brak-siren-test-routine-check",
+      "title": "בצל הדריכות הביטחונית: זה מה שעמד מאחורי הצפירות שנשמעו בבני ברק",
+      "summary": "בעקבות פניות תושבים: בבני ברק בוצעה בדיקת צופרים יזומה ומתוכננת • ההבהרה מגיעה על רקע הדריכות מול איראן במרכז הארץ | אין שינוי בהנחיות (חדשות חרדים)",
+      "link": "https://www.kikar.co.il/haredim-news/bnei-brak-siren-test-routine-check",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
       "pubDate": "2027-01-01T11:10:42.000Z"
     },
     {
@@ -1688,21 +1706,21 @@
       "pubDate": "2027-01-01T09:00:54.000Z"
     },
     {
-      "id": "kikar:https://www.kikar.co.il/sederhalacha/how-to-reheat-soup-for-winter-shabbat",
-      "title": "הפתרון המעשי לשבת חורף: איך מחממים את המרק? • צפו",
-      "summary": "קול סיני – סדר הלכה • מדי יום הרב יעקב סיני מזמין אתכם ללימוד הלכתי מעמיק בסוגיות העומדות על הפרק | והיום, שבת חורף: בישול אחר בישול בדבר יבש או בדבר לח, וכל הפתרונות לחימום מרק על גבי הפלטה בשבת • צפו בפינת ההלכה (יהדות)",
-      "link": "https://www.kikar.co.il/sederhalacha/how-to-reheat-soup-for-winter-shabbat",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2027-01-01T09:00:00.000Z"
-    },
-    {
       "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22183128",
       "title": "נטפליקס פותחת את 2027 במתקפה של סדרות ענק",
       "summary": "לא פחות משש סדרות מעולם \"המתים המהלכים\" מגיעות לנטפליקס בישראל • \"בעיית שלושת הגופים\" ו\"הסמוראית כחולת העין\" חוזרות אחרי המתנה ממושכת • וגם: דרמת מתח עם ג'יימי דורנן והלהיט הישראלי של נועה קולר",
       "link": "https://www.israelhayom.co.il/culture/tv/article/22183128",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T09:00:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/sederhalacha/how-to-reheat-soup-for-winter-shabbat",
+      "title": "הפתרון המעשי לשבת חורף: איך מחממים את המרק? • צפו",
+      "summary": "קול סיני – סדר הלכה • מדי יום הרב יעקב סיני מזמין אתכם ללימוד הלכתי מעמיק בסוגיות העומדות על הפרק | והיום, שבת חורף: בישול אחר בישול בדבר יבש או בדבר לח, וכל הפתרונות לחימום מרק על גבי הפלטה בשבת • צפו בפינת ההלכה (יהדות)",
+      "link": "https://www.kikar.co.il/sederhalacha/how-to-reheat-soup-for-winter-shabbat",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
       "pubDate": "2027-01-01T09:00:00.000Z"
     },
     {
@@ -1994,21 +2012,21 @@
       "pubDate": "2027-01-01T08:00:25.000Z"
     },
     {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/rabbi-yigal-cohen-daily-boost-murphys-law",
-      "title": "הסוד של חוק מרפי: דרך האדם לזכור שלילי • צפו בחיזוק היומי עם הרב יגאל כהן",
-      "summary": "\"חיזוק ב-60 שניות\" ב'כיכר השבת' עם מזכה הרבים הפוסק הגאון רבי יגאל כהן, ראש מוסדות \"יביע אומר\" וחבר מועצת הרבנות הראשית - פינת חיזוק יומית קצרה ואקטואלית מתוך ספר \"חובת הלבבות\" • צפו (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/rabbi-yigal-cohen-daily-boost-murphys-law",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2027-01-01T08:00:00.000Z"
-    },
-    {
       "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22176004",
       "title": "\"מתלבש עליך\": לאון שניידרובסקי סוגר חשבון עם 2026 | חלק 2",
       "summary": "בחלק השני של פרק הבכורה של \"מתלבש עליך\", לאון שניידרובסקי, גילי אלגבי ודניאלה קפלוטו בוחרים את מתלבשות השנה, מתווכחים על קולקציות המשפיעניות, נפרדים מהטרנדים שמיצו את עצמם ומספקים לא מעט עקיצות לתעשיית האופנה הישראלית",
       "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/22176004",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T08:00:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/rabbi-yigal-cohen-daily-boost-murphys-law",
+      "title": "הסוד של חוק מרפי: דרך האדם לזכור שלילי • צפו בחיזוק היומי עם הרב יגאל כהן",
+      "summary": "\"חיזוק ב-60 שניות\" ב'כיכר השבת' עם מזכה הרבים הפוסק הגאון רבי יגאל כהן, ראש מוסדות \"יביע אומר\" וחבר מועצת הרבנות הראשית - פינת חיזוק יומית קצרה ואקטואלית מתוך ספר \"חובת הלבבות\" • צפו (חרדים)",
+      "link": "https://www.kikar.co.il/haredim-news/rabbi-yigal-cohen-daily-boost-murphys-law",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
       "pubDate": "2027-01-01T08:00:00.000Z"
     },
     {
@@ -34419,60 +34437,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-27T20:05:05.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383968086",
-      "title": "ה-FBI זרק אותו – טראמפ חיבק: המתווך המסתורי מול איראן",
-      "summary": "גאורב סריווסטבה התחזה לאיש CIA. חשיפת אקסיוס הערב שופכת אור על מעורבותו במגעים עם טהראן. בכיר איראני טען: ארה\"ב ביקשה לקיים שיחות ישירות",
-      "link": "https://www.walla.co.il/news/world/383968086",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-27T19:58:04.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383968069",
-      "title": "הקשר עם איזנקוט, והמבחן האמריקני: מאחורי הקלעים של מינוי הגר",
-      "summary": "חמישה ימים לאחר שהציג איזנקוט את תוכניתו לשיקום מעמדה של ישראל בעולם, בחר בדובר צה\"ל לשעבר להוביל אותה. הגרי יקיים תדרוכים קבועים לציבור ולתקשורת הזרה ויפעל להסדרת סמכויות מערך ההסברה",
-      "link": "https://www.walla.co.il/news/politics/383968069",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-27T19:56:21.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383968069",
-      "title": "כמו במלחמה: מאחורי הקלעים של מינוי דניאל הגרי לדובר הלאומי",
-      "summary": "חמישה ימים לאחר שהציג איזנקוט את תוכניתו לשיקום מעמדה של ישראל בעולם, בחר בדובר צה\"ל לשעבר להוביל אותה. הגרי יקיים תדרוכים קבועים לציבור ולתקשורת הזרה ויפעל להסדרת סמכויות מערך ההסברה",
-      "link": "https://www.walla.co.il/news/politics/383968069",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-27T19:56:21.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22153998",
-      "title": "הפעילו מואזין מול ביתו של יאיר גולן וקראו: \"גרמניה הכי מתאימה לך, נאצי\"",
-      "summary": "מפגינים נגד הממשלה קראו לעבר השר לביטחון פנים \"לך לטייבה, לך לשכם, לך לעזה לשם אתה שייך\" • זאת ימים לאחר שאותר קליע באזור ותוגברה האבטחה סביבו • בינתיים, השכנים כבר מתלוננים על פגיעה בשגרת חייהם",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22153998",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T19:53:13.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/hjyffc0wxl",
-      "title": "מאחורי החיסול הדרמטי של רמטכ\"ל חיזבאללה",
-      "summary": "גם הפעם, כשהכול כבר היה אמור להתחבר, לאנשי תא הסיכולים של חיל האוויר התברר כי המצב בשטח לא תואם את תרחיש תכנון המבצע. הם נאלצו לעצור - ורק לאחר השינוי הנדרש שוגר חימוש מדויק לעבר דירת המאהבת שבה שהה אבו עיסא. ראש מדור סיכול בחיל האוויר: \"הקפדנו על צמצום הפגיעה בבלתי מעורבים\"",
-      "link": "https://www.ynet.co.il/news/article/hjyffc0wxl",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-27T19:53:01.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/hjyffc0wxl",
-      "title": "שעות של המתנה - ותפנית אחת: מאחורי החיסול הדרמטי של רמטכ\"ל חיזבאללה",
-      "summary": "גם הפעם, כשהכול כבר היה אמור להתחבר, לאנשי תא הסיכולים של חיל האוויר התברר כי המצב בשטח לא תואם את תרחיש תכנון המבצע. הם נאלצו לעצור - ורק לאחר השינוי הנדרש שוגר חימוש מדויק לעבר דירת המאהבת שבה שהה אבו עיסא. ראש מדור סיכול בחיל האוויר: \"הקפדנו על צמצום הפגיעה בבלתי מעורבים\"",
-      "link": "https://www.ynet.co.il/news/article/hjyffc0wxl",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-27T19:53:01.000Z"
     }
   ]
 }
