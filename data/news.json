@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:01:12.480Z",
+  "updatedAt": "2027-01-01T23:15:47.261Z",
   "sources": [
     {
       "key": "ynet",
@@ -33,12 +33,30 @@
   "items": [
     {
       "id": "walla:https://www.walla.co.il/news/israel/383969034",
+      "title": "ארה\"ב וישראל תוקפות באיראן, אזעקות להגברת מוכנות ברחבי הארץ",
+      "summary": "ברחבי המדינה דיווחו על פיצוצים והפעלת מערכות ההגנה האווירית, וברקע דיווחים על סיכול ממוקד נגד בכיר איראני",
+      "link": "https://www.walla.co.il/news/israel/383969034",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-01T22:40:23.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383969034",
       "title": "ארה\"ב וישראל תוקפות באיראן",
       "summary": "ברחבי המדינה דיווחו על פיצוצים והפעלת מערכות ההגנה האווירית, וברקע דיווחים על סיכול ממוקד נגד בכיר איראני",
       "link": "https://www.walla.co.il/news/israel/383969034",
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2027-01-01T22:40:23.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1404747",
+      "title": "ישראל וארה\"ב תוקפות באיראן; דיווח: יעד ניסיון החיסול בעיר משהד - מוג'תבא ח'אמנאי",
+      "summary": "אזעקות הופעלו ברחבי ישראל כהתרעה יזומה לקראת אפשרות של ירי טילים. פיצוצים נשמעו בשורת ערים באיראן, בהן טהרן ומשהד. גורם אמריקאי חשף כי טראמפ קיבל את ההחלטה לתקוף כבר ביום חמישי בערב",
+      "link": "https://www.maariv.co.il/news/military/article-1404747",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2027-01-01T22:29:17.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1404747",
@@ -78,6 +96,15 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1404736",
+      "title": "עכשיו ניתן לספר: תרגיל ההרדמה של טראמפ לפני התקיפה באיראן",
+      "summary": "באותו ערב שבו שידר מסרים מרגיעים מאחוזתו בפלורידה, טראמפ כבר קיבל את ההחלטה לחדש את הלחימה באיראן, לפי גורם אמריקאי. \"לא הייתי מספר לכם אם הייתי מתכוון לעשות זאת\", אמר לכתבים",
+      "link": "https://www.maariv.co.il/news/world/article-1404736",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2027-01-01T21:37:27.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1404736",
       "title": "אחרי שבועות של התלבטות: טראמפ הכריע בסוגיית התקיפה באיראן",
       "summary": "באותו ערב שבו שידר מסרים מרגיעים מאחוזתו בפלורידה, טראמפ כבר קיבל את ההחלטה לחדש את הלחימה באיראן, לפי גורם אמריקאי. \"לא הייתי מספר לכם אם הייתי מתכוון לעשות זאת\", אמר לכתבים",
       "link": "https://www.maariv.co.il/news/world/article-1404736",
@@ -93,6 +120,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2027-01-01T21:37:27.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22190764",
+      "title": "גורמי ביטחון זרים: מתקפה משולבת באיראן - חיסולים בצמרת המשטר",
+      "summary": "פיצוצים נשמעו בבירה טהרן ובערים הסמוכות לה • ברשת \"אל ערביה\" דווח כי התקיפה במשהד כוונה נגד דמות בכירה במשטר • חברי הקונגרס האמריקני עודכנו בפרטי המערכה • גורמי ביטחון במפרץ מדווחים על הרחבת ההגבלות על הגישה לאינטרנט ברפובליקה האסלאמית",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22190764",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T21:12:14.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22190764",
@@ -33996,42 +34032,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-27T23:20:26.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra15003878",
-      "title": "מדוע נכשלה המשטרה",
-      "summary": "בן גביר ממשיך לתדרך בחשאי קציני משטרה. שוטרי המשמר הלאומי שהקים חייבים לו את תוספת השכר שלהם. השוטרים בשטח התרגלו לקרוא לפורעים \"אחי\". כך נראית משטרה בכשלונה",
-      "link": "https://www.ynet.co.il/news/article/yokra15003878",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-27T23:08:17.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra15003425",
-      "title": "החיסול, הגינוי והשתיקה",
-      "summary": "ביום שאחרי החיסול הדרמטי בלבנון, נשיא לבנון הסתפק בנזיפה רפה, באיראן עסקו בעיקר באיתור מחליף, וברחוב הלבנוני יש מי שמודה לצה\"ל שעושה את העבודה",
-      "link": "https://www.ynet.co.il/news/article/yokra15003425",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-27T23:06:46.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra15003398",
-      "title": "\"אל ניתן שיובילונו כצאן לטבח!\"",
-      "summary": "אין מקום להשוואה בין אירועי השואה לבין אלה של 7 באוקטובר, אבל הכרוז של אבא קובנר מלפני 85 שנה עוד מדבר אל קוראיו היום ומצמרר אותם: הצורך לראות ראייה רחבה את המצב הבינלאומי והאזורי ולא רק המקומי",
-      "link": "https://www.ynet.co.il/news/article/yokra15003398",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-27T23:05:10.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/yokra15003831",
-      "title": "מסך עשן",
-      "summary": "המיקוד התקשורתי הבלעדי באלימות משתיק את הקולות השפויים ויוצר מסך בערות המונע דיון ציבורי כבד ראש בסוגיות היסוד שלנו: מהי הגדרת הציונות בעת הזאת? ומהי משמעות היותנו מדינה יהודית ודמוקרטית?",
-      "link": "https://www.ynet.co.il/news/article/yokra15003831",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-27T23:03:15.000Z"
     }
   ]
 }
