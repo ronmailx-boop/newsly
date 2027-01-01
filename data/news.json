@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T20:01:22.465Z",
+  "updatedAt": "2027-01-01T20:15:46.628Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383969000",
+      "title": "האיום על ישראל ותעלומת חמינאי: כך איראן נערכת למלחמה",
+      "summary": "בטהרן חוששים שטראמפ יחדש את המתקפה כדי לכפות על איראן חזרה לשולחן המשא ומתן. במשטר מאיימים להפוך גם תקיפה מוגבלת למלחמה כוללת ולפגוע בתשתיות טכנולוגיות, כשברקע סימני שאלה סביב מצבו של המנהיג העליון",
+      "link": "https://www.walla.co.il/news/world/383969000",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-01T19:57:43.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/22192010",
+      "title": "אגדת מנצ'סטר יונייטד הצהיר: הייתי בועט בבנימין נתניהו",
+      "summary": "אריק קאנטונה התייחס בריאיון באיטליה לבעיטת הקונג פו המפורסמת שלו מ-1995 ונשאל במי היה בועט כיום: \"הרשימה לא קצרה\" • הצרפתי תקף גם את נשיא פיפ\"א ג'אני אינפנטינו",
+      "link": "https://www.israelhayom.co.il/sport/offside/article/22192010",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T19:54:29.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1404705",
+      "title": "ממדאני הבטיח מהפכה בניו יורק - וגילה שמחוץ לקמפיין המצאות מסתבכת",
+      "summary": "הוא הבטיח לשנות את חייהם של מיליוני תושבים, אך נתקל במכשולים משפטיים, פוליטיים וכלכליים. בדיקת ה\"ניו יורק טיימס\" חושפת אילו הבטחות הצליח ממדאני לקיים ועל אילו נאלץ לוותר",
+      "link": "https://www.maariv.co.il/news/world/article-1404705",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2027-01-01T19:31:43.000Z"
+    },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/r13ivdhg7l",
       "title": "דגל \"ישראל\" עורר סערה בסוריה: \"מייצג את המדינה הדרוזית\"",
@@ -34401,42 +34428,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-27T20:16:59.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/ministers-warn-protests-fight-save-democracy",
-      "title": "השרים הזהירו מפני המחאות: \"זה יהיה מאבק קשה להציל את הדמוקרטיה\"",
-      "summary": "במערכת הביטחון בוחנים חשד כי התארגנויות של \"טרור יהודי\" פועלות בחשאי במסגרת ההפגנות נגד הממשלה | השרים הזהירו מפני פעילות מאורגנת וגולן הצהיר: \"נצטרך לקבל החלטות מורכבות מאוד כדי להציל את הדמוקרטיה הישראלית\" (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/ministers-warn-protests-fight-save-democracy",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T20:14:14.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/law/article/22154054",
-      "title": "מאות מקרי פגיעה חדשים נחשפו במעון באריאל: עובדת נוספת תואשם",
-      "summary": "חקירת ההתעללות במעון באריאל חשפה מאות אירועי פגיעה נוספים בפעוטות, בהם חניקות, מכות וסתימת פיות • מחר יוגש כתב אישום נגד עובדת נוספת, והחקירה בעניינן של שלוש הנאשמות נמשכת",
-      "link": "https://www.israelhayom.co.il/news/law/article/22154054",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T20:13:14.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22153691",
-      "title": "בהובלת ג'יילן סמית' ויובל זוסמן: 71:92 להפועל ירושלים על קריית אתא",
-      "summary": "סשה אוברדוביץ' ראה את קבוצתו כמעט מאבדת יתרון 15 במחצית, אמנם הצמד ששיתף פעולה באלבה ברלין הוביל ריצות ברבעים השני והרביעי כדי לרשום ניצחון 22 ברציפות • שייק מילטון הוביל את הקלעים עם 17 נקודות",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22153691",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T20:09:38.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/opinions/article/22154042",
-      "title": "שכחתם איום אחד",
-      "summary": "צריך להכיר בביטחון התודעתי כרכיב חיוני בביטחון הלאומי ולהקדיש לכך משאבים וקשב אסטרטגי. חסרים מיקוד, מדידת אימפקט וקישור כל הגורמים",
-      "link": "https://www.israelhayom.co.il/opinions/article/22154042",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T20:05:05.000Z"
     }
   ]
 }
