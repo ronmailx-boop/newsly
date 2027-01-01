@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:46:09.741Z",
+  "updatedAt": "2027-01-01T17:01:07.059Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383969024",
+      "title": "המשותפת נגד איזנקוט: \"הדם הפלסטיני ממשיך להישפך\"",
+      "summary": "המפלגה גינתה תקיפה בשכונת א-תופאח שבעזה, שבה לטענתה נהרגו שבעה בני משפחה, וקראה להפסקת התקיפות ולהכנסת סיוע הומניטרי ללא הגבלות: \"ההרג וההפצצות בעזה לא יביאו ביטחון לאיש\"",
+      "link": "https://www.walla.co.il/news/israel/383969024",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-01T16:46:09.000Z"
+    },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/hj2nz8smmx",
       "title": "המתקפה של יפה בן דויד על שרת האוצר: \"אסון חינוכי וחברתי\"",
@@ -129,6 +138,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2027-01-01T15:28:37.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383969019",
+      "title": "מזכ\"לית הסתדרות המורים תוקפת את שרת האוצר",
+      "summary": "יפה בן דוד הזהירה כי התוכנית של לירן אבישר בן חורין להעברת העסקת עובדי ההוראה תעמיק את הפערים החברתיים, העניקה גיבוי לשרת החינוך אלטשולר וקראה לרה\"מ להתערב: \"החינוך הציבורי בישראל אינו עומד למכירה\"",
+      "link": "https://www.walla.co.il/news/israel/383969019",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-01T15:26:56.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383969019",
@@ -35076,114 +35094,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-27T17:01:40.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22153116",
-      "title": "תחקיר פנימי חושף: חיל האוויר האמריקני הגיע לא מוכן למלחמה עם איראן",
-      "summary": "דו\"ח צבאי שהגיע לידי ה\"ניו יורק טיימס\" מצביע על כשלים משמעותיים בניהול הכוח האווירי של ארצות הברית במהלך המלחמה מול איראן • עוד נטען כי ייקחו עד עשר שנים לחדש את מלאי התחמושת שנורו במהלך הימים הראשונים של המבצע • המסמך מזהיר מפני חוסר מוכנות למאבק עתידי בסין",
-      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22153116",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T17:01:03.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22153206",
-      "title": "פרסום ראשון: ליאם גולן ובת הזוג נפרדו",
-      "summary": "רק לפני כמה חודשים הפכו השניים לאחד הזוגות המדוברים בביצה המקומית, זכו לפרגון מצד בני המשפחה ואפילו דיברו על עתיד משותף, אלא שכעת הקשר הגיע לסיומו",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22153206",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T17:00:44.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22152024",
-      "title": "\"אני בטוח שוושינגטון מעדיפה לבנות סביב דיבאנטסה על חשבון אבדיה\"",
-      "summary": "דייויד אלדרידג', מהכתבים הבכירים בארצות הברית, התייחס לסוגיית המעבר של הישראלי לפורטלנד בקיץ 2024: \"העסקה עם הטרייל בלייזרס הייתה הזמן הנכון לעשות את המהלך\" • וגם: החוזה הנוח שנועד להעבירו בטרייד",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22152024",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T16:59:37.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22152024",
-      "title": "\"אני בטוח שהוויזארדס מעדיפים לבנות סביב דיבאנטסה על חשבון אבדיה\"",
-      "summary": "דייויד אלדרידג', מהכתבים הבכירים בארצות הברית, התייחס לסוגיית המעבר של הישראלי לפורטלנד בקיץ 2024: \"העסקה עם הטרייל בלייזרס הייתה הזמן הנכון לעשות את המהלך\" • וגם: החוזה הנוח שנועד להעבירו בטרייד",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22152024",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T16:59:37.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22153272",
-      "title": "המינוי של איזנקוט: דניאל הגרי יהיה הדובר הלאומי וראש מערך ההסברה",
-      "summary": "דובר צה\"ל לשעבר, שפיקד בעבר על שייטת 13, יוביל את המאמץ לשיקום התמיכה בישראל בעולם ולהסדרת מעמד המערך בחקיקה • במסגרת התפקיד הוא יקיים תדרוכים קבועים לתקשורת הישראלית והבינלאומית • מה עומד מאחורי המהלך של ראש הממשלה?",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22153272",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T16:58:17.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22153272",
-      "title": "איזנקוט ממנה את דובר צה\"ל לשעבר - תדרוכים קבועים לתקשורת",
-      "summary": "הממשלה תתבקש לאשר את המינוי של תא\"ל (במיל') דניאל הגרי, שיערוך תדרוכים שוטפים בארץ ובעולם ויפעל להסדרת סמכויות מערך ההסברה בחקיקה • ראש הממשלה גדי איזנקוט ציין כי הגרי \"יביא עידן חדש של שקיפות ושיח ישיר עם האזרחים\" • כל הפרטים על התפקיד החדש",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22153272",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T16:58:17.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/daniel-hagari-new-role-suit-tie",
-      "title": "הפעם בחליפה ועניבה: זה התפקיד החדש של 'דובר ה-7 באוקטובר' דניאל הגרי",
-      "summary": "ראש הממשלה גדי איזנקוט הודיע על מינוי חדש עבור תת אלוף דניאל הגרי, דובר צה\"ל ששימש בתפקיד במהלך מלחמת חרבות ברזל | זה התפקיד החדש אליו ייכנס הדובר המוערך (חדשות)",
-      "link": "https://www.kikar.co.il/news/daniel-hagari-new-role-suit-tie",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T16:58:10.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96558",
-      "title": "דובר צה\"ל בשבעה באוקטובר דני הגרי - הופך לדובר הלאומי",
-      "summary": "",
-      "link": "https://www.kikar.co.il/scoop-news/96558",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T16:58:10.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim/chief-rabbi-halts-meat-shipment-note",
-      "title": "דרמה: אחרי הפתק של השוחט הנפטר - הרב הראשי עוצר את משלוח הבשר",
-      "summary": "הרב הראשי לישראל הרב קלמן בר הורה שלא לאשר בשלב זה את כניסת הבשר מסבב השחיטה הנוכחי במפעל סנטה ג׳וליה | צוות בדיקה מיוחד של שלושה רבנים יכריע בגורלו | ברקע: הפתק שהותיר ראש צוות השוחטים הרב שילה כהן ז״ל, ״הכול בחזקת טרף, ספק חלב. רימו אותי״ | דרמה בעולם הכשרות (חרדים)",
-      "link": "https://www.kikar.co.il/haredim/chief-rabbi-halts-meat-shipment-note",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T16:54:16.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22153113",
-      "title": "משי קליינשטיין נאבקת: \"תחושת מבחן ושיפוטיות\"",
-      "summary": "המוזיקאית הצעירה שמנסה את מזלה בתכנית \"הכוכב הבא לאירוויזיון\", בחרה בשיר יוצא דופן שמבטא את התחושות שלה על הבמה • \"הכל פה מדבר אלי, זה מה אני מרגישה בכל רגע נתון - ולא הייתי מוכנה\"",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/22153113",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T16:52:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22153109",
-      "title": "שתיקה בביירות ומהומות ברחוב: החיסול שדחק את חיזבאללה לפינה",
-      "summary": "נשיא לבנון וראש הממשלה לא התייחסו ישירות למות בילאל אבו עיסא, בעוד המהומות סביב פרשת משאית הנפץ נמשכות • במקביל, בכיר שהודח מוביל ביקורת נגד נעים קאסם • כעת עולה השאלה אם השלטון יפרק את הארגון מנשקו - ומה בולם את הצבא",
-      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22153109",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T16:50:16.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22153102",
-      "title": "ארז איסקוב חושף: \"הייתי בתחתית של התחתית\"",
-      "summary": "יוצא \"האח הגדול\" שיתף את עוקביו ברגע אישי במיוחד, סיפר על התקופה הקשה בחייו וחשף את ההחלטה שקיבל בעקבות השינוי שעבר",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22153102",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T16:46:32.000Z"
     }
   ]
 }
