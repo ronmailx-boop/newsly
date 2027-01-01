@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T10:18:08.631Z",
+  "updatedAt": "2027-01-01T10:30:55.016Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1404613",
+      "title": "מה ידע רונן צור? אחרי התחקיר על מרדכי דוד - רוח צפון שוב מעוררת שאלות",
+      "summary": "תחקיר \"עובדה\" חשף את הקשר החשאי שיוחס למרדכי דוד עם השב\"כ ואת התבטאויותיו כלפי מפגיני הימין. כעת, מי שראו בו שותף למאבק צריכים לשאול את עצמם מה הם באמת ידעו על האיש שהלכו אחריו",
+      "link": "https://www.maariv.co.il/news/politics/article-1404613",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2027-01-01T10:23:56.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/finance/finance-news/383968997",
+      "title": "5 ימי לימוד, פחות מילואים ומהפכה במסים: חוק ההסדרים השאפתני",
+      "summary": "שרת האוצר לירן אבישר בן חורין מבקשת לשנות את החינוך, התחבורה והשירות הציבורי מהיסוד, לצד צמצום משרדי ממשלה והגבלת כהונת בכירים. השאלה הגדולה: מאיפה יגיע הכסף",
+      "link": "https://www.walla.co.il/finance/finance-news/383968997",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-01T10:21:33.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/h1b2ilsgml",
+      "title": "רוני נפלה אל מותה כשניסתה לחלץ חתול: \"אהבה חיות, היה ברור שזה מה שתעשה\"",
+      "summary": "זמן קצר אחרי שהבחינה שהחתול המשפחתי נפל על גגון הדירה התחתונה בבת ים, רוני גולן הושיטה לו יד - אך צנחה אל מותה מקומה 7. יום אחרי החתול הסתובב בסלון בין המנחמים, אביה של רוני אמר בדמעות על בתו היחידה: \"מוות טרגי\"",
+      "link": "https://www.ynet.co.il/news/article/h1b2ilsgml",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-01T10:19:57.000Z"
+    },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/business/article/22189833",
       "title": "משבוע לימודים מקוצר ועד הוזלת ביטוחי הרכב: הרפורמות של שרת האוצר",
@@ -84,6 +111,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2027-01-01T10:01:28.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383968995",
+      "title": "דרעי נגד נתניהו: \"הייתי מצפה שיידע מה זה שבת\"",
+      "summary": "יו\"ר ש\"ס התייחס לראש האופוזיציה בפודקאסט של שורד השבי רום ברסלבסקי, החמיא לניסיונו ולתחושת השליחות שלו, אך הבהיר כי היה רוצה לראות אותו מקפיד יותר על שמירת מצוות",
+      "link": "https://www.walla.co.il/news/israel/383968995",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-01T09:56:18.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/entertainment/tv/383968994",
@@ -37128,150 +37164,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-27T10:31:40.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/bennett-unity-government-warning-post",
-      "title": "נפתלי בנט טוען שיש לו פתרון ומצהיר: \"לכל צד יש טיעונים ממש צודקים\"",
-      "summary": "נפתלי בנט יוצא בקריאה פומבית לממשלת אחדות • מזהיר מפני \"מטוטלת\" שתוביל לחורבן המדינה | הפוסט מגיע על רקע שבועות סוערים של דיונים פוליטיים (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/news/bennett-unity-government-warning-post",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T10:29:54.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22148902",
-      "title": "ההחלטה של סמוטריץ': זה הח\"כ שישלם את המחיר",
-      "summary": "סטרוק שבה לכנסת לאחר שסיימה את תפקידה כשרת ההתיישבות והמשימות הלאומיות ותחליף את איתם בראשות סיעת המפלגה • סטרוק כבר עמדה בראש הסיעה בכנסת ה-24, ובבחירות הפנימיות שנערכו ביולי זכתה במקום הראשון",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22148902",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T10:28:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22148902",
-      "title": "אורית סטרוק תחליף את איתם בראשות סיעת הציונות הדתית",
-      "summary": "סטרוק שבה לכנסת לאחר שסיימה את תפקידה כשרת ההתיישבות והמשימות הלאומיות • סטרוק כבר עמדה בראש הסיעה בכנסת ה-24, ובבחירות הפנימיות שנערכו ביולי זכתה במקום הראשון",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22148902",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T10:28:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22148656",
-      "title": "כבר לא ראש ממשלה: מה נתניהו עדיין מקבל מהמדינה?",
-      "summary": "שכר של כ-55 אלף שקל בחודש, לשכה לחמש שנים, רכב עם נהג ואבטחה לכל החיים • נתניהו צפוי לפנות את דירת השרד בינואר, ובלשכת איזנקוט מבקשים לבחון מחדש את אבטחת משפחתו",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22148656",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T10:28:20.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22148831",
-      "title": "ריטה ורמי קלינשטיין אוהבים: \"למרות שנפרדנו\"",
-      "summary": "אמש במהלך הופעה שבה חגגה ארבעים שנות עשייה, הודתה ריטה לאקס שלה ואבי שתי בנותיה הזמר והיוצר רמי קלינשטיין. הוא הגיב בהתרגשות ונשיקות",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22148831",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T10:27:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22148831",
-      "title": "רמי קלינשטיין שולח נשיקות לריטה: \"למרות שנפרדנו\"",
-      "summary": "אמש במהלך הופעה שבה חגגה ארבעים שנות עשייה, הודתה ריטה לאקס שלה ואבי שתי בנותיה הזמר והיוצר רמי קלינשטיין. הוא הגיב בהתרגשות ונשיקות",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22148831",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T10:27:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/trending-online/article/22148697",
-      "title": "צפו: גולדן רטריבר נלכד ברווח צר בין קיר לחומה וחולץ",
-      "summary": "תיעוד מברזיל: כבאים עבדו כ-20 דקות עם מקדחה ופטיש כדי לשחרר את הכלב התשוש • הוא יצא בשלום עם שריטות קלות בלבד בכפות רגליו • לא ברור כיצד נלכד במקום",
-      "link": "https://www.israelhayom.co.il/news/trending-online/article/22148697",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T10:26:40.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383967971",
-      "title": "\"העין התפוצצה\": אביו של מרדכי שנפגע מרימון הלם משחזר לוואלה",
-      "summary": "מרדכי בן ה-18 הגיע למחאת הימין ונפגע מרימון הלם. הוא צפוי לעבור לפחות שני ניתוחים נוספים. ממיטת האשפוז קרא מרדכי: \"הדם שלנו הופקר בהפגנות\"",
-      "link": "https://www.walla.co.il/news/israel/383967971",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-27T10:25:25.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/kafr-kana-shooting-child-arrests-operation",
-      "title": "תיעוד דרמטי: השוטר מכניס יד לגרב של החשוד - ושולף אקדח מוכן לשימוש",
-      "summary": "שעות בודדות לאחר שילד בן 9 נפגע מירי על רקע סכסוך בין שתי משפחות, נעצרו שני צעירים בני 21 ו-23 שעל גופם אקדחים טעונים המוכנים לשימוש מיידי, ובמהלך הלילה הורחב המעצר לעשרה חשודים במבצע \"דין וחשבון\" | תיעודים דרמטיים מציגים את המעקב מהאוויר ואת הרגע שבו אקדח נשלף מתוך הגרב (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/kafr-kana-shooting-child-arrests-operation",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T10:24:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/offside/article/22148529",
-      "title": "הטניסאית שעברה הגדלת חזה: \"אומרים שאני כבר לא מקצוענית\"",
-      "summary": "אושן דודן לא הצליחה להעפיל לאליפות אוסטרליה הפתוחה, ובמקום זאת טסה לחופשה בדובאי • היא ניצלה את הזמן כדי לקדם את הקריירה השנייה שלה: \"אמרתי לעצמי שזו יכולה להיות הזדמנות טובה\"",
-      "link": "https://www.israelhayom.co.il/sport/offside/article/22148529",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T10:22:38.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22148639",
-      "title": "\"הקדשתי 17 שנים מחיי\": ג'יי קיי רולינג מגיבה לליהוק של סנייפ החדש",
-      "summary": "הסופרת יצאה להגנת השחקן פאפה אסיידו, שמגלם את סוורוס סנייפ בסדרה החדשה של הארי פוטר • זאת לאחר שספג ביקורת מצד מעריצים",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/22148639",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T10:20:16.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/article/22148851",
-      "title": "הטעות שכולם עושים כשהם אומרים מחיר: המדריך של ורד פלדמן לשפת גוף בעסקים",
-      "summary": "השחקנית, החוקרת שפת גוף כבר 15 שנה, הסבירה בכנס מומנטום מה הלקוחות קולטים עלינו עוד לפני שפתחנו את הפה • הידיים, לדבריה, הן בין הדברים הראשונים שהעיניים מחפשות • ומה עושים כששוכחים את שם הלקוח? \"לא להתבייש לעצור ולשאול\"",
-      "link": "https://www.israelhayom.co.il/business/article/22148851",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T10:19:59.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/netanyahu-protest-foreign-media",
-      "title": "\"האינתיפאדה של נתניהו\": כך הציגו בעולם את מחאת הימין בתל אביב",
-      "summary": "מהכביש שנחסם ועד העימותים עם השוטרים: סוכנויות הידיעות והעיתונים הגדולים בעולם הקדישו סיקור נרחב להפגנה בתל אביב. כך הציגו אותה לקוראים בארצות הברית, באירופה ובמדינות נוספות (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/netanyahu-protest-foreign-media",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T10:19:51.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/netanyahu-protest-foreign-media",
-      "title": "\"האינתיפאדה של נתניהו\": מחאת הימין כבשה את הכותרות בעולם",
-      "summary": "מהכביש שנחסם ועד העימותים עם השוטרים: סוכנויות הידיעות והעיתונים הגדולים בעולם הקדישו סיקור נרחב להפגנה בתל אביב. כך הציגו אותה לקוראים בארצות הברית, באירופה ובמדינות נוספות (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/netanyahu-protest-foreign-media",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-27T10:19:51.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/skkzshaz7g",
-      "title": "לפרוץ את גבולות הפעולה: היעד מאחורי חיסול רמטכ\"ל חיזבאללה",
-      "summary": "חיסולו של בכיר ארגון הטרור מסמן ניסיון ישראלי להשתחרר מהמגבלות שנכפו על צה\"ל בעת האחרונה, בין היתר על ידי ממשל טראמפ, ולהפוך את סיכול האיומים הרב זירתי לכלי שגרתי - אך בלי להפר את הפסקת האש או את התיאום עם ארה\"ב. ההיערכות לתגובת חיזבאללה, הלחץ על איראן - ושאלת האישור מוושינגטון",
-      "link": "https://www.ynet.co.il/news/article/skkzshaz7g",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-27T10:18:40.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/geopolitics/article/22148706",
-      "title": "ערוץ 14 נערך למלחמה: האם הממשלה בכלל מתכננת להחשיך את המסך? | \"היום\" בודקים",
-      "summary": "פנייתה של שרת התקשורת אפרת רייטן לרשות השנייה לבחון גילויי הסתה בשידורים עוררה סערה במערכת הפוליטית • עובדי הערוץ הכריזו על הקמת מטה מאבק וקראו לציבור להצטרף למחאה • אלא שבין הגברת האכיפה לבין החשכת המסך יש פער משמעותי",
-      "link": "https://www.israelhayom.co.il/news/geopolitics/article/22148706",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-27T10:18:40.000Z"
     }
   ]
 }
