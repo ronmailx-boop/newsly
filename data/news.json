@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T10:30:51.424Z",
+  "updatedAt": "2027-01-02T10:45:51.934Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "maariv:https://www.maariv.co.il/news/law/article-1404890",
+      "title": "רכב עלה על שבר יירוט באיילון - המשטרה בקריאה דחופה לנהגים",
+      "summary": "בבתי הכנסת בפתח תקווה נרשמה נוכחות דלילה, והמתפללים נאלצו להפסיק את תפילתם ולרוץ למרחבים המוגנים. בנתיבי איילון ניזוק רכב משבר יירוט, ובמשטרה קוראים לצמצם נסיעות",
+      "link": "https://www.maariv.co.il/news/law/article-1404890",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2027-01-02T10:44:34.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/ryhi8numqg",
+      "title": "גורם ישראלי: \"המבצע לחיסול מוג'תבא הצליח\". באיראן טוענים מנגד: הוא שרד",
+      "summary": "דובר צה\"ל אמר בהצהרתו כי יותר מ-200 מטוסי קרב השלימו מהלומה על אתרי שיגור הטילים ומערכות ההגנה האווירית באיראן, ואישר כי ישראל ניסתה לחסל את מוג'תבא חמינאי: \"תוצאות התקיפה בבדיקה\". על הנשק הכימי: \"לא איום ממשי על אזרחי ישראל\". על חיזבאללה: \"אם יעשה טעות - ישלם\"",
+      "link": "https://www.ynet.co.il/news/article/ryhi8numqg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-02T10:37:47.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1404888",
       "title": "הרשימה מתחילה להתבהר: באיראן אישרו - בכיר הגרעין והשר לשעבר חוסלו",
       "summary": "סוכנות הידיעות האיראנית \"תסנים\" אישרה את מותם של שר המדע לשעבר ושל סגן שר החוץ לשעבר, שהיה גם בכיר בסוגיית הגרעין. גם ראש מערכת המשפט האיראני על הכוונת - הרשימה המשוערת המלאה",
@@ -39,6 +57,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2027-01-02T10:23:58.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22193920",
+      "title": "נערכים להמשך הלחימה: משחקים ללא קהל וזרים שיבקשו לעזוב",
+      "summary": "בליגת העל בכדורסל כבר השלימו עם הפגרה הכפויה עקב המצב הביטחוני מחדש • סגלי הקבוצות צפויים להיפגע, והמשחקים, כאשר יחודשו, אמורים להיערך מול אולמות ריקים • \"האירופאיות\" יאבדו את הסיכוי להחזיר את המשחקים לארץ",
+      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22193920",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-02T10:15:31.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/other/article/22193857",
@@ -156,6 +183,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2027-01-02T09:39:29.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383969116",
+      "title": "הפצצות בכל מקום: היעדים שנפגעו באיראן",
+      "summary": "מפקדות צבאיות, מערכי טילים, מערכות הגנה אווירית ובכירים במשטר - ישראל וארה\"ב תקפו שורה של יעדים ברחבי איראן. יותר מ-200 מטוסים השתתפו במטס \"פרא\", ובמכת הפתיחה נעשה ניסיון לחסל את המנהיג העליון",
+      "link": "https://www.walla.co.il/news/israel/383969116",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-02T09:27:58.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383969116",
@@ -462,6 +498,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2027-01-02T07:55:38.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/military/383969098",
+      "title": "המנהיג חוסל? \"התוצאות נראות טוב\"",
+      "summary": "תת-אלוף אפי דפרין צפוי להתייחס להתפתחויות במבצע \"ברית אמת\". צה\"ל הודיע כי עשרות מטוסי קרב תוקפים בגלים אתרי שיגור טילים, מערכות הגנה וחיילים של משטר הטרור האיראני",
+      "link": "https://www.walla.co.il/news/military/383969098",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-02T07:55:26.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/military/383969098",
@@ -3110,21 +3155,21 @@
       "pubDate": "2027-01-01T11:14:56.000Z"
     },
     {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22190135",
-      "title": "איראן מתריסה נגד ארה\"ב: \"אם אתם מסוגלים לתקוף, למה אתם מחכים?\"",
-      "summary": "דובר משמרות המהפכה זלזל באפשרות של מתקפה אמריקנית והזהיר כי \"לאויב לא תהיה המילה האחרונה\" • מפקד הארגון טען כי וושינגטון מהמרת על קריסתה הכלכלית של איראן • במקביל, במשמרות המהפכה טענו כי שתי מכליות נפט נפגעו ממוקשים ימיים באזור מצר הורמוז",
-      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22190135",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2027-01-01T11:10:42.000Z"
-    },
-    {
       "id": "kikar:https://www.kikar.co.il/haredim-news/bnei-brak-siren-test-routine-check",
       "title": "בצל הדריכות הביטחונית: זה מה שעמד מאחורי הצפירות שנשמעו בבני ברק",
       "summary": "בעקבות פניות תושבים: בבני ברק בוצעה בדיקת צופרים יזומה ומתוכננת • ההבהרה מגיעה על רקע הדריכות מול איראן במרכז הארץ | אין שינוי בהנחיות (חדשות חרדים)",
       "link": "https://www.kikar.co.il/haredim-news/bnei-brak-siren-test-routine-check",
       "source": "כיכר השבת",
       "sourceKey": "kikar",
+      "pubDate": "2027-01-01T11:10:42.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22190135",
+      "title": "איראן מתריסה נגד ארה\"ב: \"אם אתם מסוגלים לתקוף, למה אתם מחכים?\"",
+      "summary": "דובר משמרות המהפכה זלזל באפשרות של מתקפה אמריקנית והזהיר כי \"לאויב לא תהיה המילה האחרונה\" • מפקד הארגון טען כי וושינגטון מהמרת על קריסתה הכלכלית של איראן • במקביל, במשמרות המהפכה טענו כי שתי מכליות נפט נפגעו ממוקשים ימיים באזור מצר הורמוז",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22190135",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
       "pubDate": "2027-01-01T11:10:42.000Z"
     },
     {
@@ -32331,222 +32376,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-28T10:46:39.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1403221",
-      "title": "יצאה ממשחק כדורסל ולא חזרה: תפנית ברצח מלפני 56 שנה",
-      "summary": "מרילי ברט נעלמה בדרכה הביתה ממשחק כדורסל בשנת 1970 ונמצאה למחרת ללא רוח חיים. יותר מחצי מאה לאחר מכן, התאמת דנ\"א הובילה למעצרו של ויליאם לואיס, שהיה בן 18 בזמן הרצח",
-      "link": "https://www.maariv.co.il/news/world/article-1403221",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T10:45:41.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/the-british-family/article/22157003",
-      "title": "כפול מקייט: מייגן מרקל הוציאה מאות אלפי דולרים על המלתחה שלה",
-      "summary": "האחת עסוקה בנראות שלה והוציאה מאות אלפי דולרים על הלוקים שלה בשנה החולפת, השנייה ממלאת את תפקידה המלכותי באלגנטיות ולא חוששת למחזר כובע בין יותר מעשור",
-      "link": "https://www.israelhayom.co.il/lifestyle/the-british-family/article/22157003",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T10:45:36.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22157282",
-      "title": "בר זומר עוזבת סופית: \"רצינו דף חדש\"",
-      "summary": "הדוגמנית ואישתו של איש העסקים אביב כהן נפרדת סופית ולא יכולה לעצור את הדמעות. \"קיבלנו את ההחלטה בימים הקשים האלה\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22157282",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T10:44:56.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22157282",
-      "title": "בר זומר נפרדת סופית: \"קיבלנו את ההחלטה\"",
-      "summary": "הדוגמנית ואישתו של איש העסקים אביב כהן עוזבת סופית את ביתה ולא יכולה לעצור את הדמעות. \"עברנו את השנה הכי מאתגרת שידענו\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22157282",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T10:44:56.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22157406",
-      "title": "עומר לוי פותחת את הבית וחושפת: האם בקרוב תרחיב את המשפחה?",
-      "summary": "אחרי שנה של שיתופי פעולה ויצירת תוכן ברשתות החברתיות, נפגשו יוצרי התוכן של המותג לארוחת ערב בביתם של עומר לוי ובעלה מעיין",
-      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22157406",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T10:44:16.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22157341",
-      "title": "אחרי יונתן שלו: זו חברת הכנסת הצעירה ביותר אי פעם - שתושבע במקום יורם כהן",
-      "summary": "סגן ראש הממשלה יגיש היום את התפטרותו מהכנסת במסגרת החוק הנורווגי וימשיך לכהן כשר • שי פישר, סטודנטית למשפטים וממשל בת 24, תתפוס את מקומו • ב-7 באוקטובר יצאה מביתה בכפר יובל לקיבוץ כיסופים וטיפלה בפצועים תחת אש • בינואר 2024 איבדה את סבתה ואת דודה מפגיעת טילי נ\"ט בבית המשפחה",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22157341",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T10:43:01.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22157217",
-      "title": "צעירות מנתניה נחקרו בחשד לגניבת אפוד משטרתי במחאה",
-      "summary": "שוטרי תחנת לב תל אביב איתרו את האפוד אצל שתי נשים בשנות ה-20 לחייהן והשיבו אותו למשטרה • לפי החשד, הציוד נלקח משטח כינוס של כוחות סמוך לצומת קפלן",
-      "link": "https://www.israelhayom.co.il/news/crime/article/22157217",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T10:42:45.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/germany-residential-building-collapse-11-missing",
-      "title": "פיצוץ אדיר בלילה, 11 נעדרים בהריסות: בית מגורים קרס באירוע חריג בגרמניה",
-      "summary": "מחלצים מחפשים בידיים בין ההריסות אחרי קריסת בניין מגורים בגרמניה | המספר הראשוני עומד על 11 נעדרים, אך הרשויות חלוקות כמה דיירים היו בפנים | גופה אחת נמצאה וארבעה חולצו לפי שר הפנים, והסיבה לפיצוץ עדיין לא נקבעה (חדשות)",
-      "link": "https://www.kikar.co.il/world-news/germany-residential-building-collapse-11-missing",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T10:42:31.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383968172",
-      "title": "הכי צעירה בתולדות הכנסת: שי פישר בת ה-24 תיכנס למשכן",
-      "summary": "סגן ראש הממשלה יורם כהן יתפטר במסגרת החוק הנורווגי, ובמקומו תושבע פישר (ישר!), פראמדיקית קרבית במילואים וממובילות המאבק לשיקום הגליל וחיזוק ההתיישבות בצפון",
-      "link": "https://www.walla.co.il/news/israel/383968172",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T10:41:00.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1403213",
-      "title": "בהוואנה מגיבים לראשונה לתקיפה האמריקאית: \"מולדת או מוות, ננצח\"",
-      "summary": "סגן שר החוץ הקובני, קרלוס פרננדס דה קוסיו, ציטט ברשתות החברתיות את סיסמת המשטר המהפכנית המוכרת \"מולדת או מוות, ננצח\". נכון לשעה זו מדובר בהתייחסות הרשמית היחידה מצד השלטון בקובה",
-      "link": "https://www.maariv.co.il/news/world/article-1403213",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T10:38:58.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383968170",
-      "title": "ארה\"ב שיקרה? ההצהרה הלוחמנית של נשיא קובה נגד התקיפה",
-      "summary": "הפעולה הצבאית של ארה\"ב בקובה גררה כצפוי תגובות בעולם: במוסקבה הזהירו מפגיעה אפשרית ביחסים עם וושינגטון, בטהראן האשימו את הממשל האמריקני בהפרת המשפט הבינ\"ל ובאירופה קראו למנוע הסלמה נוספת",
-      "link": "https://www.walla.co.il/news/world/383968170",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T10:36:23.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383968170",
-      "title": "נשיא קובה על התקיפה האמריקנית: \"הטיעונים של ארה\"ב שקריים\"",
-      "summary": "הפעולה הצבאית של ארה\"ב בקובה גררה כצפוי תגובות בעולם: במוסקבה הזהירו מפגיעה אפשרית ביחסים עם וושינגטון, בטהראן האשימו את הממשל האמריקני בהפרת המשפט הבינ\"ל ובאירופה קראו למנוע הסלמה נוספת",
-      "link": "https://www.walla.co.il/news/world/383968170",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T10:36:23.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/elad-construction-site-stabbing",
-      "title": "אלימות באלעד: פועל נדקר באתר בנייה, המשטרה פתחה בחקירה",
-      "summary": "דיווח על אירוע אלימות ברחוב רבי חגי באלעד • פועל כבן 40 נדקר ופונה לבית חולים במצב קשה | הרקע לאירוע פלילי (משטרה)",
-      "link": "https://www.kikar.co.il/news/elad-construction-site-stabbing",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T10:36:20.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/syfit3jz7l",
-      "title": "גולן וסגן רה\"מ מתפטרים מהכנסת: במקומם - הח\"כית הכי צעירה ומנהיגת המחאה",
-      "summary": "חילופים במסגרת החוק הנורבגי. בדמוקרטים: מייסדת \"בונות אלטרנטיבה\" מורן זר קצנשטיין תיכנס במקומו של היו\"ר יאיר גולן. בישר: שי פישר, בת 24 ששירתה כפרמדיקית קרבית במילואים במלחמה, תחליף את השר במשרד רה\"מ יורם כהן. בישראל ביתנו: סגנית ראש העיר לוד אלוירה קוליחמן תתפוס את מקום חמד עמאר",
-      "link": "https://www.ynet.co.il/news/article/syfit3jz7l",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-28T10:36:10.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/syfit3jz7l",
-      "title": "סגן רה\"מ התפטר מהכנסת: במקומו - הח\"כית הצעירה אי פעם",
-      "summary": "שי פישר, בת 24, תחליף את השר במשרד רה\"מ יורם כהן, שיגיש את התפטרותו במסגרת החוק הנורבגי. פישר, פרמדיקית קרבית בגבעתי, שירתה במילואים בעזה ובלבנון במלחמה. סבתה והדוד שלה נהרגו מפגיעת טילי קורנט בכפר יובל. בישראל ביתנו: סגנית ראש העיר לוד אלוירה קוליחמן תתפוס את מקומו של חמד עמאר",
-      "link": "https://www.ynet.co.il/news/article/syfit3jz7l",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-28T10:36:10.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/syfit3jz7l",
-      "title": "סגן רה\"מ יתפטר מהכנסת: במקומו - הח\"כית הצעירה אי פעם",
-      "summary": "שי פישר, בת 24, תחליף את השר במשרד רה\"מ יורם כהן, שיגיש את התפטרותו במסגרת החוק הנורבגי. פישר, פרמדיקית קרבית בגבעתי, שירתה במילואים בעזה ובלבנון במלחמה. סבתה והדוד שלה נהרגו מפגיעת טילי קורנט בכפר יובל. בישראל ביתנו: אלוירה קוליחמן תתפוס את מקומו של חמד עמאר שהתפטר מהכנסת",
-      "link": "https://www.ynet.co.il/news/article/syfit3jz7l",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-28T10:36:10.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/syfit3jz7l",
-      "title": "סגן רה\"מ התפטר בחוק הנורבגי: במקומו - חברת הכנסת הצעירה אי פעם",
-      "summary": "",
-      "link": "https://www.ynet.co.il/news/article/syfit3jz7l",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-28T10:36:10.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22157008",
-      "title": "מאיה ורטהיימר נאנקה מכאבים - וצעקה על אסף זמיר",
-      "summary": "זמיר צילם את עצמו שר בחדר הלידה, בזמן שאשתו בבריכה מאחוריו ביקשה שוב ושוב להחליף את הפסקול • הסרטון מצטרף ללידה שכמעט הסתיימה בדרך לבית החולים ולשם זמני שהאם מסרבת לאמץ",
-      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22157008",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T10:36:01.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22157008",
-      "title": "\"תעביר את השיר\": מאיה ורטהיימר נאנקה מכאבים - וצעקה על אסף זמיר",
-      "summary": "זמיר צילם את עצמו שר בחדר הלידה, בזמן שאשתו בבריכה מאחוריו ביקשה שוב ושוב להחליף את הפסקול • הסרטון מצטרף ללידה שכמעט הסתיימה בדרך לבית החולים ולשם זמני שהאם מסרבת לאמץ",
-      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22157008",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T10:36:01.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/design/article/22157266",
-      "title": "בר זומר נפרדת בדמעות: \"רציתי לשכוח, ופתאום לא בא לי\"",
-      "summary": "הדוגמנית העלתה סטורי שבו היא נראית דומעת, רגע לפני שהיא סוגרת פרק משמעותי מאוד בחייה • \"רצינו אנרגיה חדשה, רצינו דף חדש\", כתבה בר זומר לעוקבים, אבל כשהרגע הגיע היא גילתה שדווקא ממה שרצתה לשכוח קשה לה להיפרד",
-      "link": "https://www.israelhayom.co.il/lifestyle/design/article/22157266",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T10:35:03.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/political-news/amit-bachar-combat-veterans-knesset-clash",
-      "title": "\"אתם לא יהודים\": מהומה אדירה בכנסת אחרי שעמית בכר התעמת עם הלומי קרב",
-      "summary": "סערה פרצה בדיון בוועדה לביטחון לאומי על הפגנות הימין לאחר שיו\"ר לשכת עורכי הדין נופף בידו לעבר הלומי הקרב וקרא לעברם \"אתם מביישים את חיילי צה\"ל\" • המשתתפים התפרצו לעברו: \"מי אתה בכלל? יצאת למילואים?\" – משמר הכנסת נחלץ להגן עליו | כעבור שעה קלה פרסם בכר התנצלות על הדברים | צפו (פוליטי)",
-      "link": "https://www.kikar.co.il/political-news/amit-bachar-combat-veterans-knesset-clash",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T10:34:39.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1403203",
-      "title": "\"אחמד, לאן נעלמת?\": עמיחי שיקלי ובן כספית על הרכב הממשלה",
-      "summary": "עמיחי שיקלי שר התפוצות לשעבר מטעם הליכוד סבור שהחיסול הוא פרי מדיניות הממשלה הקודמת ומתייחס להרכב ההממשלה: \"אני חושב שאנחנו בסיטואציה לא נורמלית שאי אפשר להתרגל אליה\"",
-      "link": "https://www.maariv.co.il/news/politics/article-1403203",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T10:33:04.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22157237",
-      "title": "שרת האוצר הודיעה: בכוונתי לקדם תקציב מדינה דו־שנתי",
-      "summary": "במסגרת מרתון הדיונים במשרד האוצר, הודיעה לירן אבישר בן חורין כי ברצונה להביא לאישור הממשלה את תקציב המדינה לשנים 2028-2027, לצד חוק הסדרים שיכלול רפורמות לעידוד הצמיחה ולהפחתת יוקר המחיה • השרה התחייבה: \"נפעל כדי לתגמל ולהקל על הציבור העובד והמשרת\"",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22157237",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T10:32:13.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/hasina-returns-home-despite-death-sentence",
-      "title": "חסינה באה הביתה למרות גזר דין המוות - זה לא הסתיים כמו שהיא ציפתה",
-      "summary": "ראש הממשלה המודחת הבטיחה שלא תוותר על השיבה למולדתה אף שהתביעה ממתינה לביצוע העונש | מאות תומכים יצאו עמה לדרך, מתנגדיה חסמו את המעבר והעימותים כבר גבו קורבנות | הממשלה מתעקשת שהדרך היחידה פנימה היא הסגרה רשמית מהודו (חדשות)",
-      "link": "https://www.kikar.co.il/world-news/hasina-returns-home-despite-death-sentence",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T10:31:34.000Z"
     }
   ]
 }
