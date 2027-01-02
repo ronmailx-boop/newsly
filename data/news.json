@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T02:31:19.028Z",
+  "updatedAt": "2027-01-02T02:45:44.605Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,51 @@
   ],
   "items": [
     {
+      "id": "walla:https://www.walla.co.il/news/military/383969057",
+      "title": "הפרויקט הגרעיני הכימי על הכוונת: בנק המטרות של ארה\"ב וישראל",
+      "summary": "מבצע \"ברית אמת\" יצא לדרך עם מטרות שלא הותקפו מעולם. הרמטכ\"ל זמיר מפקד מהבור, ובצה\"ל אומרים שזה רק השלב הראשון ושגם יעדים כלכליים על השולחן",
+      "link": "https://www.walla.co.il/news/military/383969057",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-02T02:32:32.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/byhnjphgme",
+      "title": "טראמפ רוצה להחזיר את איראן למו\"מ, וחמינאי היה המכשול",
+      "summary": "ניתן להעריך שניסיון החיסול של חמינאי הבן הוטל על ישראל בגלל יכולות מיוחדות שפיתחה. נשיא ארה\"ב רצה לתקוף לפני השבעת קונגרס לעומתי, שהיה ככל הנראה כובל את ידיו. מבחינת ישראל, היה מוטב לצאת במועד מאוחר יותר - אבל היה צריך לנצל את חלון ההזדמנויות. על הכוונת: הר המכוש",
+      "link": "https://www.ynet.co.il/news/article/byhnjphgme",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-02T02:28:40.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22192750",
+      "title": "תקיפות בעיראק - המונים נמלטים מדרום לבנון: העולם הערבי חושש מהסלמת המלחמה באיראן",
+      "summary": "ראש ממשלת לבנון נוואף סלאם פרסם הלילה מסר לארגון הטרור חיזבאללה וקרא לו שלא להיגרר לפעולה נגד ישראל • בעיראק הותקפו כמה מטרות של המיליציות הפרו איראניות ברחבי המדינה",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22192750",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-02T02:21:43.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22192787",
+      "title": "66 אלף תיירים בישראל: משרד התיירות נערך להוצאתם מהארץ",
+      "summary": "בעקבות סגירת המרחב האווירי, משרד התיירות נערך להפעלת מערך הסעות לתיירים למעברי הגבול היבשתיים • במקביל, מלונות ברחבי הארץ ערוכים לקליטת תושבים שיידרשו להתפנות מבתיהם • אלו מעברי הגבול שפתוחים ליציאה מישראל",
+      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22192787",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-02T02:21:38.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1404786",
+      "title": "פאניקה בלבנון מישראל: תושבי הדאחייה בורחים; רה\"מ מתחנן לחיזבאללה",
+      "summary": "בצה״ל תגברו ביממות האחרונות את הכוחות בצפון וביצעו שורה של פעולות בימים האחרונים, כדי לשלול יכולות של חיזבאללה מלהתערב במערכה באיראן, כהכנה לתקיפה",
+      "link": "https://www.maariv.co.il/news/military/article-1404786",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2027-01-02T02:20:09.000Z"
+    },
+    {
       "id": "walla:https://www.walla.co.il/news/world/383969056",
       "title": "המל\"ל מזהיר: חשש לפיגועים נגד ישראלים ויהודים בחו\"ל",
       "summary": "המטה לביטחון לאומי מזהיר מפני ניסיונות איראניים לפגוע ביעדים ישראליים ויהודיים בעולם, וממליץ להימנע משהייה בארבע מדינות שבהן חלה אזהרת מסע ברמה 3 ולהצניע סממנים ישראליים ויהודיים",
@@ -39,6 +84,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2027-01-02T02:11:38.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22192752",
+      "title": "טראמפ מאיים: \"זה רחוק מסיום, סביר מאוד שנתקוף בהר המכוש\"",
+      "summary": "הנשיא האמריקני טען כי עוצמת המתקפה הייתה כפולה מזו של מבצע \"זעם אפי\", והבהיר כי התקיפות יימשכו ככל שיידרש • מפציצי ה-B-2 ערוכים להמראה במידת הצורך • טראמפ העריך כי אתר הר המכוש יותקף לפני תום המערכה",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22192752",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-02T02:10:10.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22192704",
@@ -295,7 +349,7 @@
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1404769",
       "title": "איזנקוט: \"בשלה העת. הימים הקרובים יהיו ימים מאתגרים\"",
-      "summary": "עם פתיחת מבצע \"ברית אמת\", חשף איזנקוט את השיחות עם טראמפ שקדמו לתקיפה באיראן והזהיר מפני מערכה ממושכת. במסר לאויבי ישראל הבהיר: \"אל תחזרו על טעויות העבר ואל תטעו בנו\"",
+      "summary": "איזנקוט חשף את השיחות עם טראמפ והבהיר: \"ייתכן שמדובר במאמץ ממושך\". ליברמן הזהיר: \"ההגנה אינה הרמטית\", ולפיד הדגיש: \"ישראל אינה מעוניינת להרחיב את המבצע לזירות נוספות\"",
       "link": "https://www.maariv.co.il/news/politics/article-1404769",
       "source": "מעריב",
       "sourceKey": "maariv",
@@ -420,6 +474,15 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1404763",
+      "title": "הפצצה שהכניסה את איראן ללחץ אימים: יעד הזהב של משמרות המהפכה נכתש",
+      "summary": "בהצהרה חריגה הכריז נשיא ארה\"ב כי כוחותיו תקפו באיראן בטילים, במטוסים ובכטב\"מים, האשים את טהראן בתכנון התנקשויות בו ובבכירי ממשלו ובחתירה לגרעין, ואיים: פגיעה במתקני אנרגיה באזור תוביל להשמדה",
+      "link": "https://www.maariv.co.il/news/world/article-1404763",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2027-01-01T23:29:40.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1404763",
       "title": "טראמפ תקף באיראן ויצא באיום חסר תקדים: \"יוביל להשמדה\"",
       "summary": "בהצהרה חריגה הכריז נשיא ארה\"ב כי כוחותיו תקפו באיראן בטילים, במטוסים ובכטב\"מים, האשים את טהראן בתכנון התנקשויות בו ובבכירי ממשלו ובחתירה לגרעין, ואיים: פגיעה במתקני אנרגיה באזור תוביל להשמדה",
       "link": "https://www.maariv.co.il/news/world/article-1404763",
@@ -480,6 +543,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2027-01-01T23:13:06.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383969034",
+      "title": "ישראל וארה\"ב פתחו בסבב לחימה נוסף באיראן, עשרות שיגורים",
+      "summary": "בכיר אמריקני אישר לוואלה: ישראל ניסתה לחסל את מוגתבא חמינאי. גורם מערבי הוסיף: ארה\"ב תקפה את הר המכוש | עדכונים שוטפים",
+      "link": "https://www.walla.co.il/news/israel/383969034",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-01T22:40:23.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383969034",
@@ -1967,21 +2039,21 @@
       "pubDate": "2027-01-01T11:14:56.000Z"
     },
     {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/bnei-brak-siren-test-routine-check",
-      "title": "בצל הדריכות הביטחונית: זה מה שעמד מאחורי הצפירות שנשמעו בבני ברק",
-      "summary": "בעקבות פניות תושבים: בבני ברק בוצעה בדיקת צופרים יזומה ומתוכננת • ההבהרה מגיעה על רקע הדריכות מול איראן במרכז הארץ | אין שינוי בהנחיות (חדשות חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/bnei-brak-siren-test-routine-check",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2027-01-01T11:10:42.000Z"
-    },
-    {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22190135",
       "title": "איראן מתריסה נגד ארה\"ב: \"אם אתם מסוגלים לתקוף, למה אתם מחכים?\"",
       "summary": "דובר משמרות המהפכה זלזל באפשרות של מתקפה אמריקנית והזהיר כי \"לאויב לא תהיה המילה האחרונה\" • מפקד הארגון טען כי וושינגטון מהמרת על קריסתה הכלכלית של איראן • במקביל, במשמרות המהפכה טענו כי שתי מכליות נפט נפגעו ממוקשים ימיים באזור מצר הורמוז",
       "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22190135",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T11:10:42.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/bnei-brak-siren-test-routine-check",
+      "title": "בצל הדריכות הביטחונית: זה מה שעמד מאחורי הצפירות שנשמעו בבני ברק",
+      "summary": "בעקבות פניות תושבים: בבני ברק בוצעה בדיקת צופרים יזומה ומתוכננת • ההבהרה מגיעה על רקע הדריכות מול איראן במרכז הארץ | אין שינוי בהנחיות (חדשות חרדים)",
+      "link": "https://www.kikar.co.il/haredim-news/bnei-brak-siren-test-routine-check",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
       "pubDate": "2027-01-01T11:10:42.000Z"
     },
     {
@@ -2525,21 +2597,21 @@
       "pubDate": "2027-01-01T09:00:54.000Z"
     },
     {
-      "id": "kikar:https://www.kikar.co.il/sederhalacha/how-to-reheat-soup-for-winter-shabbat",
-      "title": "הפתרון המעשי לשבת חורף: איך מחממים את המרק? • צפו",
-      "summary": "קול סיני – סדר הלכה • מדי יום הרב יעקב סיני מזמין אתכם ללימוד הלכתי מעמיק בסוגיות העומדות על הפרק | והיום, שבת חורף: בישול אחר בישול בדבר יבש או בדבר לח, וכל הפתרונות לחימום מרק על גבי הפלטה בשבת • צפו בפינת ההלכה (יהדות)",
-      "link": "https://www.kikar.co.il/sederhalacha/how-to-reheat-soup-for-winter-shabbat",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2027-01-01T09:00:00.000Z"
-    },
-    {
       "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22183128",
       "title": "נטפליקס פותחת את 2027 במתקפה של סדרות ענק",
       "summary": "לא פחות משש סדרות מעולם \"המתים המהלכים\" מגיעות לנטפליקס בישראל • \"בעיית שלושת הגופים\" ו\"הסמוראית כחולת העין\" חוזרות אחרי המתנה ממושכת • וגם: דרמת מתח עם ג'יימי דורנן והלהיט הישראלי של נועה קולר",
       "link": "https://www.israelhayom.co.il/culture/tv/article/22183128",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T09:00:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/sederhalacha/how-to-reheat-soup-for-winter-shabbat",
+      "title": "הפתרון המעשי לשבת חורף: איך מחממים את המרק? • צפו",
+      "summary": "קול סיני – סדר הלכה • מדי יום הרב יעקב סיני מזמין אתכם ללימוד הלכתי מעמיק בסוגיות העומדות על הפרק | והיום, שבת חורף: בישול אחר בישול בדבר יבש או בדבר לח, וכל הפתרונות לחימום מרק על גבי הפלטה בשבת • צפו בפינת ההלכה (יהדות)",
+      "link": "https://www.kikar.co.il/sederhalacha/how-to-reheat-soup-for-winter-shabbat",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
       "pubDate": "2027-01-01T09:00:00.000Z"
     },
     {
@@ -2831,21 +2903,21 @@
       "pubDate": "2027-01-01T08:00:25.000Z"
     },
     {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/rabbi-yigal-cohen-daily-boost-murphys-law",
-      "title": "הסוד של חוק מרפי: דרך האדם לזכור שלילי • צפו בחיזוק היומי עם הרב יגאל כהן",
-      "summary": "\"חיזוק ב-60 שניות\" ב'כיכר השבת' עם מזכה הרבים הפוסק הגאון רבי יגאל כהן, ראש מוסדות \"יביע אומר\" וחבר מועצת הרבנות הראשית - פינת חיזוק יומית קצרה ואקטואלית מתוך ספר \"חובת הלבבות\" • צפו (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/rabbi-yigal-cohen-daily-boost-murphys-law",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2027-01-01T08:00:00.000Z"
-    },
-    {
       "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/fashion/article/22176004",
       "title": "\"מתלבש עליך\": לאון שניידרובסקי סוגר חשבון עם 2026 | חלק 2",
       "summary": "בחלק השני של פרק הבכורה של \"מתלבש עליך\", לאון שניידרובסקי, גילי אלגבי ודניאלה קפלוטו בוחרים את מתלבשות השנה, מתווכחים על קולקציות המשפיעניות, נפרדים מהטרנדים שמיצו את עצמם ומספקים לא מעט עקיצות לתעשיית האופנה הישראלית",
       "link": "https://www.israelhayom.co.il/lifestyle/fashion/article/22176004",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T08:00:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/rabbi-yigal-cohen-daily-boost-murphys-law",
+      "title": "הסוד של חוק מרפי: דרך האדם לזכור שלילי • צפו בחיזוק היומי עם הרב יגאל כהן",
+      "summary": "\"חיזוק ב-60 שניות\" ב'כיכר השבת' עם מזכה הרבים הפוסק הגאון רבי יגאל כהן, ראש מוסדות \"יביע אומר\" וחבר מועצת הרבנות הראשית - פינת חיזוק יומית קצרה ואקטואלית מתוך ספר \"חובת הלבבות\" • צפו (חרדים)",
+      "link": "https://www.kikar.co.il/haredim-news/rabbi-yigal-cohen-daily-boost-murphys-law",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
       "pubDate": "2027-01-01T08:00:00.000Z"
     },
     {
@@ -34374,24 +34446,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-28T03:00:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22154617",
-      "title": "עדיין במשבר: 13 נקודות ו-7 איבודים לדני אבדיה בהפסד לדטרויט",
-      "summary": "הבלייזרס נקלעו לפיגור 25 נקודות במחצית אחרי תצוגת נפל הגנתית ו-14 נקודות בלבד ברבע הראשון, מול דטרויט שלא הפסידה להם מאז 2023 • רון הולנד הוביל את המארחת עם 15 נקודות בשני הרבעים הראשונים • טומאני קמארה בלט עם 24 נקודות אך ניסיון הקאמבק לא צלח, 97:104 לדטרויט בסיום",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22154617",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T02:32:50.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22154617",
-      "title": "לא מצליח להתרומם: 13 נקודות ו-7 איבודים לאבדיה בהפסד לדטרויט",
-      "summary": "הבלייזרס נקלעו לפיגור 25 נקודות במחצית אחרי תצוגת נפל הגנתית ו-14 נקודות בלבד ברבע הראשון, מול דטרויט שלא הפסידה להם מאז 2023 • רון הולנד הוביל את המארחת עם 15 נקודות בשני הרבעים הראשונים • טומאני קאמארה בלט עם 24 נקודות אך ניסיון הקאמבק לא צלח, 97:104 לדטרויט בסיום",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22154617",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T02:32:50.000Z"
     }
   ]
 }
