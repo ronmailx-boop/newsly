@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:45:35.076Z",
+  "updatedAt": "2027-01-02T00:01:06.268Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1404766",
+      "title": "מבצע \"ברית אמת\": מטרות המלחמה - תוכנית הגרעין האיראנית במוקד",
+      "summary": "גורם צבאי מסר מידע על מטרות מבצע \"ברית אמת\" ואופן הפעולה בו: פגיעה בתוכנית הגרעין האיראנית והנשק הקונבנציונלי שלה, לרבות בנק מטרות מתרחב. עם זאת, לא נמסר אם מוג'תבא חמינאי היה יעד תקיפה",
+      "link": "https://www.maariv.co.il/news/military/article-1404766",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2027-01-01T23:58:49.000Z"
+    },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1404763",
       "title": "טראמפ תקף באיראן ויצא באיום חסר תקדים: \"יוביל להשמדה\"",
@@ -75,6 +84,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2027-01-01T23:13:06.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383969034",
+      "title": "איראן שיגרה טילים לישראל, אזעקות בלתי פוסקות ברחבי הארץ",
+      "summary": "ארה״ב וישראל פתחו במקרה נרחבת במגוון יעדים ברחבי איראן. דיווחים על פיצוצים גם במתקנים שקשורים לתוכנית הגרעין",
+      "link": "https://www.walla.co.il/news/israel/383969034",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-01T22:40:23.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383969034",
