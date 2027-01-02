@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T21:15:52.056Z",
+  "updatedAt": "2027-01-02T21:30:54.723Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,51 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/eisenkot-operation-approved-thursday-cabinet",
+      "title": "\"המבצע אושר ביום חמישי\": דברי איזנקוט בפתח ישיבת הקבינט הערב",
+      "summary": "ראש הממשלה פתח את ישיבת הקבינט המדיני-ביטחוני בסיכום היממה הראשונה למבצע. בדבריו שיבח את הרמטכ\"ל ואת מערכות הביטחון על ההישגים שהושגו עד כה כן התייחס לשיתוף הפעולה עם ארצות הברית | צפו (מדיני ביטחוני)",
+      "link": "https://www.kikar.co.il/israel-news/eisenkot-operation-approved-thursday-cabinet",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2027-01-02T21:22:52.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/hy4rgc8mmg",
+      "title": "\"סם קטלני שיפוזר מרחפנים\". כל מה שידוע על הנשק הכימי, וטענת איראן: \"זיוף של ה-CIA\"",
+      "summary": "החיסול המסתורי, \"הנורות האדומות\" בישראל - והמודיעין שחשף טראמפ כצידוק למלחמה: זה כל מה שידוע על \"ההאצה\" בתוכנית הנשק הכימי של איראן, עם דיווח ב-CNN על תוכנית לפזר ענן קרפנטניל - אופיואיד חזק פי 100 מפנטניל שרוסיה כבר השתמשה בו בעבר - עם רחפנים בערי אירופה או ארה\"ב, וההבהרה: \"זה לא איום מיידי\". הכחשת איראן - וספק המומחים: \"לא יעיל להרג המוני\". ynet מסביר",
+      "link": "https://www.ynet.co.il/news/article/hy4rgc8mmg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-02T21:21:16.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/ry9pnkvmmx",
+      "title": "שברי יירוט נפלו על הבית: \"הדלתות נעקרו, כל החפצים עפו ממקומם\" | תיעוד מההרס",
+      "summary": "סבתא ונכדתה שהו בבית המשפחה בג'לג'וליה בעת ששברי המיירטים של טיל איראני פגעו במבנה. השתיים לקו בחרדה, הנזק בזירה היה עצום. בן משפחה הלין על כך שלתושבים רבים אין מרחבים מוגנים: \"נזכרים בזה רק כשפורצת מלחמה\"",
+      "link": "https://www.ynet.co.il/news/article/ry9pnkvmmx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-02T21:20:14.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/bk1gj0lgqg",
+      "title": "אחרי חיסול מוג'תבא: הקבוצה החשאית שתשתלט על איראן - והמועמדים לירושה",
+      "summary": "בטהרן עדיין שותקים אחרי האישור של טראמפ ואיזנקוט לחיסול מוג'תבא חמינאי, אך מאחורי הקלעים כבר מופעלת תוכנית החירום: מוחסן רזאי ומוחמד באקר קאליבאף צפויים לנווט את המערכה, בעוד שאלת היורש הקבוע חוזרת לשולחן פחות משנה אחרי חיסול אביו. התהליך, והשמות האפשריים",
+      "link": "https://www.ynet.co.il/news/article/bk1gj0lgqg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-02T21:19:54.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/military/383969167",
+      "title": "הירי מאיראן חודש: גלי אזעקות במרכז ובשפלה",
+      "summary": "מטח נורה למרכז ולשפלה • צה\"ל תקף את אולמות העשרת האורניום התת-קרקעיים בנתנז • משמרות המהפכה: תקפנו בקפריסין | כל העדכונים",
+      "link": "https://www.walla.co.il/news/military/383969167",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-02T21:18:00.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/security-news/trump-khamenei-killed-israel-iran-strikes",
       "title": "אזעקות הופעלו במרכז הארץ",
@@ -264,6 +309,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2027-01-02T19:39:43.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383969231",
+      "title": "מסמכי המודיעין של וושינגטון נחשפים: פניית הפרסה של איראן",
+      "summary": "הערכה מודיעינית מאמצע דצמבר חושפת כי משרד המודיעין האיראני שינה את סדר העדיפויות שלו והתמקד במזימות נגד אמריקנים, ובהם טראמפ ובכירי ממשלו. החשיפה מגיעה לקראת המאבק בקונגרס על המשך המלחמה",
+      "link": "https://www.walla.co.il/news/world/383969231",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-02T19:39:20.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/world/383969231",
@@ -30747,168 +30801,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-28T21:37:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/pisces/article/22040310",
-      "title": "מזל דגים, תחזית הורוסקופ יומית 29.12.2026",
-      "summary": "כוכב כירון מעמת אתכם עם רגשות שהעדפתם להדחיק. משימות לא קלות עומדות בפניכם",
-      "link": "https://www.israelhayom.co.il/horoscopes/pisces/article/22040310",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T21:30:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/gemini/article/22040297",
-      "title": "מזל תאומים, תחזית הורוסקופ יומית 29.12.2026",
-      "summary": "הבית התשיעי שבמפת הלידה שלכם, מדגיש את הצורך לדון בעניינים הקשורים ללימודים ולהרחבת אופקים. יחד עם זה, נרשמת עליה משמעותית בפעילות שלכם בתחום החברתי",
-      "link": "https://www.israelhayom.co.il/horoscopes/gemini/article/22040297",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T21:30:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/cancer/article/22040299",
-      "title": "מזל סרטן, תחזית הורוסקופ יומית 29.12.2026",
-      "summary": "הירח מזמן אנרגיות בעלות אופי מסתורי, סוער ומסתער. כבר נאמר שהדרך לגיהנום רצופה בכוונות טובות",
-      "link": "https://www.israelhayom.co.il/horoscopes/cancer/article/22040299",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T21:30:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/leo/article/22040300",
-      "title": "מזל אריה, תחזית הורוסקופ יומית 29.12.2026",
-      "summary": "זהו יום של התעקשות על פרטים שוליים, ביקורתיים וקטנוניים. הכוכבים רומזים שיחסיכם עם בן/ת הזוג מבוססים של אינטרסים, לפחות מהצד השני",
-      "link": "https://www.israelhayom.co.il/horoscopes/leo/article/22040300",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T21:30:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/virgo/article/22040301",
-      "title": "מזל בתולה, תחזית הורוסקופ יומית 29.12.2026",
-      "summary": "אתם נוטים להתאכזב מכך שבן/ת הזוג אינם מגלים כלפיכם מסירות מוחלטת וטוטאלית. האם שאלתם את עצמכם אי פעם אם אתם תלותיים ומצפים ליותר מידי",
-      "link": "https://www.israelhayom.co.il/horoscopes/virgo/article/22040301",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T21:30:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/libra/article/22040302",
-      "title": "מזל מאזניים, תחזית הורוסקופ יומית 29.12.2026",
-      "summary": "יחסים נרקמים בין כוכב האהבה וונוס השולט בכם, לבין כוכב פלוטו. זה אומר שאתם מעורבים בסיפור רומנטי מהאגדות",
-      "link": "https://www.israelhayom.co.il/horoscopes/libra/article/22040302",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T21:30:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/scorpio/article/22040303",
-      "title": "מזל עקרב, תחזית הורוסקופ יומית 29.12.2026",
-      "summary": "כוכב פלוטו, שליטכם, שאחראי בדרך כלל על המסתורין שבחיים, מעודד אתכם לחפש דברים ותכנים שמעניקים הגנה וביטחון בחיים. שמרו על סדר עדיפות",
-      "link": "https://www.israelhayom.co.il/horoscopes/scorpio/article/22040303",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T21:30:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/sagittarius/article/22040305",
-      "title": "מזל קשת, תחזית הורוסקופ יומית 29.12.2026",
-      "summary": "נקודת המזל הקוסמית מבשרת על הזדמנויות מפתיעות בתחום שבינו לבינה. זהו יום המתאפיין בהתחלות חדשות",
-      "link": "https://www.israelhayom.co.il/horoscopes/sagittarius/article/22040305",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T21:30:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/capricorn/article/22040306",
-      "title": "מזל גדי, תחזית הורוסקופ יומית 29.12.2026",
-      "summary": "כוכב נוגה עלול להותיר בכם טעם של החמצה בתחום הרומנטי. העתיד יוכיח כי לא הפסדתם דבר",
-      "link": "https://www.israelhayom.co.il/horoscopes/capricorn/article/22040306",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T21:30:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aquarius/article/22040309",
-      "title": "מזל דלי, תחזית הורוסקופ יומית 29.12.2026",
-      "summary": "אנרגיות מאתגרות זורמות אל כוכבכם אוראנוס, ומעמתות אתכם עם תכנים שהעדפתם להדחיק עד כה: אל תעמיסו על עצמכם יותר מידי. גם כך יש לכם יותר ממה שאתם יכולים לשאת",
-      "link": "https://www.israelhayom.co.il/horoscopes/aquarius/article/22040309",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T21:30:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/aries/article/22040295",
-      "title": "מזל טלה, תחזית הורוסקופ יומית 29.12.2026",
-      "summary": "נראה כי באמצעות אמונה תוכלו להיחלץ ממצבי לחץ. צפויה התקדמות משמעותית ביחסים עם בן/ת משפחה",
-      "link": "https://www.israelhayom.co.il/horoscopes/aries/article/22040295",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T21:30:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/horoscopes/taurus/article/22040296",
-      "title": "מזל שור, תחזית הורוסקופ יומית 29.12.2026",
-      "summary": "כוכב נוגה מרעיף עליכם היום אנרגיות של שאפתנות ורצינות כלפי התחייבויות. יחד עם זה, קשר ידידותי שאתם מטפחים כבר זמן רב, מגיע לנקודת 'אל חזור'",
-      "link": "https://www.israelhayom.co.il/horoscopes/taurus/article/22040296",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T21:30:15.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96824",
-      "title": "משרד הבריאות: גור כלבים נגוע בכלבת נמצא בהוד השרון",
-      "summary": "גור רועה בלגי מעורב כבן 4 חודשים, חום עם פנים כהות, נמצא נגוע בכלבת בהוד השרון. הכלב הובא ב-10.12.26 למרכז הארץ על ידי חייל ממפח\"ט שומרון, ובתאריך 12.12.26 אומץ על ידי משפחה מהוד השרון ביום אימוץ של עמותת SOS חיות בכפר שמריהו. 24 אנשים שנחשפו לכלב הופנו לטיפול מונע, והחקירה האפידמיולוגית נמשכת. מי שהיה במגע עם הגור בין 6.12.2026 ל-22.12.2026, מתבקש לפנות בדחיפות ללשכת הבריאות בפתח תקווה, טלפון 03-9051818, או לחדר מיון לאחר שעות העבודה ובסופי שבוע. בעלי חיות מחמד שנחשפו מתבקשים לפנות לווטרינר הרשותי.",
-      "link": "https://www.kikar.co.il/scoop-news/96824",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T21:30:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22162848",
-      "title": "בפורטלנד התייאשו מדני אבדיה: \"צריך להביא לו מהפנט\"",
-      "summary": "בפודקאסט \"Rip City Wrap-Up\" דנו על אחוזי העונשין הרעים של האולסטאר והעלו הצעה לא שגרתית, שכללה את המנטליסט הישראלי-אמריקני שמגיע לקבוצות ספורט ברחבי ארצות הברית: \"שיבדוק מה קורה שם\"",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22162848",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T21:25:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/health/article/22162860",
-      "title": "גור נגוע בכלבת אותר בהוד השרון: 24 בני אדם נחשפו אליו",
-      "summary": "24 בני אדם שנחשפו לגור הנגוע הופנו לקבלת טיפול מונע נגד כלבת • משרד הבריאות קורא לכל מי שבא במגע עם הכלב בין 6 ל-22 בדצמבר לפנות בדחיפות ללשכת הבריאות",
-      "link": "https://www.israelhayom.co.il/health/article/22162860",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T21:25:32.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1403431",
-      "title": "\"איפה יגאל שלנו?\": כוכב הרשת דניס צ'רקוב נעצר בחשד לאיומים על אחמד טיבי",
-      "summary": "שוטרי תחנת בת ים עצרו את כוכב הרשת בחשד לאיומים על אחמד טיבי, בעקבות תגובה שפורסמה ברשת החברתית. בתום החקירה שוחרר בתנאים מגבילים, הכוללים הרחקה מטייבה ומחבר הכנסת",
-      "link": "https://www.maariv.co.il/news/law/article-1403431",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T21:22:17.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383968310",
-      "title": "בנט התפוצץ: \"ראש ממשלה בהונאה; השתמשתם וזרקתם\"",
-      "summary": "בנאום חריף במליאת הכנסת האשים ראש הממשלה לשעבר את ראשי הקואליציה בהפרת הבטחות הבחירות בנוגע לגיוס חרדים. \"טיבי דורש – אתה נעמד דום, גולדקנופף דורש – אתה נעמד דום, ורק למילואימניקים לא נשאר כלום\"",
-      "link": "https://www.walla.co.il/news/politics/383968310",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T21:18:23.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/modiin-illit-riot-suspects-remain-in-custody",
-      "title": "למרות החלטת השופט: הבחורים מהמהומות במודיעין עילית נשארים במעצר",
-      "summary": "שני בחורים שנעצרו במהומות במודיעין עילית נשארים במעצר, אחרי שהמשטרה קיבלה עיכוב ביצוע של 24 שעות כדי לערער על שחרורם למעצר בית • רבני הישיבה הגיעו לדיון עם תפילין, השוטרים סירבו להכניס לבחורים בבית המשפט (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/modiin-illit-riot-suspects-remain-in-custody",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T21:16:31.000Z"
     }
   ]
 }
