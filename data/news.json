@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:30:47.558Z",
+  "updatedAt": "2027-01-02T06:45:46.472Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,24 @@
     }
   ],
   "items": [
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1404828",
+      "title": "פיקוד העורף מרחיב את המענה לציבור ונערך למבצע \"חזרה בטוחה\"",
+      "summary": "מיד לאחר סיום מבצע \"שאגת הארי\" החלו בפיקוד העורף בהכנות למערכה נוספת מול איראן. כעת גויסו עשרות גדודי מילואים, נפתח מרכז מידע שכבר קיבל יותר מ-2,000 שיחות ונערכים עם משרד התחבורה למבצע \"חזרה בטוחה\"",
+      "link": "https://www.maariv.co.il/news/military/article-1404828",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2027-01-02T06:34:29.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383969064",
+      "title": "מסמכי המודיעין האמריקנים הציגו: ת\"א תחת מתקפה כימית",
+      "summary": "הערכה של המרכז הלאומי האמריקני למלחמה בטרור, מצביעה על התרחבות הפעילות האיראנית נגד יעדים יהודיים, ישראליים ואמריקניים. בין היתר, המסמך מתייחס לסיכול מזימה לפגיעה בבית כנסת במנצ׳סטר",
+      "link": "https://www.walla.co.il/news/world/383969064",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-02T06:30:00.000Z"
+    },
     {
       "id": "walla:https://www.walla.co.il/news/world/383969081",
       "title": "הבית הלבן חושף: איראן תכננה להתנקש בטראמפ",
@@ -1074,6 +1092,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2027-01-01T21:37:27.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22190764",
+      "title": "עשרות טילים נורו מאיראן, רובם יורטו; צה\"ל ממשיך לתקוף",
+      "summary": "שני בכירים במועצה לביטחון לאומי של איראן חוסלו • 108 בני אדם נפגעו קל בדרך למרחבים המוגנים • הרמטכ\"ל ומפקד סנטקום שוחחו, בטהרן מאיימים לפגוע במסופי נפט במפרץ",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22190764",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T21:12:14.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22190764",
@@ -34041,132 +34068,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-28T06:48:28.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/israel/article-1403117",
-      "title": "מכרה דירה בשביל עסק מהמתכונים של סבתא - ואז הכול השתבש",
-      "summary": "אולגה רודשבסקי מכרה דירה והשקיעה עם שותפה כשני מיליון שקל במזקקה בגליל העליון. אחרי הקורונה ושתי מלחמות היא עדיין ממתינה לפיצויים ומתקשה להבין על איזה שיקום מדברים בצפון",
-      "link": "https://www.maariv.co.il/news/israel/article-1403117",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T06:45:33.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/israel/article-1403117",
-      "title": "מכרה דירה והשקיעה שני מיליון שקל במזקקה בגליל: \"לא יודעת באיזה צפון יש להם שיקום\"",
-      "summary": "במשך כמעט 20 שנה ייעצה אולגה רודשבסקי ליזמים כיצד להקים עסקים מצליחים. כשהחליטה להגשים בעצמה את החלום, הגיעו הקורונה, המלחמה והפינוי מביתה במלכיה",
-      "link": "https://www.maariv.co.il/news/israel/article-1403117",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T06:45:33.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22154973",
-      "title": "מתקפה מארצות הברית על ליגת העל בכדורסל: \"זאת בושה\"",
-      "summary": "סי. ג'יי אלבי מהפועל העמק נפגע בזריקה לשלוש בניסיון להשוות את התוצאה מול הפועל אילת, אך לא נשרקה לו עבירה • אביו, המשמש כסקאוט, שיתף את המקרה ברשתות החברתיות וביקר: \"פירקו אותו ברמה שהשומר נפצע, הוא הוטח לפרקט, איך זו לא עבירה?\" • בנוסף, הוא קרא \"לבדוק את השופטים\"",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22154973",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T06:44:50.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/aviation/article/22154950",
-      "title": "הדייל ביקש ולא הקשבתם: ביעד הזה תשלמו ביוקר",
-      "summary": "המדינה שהישראלים אוהבים מקשיחה את הכללים בטיסות, והמעשנים הם רק חלק מהסיפור • על פעולה אחת במטוס ייגבו יותר מ-1,000 דולר, וגם שדות התעופה עלולים לשלם • ממתי זה חל, ומה כדאי לדעת לפני שעולים לטיסת פנים בחופשה",
-      "link": "https://www.israelhayom.co.il/travel/aviation/article/22154950",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T06:41:00.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/israel/article-1403116",
-      "title": "\"אולי ירתיעו אנשים\": הדרך של הניצב לעצור את הוונדליזם",
-      "summary": "מפקד מחוז תל אביב לשעבר מציע שהרשויות המקומיות יתבעו פיצויים ממשפחות קטינים שהשחיתו רכוש, ומצביע על כשל חינוכי עמוק. לדבריו, גם השב\"כ צריך לסייע בזיהוי גורמים אלימים",
-      "link": "https://www.maariv.co.il/news/israel/article-1403116",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T06:39:47.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/israel/article-1403116",
-      "title": "\"הרשויות המקומיות יכולות וצריכות לתבוע\": הפתרון של דוד צור",
-      "summary": "מפקד מחוז תל אביב לשעבר מציע שהרשויות המקומיות יתבעו פיצויים ממשפחות קטינים שהשחיתו רכוש, ומצביע על כשל חינוכי עמוק. לדבריו, גם השב\"כ צריך לסייע בזיהוי גורמים אלימים",
-      "link": "https://www.maariv.co.il/news/israel/article-1403116",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T06:39:47.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22154915",
-      "title": "\"אצלי השלום יושב בשקט על המדף\": בעכו מסרבים לוותר על הדו־קיום",
-      "summary": "חמש וחצי שנים אחרי שתיעדתי את ההרס שהותירו פרעות שומר החומות, חזרתי לסמטאות העיר העתיקה • פגשתי סוחרים ותושבים יהודים, מוסלמים ונוצרים, שבצל המתיחות הגוברת ברחבי הארץ חוששים מהתלקחות מחודשת, אך עדיין מאמינים שאפשר לחיות יחד",
-      "link": "https://www.israelhayom.co.il/news/local/article/22154915",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T06:37:17.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1403115",
-      "title": "אני מכיר את דובר צה\"ל מבפנים - והמינוי של דניאל הגרי מדאיג אותי",
-      "summary": "מינויו של דובר צה\"ל לשעבר מעורר חשש שהממשלה אינה מבינה את עומק המשבר במעמדה הבינלאומי של ישראל ואת גודל הסכנה הנשקפת לביטחונה ולכלכלתה",
-      "link": "https://www.maariv.co.il/news/opinions/article-1403115",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T06:36:42.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1403115",
-      "title": "דניאל הגרי היה הפנים של המלחמה - עכשיו הוא אמור לתקן את הנזק",
-      "summary": "מינויו של דובר צה\"ל לשעבר מעורר חשש שהממשלה אינה מבינה את עומק המשבר במעמדה הבינלאומי של ישראל ואת גודל הסכנה הנשקפת לביטחונה ולכלכלתה",
-      "link": "https://www.maariv.co.il/news/opinions/article-1403115",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T06:36:42.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383968119",
-      "title": "המשטרה מזהירה את המתפרעים - גם תיק סגור עלול לרדוף אתכם",
-      "summary": "המשטרה תפיץ מסמכי הסברה להורים ולנחקרים שנעצרים במחאה. ניצב בדימוס דוד צור בריאיון ל-103FM: \"אלה דורות שלמים שאין להם פחד מכלום\"",
-      "link": "https://www.walla.co.il/news/israel/383968119",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T06:35:17.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22154986",
-      "title": "סיכולים ברצועה: מפקדים בחמאס ובג'יהאד האסלאמי חוסלו",
-      "summary": "לפי דובר צה\"ל, בין המחוסלים אחמד ג'עביר, מפקד פלוגה בזרוע הצבאית של חמאס, ומאגד צאדק, מפקד נוסף בארגון • בתקיפות חוסל גם חסן חטאב, פעיל הג'יהאד האסלאמי הפלסטיני",
-      "link": "https://www.israelhayom.co.il/news/defense/article/22154986",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T06:34:05.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/kim-jong-un-ski-resort-group-photo",
-      "title": "חופשת סקי לוחמנית: קים ג'ונג און ו-6,000 'חברים' בתמונה אחת",
-      "summary": "לרגל פתיחת אתר סקי חדש בצפון המדינה, התייצבו אלפי חיילים ועובדים לצילום קבוצתי עצום שהפך לשיחת היום בכלי התקשורת בעולם (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/kim-jong-un-ski-resort-group-photo",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T06:31:36.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1403114",
-      "title": "רונן מנליס קרא את הציוץ של אבישי בן חיים - ושיגר מסר חד: \"זה שקר\"",
-      "summary": "רונן מנליס, ראש הסגל החדש של איזנקוט, הכחיש את טענת אבישי בן חיים שהוצעה לו ראשות ממשלת אחדות מהיום הראשון לצד ועדת חקירה ממלכתית: \"זה שקר מוחלט גם אם נאמר בנעימים\"",
-      "link": "https://www.maariv.co.il/news/politics/article-1403114",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T06:30:52.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1403114",
-      "title": "פרשן ערוץ 14 צייץ על ממשלת אחדות - וחטף: \"אבישי זה שקר\"",
-      "summary": "רונן מנליס, ראש הסגל החדש של איזנקוט, הכחיש את טענת אבישי בן חיים שהוצעה לו ראשות ממשלת אחדות מהיום הראשון לצד ועדת חקירה ממלכתית: \"זה שקר מוחלט גם אם נאמר בנעימים\"",
-      "link": "https://www.maariv.co.il/news/politics/article-1403114",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T06:30:52.000Z"
     }
   ]
 }
