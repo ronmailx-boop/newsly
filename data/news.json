@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T09:30:55.053Z",
+  "updatedAt": "2027-01-02T09:45:50.808Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,9 +32,36 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/rjjf37ig7x",
+      "title": "הסיקור בעולם: \"טראמפ חסר המעצורים וישראל שוב הציתו מלחמה יקרה\"",
+      "summary": "כלי תקשורת בארה\"ב ובאירופה מותחים ביקורת על היציאה למבצע \"ברית אמת\" באיראן ומתארים את הנשיא האמריקני כ\"חיה פצועה\" שלא למדה לקח וכמי שאטם את אוזניו לתבוסה בבחירות אחרי ההסתבכות במפרץ: \"המורשת שלו בראש מעייניו, מה ישיג הפעם שלא השיג בפעם שעברה?\". על ירי הטילים 36 שעות לפני השבעת בית הנבחרים והסנאט: \"המלחמה היא מוצא מלחצי הקונגרס החדש\"",
+      "link": "https://www.ynet.co.il/news/article/rjjf37ig7x",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-02T09:40:38.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383969116",
+      "title": "מטהרן ועד חופי המפרץ: מפת התקיפות באיראן",
+      "summary": "מפקדות צבאיות, מערכי טילים, מערכות הגנה אווירית ובכירים במשטר - ישראל וארה\"ב תקפו שורה של יעדים ברחבי איראן. יותר מ-200 מטוסים השתתפו במטס \"פרא\", ובמכת הפתיחה נעשה ניסיון לחסל את המנהיג העליון",
+      "link": "https://www.walla.co.il/news/israel/383969116",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-02T09:27:58.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/travel/aviation/article/22193812",
+      "title": "ארקיע מבטלת את כל טיסותיה עד מחר ב-17:00 ונערכת לחילוץ",
+      "summary": "לקוחות החברה שטיסתם בוטלה יקבלו עדיפות בטיסות החילוץ עם פתיחת נתב\"ג • הנוסעים יוכלו לבחור בין החזר כספי מלא לשובר זיכוי בשווי 110% מסכום ההזמנה",
+      "link": "https://www.israelhayom.co.il/travel/aviation/article/22193812",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-02T09:22:28.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1404867",
       "title": "המפרץ תחת אש: כטב\"מים פגעו בשגרירות ארה\"ב בריאד, הרוג בדובאי",
-      "summary": "מסעודיה ועד עומאן, מדינות המפרץ מתמודדות עם טילים וכטב\"מים איראניים. בדובאי דווח על הרוג ופצועים, שיבושים נרשמו בתעופה ושגרירויות ארה\"ב פרסמו הנחיות חירום",
+      "summary": "גל תקיפות איראני במפרץ: כטב\"מים פגעו בשגרירות ארה\"ב בריאד, בדובאי דווח על הרוג ובבגדאד הותקפה הנציגות האמריקנית. ארה\"ב השעתה את הליווי הצבאי במצר הורמוז והחשש משיבושים באספקת הנפט גובר",
       "link": "https://www.maariv.co.il/news/world/article-1404867",
       "source": "מעריב",
       "sourceKey": "maariv",
@@ -57,6 +84,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2027-01-02T09:16:23.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1404874",
+      "title": "\"אתרים שהאויב לא מאמין שזיהינו\": הבכירים באיראן מאיימים - בנק המטרות עודכן",
+      "summary": "נשיא איראן פרסם מסר ראשון לעם האיראני, והבטיח תגובה מוחצת לתקיפות האמריקאיות-ישראליות. גם עבאס עראקצ'י, מוחסן רזאי, מוחמד באקר קאליבאף ואחמד וחידי שיגרו מסרים מאיימים",
+      "link": "https://www.maariv.co.il/news/world/article-1404874",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2027-01-02T09:15:41.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1404874",
@@ -87,6 +123,15 @@
     },
     {
       "id": "walla:https://www.walla.co.il/news/world/383969112",
+      "title": "ממדאני יצא נגד ישראל, ואז נכנס לתמונה המיליארדר היהודי",
+      "summary": "ראש העיר ניו יורק יצא נגד ההחלטה לפתוח בסבב לחימה נוסף נגד משטר האייתולות: \"העם האמריקני אינו רוצה עוד מלחמה אינסופית במזרח התיכון\". המיליארדר היהודי מיהר לתקוף את ממדאני: \"מסר מסוכן שפוגע בכוח ההרתעה",
+      "link": "https://www.walla.co.il/news/world/383969112",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-02T09:10:59.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383969112",
       "title": "ממדאני נגד טראמפ וישראל: \"המבצע באיראן - תוקפנות בלתי חוקית\"",
       "summary": "ראש העיר ניו יורק יצא נגד ההחלטה לפתוח בסבב לחימה נוסף נגד משטר האייתולות: \"העם האמריקני אינו רוצה עוד מלחמה אינסופית במזרח התיכון\". המיליארדר היהודי מיהר לתקוף את ממדאני: \"מסר מסוכן שפוגע בכוח ההרתעה",
       "link": "https://www.walla.co.il/news/world/383969112",
@@ -111,6 +156,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2027-01-02T09:01:54.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22193308",
+      "title": "ג'בארין נגד איזנקוט: \"מלחמה כבר בחודש הראשון לכהונתו\"",
+      "summary": "יו\"ר הרשימה המשותפת הגדיר את המערכה באיראן \"מלחמת ברירה\" וקרא לקידום פתרונות מדיניים • ערן עציון, ששובץ במקום ה-20 ברשימת הדמוקרטים, האשים את טראמפ במניעים פוליטיים וקרא לקיצור המערכה • מנגד, שר הביטחון לשעבר ישראל כ\"ץ בירך על המתקפה",
+      "link": "https://www.israelhayom.co.il/news/politics/article/22193308",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-02T08:52:31.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22193308",
@@ -32673,213 +32727,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-28T09:46:15.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/sports-economics/article/22156728",
-      "title": "בתוך שני ימי מסחר: עופר ינאי רכש מניות בכ-20 מיליון שקל",
-      "summary": "הבעלים של הפועל תל אביב בכדורסל ממשיך להגדיל את החזקותיו בנופר אנרג'י • לאחר שרכש ביום חמישי מניות בכ-14 מיליון שקל, הבוקר דיווחה החברה על רכישה נוספת בכ-6 מיליון שקל",
-      "link": "https://www.israelhayom.co.il/sport/sports-economics/article/22156728",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T09:43:45.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/consumer-news/tnuva-adds-carton-milk-line-boosts-output",
-      "title": "תנובה נפרדת מהשקיות - קו נוסף לחלב מפוקח בקרטון יגדיל תפוקה בכ-15%",
-      "summary": "הקו החדש ייצר חלב בקרטוני 1 ליטר ויותקן במקום קו הייצור של החלב בשקיות, כמענה לביקוש המתמשך לחלב המפוקח בקרטון ולאור הירידה הנמשכת לאורך שנים, בביקוש לחלב בשקיות (צרכנות)",
-      "link": "https://www.kikar.co.il/consumer-news/tnuva-adds-carton-milk-line-boosts-output",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T09:42:05.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22156683",
-      "title": "שקט מתוח בהוואנה אחרי התקיפה האמריקנית: \"כל הבית רעד, במה אנחנו אשמים?\"",
-      "summary": "תושבים בבירה הקובנית התעוררו לקול שאגת מטוסים ופיצוצים, אך הבוקר הרחובות שקטים ללא נוכחות צבאית נראית לעין • בעוד שבתקשורת הממלכתית שורר בלבול, משרד התקשורת הקובני גינה את \"הפרת החוק הבינלאומי\" וסגן שר החוץ ציטט את סיסמת המהפכה",
-      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22156683",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T09:40:36.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1403186",
-      "title": "קנה פורשה ב-8,000 דולר בלבד - אחרי 8 קילומטר הבין למה",
-      "summary": "יוטיובר אמריקאי רכש במכירה פומבית פורשה שמחירה המקורי עמד על יותר מ-100 אלף דולר. אלא שנסיעה קצרה הביתה הסתיימה בנזק כבד למנוע, שעליו קיבל בעצמו אחריות",
-      "link": "https://www.maariv.co.il/news/viral/article-1403186",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T09:40:36.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/lightning-strikes-tree-carmiel-fire",
-      "title": "ברק פגע בעץ סמוך לבתים בכרמיאל והצית אותו - כך זה נגמר",
-      "summary": "סערת ברקים וגשמים עזים פקדה הבוקר את האזור • לוחמי האש מתחנת גליל מרכזי כיבו את העץ הבוער | האירוע הסתיים ללא נפגעים ונזק (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/lightning-strikes-tree-carmiel-fire",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T09:40:27.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/article/22156708",
-      "title": "המסילה שתחבר בין המוחות של הודו, המזרח התיכון ואירופה",
-      "summary": "מה הקשר בין חברת אנרגיה בסעודיה, חוקר בטכניון, חברת רובוטיקה הודית ומסילת רכבת שטרם הוקמה?",
-      "link": "https://www.israelhayom.co.il/business/article/22156708",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T09:40:26.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1403187",
-      "title": "סגן ראש השב\"כ לשעבר על האלימות בהפגנות: \"המשטרה צריכה לתת תשובה\"",
-      "summary": "סגן ראש השב\"כ לשעבר ישראל חסון הבהיר באילו נסיבות על השירות להתערב באירועי המחאה, הזהיר משני איומים המסוכנים לדבריו מאיראן והתריע מפני הידרדרות ללינץ' באזרחים ערבים",
-      "link": "https://www.maariv.co.il/news/law/article-1403187",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T09:38:42.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/22155978",
-      "title": "אחרי עשור: ההמבורגרייה הוותיקה נסגרה - וזה מה שייפתח במקומה",
-      "summary": "אחרי עשר שנות פעילות בקניון מול זכרון, סניף בלאק סגר את שעריו • אלא שהפעם לא מדובר בקשיים כלכליים, ומאחורי הסגירה עומדת החלטה עסקית מעניינת • כבר בפברואר הקרוב צפוי להיפתח באותו חלל מקום חדש עם קונספט שונה",
-      "link": "https://www.israelhayom.co.il/food/food-news/article/22155978",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T09:36:57.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22156271",
-      "title": "בגיל 42: כוכבת ''מטומטמת'' בהיריון ראשון",
-      "summary": "אחרי שורה של תפקידים על המסך ועל הבמות, שני קליין מתכוננת לתפקיד המרגש בחייה • את הבשורה היא לא השאירה לפוסט רגיל, אלא בחרה לחשוף אותה ברשתות החברתיות בדרך הייחודית לה • וכמו תמיד אצלה, זה הגיע עם הרבה הומור",
-      "link": "https://www.israelhayom.co.il/lifestyle/family-and-parenting/article/22156271",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T09:36:25.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22156419",
-      "title": "גנבו לה את הרכב ארבע פעמים בשנה: מפת גניבות הרכב בישראל נחשפת",
-      "summary": "מחקר איתוראן לסיכום 2026 מצביע על ירידה של כ-20% באירועי גניבות הרכב לעומת השנה הקודמת • ירושלים מובילה בין הערים, ואחריה תל אביב ופתח תקווה",
-      "link": "https://www.israelhayom.co.il/news/crime/article/22156419",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T09:36:11.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3880861",
-      "title": "הולאנד בפער עצום, מסי רק רביעי: אוהדי ברצלונה הכריעו",
-      "summary": "כמעט מחצית מאוהדי בארסה חולמים על הנורבגי, יותר מ-16% מעדיפים לוותר על חיזוק לחלוטין. ומה קרה למעמדו של חוליאן אלברס?",
-      "link": "https://sports.walla.co.il/item/3880861",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T09:36:00.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1403185",
-      "title": "זמיר וליברמן מעצבים מחדש את צמרת צה\"ל",
-      "summary": "דדו בר כליפא יחליף את אבי בלוט בפיקוד המרכז ודן נוימן ימונה לראש אכ\"א. זמיר וליברמן נערכים לסבב מינויים נרחב נוסף, שעשוי להוביל לפרישתם של עד שלושה אלופים",
-      "link": "https://www.maariv.co.il/news/military/article-1403185",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T09:35:57.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1403184",
-      "title": "\"יש חשש גדול בממשלה הזו מהתעצמות ההפגנות\"",
-      "summary": "תא\"ל (מיל') ארז וינר התייחס לנסיבות חיסול רמטכ\"ל חיזבאללה, מתח ביקורת חריפה על יאיר גולן והזהיר מפני הברחות הנשק לשטח ישראל: \"ניתן להבין שמכינים לנו משהו. מתישהו זה יתפוצץ לנו בפנים\"",
-      "link": "https://www.maariv.co.il/news/politics/article-1403184",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T09:34:29.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/health/article/22156196",
-      "title": "הסערה בהרצליה אחרי מקרי הסרטן: כיתה נסגרה בגלל קרינה - \"תושבים כאן בלחץ\"",
-      "summary": "שלושה ילדים מבית הספר יצחק שמיר חלו, וההורים חוששים מקשר לגורמים סביבתיים • הבדיקה שהזמינה העירייה לא מצאה חריגה מהתקן, ודוח חדש צפוי להחזיר את התלמידים לחדר שפונה",
-      "link": "https://www.israelhayom.co.il/health/article/22156196",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T09:34:11.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/business/consumers/article/22156475",
-      "title": "סוף עידן: תנובה נפרדת ממוצר נוסטלגי - והחלופה יקרה בכ־15%",
-      "summary": "החל מ־4 בינואר תפסיק החברה לשווק חלב בשקיות, בעקבות ירידה של כ־80% במכירותיו בעשור האחרון, ובסוף 2026 הם יהוו רק 3% מהמכירות של חלב מפוקח • מחירו של ליטר חלב 3% בשקית עומד על 6.41 שקלים, לעומת 7.35 שקלים בקרטון • קו ייצור חדש יוקם בהשקעה של כ־30 מיליון שקל ויגדיל את תפוקת החלב המפוקח של החברה",
-      "link": "https://www.israelhayom.co.il/business/consumers/article/22156475",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T09:33:50.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22156409",
-      "title": "לא צריך ראש שקט: התרגול שיכול לעזור לאנשים עם הפרעת קשב",
-      "summary": "מחקרים חדשים מצביעים על כך שמדיטציה ותרגול קשיבות עשויים להפחית תסמיני הפרעת קשב ולשפר את יכולות הריכוז והוויסות הרגשי • אז איך מתרגלים כשקשה לשבת בשקט והמחשבות לא מפסיקות להתרוצץ? • ארבעה כללים שיעזרו לכם להתחיל",
-      "link": "https://www.israelhayom.co.il/lifestyle/diets-and-nutrition/article/22156409",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T09:32:47.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/paparazzi/article/22156473",
-      "title": "קים אור אזולאי על הקפה, רומי פרנקל על הבייבי",
-      "summary": "ארבעה חודשים אחרי שהפכה לאמא לראשונה ושבוע אחרי ששיתפה בצדדים המורכבים של האימהות, השחקנית יצאה לקפה עם חברתה הטובה, שקיבלה בעצמה טעימה מהתפקיד החדש",
-      "link": "https://www.israelhayom.co.il/forreal/paparazzi/article/22156473",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T09:32:30.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22156518",
-      "title": "בגיל 42: השחקנית הישראלית בהריון ראשון",
-      "summary": "שני קליין, שכבר לפני כמה שנים שיתפה ברצונה להפוך לאמא, בחרה לבשר על הפרק החדש בחייה בדרך לא שגרתית ועם הרבה הומור",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22156518",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T09:32:06.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22156314",
-      "title": "שיר ציון תיעדה את אביה חנן בן ארי מאבד שליטה: \"די!\"",
-      "summary": "שיר ציון, בתם המשותפת של היוצר והזמר חנן בן ארי והסופרת והעיתונאית הדסה בן ארי תיעדה את אביה ברגע של איבוד שליטה כשהוא צורח ברכב. מה גרם לכך?",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22156314",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T09:31:59.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/isaac-newton-temple-manuscripts-jerusalem",
-      "title": "\"ברוך שם כבוד מלכותו\": כך חקר אייזק ניוטון את בית המקדש",
-      "summary": "הוא גילה את כוח הכבידה ושינה את פני המדע, אבל סוד אחד העסיק אותו במשך שנים: בית המקדש - במחברותיו של ניוטון נחשפו מילים בעברית, ביטויים מהתלמוד ותוכניות מפורטות לשחזור המקדש (חדשות בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/isaac-newton-temple-manuscripts-jerusalem",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T09:31:53.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/isaac-newton-temple-manuscripts-jerusalem",
-      "title": "80 עמודים על בית המקדש: התגלית המפתיעה בכתביו של המדען ששינה את העולם",
-      "summary": "הוא גילה את כוח הכבידה ושינה את פני המדע, אבל סוד אחד העסיק אותו במשך שנים: בית המקדש - במחברותיו של ניוטון נחשפו מילים בעברית, ביטויים מהתלמוד ותוכניות מפורטות לשחזור המקדש (חדשות בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/isaac-newton-temple-manuscripts-jerusalem",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T09:31:53.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3880877",
-      "title": "שדר הספורט הוותיק: \"אנחנו על סיפה של מלחמת אזרחים\"",
-      "summary": "שדר הספורט וחבר הכנסת לשעבר סיפר על החשש לביטחון משפחתו בעקבות גילויי האלימות כלפי ערבים: \"באחת מתקופות החושך בחיינו\"",
-      "link": "https://sports.walla.co.il/item/3880877",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T09:31:00.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3880877",
-      "title": "שדר הספורט הותיק: \"אנחנו על סיפה של מלחמת אזרחים\"",
-      "summary": "שדר הספורט וחבר הכנסת לשעבר סיפר על החשש לביטחון משפחתו בעקבות גילויי האלימות כלפי ערבים: \"באחת מתקופות החושך בחיינו\"",
-      "link": "https://sports.walla.co.il/item/3880877",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T09:31:00.000Z"
     }
   ]
 }
