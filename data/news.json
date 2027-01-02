@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T03:01:16.994Z",
+  "updatedAt": "2027-01-02T03:15:43.564Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,33 @@
     }
   ],
   "items": [
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1404720",
+      "title": "\"אסור שהם יישבו ביחד\": התעלומה שגילו אנשי איזנקוט כשנכנסו לבלפור",
+      "summary": "כמעט שש שנים, יותר מ-100 מיליון שקל ואדריכלית שלא ידעה מה מתרחש מאחורי גבה. אנשי איזנקוט הגיעו לבלפור בניסיון לפתור את תעלומת השיפוץ המתמשך - וגילו את התוכניות למעון בסגנון מלון יוקרה",
+      "link": "https://www.maariv.co.il/news/politics/article-1404720",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2027-01-02T03:01:07.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383969060",
+      "title": "מדינות המפרץ לוחצות על טהרן להתפשר במו”מ, וסופגות אש",
+      "summary": "בעקבות חידוש הלחימה, איראן שיגרה לפי דיווחים טילים לעבר סעודיה ומדינות נוספות במפרץ. טראמפ שוחח עם מנהיגים באזור, ובמקביל המתווכות האזוריות מנסות להביא לחידוש המגעים בין וושינגטון לטהרן",
+      "link": "https://www.walla.co.il/news/world/383969060",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-02T02:55:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/travel/aviation/article/22192833",
+      "title": "ישראייר נערכת לטיסות חילוץ ומאפשרת ביטול טיסות ללא קנס",
+      "summary": "בעקבות סגירת המרחב האווירי של ישראל, חברת התעופה מפרסמת מדיניות ביטולים מקלה לטיסות עד 10 בינואר והטבות מיוחדות לחיילים • טיסות החילוץ יהיו פתוחות גם ללקוחות חברות תעופה אחרות • כל הפרטים",
+      "link": "https://www.israelhayom.co.il/travel/aviation/article/22192833",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-02T02:43:09.000Z"
+    },
     {
       "id": "walla:https://www.walla.co.il/news/military/383969057",
       "title": "הפרויקט הגרעיני הכימי על הכוונת: בנק המטרות של ארה\"ב וישראל",
@@ -246,6 +273,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2027-01-02T01:09:50.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22192508",
+      "title": "10 טון חומר נפץ: זה היעד שהותקף ב\"אם כל הפצצות\" | התיעוד מהמטוס והמשמעות",
+      "summary": "פיקוד המרכז האמריקני אישר כי הפצצה הוטלה על אי איראני ששימש את משמרות המהפכה לאיום על מדינות האזור ועל ספינות הסחר במצר הורמוז • מדובר באחת הפצצות הקונבנציונליות החזקות בעולם, שהופעלה לראשונה נגד דאעש באפגניסטן ב-2017",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22192508",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-02T01:08:34.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22192508",
@@ -501,6 +537,15 @@
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1404763",
+      "title": "הפצצה שהכניסה את איראן ללחץ אימים: בטהרן מאשרים - יעד הזהב הותקף",
+      "summary": "בהצהרה חריגה הכריז נשיא ארה\"ב כי כוחותיו תקפו באיראן בטילים, במטוסים ובכטב\"מים, האשים את טהראן בתכנון התנקשויות בו ובבכירי ממשלו ובחתירה לגרעין, ואיים: פגיעה במתקני אנרגיה באזור תוביל להשמדה",
+      "link": "https://www.maariv.co.il/news/world/article-1404763",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2027-01-01T23:29:40.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1404763",
       "title": "הפצצה שהכניסה את איראן ללחץ אימים: יעד הזהב של משמרות המהפכה נכתש",
       "summary": "בהצהרה חריגה הכריז נשיא ארה\"ב כי כוחותיו תקפו באיראן בטילים, במטוסים ובכטב\"מים, האשים את טהראן בתכנון התנקשויות בו ובבכירי ממשלו ובחתירה לגרעין, ואיים: פגיעה במתקני אנרגיה באזור תוביל להשמדה",
       "link": "https://www.maariv.co.il/news/world/article-1404763",
@@ -534,6 +579,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2027-01-01T23:22:01.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1404759",
+      "title": "ירי בלתי פוסק מאיראן: רסיסים במספר מוקדים במרכז",
+      "summary": "זמן קצר לאחר פתיחת מבצע \"ברית אמת\" באיראן, נשמעו אזעקות בתל אביב, בגוש דן, באשדוד ובשפלה. מוקדם יותר פרסם פיקוד העורף התרעה מקדימה ב-16 אזורים והחמיר את הנחיות ההתגוננות ברחבי הארץ",
+      "link": "https://www.maariv.co.il/news/military/article-1404759",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2027-01-01T23:21:31.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1404759",
@@ -732,6 +786,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2027-01-01T21:37:27.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22190764",
+      "title": "ישראל במלחמה: אזעקות ברחבי הארץ; טראמפ: רחוקים מסיום",
+      "summary": "טראמפ על סיכויי חיסולם של חמינאי ומפקד משמרות המהפכה: \"50-50, אולי 70-30\" • דיווחים באיראן: הבכיר סעיד ג'לילי נהרג בתקיפה • רזאאי מאיים לפגוע באינטרסים של ישראל וארה\"ב גם מחוץ לאזור • מד\"א: 80 נפצעו קל בדרכם למרחבים מוגנים",
+      "link": "https://www.israelhayom.co.il/news/defense/article/22190764",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-01T21:12:14.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22190764",
@@ -34446,24 +34509,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-28T03:40:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22153707",
-      "title": "סוף לבייקון בישראל? הצעת החוק שתאסור מכירת חזיר - ותטיל עונש מאסר",
-      "summary": "ח\"כ שלמה קרעי ויו\"ר ועדת הכספים יצחק פינדרוס מבקשים לבטל היתרי גידול ויבוא, לשלול את סמכות הרשויות ולהוסיף פסקת התגברות • קרעי: \"צביונה היהודי של מדינת ישראל נתון למתקפה חסרת תקדים מבית\" • ומי המפלגות שיעמדו בפני דילמה לא פשוטה?",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22153707",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T03:15:00.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383968111",
-      "title": "חולצה מהבית הבוער - אך לא שרדה: בת 80 נספתה בזבולון",
-      "summary": "לוחמי האש חילצו את האישה כשהיא מחוסרת הכרה, וצוותי מד\"א נאלצו לקבוע את מותה לאחר ניסיונות החייאה. מוקדם יותר חולצה לכודה משריפה בדירת מגורים בדימונה",
-      "link": "https://www.walla.co.il/news/israel/383968111",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T03:01:35.000Z"
     }
   ]
 }
