@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T17:00:59.168Z",
+  "updatedAt": "2027-01-02T17:15:59.941Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/r1zs9iig7l",
+      "title": "הטיל יורט, איראן טוענת שהחריבה בסיס בקפריסין. מקרון שולח ספינת מלחמה להגנת האי",
+      "summary": "אחרי שיגור 3 טילים לעבר קפריסין, משמרות המהפכה טענו שתקפו את בסיס אקרוטירי. לפי הדיווחים באי, טיל אחד יורט והשניים האחרים נפלו בים. נשיא צרפת שוחח עם נשיא קפריסין והורה לשלוח למזרח הים התיכון ספינה להגנה אווירית: ״קפריסין חשופה ישירות לתקיפות איראניות. זה בלתי מתקבל על הדעת״",
+      "link": "https://www.ynet.co.il/news/article/r1zs9iig7l",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-02T17:13:15.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/s1a2jjlmme",
+      "title": "המרחב האווירי של ישראל ייפתח ממחר | כך יפעל נתב\"ג במתכונת מצומצמת",
+      "summary": "מבצע \"חזרה בטוחה\" יוצא לדרך: לפי המתווה שהציגה שרת התחבורה טרנר, מחר יפעלו רק טיסות מטען, ביום שני יפעלו עד 4 טיסות נוסעים בכל שעה ובשעות האור בלבד - ובשלישי תורחב הפעילות לכל שעות היממה. תוקם גם ועדת חריגים",
+      "link": "https://www.ynet.co.il/news/article/s1a2jjlmme",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-02T16:56:01.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1405011",
       "title": "55,500 מילואימניקים כבר גויסו - אבל הפעם צה\"ל פועל אחרת",
       "summary": "בניגוד למבצע \"שאגת הארי\", בצה\"ל החליטו להימנע מגיוס אוגדות שלמות ולהתמקד בתגבור הכוחות בהתאם להערכת המצב. באגף המבצעים מבהירים כי במידת הצורך יבוצעו גיוסים נוספים",
@@ -41,13 +59,22 @@
       "pubDate": "2027-01-02T16:55:57.000Z"
     },
     {
-      "id": "kikar:https://www.kikar.co.il/security-news/iran-missile-battery-explodes-in-daylight",
+      "id": "kikar:https://www.kikar.co.il/security-news/iran-missile-battery-strike-idf",
       "title": "תיעוד דרמטי בצבע: סוללת הטילים מתפוצצת לאור יום באיראן",
       "summary": "סוללת טילים של משטר הטרור האיראני, שבה ציוד מלחמתי לשימוש נגד ישראל ובעלות בריתה באזור, מתפוצץ באיראן על ידי חיל האוויר ביממה הראשונה למלחמה | כך זה נראה בצבע (צבא וביטחון)",
-      "link": "https://www.kikar.co.il/security-news/iran-missile-battery-explodes-in-daylight",
+      "link": "https://www.kikar.co.il/security-news/iran-missile-battery-strike-idf",
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2027-01-02T16:54:59.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/military/383969167",
+      "title": "בכירים מאשרים לוואלה: המערכה עשויה להימשך שבועות",
+      "summary": "מטח נורה למרכז ולשפלה • צמרת הביטחון תכריע על גורל חמינאי בהתייעצות • גורמים ישראלים: חמינאי חוסל | כל העדכונים",
+      "link": "https://www.walla.co.il/news/military/383969167",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-02T16:50:00.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-soccer/article/22195813",
@@ -30963,87 +30990,6 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2026-12-28T17:16:10.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22161714",
-      "title": "\"רודפת הימין, לא תטילי עליי אימה\": טלי גוטליב מגיבה ליועמ\"שית",
-      "summary": "בעקבות ההחלטה להגיש נגדה מחדש כתב אישום בגין חשיפת פרטי איש שב\"כ, מסרה גוטליב ל\"היום\" כי פנתה ליו\"ר הכנסת בדרישה לקיים דיונים בסוגיית חסינותה • החסינות שהוענקה לה בכנסת הקודמת פקעה עם השבעת הכנסת הנוכחית • בן גביר הזהיר מהחרפת המחאה: \"מה שראיתם עד עכשיו הוא משחק ילדים\"",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22161714",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T17:11:50.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/films/article/22161650",
-      "title": "הסרט \"הבדחן\" הוא הזוכה הגדול של פרסי הקולנוע הישראלי",
-      "summary": "על אף ששר התרבות גלעד קריב החליט על ביטול הטקס, הפרסים הוענקו ליוצרים ויוצרות בשלל תחומים • המנצחים הגדולים הם שולי רנד, אביב בן שלוש וגידי דר • דאנה איבגי קטפה את פרס השחקנים ו\"בוקר טוב עזה\" זכה בפרס הסרט התיעודי",
-      "link": "https://www.israelhayom.co.il/culture/films/article/22161650",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T17:11:29.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/cars/car-news/383968274",
-      "title": "מספר הקנסות יזנק: השינוי הדרמטי של המשטרה בכבישים",
-      "summary": "תכנית האכיפה ל-2027 כוללת שילוב בינה מלאכותית להגדלת מספר הדוחות לנהגים: תצפה בחומרי גלם שכיום לא נבדקים בגלל מחסור בשוטרים וסרטוני נהגים שבהם תחשוד כי ביצעו עבירה יועברו להכרעת שוטר אנושי",
-      "link": "https://www.walla.co.il/cars/car-news/383968274",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T17:09:19.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/cars/car-news/383968274",
-      "title": "המשטרה תתחיל להשתמש ב-AI להנפקת דוחות לנהגים",
-      "summary": "תכנית האכיפה ל-2027 כוללת שילוב בינה מלאכותית להגדלת מספר הדוחות לנהגים: תצפה בחומרי גלם שכיום לא נבדקים בגלל מחסור בשוטרים וסרטוני נהגים שבהם תחשוד כי ביצעו עבירה יועברו להכרעת שוטר אנושי",
-      "link": "https://www.walla.co.il/cars/car-news/383968274",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T17:09:19.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/byarbzezme",
-      "title": "הורים זעמו - והרשת החרדית לא תנהל את הצהרונים החילוניים בערד",
-      "summary": "רשת \"פתחיה\", השייכת ל\"בית יעקב\" המזוהה עם חסידות גור, זכתה במכרז על הפעלת הצהרונים בעיר. אחרי הפרסום ב-ynet וביקורת ההורים, ראש העיר יאיר מעיין הודיע על ביטול ההחלטה: \"הרשת לא ניהלה אף פעם צהרונים לחילונים - יימצא פתרון אחר\"",
-      "link": "https://www.ynet.co.il/news/article/byarbzezme",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-28T17:06:26.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/europe/article/22161321",
-      "title": "\"כל האזרחים יוצאו להורג\": עשרות אלפי רוסים נרשמו ושאלו \"האם להביא כדורים\"",
-      "summary": "בדיחה שחורה ברשת החברתית הפכה לסוג של מחאה במדינה שבה המשטר מגלה אפס סובלנות להתנגדות • גולש כתב כי כל אזרחי המדינה ישלחו אל מותם - מה שהחל גל של סרטונים, כרזות ואתרי רישום כוזבים כמחאה על השחיתות, הבירוקרטיה והאדישות של הציבור הרוסי להרוגי המלחמה באוקראינה",
-      "link": "https://www.israelhayom.co.il/news/world-news/europe/article/22161321",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T17:03:20.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/opinions/article-1403356",
-      "title": "ארדואן מכין לישראל מלכודת מסוכנת - מבלי לירות כדור אחד | עמית יגור",
-      "summary": "הקונספציה חוזרת כאילו לא למדנו דבר מה-7 באוק': כל \"הסדר ביטחוני\" בלבד הוא מלכודת; חובה לעסוק בהסדרה אזרחית בראש ובראשונה",
-      "link": "https://www.maariv.co.il/news/opinions/article-1403356",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T17:02:42.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/news/tali-gottlieb-indictment-shabak-leak",
-      "title": "אחרי פקיעת החסינות: היועמ\"שית מגישה שוב כתב אישום נגד ח\"כ טלי גוטליב, שהשיבה: \"לא תטילי עלי אימה\"",
-      "summary": "היועצת המשפטית מחליטה על הגשה מחדש של כתב אישום נגד ח\"כ טלי גוטליב בגין חשיפת זהות לוחם שב\"כ • עותק הוגש ליו\"ר הכנסת כדי לאפשר לה לבקש חסינות | חסינותה הקודמת פקעה עם הכנסת החדשה (פוליטי מדיני)",
-      "link": "https://www.kikar.co.il/news/tali-gottlieb-indictment-shabak-leak",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T17:02:18.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22161292",
-      "title": "\"מותק בול באמצע, הדור הבא\": חברת הכנסת החדשה של \"ישר!\" - והתגובות ברשת",
-      "summary": "בעקבות התפטרות השר יורם כהן במסגרת החוק הנורווגי, שי פישר, בת 24 בלבד, פראמדיקית במילואים, תהפוך לאישה הצעירה ביותר בתולדות הכנסת • התגובות ברשת לח\"כית הטרייה מעורבות - ויש מי שכבר מצא דמיון לסדרה של תאגיד השידור",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22161292",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T17:02:10.000Z"
     }
   ]
 }
