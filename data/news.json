@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T20:31:06.772Z",
+  "updatedAt": "2027-01-02T20:45:54.090Z",
   "sources": [
     {
       "key": "ynet",
@@ -33,12 +33,30 @@
   "items": [
     {
       "id": "walla:https://www.walla.co.il/news/military/383969167",
+      "title": "אחרי שעות ללא ירי: אזעקות באזורים נרחבים במרכז ובשומרון",
+      "summary": "מטח נורה למרכז ולשפלה • צה\"ל תקף את אולמות העשרת האורניום התת-קרקעיים בנתנז • משמרות המהפכה: תקפנו בקפריסין | כל העדכונים",
+      "link": "https://www.walla.co.il/news/military/383969167",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-02T20:29:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/military/383969167",
       "title": "זוהו שיגורים מאיראן: אזעקות צפויות במרכז ובאזור ירושלים",
       "summary": "מטח נורה למרכז ולשפלה • צה\"ל תקף את אולמות העשרת האורניום התת-קרקעיים בנתנז • משמרות המהפכה: תקפנו בקפריסין | כל העדכונים",
       "link": "https://www.walla.co.il/news/military/383969167",
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2027-01-02T20:29:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/security-news/trump-khamenei-killed-israel-iran-strikes",
+      "title": "שיגורים למרכז; יותר מ-450 מטרות הותקפו וכ-1,000 פצצות הוטלו באיראן | עדכונים שוטפים",
+      "summary": "נמשכים השיגורים מאיראן לעבר ישראל, אזעקות הופעלו הלילה במרכז הארץ - ללא נפגעים | במהלך השבת חיל האוויר תקף במטסים נרחבים מפקדות, מערכות הגנה, אתרי שיגור ואת אתר ההעשרה בנתנז | פיקוד העורף הכריז על מעבר לפעילות הכרחית בלבד ברחבי הארץ עד ראשון בערב | עדכונים שוטפים (חדשות)",
+      "link": "https://www.kikar.co.il/security-news/trump-khamenei-killed-israel-iran-strikes",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2027-01-02T20:28:56.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/security-news/trump-khamenei-killed-israel-iran-strikes",
@@ -50,13 +68,22 @@
       "pubDate": "2027-01-02T20:28:56.000Z"
     },
     {
-      "id": "kikar:https://www.kikar.co.il/security-news/khamenei-killing-new-details-hometown-compound",
+      "id": "kikar:https://www.kikar.co.il/security-news/mojtaba-khamenei-killed-mashhad-strike",
       "title": "במתחם מפואר בעיר הולדתו - ששוטח: פרטים חדשים מחיסול חמינאי",
       "summary": "פרטים חדשים נחשפו על חיסולו של המנהיג העליון האיראני מוג'תבא חמינאי, שבוצע במתחם מפואר בעיר הולדתו משהד, במבצע מדויק של חיל האוויר הישראלי | גורמים מעורים תיארו תכנון קפדני וכמות חימושים עצומה שהבטיחה את חיסולו (צבא וביטחון)",
-      "link": "https://www.kikar.co.il/security-news/khamenei-killing-new-details-hometown-compound",
+      "link": "https://www.kikar.co.il/security-news/mojtaba-khamenei-killed-mashhad-strike",
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2027-01-02T20:27:23.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22197208",
+      "title": "טרגדיה באשקלון: עדית בת ה-38 לקתה בליבה במהלך אזעקה ומתה",
+      "summary": "תושבת העיר, לייבי-חיים, הלכה לעולמה והותירה אחריה בעל וילדה בת 7 • המנוחה תובא למנוחות מחר בשעה 11:30 בבית העלמין",
+      "link": "https://www.israelhayom.co.il/news/local/article/22197208",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-02T20:15:46.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/sjopwtuzxx",
@@ -66,6 +93,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2027-01-02T20:14:49.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/military/article-1405061",
+      "title": "כל טהרן בוערת: לאחר חיסול מוג'תבא חמינאי - גל תקיפות נוסף באיראן",
+      "summary": "גל תקיפות עוצמתי מרעיד את טהרן, כאשר דווח במדינה על תקיפות בכמה אזורים במקביל. על אחת התקיפות בבירה האיראנית נאמר כי מדובר בניסיון חיסול, אך לא ברור עדיין מי היה המטרה | מתעדכן",
+      "link": "https://www.maariv.co.il/news/military/article-1405061",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2027-01-02T20:13:31.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1405061",
@@ -1670,21 +1706,21 @@
       "pubDate": "2027-01-02T14:31:36.000Z"
     },
     {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22195092",
-      "title": "\"ביום כזה - זה פשע לא לצאת\": בין האזעקות - התל אביבים לא ויתרו על השמש",
-      "summary": "אחרי לילה ארוך במרחבים המוגנים, מאות מבלים גדשו את כיכר דיזנגוף ואת בתי הקפה שנותרו פתוחים בעיר • בכל פעם שהתקבלה התרעה על שיגורים מאיראן, התרוקנה הכיכר בתוך דקות - והתמלאה מחדש עם תום ההתרעה • \"אני כבר מכיר את הריטואל\", סיפר אחד התושבים",
-      "link": "https://www.israelhayom.co.il/news/local/article/22195092",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2027-01-02T14:31:22.000Z"
-    },
-    {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1404964",
       "title": "טראמפ השפיל את האיראנים - ומוסיף איום חריף: \"הלילה יהיה אכזרי\"",
       "summary": "נשיא ארה\"ב התייחס לראשונה למערכה נגד איראן, הדגיש את עליונותו של הצבא האמריקאי והציג את המתקפה כחלק ממדיניותו התקיפה בזירה הבינלאומית, בדומה לפעולותיו בוונצואלה",
       "link": "https://www.maariv.co.il/news/world/article-1404964",
       "source": "מעריב",
       "sourceKey": "maariv",
+      "pubDate": "2027-01-02T14:31:22.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22195092",
+      "title": "\"ביום כזה - זה פשע לא לצאת\": בין האזעקות - התל אביבים לא ויתרו על השמש",
+      "summary": "אחרי לילה ארוך במרחבים המוגנים, מאות מבלים גדשו את כיכר דיזנגוף ואת בתי הקפה שנותרו פתוחים בעיר • בכל פעם שהתקבלה התרעה על שיגורים מאיראן, התרוקנה הכיכר בתוך דקות - והתמלאה מחדש עם תום ההתרעה • \"אני כבר מכיר את הריטואל\", סיפר אחד התושבים",
+      "link": "https://www.israelhayom.co.il/news/local/article/22195092",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
       "pubDate": "2027-01-02T14:31:22.000Z"
     },
     {
@@ -30909,42 +30945,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-28T20:48:10.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383968306",
-      "title": "לא רק קובה: הדמוקרטים נערכים לחסום מימון למלחמות של טראמפ",
-      "summary": "פחות משבוע לפני שיקבלו את השליטה בשני בתי הקונגרס, מנהיגי הדמוקרטים מאיימים להגביל את חופש הפעולה הצבאי של הנשיא. שומר דורש מרוביו ומהגסת׳ להעיד בשבועה, ובכירים במפלגה הבטיחו לקדם מהלכים להפסקת המימון",
-      "link": "https://www.walla.co.il/news/world/383968306",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T20:34:03.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/radio/article/22162774",
-      "title": "בגיל 81: עיתונאי \"קול ישראל\" שמעון וילנאי הלך לעולמו",
-      "summary": "הוא החל את דרכו ב\"חדשות הספורט\", השתתף במשדרי \"שירים ושערים\" וסיקר אירועים מכוננים בתולדות ישראל • תאגיד השידור הישראלי נפרד מהעיתונאי שמעון וילנאי",
-      "link": "https://www.israelhayom.co.il/culture/radio/article/22162774",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T20:32:39.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/celebs/local-news/383968305",
-      "title": "נאיה בינשטוק על הפריצה: \"זה היה פשוט בום, לא ציפינו\"",
-      "summary": "בריאיון לוואלה סלבס, כוכבת \"הבריחה\" מספרת על ההתמודדות עם ההכרה שהגיעה אחרי שנים בתעשייה, ההכנות לעונה השנייה של הסדרה וחיי הרווקות, וחושפת מה תצטרכו לכתוב לה באינסטגרם כדי שתענה",
-      "link": "https://www.walla.co.il/celebs/local-news/383968305",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T20:32:12.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/rkiriakz7e",
-      "title": "אחרי ההכרזות החגיגיות: ה\"מוקש\" בדרך ליחסים עם סוריה, והאפשרויות הריאליות שעל הפרק",
-      "summary": "מאז פגישת טראמפ-איזנקוט בשבוע שעבר, ראש הממשלה צינן כמה פעמים את הציפיות. הבקשה של נשיא ארה\"ב לנרמל יחסים מורכבת יותר וכוללת את פירוק הציר השיעי, נסיגות מדורגות ומלכוד. א-שרע מבין שהלגיטימציה עוברת בבית הלבן ובירושלים, ובכל זאת - דגל ישראל לא יונף בקרוב בדמשק",
-      "link": "https://www.ynet.co.il/news/article/rkiriakz7e",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-28T20:31:27.000Z"
     }
   ]
 }
