@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T17:30:52.895Z",
+  "updatedAt": "2027-01-02T17:45:48.926Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,60 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/sy0se3igme",
+      "title": "טראמפ: מוג'תבא חמינאי מת",
+      "summary": "",
+      "link": "https://www.ynet.co.il/news/article/sy0se3igme",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-02T17:33:21.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/military/383969167",
+      "title": "טראמפ מאשר: מוג'תבא חמינאי חוסל",
+      "summary": "מטח נורה למרכז ולשפלה • צה\"ל תקף את אולמות העשרת האורניום התת-קרקעיים בנתנז • משמרות המהפכה: תקפנו בקפריסין | כל העדכונים",
+      "link": "https://www.walla.co.il/news/military/383969167",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-02T17:33:00.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/scoop-news/97439",
+      "title": "טראמפ מכריז: מוג'תבא חמינאי חוסל",
+      "summary": "",
+      "link": "https://www.kikar.co.il/scoop-news/97439",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2027-01-02T17:32:32.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/trump-announces-mojtaba-khamenei-killed",
+      "title": "טראמפ מכריז: המנהיג העליון מוג'תבא חמינאי חוסל - יחד עם רבים מהגנרלים הבכירים ביותר שלו",
+      "summary": "בהודעה דרמטית, נשיא ארה\"ב דונלד טראמפ הודיע כי המנהיג העליון של איראן מוג'תבא ח'אמנאי, יחד עם שורה ארוכה של בכירי הצבא האיראני, חוסלו | \"האיש האחראי ביותר למסעות הטרור, ההרג והנשק הגרעיני איננו. ניצחון צבאי אדיר\" (אקטואלי)",
+      "link": "https://www.kikar.co.il/israel-news/trump-announces-mojtaba-khamenei-killed",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2027-01-02T17:31:03.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/security-news/israel-air-force-jets-takeoff-to-iran",
+      "title": "דובר צה\"ל: נערכים למערכה רב זירתית, בימים הקרובים נעמיק את הפגיעה במתקני הגרעין",
+      "summary": "דובר צה\"ל מפרסם תיעודים מיוחדים מבסיס חיל האוויר, מרגעי המראת מטוסים מזרחה, לכיוון איראן, במהלך היממה הראשונה למבצע \"ברית אמת\" | כך זה נראה (צבא וביטחון)",
+      "link": "https://www.kikar.co.il/security-news/israel-air-force-jets-takeoff-to-iran",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2027-01-02T17:30:47.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/forreal/global/article/22196160",
+      "title": "אחרי שנתיים וחצי של זוגיות: הזוג ההוליוודי בדרך לחתונה",
+      "summary": "גרייסי אברמס ופול מסקל, שמקפידים לשמור על חייהם הזוגיים הרחק מאור הזרקורים, פתחו את השנה האזרחית החדשה עם בשורה משמחת",
+      "link": "https://www.israelhayom.co.il/forreal/global/article/22196160",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-02T17:27:06.000Z"
+    },
+    {
       "id": "ynet:https://www.ynet.co.il/news/article/hyom2oimqx",
       "title": "גם לא בזום: אין לימודים בראשון ושני | ההסבר והבקשה של שרת החינוך מהמורים",
       "summary": "לפי שרת החינוך אלשטולר, \"ביומיים הקרובים עיקר הקשב שלנו הוא לקשר עם הילדים ולהיות עוגן רגשי עבורם\". המשרד פועל להחזרת 10,000 תלמידי פנימיות ומטיילי תנועות הנוער מחו\"ל, ופועל ליצירת מתווים פדגוגיים ללמידה",
@@ -39,6 +93,51 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2027-01-02T17:23:56.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/culture/music/article/22196155",
+      "title": "עומר אדם על המלחמה מול איראן: \"דואג\"",
+      "summary": "אחרי שברשת הבחינו בצירוף מקרים משעשע בין מועדי יציאת האלבומים שלו לבין סבבי הלחימה מול איראן, הזמר החליט להגיב בעצמו - וסיפק לעוקביו גם הצעה מפתיעה",
+      "link": "https://www.israelhayom.co.il/culture/music/article/22196155",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-02T17:21:19.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383969202",
+      "title": "אזעקה בכל 34 דקות: הנתונים שחופשים - לאן האיראנים מכוונים?",
+      "summary": "פתח תקווה בראש הרשימה, תל אביב וראשון לציון צמודות אליה, ובאילת נשמר השקט מאז פתיחת המבצע. הנתונים שחושפים את הפערים בין הערים בישראל ואת דפוס הירי החריג של איראן",
+      "link": "https://www.walla.co.il/news/israel/383969202",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-02T17:19:32.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22196282",
+      "title": "מסעדות באילת: מסעדות מומלצות ביותר לשנת 2027",
+      "summary": "",
+      "link": "https://www.israelhayom.co.il/mumlazim/article/22196282",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-02T17:16:49.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22196152",
+      "title": "\"מכבי תל אביב לקחה סיכון של הרבה כסף - 300 אלף דולר בחודש\"",
+      "summary": "פיני גרשון התייחס בפודקאסט \"על הבאזר\" להחלטת הצהובים להסיר את דניאל תייס מסגל היורוליג כדי להגדיל את סיכויי עזיבתו • \"לקחו סיכון מחושב שאולי יהיו יותר קבוצות, אני לא יודע, אבל זה סיכון של לא מעט כסף\"",
+      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22196152",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-02T17:16:14.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/mumlazim/article/22196285",
+      "title": "אחריות מוחלטת בתאונת דרכים: מי מפצה כשאין ביטוח, כשהנהג ברח, ומתי אין זכאות?",
+      "summary": "",
+      "link": "https://www.israelhayom.co.il/mumlazim/article/22196285",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-02T17:14:38.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/r1zs9iig7l",
@@ -66,6 +165,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2027-01-02T17:04:48.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22196086",
+      "title": "הצמרת, הגרעין ו\"אם כל הפצצות\": מבצע \"ברית אמת\", היום הראשון",
+      "summary": "סעיד ג'לילי הוא הבכיר הראשון שמותו אושר, בעוד בישראל מעריכים כי גם המנהיג העליון מוג'תבא חמינאי חוסל • באיראן דיווחו על 161 הרוגים ו-765 פצועים, והיקף הנזק לתוכנית הגרעין עדיין אינו ברור",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22196086",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-02T17:03:00.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22196086",
@@ -156,6 +264,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2027-01-02T16:43:56.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/h1rjcqumqg",
+      "title": "האיום של לפיד, והמסר לעולם: \"לא רוצים מלחמה אזורית. הסלמה? תשתיות אנרגיה יעלו בלהבות\"",
+      "summary": "במסיבת עיתונאים באנגלית הצהיר שר החוץ כי ישראל יצאה ל\"מבצע ממוקד\" לסכל את איום הנשק הגרעיני, הכימי והביולוגי של איראן: \"זה איום על העולם, והגבנו\". במסר לדמוקרטים בקונגרס הצהיר: \"לא נתערב במגרש הפוליטי שלכם, הימים הללו נגמרו\". הוא הדגיש שממשלת איזנקוט \"יציבה, פרגמטית ולא מחרחרת מלחמה\" - אבל הזהיר מהסלמה של איראן, חיזבאללה או החות'ים: \"אנחנו מוכנים\"",
+      "link": "https://www.ynet.co.il/news/article/h1rjcqumqg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-02T16:42:23.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/h1rjcqumqg",
@@ -30846,114 +30963,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-28T17:47:01.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/hkbpitjg7e",
-      "title": "טרור, פשיעה לאומנית וכלי אחד ביד: מה מחכה לבר כליפא בפיקוד המרכז",
-      "summary": "אלוף דדו בר כליפא שיחליף את אבי בלוט בפיקוד המרכז יצטרך לשמר את הירידה בטרור, להתמודד עם חיכוך גובר בשטח - וגם לספק תוצאות במאבק בפורעים היהודים. כך ייראה המבחן שלו בתפקיד",
-      "link": "https://www.ynet.co.il/news/article/hkbpitjg7e",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-28T17:45:38.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/israel/383968281",
-      "title": "\"לך לבדוק מזוזות\": משפחת הנגד הדרוזי טוענת לגזענות בצה\"ל",
-      "summary": "ארוסתו של איש הקבע בן ה-32 מחטיבת יואב באילת חושפת שורת התבטאויות משפילות שלטענתה נמשכו גם לאחר התערבות מפקד האוגדה. בני הזוג הקפיאו את תוכניותיהם לעבור לאילת ודורשים בדיקה בלתי תלויה של האירועים",
-      "link": "https://www.walla.co.il/news/israel/383968281",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T17:44:45.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/ai-traffic-cameras-israel-680-enforcement",
-      "title": "דיווח דרמטי על מהפכה בכבישים: הבינה המלאכותית שתעקוב אחרי כל נהג בישראל",
-      "summary": "הרלב\"ד, המשטרה והאוצר חתמו על הסכם בתקציב 50 מיליון שקל • מערכת AI תסרוק שימוש בטלפון, מהירות ואי-חגירה | ההכרעה הסופית עדיין בידי שוטר (משטרה)",
-      "link": "https://www.kikar.co.il/israel-news/ai-traffic-cameras-israel-680-enforcement",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T17:44:21.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22161980",
-      "title": "רגע לפני 2027: עזיבה נוספת בחדשות 12",
-      "summary": "גל המעברים בין ערוצי החדשות נמשך גם רגע לפני סוף השנה • אחרי שנתיים בחדשות 12, אחד מכתבי הערוץ עובר למתחרים ומשנה גם את תחום הסיקור שלו • וזה לא המינוי היחיד שעליו הוכרז",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/22161980",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T17:40:57.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383968280",
-      "title": "הישרדות 2028-2027: האתגר הגדול של גדי איזנקוט",
-      "summary": "במקום להתמודד פעמיים עם הביקורת על התקציב הדו שנתי והמיליארדים שהובטחו לחרדים, איזנקוט מעדיף לספוג את הכאב בבת אחת",
-      "link": "https://www.walla.co.il/news/politics/383968280",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T17:38:17.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383968280",
-      "title": "הישרדות 2028-2027: המהלך המבריק של גדי איזנקוט",
-      "summary": "במקום להתמודד פעמיים עם הביקורת על התקציב הדו שנתי והמיליארדים שהובטחו לחרדים, איזנקוט מעדיף לספוג את הכאב בבת אחת",
-      "link": "https://www.walla.co.il/news/politics/383968280",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T17:38:17.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383968280",
-      "title": "שיטת הפלסטר: הסיבה הפוליטית מאחורי המעבר לתקציב דו-שנתי",
-      "summary": "במקום להתמודד פעמיים עם הביקורת על המיליארדים שהובטחו לחרדים, איזנקוט מעדיף לספוג את הכאב בבת אחת. על הדרך הוא גם מנטרל מוקש קואליציוני עד 2029",
-      "link": "https://www.walla.co.il/news/politics/383968280",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T17:38:17.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1403369",
-      "title": "שוברת עוד תקרה: אישה ראשונה בראש חיל התותחנים",
-      "summary": "היסטוריה בתותחנים: אל\"מ רעות רטיג-וייס תמונה לקצינת התותחנים הראשית הראשונה ותעלה לדרגת תת-אלוף. בסבב הקרוב בצה\"ל צפוי גם מפקד חדש לאוגדת איו\"ש",
-      "link": "https://www.maariv.co.il/news/military/article-1403369",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T17:34:51.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1403369",
-      "title": "היסטוריה נשית בצה\"ל: אל\"מ רעות רטיג-וייס תמונה לקצינת תותחנים ראשית",
-      "summary": "היסטוריה בתותחנים: אל\"מ רעות רטיג-וייס תמונה לקצינת התותחנים הראשית הראשונה ותעלה לדרגת תת-אלוף. בסבב הקרוב בצה\"ל צפוי גם מפקד חדש לאוגדת איו\"ש",
-      "link": "https://www.maariv.co.il/news/military/article-1403369",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T17:34:51.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/military/383968138",
-      "title": "חמאס מכין הפתעה, צה\"ל שומר את הקלפים קרוב לחזה",
-      "summary": "בצבא מעריכים שחמאס לא ימסור את נשקו מרצון, למרות הדד ליין שהציבה ישראל עד אפריל. מקורות בפיקוד הדרום: \"חמאס נערך למלחמה למרות המכות שספג בשלוש השנים האחרונות\"",
-      "link": "https://www.walla.co.il/news/military/383968138",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T17:34:34.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/military/383968138",
-      "title": "אם ישראל תכפה על חמאס פירוק מנשק, היא תמודד עם מוקשים רבים",
-      "summary": "בצבא מעריכים שחמאס לא ימסור את נשקו מרצון, למרות הדד ליין שהציבה ישראל עד אפריל. מקורות בפיקוד הדרום: \"חמאס נערך למלחמה למרות המכות שספג בשלוש השנים האחרונות\"",
-      "link": "https://www.walla.co.il/news/military/383968138",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T17:34:34.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/interviews/yishai-yuli-malinovsky",
-      "title": "מאפס פטורים להסכמות: מלינובסקי מסבירה את התפנית: \"הציבור לא קנה את הדגל שלנו ואמר את דברו\"",
-      "summary": "ח\"כ יוליה מלינובסקי מ'ישראל ביתנו' התארחה לריאיון מיוחד עם ישי כהן באולפן 'כיכר השבת' והסבירה את התפנית של מפלגתה - מ\"אפס פטורים\" למגעים על חוק גיוס ממשלתי בהסכמות שיעבור גם את הגר\"ד לנדו • היא הודתה כי \"הציבור לא קנה\" את הקו הקשוח, פתחה דלת לשירות לאומי-אזרחי והזכירה את ההחמצה של 2019, אך כשנשאלה על הכרה בערך לימוד התורה עצרה: \"אני עדיין לא שם\" • עוד בריאיון: עונש מוות למחבלי הנוח'בה, סערת \"רוב יהודי\" והמתקפה על האלימות במודיעין עילית | צפו (פוליטי)",
-      "link": "https://www.kikar.co.il/interviews/yishai-yuli-malinovsky",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T17:31:36.000Z"
     }
   ]
 }
