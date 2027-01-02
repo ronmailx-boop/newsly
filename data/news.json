@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:45:48.698Z",
+  "updatedAt": "2027-01-02T15:01:09.955Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,15 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/b1hfzy8z7g",
+      "title": "מתכונת חירום בתחבורה הציבורית: צמצום הפעילות - והשבתת הרכבת הקלה בגוש דן",
+      "summary": "בעקבות חידוש המלחמה עם איראן, האוטובוסים, רכבת ישראל והרכבת הקלה בירושלים יצומצמו לכ-40% מהפעילות הרגילה החל ממוצאי שבת. הרכבלית בחיפה לא תפעל, ותחנות הרכבת הקלה בתל אביב ישמשו כמרחבים מוגנים. כל השינויים",
+      "link": "https://www.ynet.co.il/news/article/b1hfzy8z7g",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-02T14:45:51.000Z"
+    },
+    {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1404963",
       "title": "\"איראן זה כאן\": האזהרה החריגה של השב\"כ לציבור הישראלי",
       "summary": "בשב\"כ מזהירים מפני התגברות ניסיונות הגיוס של אזרחים ישראלים בידי איראן, חושפים את היקף מעצרי החשודים בריגול ומתגברים את מערכי האבטחה בארץ ובעולם בעקבות פתיחת המערכה",
@@ -39,6 +48,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2027-01-02T14:31:36.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1404964",
+      "title": "טראמפ יוצא לציבור - ומשפיל את האיראנים: \"זה מה שנותר להם\"",
+      "summary": "נשיא ארה\"ב התייחס לראשונה למערכה נגד איראן, הדגיש את עליונותו של הצבא האמריקאי והציג את המתקפה כחלק ממדיניותו התקיפה בזירה הבינלאומית, בדומה לפעולותיו בוונצואלה",
+      "link": "https://www.maariv.co.il/news/world/article-1404964",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2027-01-02T14:31:22.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1404964",
@@ -75,6 +93,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2027-01-02T14:24:58.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/rkqiqf8gxx",
+      "title": "טראמפ: התקיפות האיראניות מוגבלות, נלחמים עד לניצחון המוחלט | ישיר",
+      "summary": "נשיא ארה\"ב מדבר למצלמות לראשונה מאז החלטתו הלילה לחדש יחד עם ישראל את המלחמה, וטען מאחוזתו מאר-א-לאגו כי מכת הפתיחה הייתה \"גדולה בהרבה\" מזו של שאגת הארי: \"הם תוקפים בעוצמה מוגבלת יחסית, מצבם אינו כפי שהיה לפני שנה\". טראמפ תקף את הדמוקרטים שמאיימים לעצור את המלחמה: \"נותנים לאיראן תקווה\". הוא האשים שאיראן פיתחה נשק כימי וביולוגי ותכננה להתנקש לא רק בו אלא גם בחברי קבינט בכירים וסנאטורים: \"אלו היו תוכניות מתקדמות\"",
+      "link": "https://www.ynet.co.il/news/article/rkqiqf8gxx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-02T14:20:49.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/rkqiqf8gxx",
@@ -31080,69 +31107,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-28T15:02:34.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383968227",
-      "title": "טראמפ: ״איראן נמצאת בשלב הסופי שלה\"",
-      "summary": "״זה היה ביצוע ללא רבב\", אמר הנשיא במאר א-לאגו, לאחר שהודיע על השמדת מתקנים צבאיים בהוואנה. קובה מכחישה כי פיתחה נשק שנועד לתקוף את ארה”ב",
-      "link": "https://www.walla.co.il/news/world/383968227",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T14:57:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22159080",
-      "title": "\"תאודוסיץ' השחור\": אקס הפועל תל אביב זכה להשוואה מפתיעה",
-      "summary": "כריס ג'ונס כבש את הכוכב האדום בלגרד ומוביל אותה לצמרת היורוליג: \"המשחקים הפכו למסיבה טובה והוא הדי. ג'יי\" • הרכז מחוזר ביורוליג, אבל הסרבים הבהירו כי לא ישוחרר עד לסיום העונה",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22159080",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T14:53:32.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/matan-kahana-knesset-speech-pain-recognition",
-      "title": "מתן כהנא בנאום פייסני: ״יש אזרחים שהממשלה הזו כואבת להם באמת״",
-      "summary": "יו\"ר הכנסת מתן כהנא פתח את ישיבת המליאה בקריאה להכיר בכאבם של אזרחים משני צידי המתרס הפוליטי, הזהיר מפני השימוש במונח \"אינתיפאדה\" בשיח הציבורי הפנימי והציב קו אדום: \"הכאב מסביר צעקה, הוא לא מצדיק אבן\" (בכנסת)",
-      "link": "https://www.kikar.co.il/israel-news/matan-kahana-knesset-speech-pain-recognition",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T14:53:30.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22160452",
-      "title": "צה\"ל נערך: חטיבת החשמונאים בדרך למחזור הגיוס הגדול בתולדותיה",
-      "summary": "יותר ממאה לוחמים חרדים צפויים להצטרף לשורות החטיבה בימי הגיוס שיתקיימו מחר ומחרתיים • מפקד החטיבה הציב את חציית הרף כיעד עם כניסתו לתפקיד לפני כמה חודשים • במחזור הקודם לא הצליחה החטיבה לעמוד בו",
-      "link": "https://www.israelhayom.co.il/news/defense/article/22160452",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T14:52:27.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22160466",
-      "title": "נשיא הכוכב האדום בלם את מכבי תל אביב - אבל השאיר דלת פתוחה",
-      "summary": "נשיא המועדון הסרבי הבהיר כי כריסטיאן קולוקו לא צפוי לעזוב, אך חשף כי מתנהל משא ומתן להשאלת שחקן אחר",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22160466",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T14:51:59.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/davar-rishon/state-seizes-apartments-70-year-rights-dispute",
-      "title": "על סף פיצוץ: \"חדרים עם חזקות של 70 שנה - המדינה באה והשתלטה עליהם\"",
-      "summary": "אברהם לייב בורשטיין על מאבקם נגד השתלטות המדינה על החדרים | הפרשן הפוליטי על היחס בתקשורת הכללית לחרדים ועל ההתקדמות בחוק הגיוס | מה קורה לקרית ספר? האלימות ותקיפת השוטרים והנהגים | כמה תפסידו אם תקנו רכב חשמלי בליסינג ומתי עדיף לקחת הלוואה (דבר ראשון)",
-      "link": "https://www.kikar.co.il/davar-rishon/state-seizes-apartments-70-year-rights-dispute",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T14:50:08.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/education/article/22160251",
-      "title": "תעלומת הסרטן בהרצליה: החשש החדש של הורי הילדים",
-      "summary": "לאחר ששלושה תלמידים מאותה שכבה בבית הספר יצחק שמיר שבגליל ים אובחנו, בעירייה מבהירים לתושבים כי \"הנושא מטופל ביסודיות\" • משרד הבריאות בודק קשר בין המקרים, אך בשכונה חוששים מפגיעה בתלמידים נוספים - ואוספים נתונים בעצמם",
-      "link": "https://www.israelhayom.co.il/news/education/article/22160251",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T14:47:51.000Z"
     }
   ]
 }
