@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T05:16:06.790Z",
+  "updatedAt": "2027-01-02T05:31:01.665Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383969076",
+      "title": "מעל טהרן ומתחת להר: שתי חזיתות באיראן",
+      "summary": "הטייסים פועלים באזורים רוויי טילים כדי לפתוח מסדרון מעל טהרן, ובמקביל נמשכות תקיפות עומק באתרי גרעין ששוקמו ובמפעלי נשק כימי חדשים. בבור עדיין ממתינים לתשובה על השאלה: מה עלה בגורל הבכירים?",
+      "link": "https://www.walla.co.il/news/israel/383969076",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-02T05:04:16.000Z"
+    },
     {
       "id": "maariv:https://www.maariv.co.il/news/world/article-1404804",
       "title": "טראמפ הסיר את הסיווג – ובין השורות המושחרות התגלה תרחיש אימים בתל אביב",
@@ -768,6 +777,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2027-01-01T23:13:06.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383969034",
+      "title": "מטחים בלתי פוסקים: חיל האוויר בדרך לעליונות אווירית בטהרן",
+      "summary": "\"אם כל הפצצות\" הוטלה לראשונה במערכה ובפעם השניה בהיסטוריה. גורם מערבי הוסיף: ארה\"ב תקפה את הר המכוש | עדכונים שוטפים",
+      "link": "https://www.walla.co.il/news/israel/383969034",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-01T22:40:23.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383969034",
@@ -34221,33 +34239,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-28T05:32:52.000Z"
-    },
-    {
-      "id": "walla:https://sports.walla.co.il/item/3880842",
-      "title": "הפרקט נשרף, השחקניות נמלטו: כאוס מוחלט בטורקיה",
-      "summary": "אבוקות בוערות, כיסאות שנתלשו ועימותים בין אנשי ההנהלה: גמר הגביע בכדורסל נשים בין גלאטסראיי לפנרבחצ'ה הופסק. המועדונים החליפו האשמות חריפות",
-      "link": "https://sports.walla.co.il/item/3880842",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T05:27:16.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22154827",
-      "title": "מסר מסתורי בעברית: דני אבדיה בתגובה ראשונה להפסד לדטרויט",
-      "summary": "הישראלי, שהודה כי הוא מתמודד עם דברים אישיים מחוץ למגרש, נתן עוד רמז לכך בסטורי אחרי ההפסד הרביעי ברציפות של פורטלנד • הטרייל בלייזרס סיימו את מסע משחקי החוץ במזרח עם ירידה למקום התשיעי במערב",
-      "link": "https://www.israelhayom.co.il/sport/world-basketball/article/22154827",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T05:25:10.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/arakchi-fatwa-contradiction-iran-nuclear",
-      "title": "עראקצ'י מנסה לטשטש: חמינאי לא ביטל את פסק ההלכה הגרעיני",
-      "summary": "שר החוץ האיראני מחק את התבטאותו הקודמת בנוגע לפסק ההלכה הגרעיני של טהרן - והותיר ברקע סתירה בולטת מול דבריו מהשבועות האחרונים (בעולם)",
-      "link": "https://www.kikar.co.il/world-news/arakchi-fatwa-contradiction-iran-nuclear",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T05:18:36.000Z"
     }
   ]
 }
