@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T15:30:55.307Z",
+  "updatedAt": "2027-01-02T15:45:48.161Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,51 @@
     }
   ],
   "items": [
+    {
+      "id": "kikar:https://www.kikar.co.il/security-news/home-front-commander-warns-against-complacency",
+      "title": "מפקד פיקוד העורף במסר לאזרחים: \"אל תיכנסו לשאננות - ההנחיות מצילות חיים\"",
+      "summary": "אלוף שי קלפר פונה לציבור על רקע המצב הביטחוני ומבהיר כי פיקוד העורף נמצא ברמת מוכנות גבוהה • \"החוסן הלאומי הוא זה שמנע מהאויב להשיג את מטרותיו. עורף חזק הוא צבא חזק - יחד נגן על הבית\" (צבא)",
+      "link": "https://www.kikar.co.il/security-news/home-front-commander-warns-against-complacency",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2027-01-02T15:44:14.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/education/article-1404988",
+      "title": "ליבת רפורמת החינוך שדורש האוצר בטיוטת חוק ההסדרים צפויה להיבלם בממשלה",
+      "summary": "שרת החינוך והסתדרות המורים מתנגדים ליוזמה להעברת העסקת המורים היסודיים לרשויות המקומיות. עם זאת הוסכם בין המשרדים על הקטנה הדרגתית של הכיתות",
+      "link": "https://www.maariv.co.il/news/education/article-1404988",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2027-01-02T15:39:51.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/political-news/netanyahu-regime-change-attack-planned-months",
+      "title": "נתניהו: \"אסור לממשלה לסגת מהפלת המשטר; המתקפה תוכננה חודשים ארוכים\"",
+      "summary": "ראש האופוזיציה, בנימין נתניהו, מפרסם הצהרה מיוחדת בעקבות התקיפה המשותפת של ישראל וארה\"ב באיראן • לדבריו, מדובר בשתי פעולות משלימות נגד נשק כימי וגרעין – ומעניק גיבוי מלא לממשלה: \"בעזרת השם ישראל חייבת להמשיך עד הניצחון המוחלט\" (חדשות)",
+      "link": "https://www.kikar.co.il/political-news/netanyahu-regime-change-attack-planned-months",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2027-01-02T15:36:24.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/bjnqdclmxg",
+      "title": "נתניהו: \"ישראל חייבת להשלים גם את הפעולה שתביא להפלת המשטר\"",
+      "summary": "",
+      "link": "https://www.ynet.co.il/news/article/bjnqdclmxg",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-02T15:34:41.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/security-news/us-israel-launch-operation-true-promise-iran",
+      "title": "מבצע \"ברית אמת\": ארצות הברית וישראל יצאו למבצע נוסף באיראן | הערכות: מוגת'בא חמינאי חוסל",
+      "summary": "ישראל וארה\"ב פתחו הלילה במערכה משותפת נגד איראן: חיל האוויר תקף במטסים נרחבים מפקדות, מערכות הגנה, אתרי שיגור ואת אתר ההעשרה בנתנז - ואף כיוון למנהיג העליון מוג׳תבא ח׳אמנאי | עשרות טילים נורו לעבר ישראל ופיקוד העורף הכריז על מעבר לפעילות הכרחית בלבד ברחבי הארץ עד ראשון בערב (צבא)",
+      "link": "https://www.kikar.co.il/security-news/us-israel-launch-operation-true-promise-iran",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2027-01-02T15:29:08.000Z"
+    },
     {
       "id": "kikar:https://www.kikar.co.il/general/us-israel-launch-operation-true-promise-iran",
       "title": "מבצע \"ברית אמת\": ארצות הברית וישראל יצאו למבצע נוסף באיראן בליל שבת",
@@ -462,6 +507,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2027-01-02T13:18:09.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/tech/tech-news/article/22194745",
+      "title": "פשוט מקלידים את שם העיר: בדקו כמה זמן הייתם במרחב המוגן",
+      "summary": "מחשבון חדש ואינטראקטיבי שמתעדכן אוטומטית מאפשר לבדוק בקליק כמה דקות ביליתם במקלט ובממ\"ד לפי יישוב - כולל השוואה למבצעים \"שאגת הארי\" ו\"עם כלביא\" ופילוח שעות השיא ביממה",
+      "link": "https://www.israelhayom.co.il/tech/tech-news/article/22194745",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-02T13:06:23.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/tech/tech-news/article/22194745",
@@ -30999,96 +31053,6 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2026-12-28T15:46:37.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1403334",
-      "title": "הווידוי המטריד של טראמפ אחרי התקיפה בקובה: \"הופתענו\"",
-      "summary": "טראמפ התגאה בהצלחת התקיפה בקובה, חשף מה הפתיע את האמריקאים בתוכנית הנשק של המשטר הקומוניסטי, איים בתגובה חריפה אם הוואנה תנסה להגיב והזהיר מפני שובן של סין, רוסיה ואיראן לאי",
-      "link": "https://www.maariv.co.il/news/world/article-1403334",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T15:38:53.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/world/article-1403334",
-      "title": "טראמפ התגאה בתקיפה בקובה - ואז הודה במה שלא ציפה לגלות: הופתענו\"",
-      "summary": "טראמפ התגאה בהצלחת התקיפה בקובה, חשף מה הפתיע את האמריקאים בתוכנית הנשק של המשטר הקומוניסטי, איים בתגובה חריפה אם הוואנה תנסה להגיב והזהיר מפני שובן של סין, רוסיה ואיראן לאי",
-      "link": "https://www.maariv.co.il/news/world/article-1403334",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T15:38:53.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22160801",
-      "title": "שחקנים בסאות'המפטון נגד המאמן - ודניאל פרץ זוכה למעמד מיוחד",
-      "summary": "אחרי 3 הפסדי חוץ רצופים, שחקני הקדושים מאבדים סבלנות ומותחים ביקורת על המאמן טונדה אקרט • בפודקאסט מקומי סימנו דווקא את השוער הישראלי כאחת מנקודות האור, הן בזכות יכולתו המקצועית והן בזכות נוכחותו על המגרש",
-      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22160801",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T15:38:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/world-soccer/article/22160801",
-      "title": "המתיחות בסאות'המפטון גוברת - ודניאל פרץ זוכה למעמד מיוחד",
-      "summary": "אחרי 3 הפסדי חוץ רצופים, שחקני הקדושים מאבדים סבלנות ומותחים ביקורת על המאמן טונדה אקרט • בפודקאסט מקומי סימנו דווקא את השוער הישראלי כאחת מנקודות האור, הן בזכות יכולתו המקצועית והן בזכות נוכחותו על המגרש",
-      "link": "https://www.israelhayom.co.il/sport/world-soccer/article/22160801",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T15:38:07.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22160640",
-      "title": "מוכר לנו מפעם: רשת 13 החליפו לוגו",
-      "summary": "אחרי חילופי הבעלות והשינויים בלוח השידורים, רשת 13 מציגה חידוש נוסף על המסך • לצופים הוותיקים הוא עשוי להזכיר דווקא את התקופה שקדמה לפיצול ערוץ 2",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/22160640",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T15:38:05.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/tv/article/22160640",
-      "title": "רגע לפני 2027: השינוי המפתיע של רשת 13",
-      "summary": "אחרי חילופי הבעלות והשינויים בלוח השידורים, רשת 13 מציגה חידוש נוסף על המסך • לצופים הוותיקים הוא עשוי להזכיר דווקא את התקופה שקדמה לפיצול ערוץ 2",
-      "link": "https://www.israelhayom.co.il/culture/tv/article/22160640",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T15:38:05.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22156194",
-      "title": "\"מצאתי 19 דורות!\": טרנד ה-AI שכבש את העולם - ועד כמה הוא אמין?",
-      "summary": "הבינה מלאכותית הופכת מסמכים ישנים לתגליות משפחתיות מלפני דורות - ואלפי אנשים הגיעו לממצאים שלא נחשפו אליהם מעולם • לצד היכולת המרגשת, בדיקות שנערכו על מודלי שפה גילו טעוית קשות שעלולות להרוס את כל המחקר • ד\"ר אלה רבינוביץ, מרצה בכירה באקדמית ת\"א יפו ומומחית AI מסבירה - כך תחקרו נכון, בלי ליפול בפח",
-      "link": "https://www.israelhayom.co.il/news/local/article/22156194",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T15:32:38.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/22160534",
-      "title": "\"נפלה עטרת ראשנו\": השף הוותיק הלך לעולמו",
-      "summary": "אבי אברהם חדוות, ששימש כשף הראשי של מלון פלאזה בתל אביב בשנות ה-80 והוביל את נבחרות ישראל באליפות העולם בבישול, הלך לעולמו לאחר אשפוז ממושך • לאורך שנות פעילותו הכשיר וליווה דורות של שפים, שעבור רבים מהם היה מורה דרך מקצועי",
-      "link": "https://www.israelhayom.co.il/food/food-news/article/22160534",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T15:31:33.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/22160534",
-      "title": "אבל בעולם הקולינריה הישראלי: השף הוותיק הלך לעולמו",
-      "summary": "אבי אברהם חדוות, ששימש כשף הראשי של מלון פלאזה בתל אביב בשנות ה-80 והוביל את נבחרות ישראל באליפות העולם בבישול, הלך לעולמו לאחר אשפוז ממושך • לאורך שנות פעילותו הכשיר וליווה דורות של שפים, שעבור רבים מהם היה מורה דרך מקצועי",
-      "link": "https://www.israelhayom.co.il/food/food-news/article/22160534",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T15:31:33.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/bkxvtjyz7x",
-      "title": "צעדי החירום שמגבש משרד החינוך במאבק בהתעללות בפעוטות: \"לא נשלים עם זה\"",
-      "summary": "בעוד שכתב אישום רביעי כבר הוגש במסגרת פרשת ההתעללות ב\"גן הזוועות\" באריאל, שרת החינוך עדי אלטשולר כינסה דיון חירום שבמסגרתו גובשו צעדים מיידיים להיאבק בתופעה. \"כל הורה חייב להרגיש ביטחון כשהוא שולח את ילדיו למוסדות - זה בסיסי\", אמרה. אורן חזן שילדו נפגע: \"זה אירוע לא אנושי\"",
-      "link": "https://www.ynet.co.il/news/article/bkxvtjyz7x",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-28T15:31:28.000Z"
     }
   ]
 }
