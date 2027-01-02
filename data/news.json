@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T01:15:49.231Z",
+  "updatedAt": "2027-01-02T01:31:06.378Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,15 @@
   ],
   "items": [
     {
+      "id": "ynet:https://www.ynet.co.il/news/article/hkmo2abfml",
+      "title": "לראשונה באיראן, ובפעם השנייה אי פעם: ארה\"ב השתמשה ב\"אם כל הפצצות\"",
+      "summary": "מטוס C-130 הטיל את הפצצה הגדולה בארסנל האמריקני על מטרות באיראן. השימוש המבצעי היחיד שנעשה בה עד היום היה באפגניסטן ב-2017",
+      "link": "https://www.ynet.co.il/news/article/hkmo2abfml",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-02T01:12:54.000Z"
+    },
+    {
       "id": "walla:https://www.walla.co.il/news/world/383969045",
       "title": "טראמפ טוען: איראן תכננה מתקפה כימית על ערים בארה״ב",
       "summary": "הנשיא האמריקני חשף בהודעתו על חידוש המערכה באיראן כי המשטר בטהראן תכנן, לדבריו, להשתמש בפנטניל כנשק נגד אוכלוסייה אזרחית. שר ההגנה חיזק את הטענה והתייחס לאיום הכימי על ערים אמריקניות. מהו החומר?",
@@ -39,6 +48,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2027-01-02T01:09:50.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22192508",
+      "title": "לראשונה במלחמה: ארה\"ב השתמשה ב\"אם כל הפצצות\"",
+      "summary": "על פי דיווח ברשת CNN, חיל האווויר האמריקני הטיל פצצה מדגם MOAB במהלך מכת הפתיחה של מבצע \"ברית אמת\" • הפצצה נוסתה לראשונה במהלך המלחמה בדאעש באפגניסטן",
+      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22192508",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-02T01:08:34.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/ah3t7kdna",
@@ -291,6 +309,15 @@
       "source": "ynet",
       "sourceKey": "ynet",
       "pubDate": "2027-01-01T23:13:06.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/israel/383969034",
+      "title": "\"ברית אמת\": ישראל וארה\"ב פתחו בסבב לחימה נוסף, עשרות שיגורים",
+      "summary": "בכיר אמריקני אישר לוואלה: ישראל ניסתה לחסל את מוגתבא חמינאי. גורם מערבי הוסיף: ארה\"ב תקפה את הר המכוש",
+      "link": "https://www.walla.co.il/news/israel/383969034",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-01T22:40:23.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/israel/383969034",
@@ -34194,15 +34221,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-28T01:41:05.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/byv8ze1z7g",
-      "title": "התפרעויות במודיעין עילית ויידוי אבנים לעבר הכוחות: שוטר וחייל נפצעו, 7 נעצרו",
-      "summary": "בזמן ששוטרים הגיעו לעצור שני חשודים בהשלכת חפצים לעבר נהגי אוטובוס בעיר - עשרות מפרי סדר ניסו למנוע מהניידת לעזוב. למקום הוזעקו כוחות רבים, שהשתמשו באמצעים לפיזור הפגנות. בין העצורים גם קטינים",
-      "link": "https://www.ynet.co.il/news/article/byv8ze1z7g",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-28T01:25:10.000Z"
     }
   ]
 }
