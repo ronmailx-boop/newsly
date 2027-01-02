@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T11:45:48.023Z",
+  "updatedAt": "2027-01-02T12:00:52.759Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "maariv:https://www.maariv.co.il/news/world/article-1404917",
+      "title": "אירופה בכוננות מההסלמה באיראן - אבל חלק מהמנהיגים עדיין שותקים",
+      "summary": "בכירים אירופים הביעו דאגה מההסלמה באיראן, ראש ממשלת בריטניה שוחח עם טראמפ ופרידריך מרץ כינס את הקבינט - אבל יש מנהיגים שהעדיפו גם לשמור על שתיקה עד כה",
+      "link": "https://www.maariv.co.il/news/world/article-1404917",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2027-01-02T11:56:22.000Z"
+    },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/rkyf3uimml",
       "title": "צה\"ל תקף את אתר העשרת האורניום בנתנז: \"איראן פעלה בחשאי לשיקומו\"",
@@ -651,6 +660,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2027-01-02T08:07:14.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/military/383969101",
+      "title": "מטחים בלתי פוסקים; צה\"ל תקף את מתקן העשרת האורניום בנתנז",
+      "summary": "יירוטים בשמי המרכז והשפלה, לא דווח על נפגעים • איראן: גם מתקן הגרעין באספהאן הותקף • ליברמן וזמיר קיימו הערכת מצב | עדכונים שוטפים",
+      "link": "https://www.walla.co.il/news/military/383969101",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-02T08:00:36.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/military/383969101",
@@ -31944,141 +31962,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-28T12:01:58.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22158223",
-      "title": "יותר מ-50 מבוקשי חמאס נעצרו בפעילות צה\"ל ומג\"ב בחברון",
-      "summary": "לוחמי מג\"ב איו\"ש וכוחות צה\"ל מגדוד 101 פעלו בעיר במסגרת המבצע \"טיפול שורש\", בהובלת חטיבת יהודה • במהלך המעצרים ערכו הכוחות סריקות ואיתרו תחמושת ואביזרי נשק",
-      "link": "https://www.israelhayom.co.il/news/defense/article/22158223",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T12:00:12.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/politics/383968128",
-      "title": "מכות, דחיפות וצרחות: מהומת ענק בכנסת",
-      "summary": "עימות פיזי נמנע בין הלומי קרב לראש לשכת עורכי הדין. חברי כנסת מהאופוזיציה טענו כי ח\"כ כהן סירבה לאפשר להם להתבטא, השתיקה אותם והחלה להוציאם מהדיון בזה אחר זה",
-      "link": "https://www.walla.co.il/news/politics/383968128",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T12:00:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/kikarfm/maoz-schwartz",
-      "title": "המג\"ד שהפר את הפקודה וכבש את מבצר חמאס: \"אמרו לי לא לעלות - נשבעתי שתוך יממה אני תוקע דגל\"",
-      "summary": "הוא קיבל שיחה לוחשת מלוחם נצור בכפר עזה, גילה על ארגז אוכל בלב עזה שבנו מתחתן ורץ על שדה מוקשים לכיבוש מוצב פלסטין | בריאיון מרתק בפודקאסט 'כיכר FM' בהגשת אלי גוטהלף חושף סא\"ל מעוז שוורץ את המפגש עם נתניהו לפני רפיח – ואת המכינה המשותפת שהקים לדתיים-לאומיים ולחרדים, ובהם בחור מהפלג הירושלמי | צפו (כיכר FM)",
-      "link": "https://www.kikar.co.il/kikarfm/maoz-schwartz",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T12:00:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/law/article/22158160",
-      "title": "\"כדור בראש אתה צריך לקבל\": תושב בת ים שאיים על השר גולן הועמד לדין",
-      "summary": "מור מרדכי פרנקו, בן 29 מבת ים, נאשם באיומים ובניסיון איומים, והתביעה מבקשת להותירו במעצר עד תום ההליכים • לפי בקשת המעצר, יש לו חמש הרשעות קודמות, בין היתר באיומים ובסחיטה באיומים, והוא נוהג להגיב \"דרך קבע\" לפעילות השר ברשתות • בחקירתו אישר ששלח את ההודעות, אך טען כי לא איים אלא ייחל",
-      "link": "https://www.israelhayom.co.il/news/law/article/22158160",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T11:58:20.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/law/article/22158160",
-      "title": "\"כדור בראש אתה צריך לקבל\": תושב בת ים שאיים על השר גולן יועמד לדין",
-      "summary": "מור מרדכי פרנקו, בן 29 מבת ים, נאשם באיומים ובניסיון איומים, והתביעה מבקשת להותירו במעצר עד תום ההליכים • לפי בקשת המעצר, יש לו חמש הרשעות קודמות, בין היתר באיומים ובסחיטה באיומים, והוא נוהג להגיב \"דרך קבע\" לפעילות השר ברשתות • בחקירתו אישר ששלח את ההודעות, אך טען כי לא איים אלא ייחל",
-      "link": "https://www.israelhayom.co.il/news/law/article/22158160",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T11:58:20.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/acre-rabbis-gather-seminar-retreat",
-      "title": "עכו; הרבנים התכנסו לימי עיון וגיבוש במלון על הים",
-      "summary": "חברי מועצת הרבנות הראשית, רבני ערים, מושבים, שכונות וקהילות מרחבי הארץ התכנסו לסוף שבוע של עיון והלכה בעכו • במעמד המרכזי השתתפו הרבנים הראשיים הגר\"ד יוסף והגר\"ק בר, חבר המועצה הגר\"י כהן ויו\"ר ש\"ס אריה דרעי שחיזק את המשתתפים: \"גם בשעות קושי ואתגר יש להתחזק באמונה ובביטחון\" (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/acre-rabbis-gather-seminar-retreat",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T11:57:54.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22158001",
-      "title": "342 פצועים וכתב אישום אחד בלבד: נתוני המשטרה על המחאות האחרונות",
-      "summary": "בדיון סוער בוועדה לביטחון לאומי נחשף כי בשלוש המחאות בשבועות האחרונים נחקרו 255 חשודים, בהם 137 קטינים • יו\"ר הוועדה מירב כהן: \"בפורעים האלימים והגזענים נטפל ביד קשה\" • חברי הכנסת אלמוג כהן ומשה פייגלין הוצאו מהדיון",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22158001",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T11:56:38.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1403250",
-      "title": "האזרחות השנייה של יאיא פינק מעוררת סערה משפטית",
-      "summary": "ארגון \"כח התערבות\" דורש מיו\"ר ועדת החוקה להציג אסמכתאות להליך הוויתור על אזרחותו האמריקאית, ומאיים לעתור לבג\"ץ בתוך 72 שעות. פינק טוען כי פעל בהתאם לחוק",
-      "link": "https://www.maariv.co.il/news/politics/article-1403250",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T11:54:50.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1403250",
-      "title": "יו\"ר ועדת החוקה יאיא פינק מסתבך: אולטימטום של 72 שעות",
-      "summary": "ארגון \"כח התערבות\" דורש מיו\"ר ועדת החוקה להציג אסמכתאות להליך הוויתור על אזרחותו האמריקאית, ומאיים לעתור לבג\"ץ בתוך 72 שעות. פינק טוען כי פעל בהתאם לחוק",
-      "link": "https://www.maariv.co.il/news/politics/article-1403250",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T11:54:50.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/ry7kepkmml",
-      "title": "בגלל איומים מיהודים: אבטחה צמודה לקצין מג\"ב שפועל נגד פשיעה לאומנית ביו\"ש",
-      "summary": "דרגת האיום על נצ\"מ ירון פלומבו, מפקד כוח משימתי מיוחד במפקדה בין-ארגונית שפועלת בין השאר לפינוי מאחזים לא-חוקיים בשטחי B ו-A, הועלתה לרמה 5. הקצין הוחזר מחופשת פרישה כדי למלא את התפקיד, בתחילת החודש כתב עליו פעיל התיישבות מוכר: \"הוא בא לכסח ולהשאיר אדמה חרוכה\"",
-      "link": "https://www.ynet.co.il/news/article/ry7kepkmml",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-28T11:52:50.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/cuba-diaz-canel-warns-us-trump-strike",
-      "title": "נשיא קובה באזהרה לארה\"ב: \"גורמים לאובדן חיי אדם עצום, לא תהיה כניעה\"",
-      "summary": "שעות אחרי תקיפת ה-F-35 בהוואנה • נשיא קובה מזהיר מפני \"מלחמה נוספת\" ומצהיר שלא תהיה כניעה | \"לא יהיו הפתעות\" (בעולם)",
-      "link": "https://www.kikar.co.il/world-news/cuba-diaz-canel-warns-us-trump-strike",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T11:51:52.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/travel/aviation/article/22157832",
-      "title": "עובד שדה תעופה חושף: זו המזוודה שעלולה להגיע אחרונה למסוע",
-      "summary": "חשבתם שבחירת מזוודה מסוימת תקל עליכם בשדה התעופה? מתברר שהיא עלולה דווקא להאריך את זמן ההמתנה שלכם לאחר הנחיתה • עובד העוסק בפריקת מזוודות חושף את השיקול המפתיע מאחורי סדר הגעת הכבודה למסוע",
-      "link": "https://www.israelhayom.co.il/travel/aviation/article/22157832",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T11:50:04.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/military/article-1403246",
-      "title": "העיטורים והצל\"שים יוצאים לדרך: הוועדות השלימו את עבודתן | פרסום ראשון",
-      "summary": "ל\"מעריב\" נודע כי הוועדות הפיקודיות ושל הזרעות של צה״ל דנו במאות רבות של המלצות וכי השלימו בימים האחרונים את בחינת תפקודם בקרבות של כל אחד מהמועמדים",
-      "link": "https://www.maariv.co.il/news/military/article-1403246",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T11:48:04.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/somaliland-israel-recognition-anniversary",
-      "title": "זיקוקים ודגל ענק: כך חגגו שנה להכרה מישראל",
-      "summary": "זיקוקים האירו את שמי סומלילנד, כאשר תושבים ציינו שנה להחלטה הישראלית להכיר במדינתם. במקביל נערכו אירועים רשמיים בהשתתפות בכירי המדינה, והנשיא הכריז על שנת 2027 כשנת סומלילנד (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/somaliland-israel-recognition-anniversary",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T11:47:53.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/cuba-diaz-canel-warns-us-trump-strike",
-      "title": "נשיא קובה באזהרה לארה\"ב: \"תגרמו לאובדן חיי אדם עצום, לא תהיה כניעה\"",
-      "summary": "שעות אחרי תקיפת ה-F-35 בהוואנה • נשיא קובה מזהיר מפני \"מלחמה נוספת\" ומצהיר שלא תהיה כניעה | \"לא יהיו הפתעות\" (בעולם)",
-      "link": "https://www.kikar.co.il/world-news/cuba-diaz-canel-warns-us-trump-strike",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T11:47:46.000Z"
     }
   ]
 }
