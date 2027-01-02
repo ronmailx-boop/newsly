@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T18:45:47.862Z",
+  "updatedAt": "2027-01-02T19:01:03.967Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/hasidism/sadigura-rebbe-spends-shabbat-tel-aviv",
+      "title": "שבת בתל אביב | הרבי מסאדיגורה ערך את השבת ברחוב פנקס בעיר",
+      "summary": "לרגל יומא דהילולא קדישא של זקנו, האדמו\"ר בעל ה'עקבי אבירים' מסאדיגורה זצ\"ל, שבת השבת האדמו\"ר מסאדיגורה בתל אביב, יחד עם קהל חסידיו | התפילות והטישים התקיימו בבית המדרש המיתולוגי של החסידות ברחוב פנקס בעיר | בית האכסניה של האדמו\"ר היה בבית דודו, הרה\"ג ר' פנחס שפירא, רב חסידי סאדיגורה בתל אביב | שוקי לרר מגיש תיעוד ממוצאי שבת (חסידים)",
+      "link": "https://www.kikar.co.il/hasidism/sadigura-rebbe-spends-shabbat-tel-aviv",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2027-01-02T18:55:07.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/haredim-news/netivot-prepares-baba-baruch-funeral",
+      "title": "בצל המלחמה | נתיבות נערכת למסע הלוויית ה'בבא ברוך' זצ\"ל",
+      "summary": "מסע הלוויית האדמו\"ר רבי ברוך אבוחצירא זצ\"ל, ה'באבא ברוך' יתקיים הערב בנתיבות | האדמו\"ר ייטמן לצד אביו סידנא 'באבא סאלי' זי\"ע (דיין האמת)",
+      "link": "https://www.kikar.co.il/haredim-news/netivot-prepares-baba-baruch-funeral",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2027-01-02T18:45:12.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/israel-news/eisenkot-statement-to-media-live",
       "title": "איזנקוט: \"עד כה שוגרו 100 טילים לישראל\" | ליברמן: \"מקבלים לגיטמציה מהעולם\"",
       "summary": "ראש הממשלה גדי איזנקוט במסיבת עיתונאים, ברקע פתיחת המלחמה מול איראן: הודה לנשיא ארצות הברית דונלד טראמפ ופירוט את מטרות מלחמת \"ברית אמת\" (צבא וביטחון)",
@@ -39,6 +57,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2027-01-02T18:42:48.000Z"
+    },
+    {
+      "id": "maariv:https://www.maariv.co.il/news/politics/article-1405035",
+      "title": "איזנקוט: \"צפויים עוד ימים מורכבים\"; ליברמן: \"אין אגו\"",
+      "summary": "לאחר שטראמפ הודיע על חיסול חמינאי, איזנקוט חשף כי כמאה טילים נורו לעבר ישראל, הזהיר את חיזבאללה והבהיר כי הפלת המשטר אינה יעד במלחמה. ליברמן שיבח את שיתוף הפעולה בקבינט",
+      "link": "https://www.maariv.co.il/news/politics/article-1405035",
+      "source": "מעריב",
+      "sourceKey": "maariv",
+      "pubDate": "2027-01-02T18:37:33.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1405035",
@@ -84,6 +111,24 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2027-01-02T18:34:56.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/finance/finance-news/383969220",
+      "title": "בלי התנפלות על המדפים: כך הישראלים נערכים למלחמה",
+      "summary": "מבצע \"ברית אמת\" מוציא את הציבור להצטייד: קרפור מדווחת על זינוק של מאות אחוזים בלקוחות, שופרסל ותנובה עברו למתכונת חירום. ואיזו בשורה קיבלו השוכרים במתחמי ביג?",
+      "link": "https://www.walla.co.il/finance/finance-news/383969220",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-02T18:30:27.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/security-news/trump-khamenei-killed-israel-iran-strikes",
+      "title": "שיגורים למרכז; צה\"ל פתח בגל תקיפות נוסף באיראן | עדכונים שוטפים",
+      "summary": "נמשכים השיגורים מאיראן לעבר ישראל, אזעקות הופעלו הלילה במרכז הארץ - ללא נפגעים | במהלך השבת חיל האוויר תקף במטסים נרחבים מפקדות, מערכות הגנה, אתרי שיגור ואת אתר ההעשרה בנתנז | פיקוד העורף הכריז על מעבר לפעילות הכרחית בלבד ברחבי הארץ עד ראשון בערב | עדכונים שוטפים (חדשות)",
+      "link": "https://www.kikar.co.il/security-news/trump-khamenei-killed-israel-iran-strikes",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2027-01-02T18:30:13.000Z"
     },
     {
       "id": "kikar:https://www.kikar.co.il/hasidism/baal-shem-tov-humility-teaching",
@@ -213,6 +258,15 @@
     },
     {
       "id": "walla:https://www.walla.co.il/news/politics/383969212",
+      "title": "איזנקוט: \"החלפת משטר באיראן כמטרה - היא שגויה\"",
+      "summary": "ראש הממשלה הציג את יעדי המערכה, הזהיר את חיזבאללה מהצטרפות ללחימה והבהיר כי ישראל ניצבת בפני ימים מאתגרים: \"יהיו הצלחות ויהיו שעות קשות\"",
+      "link": "https://www.walla.co.il/news/politics/383969212",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-02T17:57:31.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/politics/383969212",
       "title": "איזנקוט: \"הערכה גדולה לטראמפ, לקח יוזמה עבור העולם כולו\"",
       "summary": "ראש הממשלה נושא הצהרה על ההתפתחויות במלחמה וצפוי להעביר מסר לאופוזיציה. בסביבתו מבהירים כי הרחבת הקואליציה לא ירדה מהפרק, אך טרם החלו מגעים בנושא",
       "link": "https://www.walla.co.il/news/politics/383969212",
@@ -255,6 +309,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2027-01-02T17:47:12.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/finance/finance-news/383969208",
+      "title": "נקודת התורפה האמריקנית במלחמה מול איראן",
+      "summary": "מערכי החץ, קלע דוד וכיפת ברזל רושמים הצלחה גדולה ביום הראשון של מבצע ברית אמת. מלאי המיירטים האמריקני המתדלדל יקשה על ארה\"ב לתמוך לאורך זמן בבנות בריתה",
+      "link": "https://www.walla.co.il/finance/finance-news/383969208",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-02T17:46:30.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/politics/article-1405027",
@@ -498,6 +561,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2027-01-02T17:03:00.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/world/383969196",
+      "title": "המלחמה מתקרבת לאירופה: שלוש מדינות שולחות ספינות קרב",
+      "summary": "בעקבות ההסלמה, שלוש המדינות האירופיות הודיעו על תגבור הנוכחות הצבאית באזור. נשיא צרפת עמנואל מקרון שוחח עם מקבילו הקפריסאי והורה על שליחת ספינת מלחמה המצוידת במערכות הגנה אווירית",
+      "link": "https://www.walla.co.il/news/world/383969196",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-02T16:57:51.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/s1a2jjlmme",
@@ -30918,78 +30990,6 @@
       "source": "N12",
       "sourceKey": "n12",
       "pubDate": "2026-12-28T19:05:00.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1403397",
-      "title": "בן גביר הקפיא, גולן מפשיר: צמרת המשטרה מגיעה ללשכתו",
-      "summary": "יאיר גולן יפתח מחר בסבב פגישות עם ניצבי המשטרה, בתיאום עם המפכ\"ל דני לוי. תחילה תידון ההתמודדות עם הפגנות הימין ובהמשך יעסוק השר בצבר המינויים ובעתיד הקצינים הבכירים",
-      "link": "https://www.maariv.co.il/news/law/article-1403397",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T18:59:19.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1403397",
-      "title": "תחת עינו הפקוחה של המפכ\"ל: יאיר גולן נכנס לעובי הקורה של הפגנות הימין",
-      "summary": "יאיר גולן יפתח מחר בסבב פגישות עם ניצבי המשטרה, בתיאום עם המפכ\"ל דני לוי. תחילה תידון ההתמודדות עם הפגנות הימין ובהמשך יעסוק השר בצבר המינויים ובעתיד הקצינים הבכירים",
-      "link": "https://www.maariv.co.il/news/law/article-1403397",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T18:59:19.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22162405",
-      "title": "כוכב הרשת דניס צ'רקוב נעצר: חשוד באיומים והסתה נגד אחמד טיבי",
-      "summary": "המשפיען בשנות ה-30 לחייו נלקח לחקירה בתחנת בת ים לאחר שהתקבל אישור מהגורמים המוסמכים • בסיום החקירה שוחרר בתנאים מגבילים, וזו אינה ההסתבכות הראשונה שלו עם המשטרה בחודשים האחרונים",
-      "link": "https://www.israelhayom.co.il/news/crime/article/22162405",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T18:56:54.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/crime/article/22162405",
-      "title": "כוכב רשת נעצר: חשוד באיומים והסתה נגד ח\"כ אחמד טיבי",
-      "summary": "החשוד בשנות ה-30 לחייו נלקח לחקירה בתחנת בת ים לאחר שהתקבל אישור מהגורמים המוסמכים • בסיום החקירה שוחרר בתנאים מגבילים, ובמשטרה מבהירים כי יפעלו בנחישות נגד איומים על נבחרי ציבור ברשת",
-      "link": "https://www.israelhayom.co.il/news/crime/article/22162405",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T18:56:54.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/r19c6xgf7e",
-      "title": "בת 80 נהרגה מפגיעת אוטובוס בבת ים",
-      "summary": "צוות מד\"א פינה את הולכת הרגל במצב קשה ולא יציב לבית החולים וולפסון בחולון, שם נקבע מותה. המשטרה פתחה בחקירת נסיבות התאונה",
-      "link": "https://www.ynet.co.il/news/article/r19c6xgf7e",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-28T18:56:00.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/usa/article/22162332",
-      "title": "טראמפ: \"שמקרון יטפל בצרפת - ויעזוב את קובה\"",
-      "summary": "בציוץ זועם, נשיא ארה\"ב תקף את המנהיג הצרפתי וכינה אותו \"בקרוב הנשיא לשעבר\" • \"מוטב שעמנואל יתמקד במהפכה הצרפתית, שנראה כי מתרחשת ממש ברגעים אלה\", כתב טראמפ",
-      "link": "https://www.israelhayom.co.il/news/world-news/usa/article/22162332",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T18:53:09.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383968294",
-      "title": "מקרון פתח את הפה - טראמפ ירד לפסים אישיים: “צריך להתמקד\"",
-      "summary": "נשיא צרפת גינה את התקיפה האמריקנית בקובה וטען כי היא מפרה את החוק הבינלאומי. טראמפ עקץ את עמיתו על \"המהפכה הצרפתית\" שמתחוללת לדבריו בארצו וכינה אותו מי ש\"בקרוב יהיה נשיא צרפת לשעבר\"",
-      "link": "https://www.walla.co.il/news/world/383968294",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T18:51:20.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22162260",
-      "title": "שאלה של בחירה: הוויכוח על הצבעת הישראלים בחו\"ל",
-      "summary": "אחד מכל תשעה בעלי זכות בחירה חי מחוץ לישראל, והקולות שלהם יכולים להכריע • אף שהעתיקו את חייהם לחו\"ל - עתיד המדינה עדיין מעסיק אותם • שרים לשעבר מציעים לתת להם להצביע לפחות בשנים הראשונות שאחרי העזיבה • \"על המדינה לקבוע סף\"",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22162260",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T18:46:44.000Z"
     }
   ]
 }
