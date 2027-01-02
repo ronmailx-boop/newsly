@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T05:00:56.903Z",
+  "updatedAt": "2027-01-02T05:16:06.790Z",
   "sources": [
     {
       "key": "ynet",
@@ -48,6 +48,15 @@
       "source": "מעריב",
       "sourceKey": "maariv",
       "pubDate": "2027-01-02T04:40:11.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/education/article/22193012",
+      "title": "הלימודים מושבתים, הבגרויות בסכנה: מה צפוי לתלמידים בימים הקרובים?",
+      "summary": "ביום ראשון לא יתקיימו לימודים ברחבי הארץ, וגם החוגים והטיולים מבוטלים • טרם הוכרעה שאלת המעבר ללמידה מרחוק, ובהמשך ייתכן שהתלמידים ישובו ללמוד בקפסולות • ביום שני אמורה להתקיים הבגרות בעברית, ובשבוע שלאחר מכן הבגרות במתמטיקה",
+      "link": "https://www.israelhayom.co.il/news/education/article/22193012",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-02T04:37:00.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/s1pwzlug7e",
@@ -34239,51 +34248,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-28T05:18:36.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/winter-storm-floods-israel-mount-hermon-snow",
-      "title": "סופות רעמים, שלג בחרמון והצפות: המערכת החורפית שוטפת את ישראל",
-      "summary": "המערכת החורפית תלווה אותנו עד יום רביעי עם גשמים מקומיים, קור מהרגיל ושלג בחרמון - ובדרך יש גם סכנה להצפות במישור החוף וסופות חול בדרום | התחזית המלאה (מזג האוויר)",
-      "link": "https://www.kikar.co.il/israel-news/winter-storm-floods-israel-mount-hermon-snow",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T05:16:03.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/opinions-sport/article/22154804",
-      "title": "ההפסד של מכבי תל אביב בדרבי הוכיח: ליגת העל מלאה בפראייריות",
-      "summary": "הצהובים נמצאים בדרך לאליפות, אבל ההדחה מהגביע הראתה מי הם בדיוק - הגרסה הכי חלשה שלהם בשנים האחרונות • אליניב ברדה הצדיק את החוזה החדש בהפועל תל אביב במשחק הכי גדול של השנים האחרונות",
-      "link": "https://www.israelhayom.co.il/sport/opinions-sport/article/22154804",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T05:12:33.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/recipes/article/22132888",
-      "title": "בן הדוד של מרק העוף: התבשיל הכי מנחם שיש",
-      "summary": "באמריקה הלטינית מכינים מהעוף, תפוחי האדמה והגזר תבשיל עשיר במיוחד • הוא משלב את כל המרכיבים המוכרים והאהובים של מרק העוף, אבל לוקח אותם לכיוון אחר לגמרי • עם רוטב סמיך וקטיפתי ותיבול עשיר, כדאי להכין מראש לחם לטבילה",
-      "link": "https://www.israelhayom.co.il/food/recipes/article/22132888",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T05:08:00.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/night-fires-kill-two-women-dimona-and-shaar",
-      "title": "לילה של טרגדיות: שתי נשים נהרגו בשריפות בדימונה ובשער העמקים",
-      "summary": "שתי שריפות קשות שפרצו הלילה –- בדימונה ובקיבוץ שער העמקים - הסתיימו במותן של שתי נשים, בעוד מטפלת באחת הזירות פונתה במצב קל | כוחות הכיבוי וההצלה פעלו בזירות, וחקירת נסיבות האירועים נפתחה (חדשות)",
-      "link": "https://www.kikar.co.il/israel-news/night-fires-kill-two-women-dimona-and-shaar",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T05:07:41.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/food/food-news/article/22152360",
-      "title": "מ-98 ועד 1,000 שקלים: 25 מקומות לחגוג בהם סילבסטר",
-      "summary": "ארוחת טעימות ב-1,000 שקלים לסועד • משתה גאורגי על שפת הים • ערב בהשראת ג'יימס בונד • ארוחה יפנית בת 12 מנות, וגם שמפניה ללא הגבלה • כמה יעלו לכם תפריטי השף החגיגיים ואיפה גם תוכלו לרקוד? כל מה שמכינות המסעדות לערב האחרון של 2026",
-      "link": "https://www.israelhayom.co.il/food/food-news/article/22152360",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T05:01:00.000Z"
     }
   ]
 }
