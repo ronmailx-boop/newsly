@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:15:46.240Z",
+  "updatedAt": "2027-01-02T14:30:53.627Z",
   "sources": [
     {
       "key": "ynet",
@@ -31,6 +31,15 @@
     }
   ],
   "items": [
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/rkqiqf8gxx",
+      "title": "שידור ישיר: הצהרת הנשיא דונלד טראמפ ממאר-א-לאגו",
+      "summary": "",
+      "link": "https://www.ynet.co.il/news/article/rkqiqf8gxx",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-02T14:20:49.000Z"
+    },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22195056",
       "title": "לקראת מבצע \"חזרה בטוחה\": 100 אלף ישראלים מנסים לשוב ארצה",
@@ -1110,6 +1119,15 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2027-01-02T08:07:14.000Z"
+    },
+    {
+      "id": "walla:https://www.walla.co.il/news/military/383969101",
+      "title": "גורמים ישראלים: חמינאי חוסל; טראמפ: נסיר את האיום האיראני",
+      "summary": "איזנקוט: המערכה רק התחילה, יהיו עוד הרבה אתגרים • מזכ\"ל חיזבאללה: “חיסול הרמטכ\"ל לא יעבור ללא תגובה\" • גל שיגורים למרכז ולשרון | כל העדכונים",
+      "link": "https://www.walla.co.il/news/military/383969101",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-02T08:00:36.000Z"
     },
     {
       "id": "walla:https://www.walla.co.il/news/military/383969101",
@@ -31152,96 +31170,6 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2026-12-28T14:30:59.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22160062",
-      "title": "בשתי הפגנות בלבד: עלות הנזק שנגרם בנתיבי איילון",
-      "summary": "משרד התחבורה מדווח כי שתי ההפגנות האחרונות בנתיבי איילון גרמו לנזקי עתק של כ-1.8 מיליון שקלים לתשתיות, לתמרורים, לגדרות ולכביש • האומדן הכספי אינו כולל את הפגיעות הנוספות ברחובות תל אביב וגבעתיים, שגם בהם הוצתו מדורות ונחסמו צירים מרכזיים",
-      "link": "https://www.israelhayom.co.il/news/local/article/22160062",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T14:28:17.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/israel/article-1403293",
-      "title": "ממש בעוד שנה: הישראלים יצטרכו להיפרד מ-750 שקל בחודש",
-      "summary": "משרד האוצר צופה הכנסות של 1.4 מיליארד שקל ממס הגודש, ושר האוצר כבר חתם על צו מיקום השערים. שלוש טבעות וכ־220 שערי אגרה ישנו את מחיר הנסיעה בגוש דן – מי ישלם, כמה ואיפה",
-      "link": "https://www.maariv.co.il/news/israel/article-1403293",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T14:27:43.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22160006",
-      "title": "ימים אחרי אזהרת השב\"כ: מי מנסה לשתק את נתב\"ג בשם מחאת הימין?",
-      "summary": "הודעה המופצת ברשת קוראת ל\"יום שיבוש לאומי\" ביום חמישי הקרוב במוקדים מרכזיים ובהם כביש 1 • מובילי הפעילות מתנערים מהיוזמה וחוששים מפגיעה במאבק • בצל התקרית בטייבה, גובר החשש שגורמים זרים פועלים מאחורי הקלעים",
-      "link": "https://www.israelhayom.co.il/news/defense/article/22160006",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T14:25:32.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22158906",
-      "title": "המחיר שהפועל תל אביב תצטרך לשלם כדי להחתים את מריו הזוניה",
-      "summary": "עופר ינאי לא מסתיר את העניין שהוא מגלה בפורוורד הקרואטי, שאיבד ממעמדו בחודש האחרון בקליבלנד קאבלירס • גם אם ישוחרר מה-NBA ויחליט לשוב ליורוליג, הוא עדיין לא ייחשב כשחקן חופשי בעקבות הסכם שנערך בקיץ - שעשוי להיות יקר במיוחד",
-      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22158906",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T14:25:21.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1403301",
-      "title": "הפרשה מסתבכת: אחרי אביו ואחיו, גם בנו של ראש המועצה מואשם בגביית פרוטקשן",
-      "summary": "כחודש לאחר שהוגש כתב אישום נגד ראש המועצה האזורית אל בטוף עאהד ראחל ובנו, הפרשה מסתבכת. פרקליטות המדינה הגישה היום כתב אישום נגד בנו השני של ראש המועצה, עון רחאל, בחשד לגביית דמי חסות",
-      "link": "https://www.maariv.co.il/news/law/article-1403301",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T14:23:01.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383968227",
-      "title": "טראמפ על קובה: ״סוף סוף מישהו עשה את מה שהיה צריך לעשות\"",
-      "summary": "הנשיא טראמפ ימסור הצהרה במאר א-לאגו, לאחר שהודיע על השמדת מתקנים צבאיים בנמל הוואנה. בקובה מכחישים כי פיתחו נשק שנועד לתקוף את ארה”ב",
-      "link": "https://www.walla.co.il/news/world/383968227",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T14:22:00.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/news/world/383968227",
-      "title": "בכירים במשטר הקובני הבהירו לרוביו כי הם מעוניינים בשלום",
-      "summary": "הנשיא טראמפ ימסור הצהרה במאר א-לאגו, לאחר שהודיע על השמדת מתקנים צבאיים בנמל הוואנה. בקובה מכחישים כי פיתחו נשק שנועד לתקוף את ארה”ב",
-      "link": "https://www.walla.co.il/news/world/383968227",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T14:22:00.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/israel/article-1403308",
-      "title": "הכירו את בוסי אוטובוסי: אגד נכנסת לעולם הילדים",
-      "summary": "אחרי קולקציה בהשראת כרטיסיית הנסיעה הישנה, אגד נכנסת לחדר הילדים עם בוסי אוטובוסי, כוכב ספר חדש לבני 4 עד 7 שמגיע גם בגרסת בובה",
-      "link": "https://www.maariv.co.il/news/israel/article-1403308",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T14:21:25.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/arab-news/beirut-night-explosion-echoes-port-memory",
-      "title": "הפיצוץ המסתורי שהחריד את ביירות והזיכרון מהנמל: מה מסתתר מתחת לדאחייה?",
-      "summary": "פיצוצים עזים הרעידו הלילה את שכונת מאדי בדאחייה, הפרבר הדרומי של ביירות ומעוז חיזבאללה | להבות גדולות נראו מבין בתי המגורים ותושבים נמלטו מהאזור | בחיזבאללה טוענים ל\"תגובה כימית של מדלל צבע\" אך סימני השאלה מעלים חשש למשהו יותר מסוכן, המהווה איום ממשי תחת רגלי התושבים בלבנון (חדשות)",
-      "link": "https://www.kikar.co.il/arab-news/beirut-night-explosion-echoes-port-memory",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T14:16:22.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22159874",
-      "title": "על רקע ההודעה על התקציב הדו-שנתי: שרות האוצר והחינוך נפגשו לראשונה",
-      "summary": "לירן אבישר בן חורין ועדי אלטשולר דנו בסדרי העדיפויות ובהשקעות הנדרשות במערכת החינוך, וסיכמו על שיתוף פעולה בין המשרדים • בין היעדים: חיזוק מעמד צוותי ההוראה וצמצום פערים, אך סכומים והחלטות לא פורסמו",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22159874",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T14:15:53.000Z"
     }
   ]
 }
