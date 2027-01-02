@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T07:01:08.259Z",
+  "updatedAt": "2027-01-02T07:15:49.263Z",
   "sources": [
     {
       "key": "ynet",
@@ -50,6 +50,24 @@
       "pubDate": "2027-01-02T06:49:12.000Z"
     },
     {
+      "id": "israelhayom:https://www.israelhayom.co.il/travel/tourism-news/article/22182615",
+      "title": "בודפשט משנה את פניה: מה מחכה לישראלים ב-2027",
+      "summary": "מצודה היסטורית שהתחדשה, אטרקציה שחוזרת לחיים אחרי עשור, מסעדות מפתיעות והגבלות חדשות על דירות נופש • איפה תשלמו יותר, איך תוכלו לחסוך ומאילו מלכודות כדאי להיזהר בבירת הונגריה",
+      "link": "https://www.israelhayom.co.il/travel/tourism-news/article/22182615",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-02T06:42:00.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/health/article/22193274",
+      "title": "101 נפגעים מתחילת המבצע; מערכת הבריאות בכוננות שיא",
+      "summary": "מרבית הנפגעים מתחילת מבצע \"ברית אמת\" נפצעו בדרכם למרחבים המוגנים • בתי החולים עברו למתכונת חירום והונחו לשחרר עד מחצית מהמאושפזים בהתאם למצבם הרפואי • במשרד הבריאות מעריכים כי מלאי התרופות והציוד הרפואי יספיק לשלושה חודשים",
+      "link": "https://www.israelhayom.co.il/health/article/22193274",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-02T06:41:15.000Z"
+    },
+    {
       "id": "walla:https://www.walla.co.il/news/israel/383969087",
       "title": "\"נעשה מהלימון לימונדה\": לילה במקלטים של תל אביב",
       "summary": "חלקם כבר מכירים כל עמוד בחניון, ואחרים יורדים בפעם הראשונה עם שק שינה וציפיות. אזעקה אחרי אזעקה, התל אביבים חוזרים למקלטים הציבוריים, ומתלבטים אם להישאר או לברוח להורים",
@@ -57,6 +75,15 @@
       "source": "וואלה",
       "sourceKey": "walla",
       "pubDate": "2027-01-02T06:34:57.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/news/world-news/middle-east/article/22193255",
+      "title": "23 אלף הרוגים מטיל כימי: תרחיש האימים האמריקני לתל אביב",
+      "summary": "מסמך מודיעין שהבית הלבן פרסם לאחר תחילת התקיפות באיראן מדמה פגיעת טיל כימי או ביולוגי בגוש דן • ארבעת התרחישים כוללים סארין, VX, אנתרקס וחומר ששמו הושחר • לפי אותה ההערכה, לאיראן יהיה ככל הנראה בתוך שבועות מספיק חומר לחימוש טיל אחד לפחות",
+      "link": "https://www.israelhayom.co.il/news/world-news/middle-east/article/22193255",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-02T06:34:49.000Z"
     },
     {
       "id": "maariv:https://www.maariv.co.il/news/military/article-1404828",
@@ -1141,7 +1168,7 @@
     {
       "id": "israelhayom:https://www.israelhayom.co.il/news/defense/article/22190764",
       "title": "עשרות טילים נורו מאיראן, רובם יורטו; צה\"ל ממשיך לתקוף",
-      "summary": "שני בכירים במועצה לביטחון לאומי של איראן חוסלו • 108 בני אדם נפגעו קל בדרך למרחבים המוגנים • הרמטכ\"ל ומפקד סנטקום שוחחו, בטהרן מאיימים לפגוע במסופי נפט במפרץ",
+      "summary": "שני בכירים במועצה לביטחון לאומי נהרגו, לפי דיווחים באיראן • גורלו של חמינאי עדיין לא ידוע • עשרות טילים נורו לישראל, רובם יורטו • בטהרן מאיימים לפגוע במסופי נפט במפרץ • סיכום הלילה הראשון: מה הותקף באיראן ומי חוסל",
       "link": "https://www.israelhayom.co.il/news/defense/article/22190764",
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
@@ -33834,195 +33861,6 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2026-12-28T07:16:37.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22154829",
-      "title": "810 אלף ישראלים בחו\"ל לא יכולים להצביע: מי מפחד לפתוח להם את הקלפיות?",
-      "summary": "במערכת הבחירות האחרונה הפכה האפשרות להטיס ישראלים ארצה כדי להצביע למוקד למחלוקת פוליטית • ח\"כ שיקלי, פנינה תמנו-שטה ומומחה ממכון הישראלי לדמוקרטיה מסכימים שיש להגביל את ההצבעה לפי מרכז החיים, אך חלוקים בשאלה כיצד לעשות זאת",
-      "link": "https://www.israelhayom.co.il/news/local/article/22154829",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T07:14:53.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/train-phone-theft-gangs-india-bangladesh",
-      "title": "מתחבאים בצד המסילה - ותוקפים: כך פועלת כנופיית המקלות המפחידה",
-      "summary": "סרטונים שהופצו בחודשים האחרונים מציגים אירועים חריגים ברכבות נוסעות, כאשר נוסעים מאבדים את הטלפונים שלהם בתוך שניות (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/train-phone-theft-gangs-india-bangladesh",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T07:13:01.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/world-news/train-phone-theft-gangs-india-bangladesh",
-      "title": "מכה אחת והטלפון נעלם: כנופיות הגנבים שמטילות אימה על נוסעי הרכבות",
-      "summary": "סרטונים שהופצו בחודשים האחרונים מציגים אירועים חריגים ברכבות נוסעות, כאשר נוסעים מאבדים את הטלפונים שלהם בתוך שניות. בכמה מהמקרים התוצאה הייתה דרמטית במיוחד (חדשות בעולם)",
-      "link": "https://www.kikar.co.il/world-news/train-phone-theft-gangs-india-bangladesh",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T07:13:01.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/scoop-news/96620",
-      "title": "הנשיא טראמפ מכריז: פתחנו במתקפה על קובה",
-      "summary": "",
-      "link": "https://www.kikar.co.il/scoop-news/96620",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T07:12:16.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/hji9jyyfqg",
-      "title": "טראמפ בהכרזה דרמטית: תקפנו בקובה",
-      "summary": "אחרי שנה של מצור על קובה, ושבועות של מתיחות וריכוז כוחות סמוך לאי השוכן דרומית לפלורידה, נשיא ארה\"ב הורה על \"מתקפה מדויקת\" נגד מערך הכטב\"מים והטילים של המשטר הקומוניסטי בהוואנה: \"זה איום ישיר, כולם הושמדו\". רוסיה ואיראן ש\"סיפקו את הכטב\"מים\" גינו, בקובה טרם איימו בתגובה אך בכיר שם הצהיר: \"מולדת או מוות!\". טראמפ איים ב\"מתקפה עוצמתית בהרבה\" אם הוואנה תנקום, וחשף תמונות של היעדים ובהם צוללת רובוטית: \"הודענו מראש שנתקוף\"",
-      "link": "https://www.ynet.co.il/news/article/hji9jyyfqg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-28T07:12:10.000Z"
-    },
-    {
-      "id": "ynet:https://www.ynet.co.il/news/article/hji9jyyfqg",
-      "title": "טראמפ: תקפנו בקובה",
-      "summary": "",
-      "link": "https://www.ynet.co.il/news/article/hji9jyyfqg",
-      "source": "ynet",
-      "sourceKey": "ynet",
-      "pubDate": "2026-12-28T07:12:10.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22155109",
-      "title": "ארגון לביא דורש לעצור העברת חצי מיליארד לחברה הערבית",
-      "summary": "לטענת הארגון, ועדת הכספים תדון בהעברת הכספים לחברה הערבית לאחר שהגדילה את תוכנית החומש ב-522.5 מיליון שקלים • ארגון לביא דורש לעצור את ההעברות ומאיים לפנות לבג\"ץ",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22155109",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T07:11:51.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/politics/article/22155109",
-      "title": "במקום למשטרה ולשב\"כ: מאות מיליוני שקלים יועברו לרשויות הערביות",
-      "summary": "ועדת הכספים תדון בהעברת מאות מיליונים לחברה הערבית • הממשלה הגדילה את תוכנית החומש ב-522.5 מיליון שקלים • ארגון לביא דורש לעצור את ההעברות ומאיים לפנות לבג\"ץ",
-      "link": "https://www.israelhayom.co.il/news/politics/article/22155109",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T07:11:51.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1403076",
-      "title": "מהומת ענק בכנסת - איתמר בן גביר הוצא מהדיון: \"דיקטטורית סותמת פיות\"",
-      "summary": "ועדות הכנסת הקבועות יחלו השבוע בפעילותן הסדירה, בצל ההפגנות נגד ממשלת איזנקוט. על סדר היום: אלימות במחאות, הסתה לגזענות, בוטים ברשתות החברתיות, שינויי תקציב ומאבק בקטל בדרכים",
-      "link": "https://www.maariv.co.il/news/politics/article-1403076",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T07:10:16.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1403076",
-      "title": "על רקע המחאות הסוערות: ועדות הכנסת פותחות שבוע עמוס",
-      "summary": "ועדות הכנסת הקבועות יחלו השבוע בפעילותן הסדירה, בצל ההפגנות נגד ממשלת איזנקוט. על סדר היום: אלימות במחאות, הסתה לגזענות, בוטים ברשתות החברתיות, שינויי תקציב ומאבק בקטל בדרכים",
-      "link": "https://www.maariv.co.il/news/politics/article-1403076",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T07:10:16.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/news/local/article/22155134",
-      "title": "תלונת הצרכן חשפה את התקלה: זה חטיף השוקולד שיורד מהמדפים",
-      "summary": "חברת טחנת האבן הודיעה על ריקול לחטיף שוקולד מריר עם פצפוצי קינואה וחמוציות של המותג HOME MADE • זאת בעקבות טעות באריזה, המוצר מכיל חלב, גלוטן וקשיו שאינם מצוינים ברשימת הרכיבים ובסימון האלרגנים • הציבור הרלוונטי מתבקש להימנע מצריכתו",
-      "link": "https://www.israelhayom.co.il/news/local/article/22155134",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T07:08:28.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1403121",
-      "title": "הסערה שהרעידה את ענקית הפיצה: תמונה אחת הובילה לסגירת הסניף",
-      "summary": "אדם תועד יושב יחף על משטח עבודה במטבח של פיצרייה בקנדה. בעקבות הסערה ברשתות החברתיות, הודיעה החברה על חיטוי יסודי של המקום והדרכה נוספת לעובדים",
-      "link": "https://www.maariv.co.il/news/viral/article-1403121",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T07:08:09.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1403121",
-      "title": "\"בלתי מתקבל על הדעת\": ישב יחף במטבח - וסיבך את אחת מרשתות הפיצה הגדולות בעולם",
-      "summary": "אדם תועד יושב יחף על משטח עבודה במטבח של פיצרייה בקנדה. בעקבות הסערה ברשתות החברתיות, הודיעה החברה על חיטוי יסודי של המקום והדרכה נוספת לעובדים",
-      "link": "https://www.maariv.co.il/news/viral/article-1403121",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T07:08:09.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/viral/article-1403121",
-      "title": "\"בלתי מתקבל על הדעת\": התמונה שגרמה לרשת הפיצות המפורסמת לסגור סניף",
-      "summary": "אדם תועד יושב יחף על משטח עבודה במטבח של פיצרייה בקנדה. בעקבות הסערה ברשתות החברתיות, הודיעה החברה על חיטוי יסודי של המקום והדרכה נוספת לעובדים",
-      "link": "https://www.maariv.co.il/news/viral/article-1403121",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T07:08:09.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22154453",
-      "title": "המסר של שרה מ\"ווארט\" ליונה אחרי הפרידה: \"נבשר טוב\"",
-      "summary": "אחרי ששרה פרצובסקי החליטה על פרידה זוגית, אמש היא פרסמה פוסט שבו העבירה מסר לשידוך שלה, יונה קראוס. \"פרטנר מדויק\"",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22154453",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T07:07:17.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/finance/opinions/383968120",
-      "title": "11 שרים נגד יוקר המחיה? נראה אתכם מונעים את גל ההתייקרויות",
-      "summary": "אם איזנקוט החליט להקים ועדת שרים למאבק ביוקר המחיה, דמי הרצינות הראשוניים יהיו הקפאת ההתייקרויות המתוכננות לסוף השבוע. אם לא, גורלו יהיה כגורל הקבינט של נתניהו",
-      "link": "https://www.walla.co.il/finance/opinions/383968120",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T07:06:58.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/law/article-1403122",
-      "title": "חשש להעיד נגד האחים מרהט: פרשת הפרוטקשן מסתעפת",
-      "summary": "לפי כתב האישום, שני אחים מרהט ניצלו את השפעתם כדי לחייב קבלנים לשלם לחברות שמירה מורשות, שהעבירו לידיהם 364,200 שקל במשך כשנתיים וחצי. הפרקליטות מבקשת לעצור אותם עד תום ההליכים",
-      "link": "https://www.maariv.co.il/news/law/article-1403122",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T07:05:35.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/haredim-news/yishai-cohen-right-wing-protests-warning-shas",
-      "title": "ישי כהן באולפן: הפגנות הימין בקפלן - תמרור אזהרה בוהק עבור ש\"ס",
-      "summary": "בפרשנות באולפן הסביר פרשן 'כיכר השבת' ישי כהן כי הלחץ מהרחוב הימני מרחיק את המפלגה מהדיון על הצטרפות לממשלת איזנקוט, וחשף את האיזון העדין שאריה דרעי מנסה לשמור בין הבייס המסורתי לציבור החרדי | צפו (חרדים)",
-      "link": "https://www.kikar.co.il/haredim-news/yishai-cohen-right-wing-protests-warning-shas",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T07:04:58.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22154504",
-      "title": "קרן פלס מתחרטת: \"לא מתאים לי\"",
-      "summary": "הזמרת והיוצרת התיישבה אמש בביתה הפרטי והכריזה על פינה חדשה שבה היא שופטת את עצמה כשופטת ב\"הכוכב הבא לאירוויזיון\". באחד הסטוריז התוודתה על טעות שעשתה וגם על הקושי שלה לסמוך על עצמה",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22154504",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T07:03:51.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22154504",
-      "title": "קרן פלס: \"סדק בביטחון, לא יודעת כבר לסמוך על עצמי\"",
-      "summary": "הזמרת והיוצרת התיישבה אמש בביתה הפרטי והכריזה על פינה חדשה שבה היא שופטת את עצמה כשופטת ב\"הכוכב הבא לאירוויזיון\". באחד הסטוריז התוודתה על הקושי שלה לסמוך על עצמה",
-      "link": "https://www.israelhayom.co.il/forreal/localy/article/22154504",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T07:03:51.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/lifestyle/relationship/article/22155089",
-      "title": "הרמז של יהודה גרין מ\"ווארט\": \"הצצה לחיי המשפחה החדשים\"",
-      "summary": "יהודה גרין קפץ לבקר חבר, וחזר משם עם סטורי שמציג את החיים שאחרי הווארט מזווית קצת אחרת • \"מגיעים החיים האמיתיים\", כתב משתתף תוכנית השידוכים, אבל המשפחה החדשה שהוא מצא בבית היא לא בדיוק מה שאתם מדמיינים עכשיו",
-      "link": "https://www.israelhayom.co.il/lifestyle/relationship/article/22155089",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T07:03:30.000Z"
     }
   ]
 }
