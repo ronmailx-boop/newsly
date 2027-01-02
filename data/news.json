@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T19:30:49.146Z",
+  "updatedAt": "2027-01-02T19:45:52.333Z",
   "sources": [
     {
       "key": "ynet",
@@ -32,6 +32,24 @@
   ],
   "items": [
     {
+      "id": "kikar:https://www.kikar.co.il/security-news/idf-chief-warns-tough-times-ahead",
+      "title": "הרמטכ\"ל: צריך להיות מוכנים לדברים קשים - ויהיו כאלו, אנו בתחילת האירוע",
+      "summary": "הרמטכ\"ל אייל זמיר קיים הערכת מצב רב-זירתית בעקבות פתיחת המערכה באיראן, הזהיר מפני ימים קשים ודרש דריכות גבוהה בכל הגזרות | הדגיש: \"אנחנו בתחילת האירוע\" (צבא וביטחון)",
+      "link": "https://www.kikar.co.il/security-news/idf-chief-warns-tough-times-ahead",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2027-01-02T19:39:43.000Z"
+    },
+    {
+      "id": "ynet:https://www.ynet.co.il/news/article/hyxgp2lg7l",
+      "title": "100 טילים, כמעט בלי נפילות | הסיבות האפשריות - והאזהרה",
+      "summary": "פיקוד משובש, משגרים תחת לחץ ומלאי שנשחק: בניגוד למערכות קודמות, משטר האייתוללות מתקשה עד כה לייצר פגיעה משמעותית בעורף הישראלי. במערכת הביטחון מצביעים על שילוב בין פגיעה ביכולת השיגור האיראנית, קושי בתיאום מטחים ושיפור במערכות ההגנה הישראליות. אלא שהרמטכ\"ל הזהיר ש\"יהיו מצבים קשים\", ובצה\"ל מדגישים: המערכה בתחילה, הנחיות פיקוד העורף מציל חיים",
+      "link": "https://www.ynet.co.il/news/article/hyxgp2lg7l",
+      "source": "ynet",
+      "sourceKey": "ynet",
+      "pubDate": "2027-01-02T19:29:54.000Z"
+    },
+    {
       "id": "kikar:https://www.kikar.co.il/security-news/zvi-yahezkeli-iran-operation-assessment",
       "title": "צבי יחזקאלי: הסיפור הוא סבלנות, מכת פתיחה מאוד מאוד מוצלחת",
       "summary": "צבי יחזקאלי מפרסם סיכום ביניים של המערכה הצבאית מול איראן וטוען כי מדובר במבצע מוצלח במיוחד שהכה את המשטר בטהרן בהלם. לדבריו, למרות הפגיעה הקשה בבכירים ובתשתיות וההחלשות הניכרת בירי האיראני, אסור להגדיר את הפלת המשטר כמטרה מיידית, ועל ישראל להפגין סבלנות ארוכת טווח ולהתעלם מהלחצים הפוליטיים (אקטואלי)",
@@ -39,6 +57,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2027-01-02T19:20:33.000Z"
+    },
+    {
+      "id": "israelhayom:https://www.israelhayom.co.il/sport/israeli-basketball/article/22196821",
+      "title": "אגדת מכבי תל אביב מביע דאגה: \"מישהו יאבד את חייו\"",
+      "summary": "לבן מרסר, ששיחק בשתי הקבוצות של תל אביב ובנבחרת ישראל, שיתף בפוסט את הזיכרונות שלו מהתקופה בה היה בארץ עם מסכת אב\"כ: \"עצוב לי מאוד שארצות הברית וישראל עומדות בפני שנה חדשה של אתגרים\"",
+      "link": "https://www.israelhayom.co.il/sport/israeli-basketball/article/22196821",
+      "source": "ישראל היום",
+      "sourceKey": "israelhayom",
+      "pubDate": "2027-01-02T19:18:26.000Z"
     },
     {
       "id": "ynet:https://www.ynet.co.il/news/article/s1xcx68mqe",
@@ -95,6 +122,15 @@
       "pubDate": "2027-01-02T19:01:41.000Z"
     },
     {
+      "id": "walla:https://sports.walla.co.il/item/3881326",
+      "title": "זה רק נהיה קשה יותר: האתגר החדש של דני אבדיה",
+      "summary": "זה רק נהיה קשה יותר: האתגר החדש של דני אבדיה",
+      "link": "https://sports.walla.co.il/item/3881326",
+      "source": "וואלה",
+      "sourceKey": "walla",
+      "pubDate": "2027-01-02T19:00:00.000Z"
+    },
+    {
       "id": "israelhayom:https://www.israelhayom.co.il/sport/world-basketball/article/22196852",
       "title": "\"אם פורטלנד תבנה סביב ג'ה מוראנט - דני אבדיה עשוי לעזוב\"",
       "summary": "בתקשורת המקומית ניתחו את השיפור ביכולתו של הרכז והעלו אפשרות מפתיעה בנוגע לעתידו של הישראלי • \"הוא שחקן עילית, אבל ייתכן שהוא לא השחקן הטוב ביותר בקבוצה שיכולה לזכות באליפות\"",
@@ -111,6 +147,15 @@
       "source": "כיכר השבת",
       "sourceKey": "kikar",
       "pubDate": "2027-01-02T18:55:07.000Z"
+    },
+    {
+      "id": "kikar:https://www.kikar.co.il/israel-news/eisenkot-statement-to-media-live",
+      "title": "איזנקוט: תכנון המבצע נמשך חודשים, מקווה שנראה שלטון אחר באיראן",
+      "summary": "ראש הממשלה גדי איזנקוט במסיבת עיתונאים, ברקע פתיחת המלחמה מול איראן: הודה לנשיא ארצות הברית דונלד טראמפ ופירוט את מטרות מלחמת \"ברית אמת\" (צבא וביטחון)",
+      "link": "https://www.kikar.co.il/israel-news/eisenkot-statement-to-media-live",
+      "source": "כיכר השבת",
+      "sourceKey": "kikar",
+      "pubDate": "2027-01-02T18:46:36.000Z"
     },
     {
       "id": "israelhayom:https://www.israelhayom.co.il/forreal/localy/article/22196636",
@@ -30927,60 +30972,6 @@
       "source": "ישראל היום",
       "sourceKey": "israelhayom",
       "pubDate": "2026-12-28T19:49:51.000Z"
-    },
-    {
-      "id": "walla:https://www.walla.co.il/celebs/local-news/383968301",
-      "title": "אורי פפר עבר ניתוח חירום ושיתף במסר מבית החולים",
-      "summary": "השחקן, שאושפז בימים האחרונים לצורך הסרת התוספתן, סיפר על הפער בין קולות הפגנת הימין ששמע מחדרו לבין שיתוף הפעולה בין יהודים לערבים בבית החולים, ושיתף במסר לציבור: \"הלוואי שנצליח לאמץ את היחס הזה\"",
-      "link": "https://www.walla.co.il/celebs/local-news/383968301",
-      "source": "וואלה",
-      "sourceKey": "walla",
-      "pubDate": "2026-12-28T19:44:27.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/forreal/15_minutes/article/22162417",
-      "title": "ספיר בורגיל לעגה לרון נשר ועקצה את אברהם: \"בקרוב אצלי\"",
-      "summary": "אחרי הפרסום ב-ForReal על הפסיקה כי רון נשר יפצה את ארז איסקוב, יוצאת \"האח הגדול\" שהתגרשה לאחרונה מאברהם אקלום לא הסתירה את שביעות רצונה: \"צדק בבית המשפט\"",
-      "link": "https://www.israelhayom.co.il/forreal/15_minutes/article/22162417",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T19:41:46.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/mayriv/peleg-yerushalmi-attacks-rabbi-hirsch-conference",
-      "title": "מחריפים את הטון: המאבק של 'הפלג' בגרמ\"ה הירש | מעייריב",
-      "summary": "מהדורת 'מעייריב' מאתר בבלי: הפלג יוצא למאבק בגרמ\"ה הירש | אחרי האדמו\"ר מבאבוב 45 - גם האדמו\"ר מבאבוב יגיע לישראל | סכינים בגב ורחש בחש פוליטי: מה קורה בבית שמש ואלעד | העליון הכריע בבקשת הדחייה של 'המחבלים' | כינוס מסתורי בקיימישע (מעייריב)",
-      "link": "https://www.kikar.co.il/mayriv/peleg-yerushalmi-attacks-rabbi-hirsch-conference",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T19:39:54.000Z"
-    },
-    {
-      "id": "kikar:https://www.kikar.co.il/israel-news/knesset-podium-yeshiva-roommates-discovery",
-      "title": "\"היינו חברי חדר בישיבה\": התגלית המשעשעת מעל בימת הכנסת",
-      "summary": "סגן שר החינוך משה רוזנטל חשף במליאה כי למד לפני יותר מ־30 שנה עם ח\"כ אוריאל בוסו בישיבת מעלות התורה, והשניים אף היו חברי חדר | צפו (בארץ)",
-      "link": "https://www.kikar.co.il/israel-news/knesset-podium-yeshiva-roommates-discovery",
-      "source": "כיכר השבת",
-      "sourceKey": "kikar",
-      "pubDate": "2026-12-28T19:38:54.000Z"
-    },
-    {
-      "id": "maariv:https://www.maariv.co.il/news/politics/article-1403406",
-      "title": "הרמטכ\"ל שנתניהו רצה לנבחרת החלומות בליכוד עשוי לחרוץ את דינו",
-      "summary": "לפי חדשות 12, הרמטכ\"ל לשעבר גבי אשכנזי נבחן כמועמד לוועדת החקירה הממלכתית. ברקע נבדקת זיקתו הפוליטית, לאחר שכיהן כשר החוץ מטעם כחול לבן של בני גנץ ואף סירב להצעת שריון בליכוד",
-      "link": "https://www.maariv.co.il/news/politics/article-1403406",
-      "source": "מעריב",
-      "sourceKey": "maariv",
-      "pubDate": "2026-12-28T19:32:54.000Z"
-    },
-    {
-      "id": "israelhayom:https://www.israelhayom.co.il/culture/internet-culture/article/22162328",
-      "title": "אמילי דמארי לא שותקת: \"יש דברים שלא מוחקים\"",
-      "summary": "ההחלטה בניר עוז עוררה תגובה מצד שורדת השבי, שבירכה את חברי הקיבוץ • לצד זאת, היא לא הסתירה את התחושות שעוררה בה ההחלטה ביחס לביתה שלה",
-      "link": "https://www.israelhayom.co.il/culture/internet-culture/article/22162328",
-      "source": "ישראל היום",
-      "sourceKey": "israelhayom",
-      "pubDate": "2026-12-28T19:32:19.000Z"
     }
   ]
 }
